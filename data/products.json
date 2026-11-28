@@ -8516,5 +8516,81 @@
       "credit": "Beats",
       "sourceUrl": "https://www.beatsbydre.com/earbuds/powerbeats-fit"
     }
+  },
+  {
+    "id": "oppo-find-x10-pro-max",
+    "slug": "oppo-find-x10-pro-max",
+    "name": "Oppo Find X10 Pro Max",
+    "brand": "Oppo",
+    "category": "phone",
+    "releaseDate": "2026-10-21",
+    "launchPrice": 1565,
+    "officialUrl": "https://www.oppo.com/en/smartphones/series-find-x/find-x10-pro-max",
+    "criticsTake": "Reviewers agree the Find X10 Pro Max delivers flagship performance, a bright 6.78-inch display and a camera system led by three 200MP rear sensors. The main criticism is the high asking price, alongside a few camera and design annoyances such as zoom quality dropping beyond 10x and the lack of Qi2 magnets or the removed camera quick button.",
+    "loved": [
+      "Three 200MP rear cameras",
+      "Bright 6.78-inch LTPO AMOLED display",
+      "Fast Dimensity 9600 Pro performance",
+      "Long battery life"
+    ],
+    "gripes": [
+      "Very high price",
+      "No Qi2 magnets",
+      "Zoom quality falls beyond 10x",
+      "Removed Quick Button/shutter button",
+      "Portrait bokeh can be inaccurate"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "6.78-inch LTPO AMOLED"
+      },
+      {
+        "label": "Resolution",
+        "value": "2772 x 1272 pixels"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "144Hz"
+      },
+      {
+        "label": "Peak brightness",
+        "value": "Up to 3600 nits"
+      },
+      {
+        "label": "Processor",
+        "value": "MediaTek Dimensity 9600 Pro (2nm)"
+      },
+      {
+        "label": "Memory",
+        "value": "Up to 16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB or up to 1TB"
+      },
+      {
+        "label": "Rear cameras",
+        "value": "200MP main + 200MP ultrawide + 200MP telephoto"
+      },
+      {
+        "label": "Battery",
+        "value": "7150mAh to 8000mAh, depending on variant mentioned in reviews"
+      },
+      {
+        "label": "Price",
+        "value": "From $1565"
+      }
+    ],
+    "art": {
+      "kind": "phone",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-11-28"
   }
 ]

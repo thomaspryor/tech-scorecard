@@ -36082,5 +36082,509 @@
     },
     "scoreReason": "Highly praised for comfort, insights and battery, with price and subscription as main drawbacks.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "proart-p16-rtx-spark",
+    "outletId": "gizmodo",
+    "critic": "Kyle Barr",
+    "url": "https://gizmodo.com/asus-proart-p16-rtx-spark-review-2000845563",
+    "date": "2026-11-27",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "It's a big, expensive laptop packing a beautiful screen and some solid performance compared to other PCs.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent design, screen, and portability, but extreme price and stronger Apple alternatives limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "asus-rog-xbox-ally-x20",
+    "outletId": "t3",
+    "critic": "Max Freeman-Mills",
+    "url": "https://www.t3.com/tech/gaming-consoles/asus-rog-xbox-ally-x20-review",
+    "date": "2026-10-20",
+    "rating": "4/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The ROG Xbox Ally X20 is a great bit of portable hardware, finally adding the OLED display we all wanted in the first instance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent OLED upgrade and strong performance, but the huge price and limited improvements make it niche.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "garmin-fenix-9-pro",
+    "outletId": "outdoorgearlab",
+    "critic": "Matthew Richardson",
+    "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/gps-watch/garmin-fenix-9-pro-inreach",
+    "date": "2026-11-26",
+    "rating": "4.8/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "While the Fenix remains at the top of the lineup for performance, we think most users would be better off finding an older model on sale.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 92
+    },
+    "scoreReason": "Excellent overall with strong praise, but notable caveats on heart rate, always-on lag, battery, and inReach value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "forbes",
+    "critic": "Alexandra Garrett",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/google-pixel-11-pro-review/",
+    "date": "2026-09-04",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "Nevertheless, the Pixel 11 Pro is a refined choice over its predecessor that many Google Pixel fans will appreciate.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Strong praise for camera, AI and design, with mild caveats about gaming power and RAM.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "business-insider",
+    "critic": "Aleksha McLoughlin",
+    "url": "https://www.businessinsider.com/guides/tech/google-pixel-11-pro-review",
+    "date": "2026-10-15",
+    "rating": null,
+    "score": 69,
+    "scoreSource": "text",
+    "excerpt": "It could be the ultimate Android smartphone, but it’s slightly let down by a higher price and minimal improvements over its predecessor.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 65
+    },
+    "scoreReason": "Excellent design, display, battery, and cameras, but high price and small upgrades limit recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "androidguys",
+    "critic": null,
+    "url": "https://androidguys.com/featured/google-pixel-11-pro-review/",
+    "date": "2026-08-19",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "The Pixel 11 Pro is an excellent phone packaged as a modest annual update.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent polished flagship with strong cameras and support, but pricey and only a modest year-over-year upgrade.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-watch-5",
+    "outletId": "android-authority",
+    "critic": "Andy Boxall",
+    "url": "https://www.androidauthority.com/google-pixel-watch-5-review-3732035/",
+    "date": "2026-11-17",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Pixel Watch 5 is Google’s most complete, most compelling smartwatch yet.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with standout battery and health features, despite design, comfort, and ecosystem caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11",
+    "outletId": "cnn",
+    "critic": "Mike Andronico",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/google-pixel-11",
+    "date": "2026-08-20",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "I can confidently recommend the Google Pixel 11 as the best Android phone for most people.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Best Android phone for most people, with excellent cameras and battery, but familiar design and higher price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-plus",
+    "outletId": "android-headlines",
+    "critic": "Justin Diaz",
+    "url": "https://www.androidheadlines.com/2026/03/samsung-galaxy-s26-plus-review-when-playing-it-safe-pays-off.html",
+    "date": "2026-03-20",
+    "rating": "4.5/5",
+    "score": 94,
+    "scoreSource": "rating",
+    "excerpt": "Samsung’s Galaxy S26 Plus is the perfect phone for Samsung fans that want a bigger screen but don’t want all the extras that come with the Ultra model for a few hundred dollars more.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for design, display, performance, and software, but price and underwhelming battery add notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "phonearena",
+    "critic": "Victor Hristov",
+    "url": "https://www.phonearena.com/reviews/samsung-galaxy-watch-8-review_id7531",
+    "date": "2025-07-25",
+    "rating": null,
+    "score": 61,
+    "scoreSource": "text",
+    "excerpt": "Samsung embraces a brand-new design that looks original and grows on you, but the price hike is unjustified.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 67,
+      "gemini": 55
+    },
+    "scoreReason": "Fresh design is appreciated, but the unjustified price increase clearly tempers the overall recommendation.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "expert-reviews",
+    "critic": "Andrew Williams",
+    "url": "https://www.expertreviews.co.uk/beauty-wellness/wearables/samsung-galaxy-watch-8-review",
+    "date": "2025-09-29",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "A Garmin or Apple Watch is still a better bet for enthusiast-level fitness tracking, but once again, Samsung has come out with one of the most desirable Wear OS watches in town, next to the Pixel Watch 4.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Stylish, feature-rich and broadly recommended, but battery life, Samsung-only features and mixed fitness tools temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/samsung-galaxy-watch-8-review/",
+    "date": "2025-08-07",
+    "rating": "4/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "Software-wise it gives up nothing to the Watch 8 Classic, and the more minimal looks will probably appeal to a wider audience, but the Galaxy Watch 8 otherwise feels like a safe bet sequel.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Great fitness features and design, but weak 40mm battery and minor upgrades limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-3",
+    "outletId": "toms-guide",
+    "critic": "Nikita Achanta",
+    "url": "https://www.tomsguide.com/audio/earbuds/nothing-ear-3-review",
+    "date": "2026-04-02",
+    "rating": "4/5",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "While the treble is occasionally a tad harsh and the battery life isn’t class-leading, the Ear (3) still easily warrant a recommendation.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent sound, comfort and design outweigh weaker battery life and merely good outdoor ANC.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-3",
+    "outletId": "phonearena",
+    "critic": "Preslav Kateliev",
+    "url": "https://www.phonearena.com/reviews/nothing-ear-3-review_id7685",
+    "date": "2025-09-23",
+    "rating": null,
+    "score": 56,
+    "scoreSource": "text",
+    "excerpt": "But due to amount of tinkering required, I wouldn't go and just recommend them as a first choice for someone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 57,
+      "gemini": 55
+    },
+    "scoreReason": "Good potential but too much tinkering prevents an easy recommendation as a first choice.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "nothing-ear-3",
+    "outletId": "gsmarena",
+    "critic": "Michail",
+    "url": "https://www.gsmarena.com/nothing_ear_3_review-news-70036.php",
+    "date": "2025-10-26",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "At their core, Ear (3) are a great pair of earbuds, and Nothing’s flashy looks and software polish are proving to be a differentiating factor in the crowded TWS market.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Strong overall praise for sound, features, design, and calls, with moderate ANC and battery caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-3",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/nothing-ear-3-review/",
+    "date": "2025-09-18",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "If the last-gen Ear was a half-step upgrade from its predecessor, this new iteration feels like the real deal.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for design, calls and ANC, but price, app limits and sound tuning temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-3",
+    "outletId": "notebookcheck",
+    "critic": "Daniel Schmidt",
+    "url": "https://www.notebookcheck.net/True-wireless-headphones-with-ANC-and-Super-Mic-Nothing-Ear-3-review.1127069.0.html",
+    "date": "2025-09-29",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "Overall, however, the Ear (3) delivers a coherent overall package.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Strong design, sound, app and unique mic features, but ANC and battery life have notable weaknesses.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "techgoondu",
+    "critic": "Wilson Wong",
+    "url": "https://www.techgoondu.com/2026/11/23/oppo-find-x10-pro-max-review-great-cameras-but-steep-price/",
+    "date": "2026-11-23",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "While the new phone brings solid improvements, the older Find X9 Ultra may offer better value at its discounted price of S$1,949.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 80,
+      "gemini": 75
+    },
+    "scoreReason": "Excellent cameras, display, battery and performance, but telephoto usability issues and high price temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "eftm",
+    "critic": "Scott Plowman",
+    "url": "https://eftm.com/2026/11/review-oppo-find-x10-pro-max-best-smartphone-terrible-price-283641",
+    "date": "2026-11-21",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "The OPPO Find X10 Pro has impressive specs, software and hardware with possibly the most versatile smartphone camera on the Australian market, making it one of the best smartphones you can buy.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Exceptional phone with top hardware and cameras, but the very high price makes it hard to recommend.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "9to5google",
+    "critic": "Ben Schoon",
+    "url": "https://9to5google.com/2026/10/21/oppo-find-x10-pro-max-review/",
+    "date": "2026-10-21",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Oppo Find X10 Pro Max is a complete package, with excellent cameras and battery life, and speedy software.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent cameras, battery, and performance, but very high price and some design and software annoyances.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "amateur-photographer",
+    "critic": "Amy Davies",
+    "url": "https://amateurphotographer.com/review/oppo-find-x10-pro-max-review/",
+    "date": "2026-11-11",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "Overall, this is an excellent phone and as someone who reviews an awful lot of devices, I’m seriously impressed – this might just be my smartphone of 2026.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 98
+    },
+    "scoreReason": "Exceptional camera praise and strong overall recommendation, with only price and resale concerns.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "tech-advisor",
+    "critic": "Chris Martin",
+    "url": "https://www.techadvisor.com/article/3281076/oppo-find-x10-pro-max-review.html",
+    "date": "2026-11-20",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "In conclusion, yes, the Oppo Find X10 Pro Max makes for a worthwhile flagship phone purchase, but you should consider all the options first.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent all-round flagship, but high price and better-value alternatives temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "phonearena",
+    "critic": "Peter Kostadinov",
+    "url": "https://www.phonearena.com/reviews/oppo-find-x10-pro-max-review_id8058",
+    "date": "2026-10-21",
+    "rating": "7.9/10",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "The Find X10 Pro Max feels like an improvement in many ways, but none of them should force Find X9 Pro users to upgrade.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 79,
+      "gemini": 79
+    },
+    "scoreReason": "Published rating indicates solid approval with typical caveats, not a strong enthusiast recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "techradar",
+    "critic": "Luke Baker",
+    "url": "https://www.techradar.com/phones/oppo-phones/oppo-find-x10-pro-max-review",
+    "date": "2026-10-21",
+    "rating": "4.5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "I absolutely love the Find X10 Pro Max, and its only real downside is its sky-high price tag.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 98
+    },
+    "scoreReason": "Outstanding all-round phone with rave praise; only real drawback is the very high price.",
+    "scoredFromFullText": true
   }
 ]
