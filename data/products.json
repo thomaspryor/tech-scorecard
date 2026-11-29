@@ -7710,7 +7710,14 @@
       ]
     },
     "autoAdded": "2026-11-14",
-    "backfilled": "2026-11-14"
+    "backfilled": "2026-11-14",
+    "image": {
+      "src": "/images/products/tcl-qm8l/main.webp",
+      "thumb": "/images/products/tcl-qm8l/thumb.webp",
+      "alt": "TCL QM8L, official TCL press photo",
+      "credit": "TCL",
+      "sourceUrl": "https://us.tcl.com/products/qm8l-series-sqd-mini-led-4k-uhd-hdr-smart-tv-with-google-tv"
+    }
   },
   {
     "id": "earfun-air-pro-4",
