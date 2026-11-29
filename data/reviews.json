@@ -36586,5 +36586,257 @@
     },
     "scoreReason": "Outstanding all-round phone with rave praise; only real drawback is the very high price.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "trusted-reviews",
+    "critic": "Jamie Richards",
+    "url": "https://www.trustedreviews.com/reviews/oppo-find-x10-pro-max",
+    "date": "2026-10-21",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Chinese OEM is getting closer to mobile perfection with each new release, but bloatware and a surprisingly high price hold the Find X10 Pro Max back.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Outstanding camera, battery and performance, but extreme price, bloatware and some feature regressions temper praise.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "expert-reviews",
+    "critic": "Ben Johnston",
+    "url": "https://www.expertreviews.co.uk/technology/phones/oppo-find-x10-pro-max-review",
+    "date": "2026-10-22",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Find X10 Pro Max is a fantastic phone with phenomenal cameras, but it's also very expensive, and it may have arrived too late in the year to make as big a splash as it deserves.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent cameras and battery, but very expensive and launched late with some notable drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "the-independent",
+    "critic": "Andrew Griffin",
+    "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/apple-macbook-touchscreen-proled-review-b3079792.html",
+    "date": "2026-11-05",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "It is resolutely the best professional laptop on the market, and one of the best products Apple has ever made.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 98
+    },
+    "scoreReason": "Rapturous praise for display and overall quality, with only minor concerns about touch usefulness and future chips.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "proart-p16-rtx-spark",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2026/asus-proart-16-h7607ba/",
+    "date": "2026-11-25",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Fast, capable, and built to deliver, the Asus ProArt P16 is the first genuinely impressive Windows laptop we've seen in ages.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding performance and design, but extreme price and limited storage temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "android-authority",
+    "critic": "Robert Triggs",
+    "url": "https://www.androidauthority.com/google-pixel-11-pro-fold-review-3702073/",
+    "date": "2026-09-11",
+    "rating": "7/10",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "Great for dedicated Pixel fans; for everyone else, the Pixel 11 Pro XL makes more sense.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 71
+    },
+    "scoreReason": "Beautiful build and polished software, but many compromises and most buyers are urged to skip it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "techcrunch",
+    "critic": null,
+    "url": "https://techcrunch.com/2026/11/01/pixel-11-pro-fold-sturdy-rectengale-in-a-wide-wide-world/",
+    "date": "2026-11-01",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "However, with all the options out there, the device might not attract people who might be looking to buy their first foldable — unless they're serious Pixel fans.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 70
+    },
+    "scoreReason": "Enjoyable and solid, but upgrades are minor, crease and cameras lag, and appeal seems limited.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-z-fold-8",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/samsung-galaxy-z-fold-8-review/",
+    "date": "2026-08-05",
+    "rating": null,
+    "score": 91,
+    "scoreSource": "text",
+    "excerpt": "But for most who want a foldable, the Samsung Galaxy Z Fold 8 not only fits the bill—it’s the foldable to get this year.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 89,
+      "gemini": 92
+    },
+    "scoreReason": "Strongly recommended and chosen as main phone, with notable camera, software, and durability caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-z-flip-8",
+    "outletId": "cnn",
+    "critic": "Henry T. Casey",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/samsung-galaxy-z-flip-8",
+    "date": "2026-07-31",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "If you want a flip phone, whether to capture a bit of modern nostalgia or to binge YouTube without the need for a stand, the Samsung Galaxy Z Flip 8 is your best bet.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Best flip phone yet with strong improvements, but pricey and still makes notable compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-watch-9",
+    "outletId": "sammobile",
+    "critic": "Abhijeet Mishra",
+    "url": "https://www.sammobile.com/samsung/galaxy-watch-9/review/",
+    "date": "2026-11-27",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "The Galaxy Watch 9 is an excellent smartwatch and worth buying if you’re upgrading from a Galaxy Watch 6 or older.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 80,
+      "gemini": 85
+    },
+    "scoreReason": "Reviewer calls it excellent and worth buying, especially for owners of older Galaxy Watch models.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "pixel-10a",
+    "outletId": "gizmodo",
+    "critic": "Raymond Wong",
+    "url": "https://gizmodo.com/google-pixel-10a-review-one-lazy-refresh-2000729390",
+    "date": "2026-03-04",
+    "rating": "3/5",
+    "score": 52,
+    "scoreSource": "rating",
+    "excerpt": "It’s a serviceable phone if you don’t demand too much from your phone, but there’s also nothing special about it.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 53,
+      "gemini": 51
+    },
+    "scoreReason": "Serviceable phone, but reviewer repeatedly calls it lazy and urges most buyers to get the older model.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oakley-meta-vanguard",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/oakley-meta-vanguard-review/",
+    "date": "2026-04-22",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "The Oakley Meta Vanguard are the ultimate smart glasses for fitness fanatics.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for sporty users, with battery, price and limited everyday appeal as main drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-18-pro",
+    "outletId": "hardwarezone",
+    "critic": "Kenny Yeo",
+    "url": "https://www.hardwarezone.com.sg/mobile/apple-iphone-18-pro-max-review-singapore-pricing-buy",
+    "date": "2026-11-29",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "But if these prices don’t faze you, they are some of the best phones money can buy.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise as best Pro iPhones yet, with only minor drawbacks and limited upgrade need for 17 Pro owners.",
+    "scoredFromFullText": true
   }
 ]

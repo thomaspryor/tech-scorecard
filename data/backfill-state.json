@@ -1,13 +1,13 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-11-28",
+  "lastRun": "2026-11-29",
   "categories": {
     "tablet": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "console": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "foldable": {
@@ -42,6 +42,7 @@
     "apple-macbook-pro-14-inch-m6": "2026-11-20",
     "oneplus-buds-4": "2026-11-27",
     "tcl-qm8k": "2026-11-28",
-    "nothing-ear-3a": "2026-11-25"
+    "nothing-ear-3a": "2026-11-25",
+    "oppo-find-x10-pro-max": "2026-11-29"
   }
 }

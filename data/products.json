@@ -8591,6 +8591,13 @@
         "#e3e8f3"
       ]
     },
-    "autoAdded": "2026-11-28"
+    "autoAdded": "2026-11-28",
+    "image": {
+      "src": "/images/products/oppo-find-x10-pro-max/main.webp",
+      "thumb": "/images/products/oppo-find-x10-pro-max/thumb.webp",
+      "alt": "Oppo Find X10 Pro Max, official Oppo photo",
+      "credit": "Oppo",
+      "sourceUrl": "https://www.oppo.com/en/newsroom/press/oppo-find-x10-series-global-launch/"
+    }
   }
 ]
