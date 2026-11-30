@@ -187,8 +187,9 @@
     opacity: 0;
     pointer-events: none;
   }
+  /* Labels are the tap targets for the hidden radios: 44px tall like every other control. */
   .sort-toggle .sort-labels label {
-    @apply cursor-pointer text-ink-faint hover:text-ink;
+    @apply inline-flex min-h-11 cursor-pointer items-center text-ink-faint hover:text-ink;
   }
   .by-score:checked ~ .sort-labels .lbl-score,
   .by-date:checked ~ .sort-labels .lbl-date {
@@ -222,7 +223,7 @@
     pointer-events: none;
   }
   .filter-labels label {
-    @apply cursor-pointer rounded-pill border border-line bg-surface px-4 py-2.5 text-sm font-semibold text-ink-muted hover:border-line-strong;
+    @apply inline-flex min-h-11 cursor-pointer items-center rounded-pill border border-line bg-surface px-4 text-sm font-semibold text-ink-muted hover:border-line-strong;
   }
   .f-all:checked ~ .filter-labels .lbl-all {
     @apply border-ink bg-ink text-white;
