@@ -8606,5 +8606,78 @@
       "credit": "Oppo",
       "sourceUrl": "https://www.oppo.com/en/newsroom/press/oppo-find-x10-series-global-launch/"
     }
+  },
+  {
+    "id": "huawei-freebuds-pro-5",
+    "slug": "huawei-freebuds-pro-5",
+    "name": "Huawei FreeBuds Pro 5",
+    "brand": "Huawei",
+    "category": "earbuds",
+    "releaseDate": "2026-03-18",
+    "launchPrice": 199,
+    "officialUrl": "https://consumer.huawei.com/en/headphones/freebuds-pro-5/",
+    "criticsTake": "Reviewers agree the Huawei FreeBuds Pro 5 offer comfortable fit, strong sound quality, and very effective ANC for the money. They also point to a good feature set and solid connectivity, with recurring complaints around Huawei-only extras, awkward Android app access, and a few weaker areas like transparency mode, controls, microphones, or battery depending on the reviewer.",
+    "loved": [
+      "Comfortable, lightweight fit",
+      "Strong ANC performance",
+      "Good sound quality",
+      "Useful multipoint and EQ options"
+    ],
+    "gripes": [
+      "No wireless charging in one review",
+      "Huawei-only features",
+      "Awkward Android app setup",
+      "Transparency mode is weak",
+      "Microphones can struggle with background noise"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $199"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 6.0"
+      },
+      {
+        "label": "Multipoint",
+        "value": "Dual-device connection / Multipoint"
+      },
+      {
+        "label": "Supported codecs",
+        "value": "SBC, AAC, LDAC, and L2HC 4.0"
+      },
+      {
+        "label": "Battery life",
+        "value": "9 hours and 8 minutes with ANC; up to 38 hours with the charging case"
+      },
+      {
+        "label": "Water resistance",
+        "value": "Earbuds IP57, case IP54"
+      },
+      {
+        "label": "Drivers",
+        "value": "Dual-Drive Acoustic System with a low-frequency dynamic driver and a high-frequency micro planar diaphragm unit"
+      },
+      {
+        "label": "EQ and app features",
+        "value": "Four EQ presets plus a 10-band custom EQ in the Huawei app"
+      },
+      {
+        "label": "Fit and sizes",
+        "value": "Four silicone ear tip sizes from extra small to large"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-11-30",
+    "backfilled": "2026-11-30"
   }
 ]

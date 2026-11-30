@@ -36838,5 +36838,447 @@
     },
     "scoreReason": "Strong praise as best Pro iPhones yet, with only minor drawbacks and limited upgrade need for 17 Pro owners.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "stuff",
+    "critic": "Dan Grabham",
+    "url": "https://www.stuff.tv/review/macbook-pro-proled-xdr-display-review/",
+    "date": "2026-11-05",
+    "rating": "5/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "Absolutely peerless in terms of performance laptops - but the starting price means that most people should be looking at the standard MacBook Pro instead.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 91
+    },
+    "scoreReason": "Outstanding performance and display, but very expensive with touch limits and missing charger.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-buds-2a",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/google-pixel-buds-2a-review/",
+    "date": "2025-10-12",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Adding ANC and refining the shape for extra comfort help keep the Pixel Buds 2a competitive.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong value and comfort, but Pixel-only benefits and missing features limit broader appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-buds-2a",
+    "outletId": "mobile-syrup",
+    "critic": "Brad Bennett",
+    "url": "https://mobilesyrup.com/2025/10/08/google-pixel-buds-2a-canadian-review/",
+    "date": "2025-10-08",
+    "rating": null,
+    "score": 64,
+    "scoreSource": "text",
+    "excerpt": "I wanted to like the Pixel Buds 2a, but next to the rest of the competition, there is little that makes them stand out at this price.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 55
+    },
+    "scoreReason": "Good small earbuds with decent ANC, but mediocre value, just-fine sound, and several usability drawbacks.",
+    "scoredFromFullText": true,
+    "modelsDisagree": true
+  },
+  {
+    "productId": "pixel-buds-2a",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2058972/google-pixel-buds-2a-review/",
+    "date": "2025-12-23",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "You get effective ANC, excellent comfort, and deep integration with Android and Google's ecosystem, at a price that undercuts premium alternatives.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Very good value with strong comfort and ANC, but notable missing features and average battery.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-buds-2a",
+    "outletId": "digit",
+    "critic": "G. S. Vasan",
+    "url": "https://www.digit.in/reviews/headphones/google-pixel-buds-2a-review-made-for-pixel-users-pleasant-for-everyone-else.html",
+    "date": "2026-01-20",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "Of course, they may not win a spec-sheet battle, but for listeners who value ease of use and consistency, they still hold their ground.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Comfortable, polished, and reliable, but missing key features and not class-leading for the price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "garmin-cirqa",
+    "outletId": "tech-advisor",
+    "critic": "Thomas Deehan",
+    "url": "https://www.techadvisor.com/article/3228451/garmin-cirqa-smart-band-review.html",
+    "date": "2026-09-07",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "For anyone after a distraction-free means of tracking their health and fitness, the Garmin Cirqa is a great buy.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong value and data tracking, but app, battery, and workout controls bring notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "garmin-cirqa",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/garmin-cirqa-review/",
+    "date": "2026-08-11",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "With zero distractions but plenty of smarts, the Cirqa is a very capable screen-free fitness tracker – but it’s one only existing Garmin fans will get the most out of.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong tracker with good accuracy and value, but limited appeal, clunky app, and frustrating activity detection.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "valve-steam-machine",
+    "outletId": "kotaku",
+    "critic": "Zack Zwiezen",
+    "url": "https://kotaku.com/steam-machine-games-tested-gta-halo-cyberpunk-peak-mouse-fps-review-valve-kotaku-2000710643",
+    "date": "2026-07-10",
+    "rating": null,
+    "score": 59,
+    "scoreSource": "text",
+    "excerpt": "But as it stands right now, the $1,000 Steam Machine seems like it will be a far more niche product than the Steam Deck and one which I'm not sure I'd recommend to most folks reading this.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 62,
+      "gemini": 55
+    },
+    "scoreReason": "Impressive performance and convenience, but far too expensive and hard to recommend for most people.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "valve-steam-machine",
+    "outletId": "pcworld",
+    "critic": "Michael Crider",
+    "url": "https://www.pcworld.com/article/3193855/my-new-steam-machine-is-adorably-disappointing.html",
+    "date": "2026-07-17",
+    "rating": null,
+    "score": 42,
+    "scoreSource": "text",
+    "excerpt": "The Steam Machine is a bad value any way you slice it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 43,
+      "gemini": 40
+    },
+    "scoreReason": "Liked the design and SteamOS, but strongly advised against buying due to poor value and compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "msi-claw-8-ex-ai-plus",
+    "outletId": "ign",
+    "critic": "Jacqueline Thomas",
+    "url": "https://www.ign.com/articles/msi-claw-8-ex-ai-review",
+    "date": "2026-06-25",
+    "rating": "7/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "But it is one of the fastest handhelds out there right now, and that’ll be more than enough to please enthusiasts with some cash to burn.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent performance, but very high price and some usability issues make it hard to recommend widely.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-air",
+    "outletId": "techgearlab",
+    "critic": "Aaron Rice",
+    "url": "https://www.techgearlab.com/reviews/health-fitness/fitness-tracker/google-fitbit-air",
+    "date": "2026-11-26",
+    "rating": "4.8/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "We think the Air is one of the best trackers for most people.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation for most people, with only minor limitations around screen, premium features, and advanced workout tracking.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-air",
+    "outletId": "9to5google",
+    "critic": "Will Sattelberg",
+    "url": "https://9to5google.com/2026/05/28/fitbit-air-review/",
+    "date": "2026-05-28",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "If you're dead set against a traditional smartwatch, I can't think of a better option than the Fitbit Air.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent hardware and value, but subscription AI features are unreliable and the app has some frustrations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "techradar",
+    "critic": "Becca Caddy",
+    "url": "https://www.techradar.com/audio/wireless-headphones/huawei-freebuds-pro-5-review",
+    "date": "2026-03-20",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "These excellent earbuds are easily the best from Huawei’s FreeBuds Pro line yet, and a serious rival to the Apple AirPods Pro.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 98
+    },
+    "scoreReason": "Strongly enthusiastic praise, best-in-class value and performance, with only minor drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "trusted-reviews",
+    "critic": "Lewis Painter",
+    "url": "https://www.trustedreviews.com/reviews/huawei-freebuds-5-pro",
+    "date": "2026-03-20",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "With a comfortable design, a solid companion app, impressive sound quality and great ANC, the FreeBuds Pro 5 tick a lot of boxes.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for comfort, sound and ANC, with minor app, charging and ecosystem drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "android-authority",
+    "critic": "Tom Triggs",
+    "url": "https://www.androidauthority.com/huawei-freebuds-pro-5-review-3651026/",
+    "date": "2026-03-28",
+    "rating": "8/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "If you want the best Bluetooth features for less than rival brands, the HUAWEI FreeBuds Pro 5 are an excellent option.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong ANC, battery, comfort, and value, but transparency, controls, and missing features hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "digital-trends",
+    "critic": "Nadeem Sarwar",
+    "url": "https://www.digitaltrends.com/home-theater/huawei-freebuds-pro-5-review/",
+    "date": "2026-08-06",
+    "rating": "8/10",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "If you want flagship-tier sound, comfort, and noise cancellation without handing over $300, the FreeBuds Pro 5 are an awesome bargain.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 89,
+      "gemini": 86
+    },
+    "scoreReason": "Strong praise for sound, comfort, ANC, and value; only app hassle and limited availability hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "soundguys",
+    "critic": "Chase Bernath",
+    "url": "https://www.soundguys.com/huawei-freebuds-pro-5-review-154929/",
+    "date": "2026-03-18",
+    "rating": "8.1/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "If you are looking for premium wireless earbuds that are packed with features, but you don't want to spend the high price tags of Sony, Bose, and Apple, the HUAWEI FreeBuds Pro 5 are a good option.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 81
+    },
+    "scoreReason": "Strong feature set, comfort, battery and ANC praised, with sound and microphone caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/huawei-freebuds-pro-5-review/",
+    "date": "2026-03-30",
+    "rating": null,
+    "score": 92,
+    "scoreSource": "text",
+    "excerpt": "The Huawei FreeBuds Pro 5 is arguably the best all-arounder for the money with very little weaknesses, aside from not being \"officially\" sold in the U.S. yet.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 90
+    },
+    "scoreReason": "Outstanding value with elite comfort, strong ANC, great sound, and only minor app and availability drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/huawei-freebuds-pro-5-review/",
+    "date": "2026-02-26",
+    "rating": "3/5",
+    "score": 56,
+    "scoreSource": "rating",
+    "excerpt": "Bass heads will like the Freebuds Pro 5's impactful sound, but without a Huawei smartphone you're missing out on some of its more advanced features.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 56,
+      "gemini": 55
+    },
+    "scoreReason": "Good comfort and ANC, but inconsistent bass and Huawei-only features seriously limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "gsmarena",
+    "critic": "Michail",
+    "url": "https://www.gsmarena.com/huawei_freebuds_pro_5_review-news-71861.php",
+    "date": "2026-03-07",
+    "rating": null,
+    "score": 91,
+    "scoreSource": "text",
+    "excerpt": "With a €199/£179 regular asking price, which at the time of writing is down to €169/£149, the FreeBuds Pro 5 are an easy recommendation regardless of your device ecosystem.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended for sound, comfort, calls and features, with only modest upgrades and ANC trailing leaders.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "t3",
+    "critic": "Matt Kollat",
+    "url": "https://www.t3.com/tech/earbuds/huawei-freebuds-pro-5-review",
+    "date": "2026-02-26",
+    "rating": "5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "The Huawei FreeBuds Pro 5 deliver flagship sound, strong noise cancellation and dependable battery life at a price that undercuts most rivals.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 99,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent sound, ANC, comfort and value; only minor ecosystem and design drawbacks hold it back.",
+    "scoredFromFullText": true
   }
 ]
