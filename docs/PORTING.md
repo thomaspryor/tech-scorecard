@@ -136,7 +136,7 @@ Plain English, no em dashes. Never invent data or results.
 
 ## Port log
 
-Last reviewed through: 2026-11-23 (Broadwayscore main `39b42ab7f`).
+Last reviewed through: 2026-11-30 (Broadwayscore main `39d3a2ebd`).
 
 | Date       | Broadway change                                     | Tech Scorecard change                                                                      |
 | ---------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -147,6 +147,7 @@ Last reviewed through: 2026-11-23 (Broadwayscore main `39b42ab7f`).
 | 2026-10-22 | BRO-4881 tier chip meaning for every reader         | tier chip has a screen-reader label (title alone is mouse-only)                            |
 | 2026-11-16 | 44px touch targets (global link rule, 2026-11-04)   | review cards: "Full review" link is 44px tall (was 16px)                                   |
 | 2026-11-23 | BRO-5984 PostHog reverse proxy                      | analytics go through `/ingest` on this site; CSP no longer allows posthog.com (#49, #50)   |
+| 2026-11-30 | BRO-8387 cramped phone filter controls, 44px rule   | sort labels and category chips 44px tall (were 16-42px); `test/touch-targets.test.ts`      |
 
 ## Catch-up inventory (2026-09-22 to 2026-10-22)
 
@@ -231,3 +232,22 @@ No commit carried a `PORT-TECH:` line and no Linear card had the `port-tech` lab
 | BRO-7852 Lighthouse regression alert                                         | does not apply | runner noise, no code change at Broadway                                                   |
 
 Counts: 12 candidates. 1 ported, 2 already done, 9 do not apply, 0 watch.
+
+## Review 2026-11-30 (Broadway commits 2026-11-23 to 2026-11-30)
+
+568 commits touched site code, 64 of them by people or sessions (the rest are data bots).
+No commit carried a `PORT-TECH:` line and no Linear card had the `port-tech` label.
+
+| Broadway change                                                     | Verdict        | Why                                                                                 |
+| ------------------------------------------------------------------- | -------------- | ----------------------------------------------------------------------------------- |
+| BRO-8387 phone filter controls cramped (UX audit)                   | ported         | live check: sort labels 16-20px tall, category chips 42px; all 44px now             |
+| BRO-8174 averages count finite numbers only (NaN, strings)          | already done   | the data validator only accepts integer scores 0-100                                |
+| e39928e1b stat tile subtitles wrap instead of clipping              | does not apply | no stat tiles and no `truncate` in src/                                             |
+| BRO-8155, BRO-8136, BRO-8147 serverless function size limits        | does not apply | static export, no functions                                                         |
+| BRO-8238 turn off Vercel git deployments                            | does not apply | this site deploys from git on purpose; Broadway's deploy tooling is not ported      |
+| BRO-8439 city in regional show titles                               | does not apply | market-specific title rule                                                          |
+| BRO-8112 venue access facts and venue JSON-LD website               | does not apply | no venue pages                                                                      |
+| BRO-8411 Australia in the market menu                               | does not apply | no market menu                                                                      |
+| BRO-8463 "Skip to main content" does nothing on phones (open, Todo) | watch          | this site has no skip link; revisit once Broadway settles how its own should behave |
+
+Counts: 9 candidates. 1 ported, 1 already done, 6 do not apply, 1 watch.
