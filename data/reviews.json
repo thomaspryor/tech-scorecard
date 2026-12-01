@@ -33863,7 +33863,7 @@
     "rating": "3.75/5",
     "score": 72,
     "scoreSource": "rating",
-    "excerpt": "The iPhone Duo is Apple's first folding phone that's hampered by questionable hardware and software decisions and a challenging user experience.",
+    "excerpt": "The iPhone Duo is Apple's first folding phone, and it's a solid effort that's hampered by questionable hardware and software decisions and a challenging user experience.",
     "scoreBand": [
       71,
       90
@@ -36888,7 +36888,7 @@
     "url": "https://mobilesyrup.com/2025/10/08/google-pixel-buds-2a-canadian-review/",
     "date": "2025-10-08",
     "rating": null,
-    "score": 64,
+    "score": 62,
     "scoreSource": "text",
     "excerpt": "I wanted to like the Pixel Buds 2a, but next to the rest of the competition, there is little that makes them stand out at this price.",
     "scoreBand": [
@@ -36901,7 +36901,9 @@
     },
     "scoreReason": "Good small earbuds with decent ANC, but mediocre value, just-fine sound, and several usability drawbacks.",
     "scoredFromFullText": true,
-    "modelsDisagree": true
+    "modelsDisagree": true,
+    "adjudicatedScore": 62,
+    "adjudicationReason": "Calls the sound just fine and the price a hard sell next to cheaper or discounted rivals, while praising the small size and decent noise cancelling."
   },
   {
     "productId": "pixel-buds-2a",
