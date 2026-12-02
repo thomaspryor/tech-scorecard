@@ -107,7 +107,7 @@ never sent to a paid service.
    again next run; a new product left under 6 reviews is removed (`drop-thin-products.js`).
    3b. `scripts/write-comparisons.js` writes the "Which should you get" paragraph and "Key differences" for each
    `/compare/` page into `data/comparisons.json`: OpenAI writes from the two products' verified data only (critics' take,
-   loved, gripes, specs, review quotes), Gemini checks every claim against the same facts, and copy that fails twice is
+   loved, gripes, specs, review quotes), Gemini checks every claim against the same facts, and copy that fails three times is
    not saved. A page is published only once its copy passed (`src/lib/compare.ts`), so a new pair can wait a day or two;
    a published page keeps its last checked copy (and its URL) if a rewrite fails. It also runs on days with nothing new,
    capped at 25 minutes.

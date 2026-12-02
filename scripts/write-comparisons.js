@@ -2,7 +2,7 @@
 // Writes the "Which should you get" paragraph and "Key differences" list for every /compare/ page into
 // data/comparisons.json. OpenAI writes from the site's own verified data only (each product's critics' take, loved,
 // gripes, specs and review quotes); Gemini then checks every claim against the same facts. Copy that fails the check
-// twice is not saved: a new page waits until its copy passes, and a published page keeps its last checked copy. An entry is rewritten only when its inputs change (`hash`).
+// three times is not saved: a new page waits until its copy passes, and a published page keeps its last checked copy. An entry is rewritten only when its inputs change (`hash`).
 // Run by scripts/refresh-pipeline.sh; by hand: node scripts/write-comparisons.js [--only=<slug>,...] [--dry-run]
 // Needs OPENAI_API_KEY and GEMINI_API_KEY.
 const fs = require('fs');
@@ -24,6 +24,8 @@ const args = Object.fromEntries(
 const ONLY = typeof args.only === 'string' ? new Set(args.only.split(',')) : null;
 const TODAY = new Date().toISOString().slice(0, 10);
 const CONCURRENCY = 4;
+/** Write-and-check rounds per page; each retry is told what the check found. */
+const ATTEMPTS = 3;
 /** Stop starting new pages after this long, so a slow API cannot eat the daily refresh's time limit. */
 const TIME_BUDGET_MS = 20 * 60_000;
 /** Part of every hash: bump it when the prompts or rules change, so every page is written again under the new ones. */
@@ -106,7 +108,7 @@ ${productFacts(m.b)}
 ${h2h}`;
 }
 
-const RULES = `Use ONLY facts stated below. Never add a spec, price, feature or claim that is not there, and never use outside knowledge. Name an outlet when a point comes from one review. Never say or imply one product lacks a feature unless the facts say so about that product. Which one critics favor overall must match the first line of the facts. US spelling. Write prices with commas ($1,299.99). Plain words, short sentences. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".`;
+const RULES = `Use ONLY facts stated below. Never add a spec, price, feature or claim that is not there, and never use outside knowledge. Name an outlet when a point comes from one review. Never state that one product lacks a feature, or set one product's feature against the other in a way that says the other lacks it, unless the facts say so about that product; saying what critics praised on one product is fine. A Key differences line compares values the facts give for both products (price, weight, battery, a spec), never a feature listed for only one. Copy prices exactly as given. Which one critics favor overall must match the first line of the facts. US spelling. Write prices with commas ($1,299.99). Plain words, short sentences. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".`;
 
 /** @param {ReturnType<typeof buildMatchups<Joined>>[number]} m @param {string} facts @param {string} fix */
 function writePrompt(m, facts, fix) {
@@ -123,7 +125,7 @@ ${facts}`;
 
 /** @param {Copy | {whichToGet: string, differences: string[]}} c @param {string} facts */
 function checkPrompt(c, facts) {
-  return `Check this copy against the facts below. A claim is supported only if the facts state it (a quote, a spec, a loved or gripe line, a score, a price or a date). Flag anything unsupported, overstated, or that gets a number, name or direction wrong. Also flag: a claim that one product has a feature the other lacks, unless the facts say the other lacks it; and any statement of which one critics favor that disagrees with the first line of the facts.
+  return `Check this copy against the facts below. A claim is supported only if the facts state it (a quote, a spec, a loved or gripe line, a score, a price or a date). Flag anything unsupported, overstated, or that gets a number, name or direction wrong. Also flag: a statement that one product lacks a feature (said outright, with words like only or lacks, or by a Key differences line that gives a feature for one product and nothing for the other) unless the facts say it lacks it; and any statement of which one critics favor that disagrees with the first line of the facts. Saying critics praised a feature on one product is not a claim about the other. Do not flag wording that fairly paraphrases a quote.
 Return JSON: {"ok": true or false, "problems": ["each unsupported or wrong claim, quoted, with why"]}
 
 COPY:
@@ -153,7 +155,7 @@ function shapeProblems(c) {
  */
 async function writeOne(m, facts) {
   let fix = '';
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
     const c = parseJsonReply(await openaiText(writePrompt(m, facts, fix)));
     const shape = shapeProblems(c);
     if (shape.length) {
@@ -165,7 +167,7 @@ async function writeOne(m, facts) {
       return { whichToGet: c.whichToGet.trim(), differences: c.differences.map((/** @type {string} */ d) => d.trim()) };
     const problems = Array.isArray(verdict?.problems) ? verdict.problems.map(String) : ['the check did not answer'];
     console.log(
-      `  ${m.slug}: check found ${problems.length} problem(s)${attempt ? ', not saved' : ', writing again'}: ${problems.join(' | ').slice(0, 300)}`,
+      `  ${m.slug}: check found ${problems.length} problem(s)${attempt === ATTEMPTS - 1 ? ', not saved' : ', writing again'}: ${problems.join(' | ').slice(0, 300)}`,
     );
     fix = ` A fact check of your last answer found these problems; remove or correct each one: ${problems.join('; ')}.`;
   }
