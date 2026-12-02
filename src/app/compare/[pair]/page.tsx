@@ -4,9 +4,19 @@ import type { Metadata } from 'next';
 import { getScoreTier } from '@/config/score-buckets';
 import type { ScoredProduct } from '@/lib/data';
 import { formatDate, formatPrice } from '@/lib/format';
-import { getMatchup, getMatchups, MIN_SPEC_ROWS, specRows, tally, TIE_WITHIN, type Matchup } from '@/lib/compare';
+import {
+  getMatchup,
+  getMatchups,
+  matchupCopy,
+  MIN_SPEC_ROWS,
+  specRows,
+  tally,
+  TIE_WITHIN,
+  type Matchup,
+} from '@/lib/compare';
 import { ProductImage, ScoreBadge } from '@/components/product-cards';
 import { JsonLd } from '@/components/JsonLd';
+import { MatchupLinks } from '@/components/MatchupLinks';
 import { abs, breadcrumbLd, clip, fitTitle, socialMeta } from '@/lib/seo';
 
 type Params = { pair: string };
@@ -46,8 +56,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     `${m.a.name} vs ${m.b.name}: critic scores`,
     `${m.a.name} vs ${m.b.name}`,
   ];
+  // The answer leads the snippet: the score verdict, then the first line of "Which should you get" when there is one.
+  const answer = matchupCopy(m.slug)?.whichToGet.split(/(?<=\.)\s/)[0];
   const description = clip(
-    `${verdict(m)} ${m.shared.length} outlets reviewed both; see how each scored them, with links to every review.`,
+    `${verdict(m)} ${answer ?? `${m.shared.length} outlets reviewed both; see how each scored them.`}`,
     158,
   );
   const url = `/compare/${m.slug}/`;
@@ -74,6 +86,7 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
   ].slice(0, MORE_LIMIT);
   const reviews = m.a.reviewCount + m.b.reviewCount;
   const specs = specRows(m);
+  const words = matchupCopy(m.slug);
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-4 pt-6 sm:px-6">
@@ -81,6 +94,7 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
         data={[
           breadcrumbLd([
             { name: 'Home', path: '/' },
+            { name: 'Compare', path: '/compare/' },
             { name: `${m.a.name} vs ${m.b.name}`, path },
           ]),
           {
@@ -100,7 +114,13 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
           Home
         </Link>
         <span className="mx-2">/</span>
-        <span className="text-ink">Compare</span>
+        <Link href="/compare/" className="hover:text-ink">
+          Compare
+        </Link>
+        <span className="mx-2">/</span>
+        <span className="text-ink">
+          {shortName(m.a)} vs {shortName(m.b)}
+        </span>
       </nav>
 
       <h1 className="text-2xl font-extrabold leading-tight sm:text-4xl sm:leading-10">
@@ -114,11 +134,30 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
         <ProductSide product={m.b} />
       </section>
 
-      {/* Verdict */}
-      <section className="card mt-4 p-4 sm:p-5">
-        <h2 className="section-label">The short version</h2>
+      {/* The answer first: the score verdict, then which to get and what differs, written from the reviews */}
+      <section className="card mt-4 p-4 sm:p-5" aria-labelledby="which">
+        <h2 id="which" className="section-label">
+          {m.kind === 'generations' ? 'Should you upgrade?' : 'Which should you get?'}
+        </h2>
         <p className="mt-2 text-lg font-bold leading-snug text-ink">{verdict(m)}</p>
         {price && <p className="mt-1 text-sm text-ink-muted">{price}</p>}
+        {words && <p className="mt-3 leading-relaxed text-ink">{words.whichToGet}</p>}
+        {words && (
+          <>
+            <h3 className="section-label mt-4">Key differences</h3>
+            <ul className="mt-2 space-y-1.5 text-sm leading-relaxed">
+              {words.differences.map((d) => (
+                <li key={d} className="flex gap-2">
+                  <span className="text-ink-faint" aria-hidden="true">
+                    •
+                  </span>
+                  <span>{d}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-xs text-ink-faint">Written from the {reviews} reviews on this page.</p>
+          </>
+        )}
       </section>
 
       {/* Head to head */}
@@ -200,18 +239,12 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
           <h2 id="more" className="mb-3 text-lg font-bold">
             More comparisons
           </h2>
-          <ul className="flex flex-wrap gap-2 text-sm">
-            {more.map((x) => (
-              <li key={x.slug}>
-                <Link
-                  href={`/compare/${x.slug}/`}
-                  className="inline-flex min-h-11 items-center rounded-full border border-line px-4 hover:border-ink"
-                >
-                  {x.a.name} vs {x.b.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <MatchupLinks items={more} />
+          <p className="mt-3 text-sm">
+            <Link href="/compare/" className="font-semibold text-brand-ink underline underline-offset-2">
+              All comparisons
+            </Link>
+          </p>
         </section>
       )}
     </div>

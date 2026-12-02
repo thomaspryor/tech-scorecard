@@ -53,4 +53,7 @@ if [ -n "$IDS" ]; then
   node scripts/drop-unscored.js "$OUT/added.txt"
   node scripts/drop-thin-products.js
 fi
+# Comparison pages: write the "Which should you get" copy for new pages and for pages whose reviews changed (one model
+# writes, a second checks every claim). A page without copy still publishes, so a failure here is noted, not fatal.
+node scripts/write-comparisons.js || echo "Writing the comparison page copy failed (see the run log)." >> "$OUT/problems.txt"
 npm run build

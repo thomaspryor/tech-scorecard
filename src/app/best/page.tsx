@@ -4,6 +4,8 @@ import { bestYear, getScoredProducts, indexableCategories } from '@/lib/data';
 import { CATEGORY_PLURAL } from '@/lib/format';
 import { RankedList } from '@/components/RankedList';
 import { getRoundups, type Roundup } from '@/lib/roundups';
+import { getMatchups } from '@/lib/compare';
+import { MatchupLinks } from '@/components/MatchupLinks';
 import { JsonLd } from '@/components/JsonLd';
 import { breadcrumbLd, clip, fitTitle, itemListLd, socialMeta, titleCandidates } from '@/lib/seo';
 
@@ -85,6 +87,17 @@ export default function BestPage() {
       </section>
       <RoundupGroup id="by-price" title="Best by price" items={roundups.filter((r) => r.kind === 'price')} />
       <RoundupGroup id="by-brand" title="Best by brand" items={roundups.filter((r) => r.kind === 'brand')} />
+      <section className="mt-10" aria-labelledby="compare">
+        <h2 id="compare" className="mb-3 text-lg font-bold">
+          Head-to-head comparisons
+        </h2>
+        <MatchupLinks items={getMatchups().slice(0, 12)} />
+        <p className="mt-3 text-sm">
+          <Link href="/compare/" className="font-semibold text-brand-ink underline underline-offset-2">
+            All {getMatchups().length} comparisons
+          </Link>
+        </p>
+      </section>
     </div>
   );
 }

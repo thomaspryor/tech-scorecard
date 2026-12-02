@@ -1,0 +1,4 @@
+{
+  "note": "Comparison pages under /compare/ that have been published. A listed slug keeps its page while both products still have enough reviews, so a URL Google has indexed does not turn into a 404 when counts or prices shift. New pages that qualify appear on their own; add a slug here once it has been live, to protect it.",
+  "slugs": []
+}
