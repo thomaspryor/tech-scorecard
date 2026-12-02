@@ -74,13 +74,14 @@ function buildMatchups(products, keep = []) {
       const gap = days(x.releaseDate, y.releaseDate);
       /** @type {'rival' | 'lineup' | 'generations'} */
       const kind = !sameBrand ? 'rival' : gap <= SAME_LINEUP_DAYS ? 'lineup' : 'generations';
-      // Generations read old then new ("iPhone 17 Pro vs iPhone 18 Pro"); otherwise the better-known product goes first.
+      // Generations read old then new ("iPhone 17 Pro vs iPhone 18 Pro"); otherwise the better-known product goes first,
+      // and on a tie the slugs decide, so the site and the refresh (which list products in different orders) agree.
       const [a, b] =
         kind === 'generations'
           ? x.releaseDate < y.releaseDate
             ? [x, y]
             : [y, x]
-          : x.reviews.length >= y.reviews.length
+          : x.reviews.length > y.reviews.length || (x.reviews.length === y.reviews.length && x.slug < y.slug)
             ? [x, y]
             : [y, x];
       const slug = `${a.slug}-vs-${b.slug}`;

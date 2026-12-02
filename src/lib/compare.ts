@@ -51,7 +51,9 @@ export function buildMatchups(products: ScoredProduct[], keep: string[] = []): M
 let cache: Matchup[] | null = null;
 
 export function getMatchups(): Matchup[] {
-  return (cache ??= buildMatchups(getScoredProducts(), compareSlugs.slugs));
+  // A page is published only with its "Which should you get" copy, which passed the fact check: without it the page
+  // repeats the two product pages and reads as thin. scripts/write-comparisons.js tries again on every daily run.
+  return (cache ??= buildMatchups(getScoredProducts(), compareSlugs.slugs).filter((m) => copy[m.slug]));
 }
 
 export function getMatchup(slug: string): Matchup | undefined {

@@ -22,6 +22,8 @@ import { abs, breadcrumbLd, clip, fitTitle, socialMeta } from '@/lib/seo';
 type Params = { pair: string };
 
 const MORE_LIMIT = 8;
+/** Outlet rows shown before "Show all": enough to see the pattern without a wall of numbers on a phone. */
+const TABLE_FIRST = 6;
 
 export function generateStaticParams(): Params[] {
   return getMatchups().map((m) => ({ pair: m.slug }));
@@ -30,12 +32,11 @@ export function generateStaticParams(): Params[] {
 function verdict(m: Matchup): string {
   const sa = Math.round(m.a.criticScore);
   const sb = Math.round(m.b.criticScore);
-  if (Math.abs(sa - sb) <= TIE_WITHIN)
-    return sa === sb
-      ? `Critics rate them the same: ${sa} each.`
-      : `Critics rate them about the same: ${Math.max(sa, sb)} to ${Math.min(sa, sb)}.`;
+  if (sa === sb) return `Critics rate them the same: ${sa} each.`;
   const [hi, lo] = sa > sb ? [m.a, m.b] : [m.b, m.a];
-  return `Critics rate the ${hi.name} higher, ${Math.round(hi.criticScore)} to ${Math.round(lo.criticScore)}.`;
+  const scores = `${shortName(hi)} ${Math.round(hi.criticScore)}, ${shortName(lo)} ${Math.round(lo.criticScore)}.`;
+  if (Math.abs(sa - sb) <= TIE_WITHIN) return `Critics rate them about the same: ${scores}`;
+  return `Critics rate the ${hi.name} higher: ${scores}`;
 }
 
 function priceLine(m: Matchup): string | null {
@@ -53,8 +54,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!m) return {};
   const titles = [
     `${m.a.name} vs ${m.b.name}: critic scores compared`,
-    `${m.a.name} vs ${m.b.name}: critic scores`,
+    `${shortName(m.a)} vs ${shortName(m.b)}: critic scores compared`,
+    `${shortName(m.a)} vs ${shortName(m.b)}: critic scores`,
     `${m.a.name} vs ${m.b.name}`,
+    `${shortName(m.a)} vs ${shortName(m.b)}`,
   ];
   // The answer leads the snippet: the score verdict, then the first line of "Which should you get" when there is one.
   const answer = matchupCopy(m.slug)?.whichToGet.split(/(?<=\.)\s/)[0];
@@ -128,14 +131,8 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
       </h1>
       <p className="mt-2 text-ink-muted">Critic scores compared, from {reviews} professional reviews.</p>
 
-      {/* The two products */}
-      <section className="mt-5 grid grid-cols-2 gap-3 sm:gap-4">
-        <ProductSide product={m.a} />
-        <ProductSide product={m.b} />
-      </section>
-
       {/* The answer first: the score verdict, then which to get and what differs, written from the reviews */}
-      <section className="card mt-4 p-4 sm:p-5" aria-labelledby="which">
+      <section className="card mt-5 p-4 sm:p-5" aria-labelledby="which">
         <h2 id="which" className="section-label">
           {m.kind === 'generations' ? 'Should you upgrade?' : 'Which should you get?'}
         </h2>
@@ -155,9 +152,21 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-xs text-ink-faint">Written from the {reviews} reviews on this page.</p>
+            <p className="mt-3 text-xs text-ink-faint">
+              Summarised from the {reviews} published reviews below and checked against them by a second AI model. We do
+              not test products ourselves.{' '}
+              <Link href="/methodology/" className="underline underline-offset-2 hover:text-ink">
+                How this works
+              </Link>
+            </p>
           </>
         )}
+      </section>
+
+      {/* The two products */}
+      <section className="mt-4 grid grid-cols-2 gap-3 sm:gap-4" aria-label="The two products">
+        <ProductSide product={m.a} />
+        <ProductSide product={m.b} />
       </section>
 
       {/* Head to head */}
@@ -171,24 +180,32 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
         </p>
         <SplitBar a={t.a} tie={t.tie} b={t.b} nameA={shortName(m.a)} nameB={shortName(m.b)} />
 
-        <table className="mt-4 w-full text-sm">
+        <table className="mt-4 w-full table-fixed text-sm">
+          <ScoreCols />
           <thead>
             <tr className="border-b border-line text-left text-xs text-ink-faint">
               <th className="py-2 pr-2 font-medium">Outlet</th>
-              <th className="w-[30%] px-1 py-2 text-center font-medium leading-tight sm:w-28">{shortName(m.a)}</th>
-              <th className="w-[30%] px-1 py-2 text-center font-medium leading-tight sm:w-28">{shortName(m.b)}</th>
+              <th className="px-1 py-2 text-center font-medium leading-tight">{shortName(m.a)}</th>
+              <th className="px-1 py-2 text-center font-medium leading-tight">{shortName(m.b)}</th>
             </tr>
           </thead>
           <tbody>
-            {m.shared.map((s) => (
-              <tr key={s.a.outletId} className="border-b border-line last:border-0">
-                <td className="py-2.5 pr-2 font-medium text-ink">{s.a.outlet.name}</td>
-                <ScoreCell review={s.a} wins={s.a.score > s.b.score} />
-                <ScoreCell review={s.b} wins={s.b.score > s.a.score} />
-              </tr>
-            ))}
+            <ScoreRows rows={m.shared.slice(0, TABLE_FIRST)} />
           </tbody>
         </table>
+        {m.shared.length > TABLE_FIRST && (
+          <details className="group">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center text-sm font-semibold text-brand-ink underline underline-offset-2 group-open:hidden">
+              Show all {m.shared.length} outlets
+            </summary>
+            <table className="w-full table-fixed text-sm">
+              <ScoreCols />
+              <tbody>
+                <ScoreRows rows={m.shared.slice(TABLE_FIRST)} />
+              </tbody>
+            </table>
+          </details>
+        )}
         <p className="mt-3 text-xs text-ink-faint">
           Scores are each outlet&apos;s rating on our 100-point scale. Tap a score to read the review.{' '}
           <Link href="/methodology/" className="underline underline-offset-2 hover:text-ink">
@@ -264,7 +281,7 @@ function ProductSide({ product }: { product: ScoredProduct }) {
       <div className="overflow-hidden rounded-lg border border-line">
         <ProductImage product={product} className="aspect-4/3 w-full" />
       </div>
-      <h2 className="mt-3 text-sm font-bold leading-snug text-ink sm:text-base">{product.name}</h2>
+      <p className="mt-3 text-sm font-bold leading-snug text-ink sm:text-base">{product.name}</p>
       <div className="mt-2 flex items-center gap-2.5">
         <ScoreBadge score={product.criticScore} size="sm" />
         <div className="min-w-0">
@@ -287,6 +304,26 @@ function ProductSide({ product }: { product: ScoredProduct }) {
       <span className="mt-auto pt-3 text-xs font-semibold text-brand-ink">All reviews →</span>
     </Link>
   );
+}
+
+function ScoreCols() {
+  return (
+    <colgroup>
+      <col />
+      <col className="w-[30%] sm:w-28" />
+      <col className="w-[30%] sm:w-28" />
+    </colgroup>
+  );
+}
+
+function ScoreRows({ rows }: { rows: Matchup['shared'] }) {
+  return rows.map((s) => (
+    <tr key={s.a.outletId} className="border-b border-line">
+      <td className="truncate py-2.5 pr-2 font-medium text-ink">{s.a.outlet.name}</td>
+      <ScoreCell review={s.a} wins={s.a.score > s.b.score} />
+      <ScoreCell review={s.b} wins={s.b.score > s.a.score} />
+    </tr>
+  ));
 }
 
 function ScoreCell({ review, wins }: { review: ScoredProduct['reviews'][number]; wins: boolean }) {
@@ -333,7 +370,7 @@ function SplitBar({ a, tie, b, nameA, nameB }: { a: number; tie: number; b: numb
 function Said({ product }: { product: ScoredProduct }) {
   return (
     <div className="card p-5">
-      <h2 className="text-base font-bold text-ink">{product.name}</h2>
+      <h2 className="text-base font-bold text-ink">What critics said about the {product.name}</h2>
       <h3 className="section-label mt-3 text-score-great">What critics loved</h3>
       <ul className="mt-2 space-y-1.5 text-sm leading-relaxed">
         {product.loved.map((x) => (

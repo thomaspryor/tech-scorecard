@@ -105,6 +105,12 @@ never sent to a paid service.
 3. `score-reviews.js` band-scores everything new (OpenAI + Gemini), twice so a missing model answer is
    asked again. A new review still without two model scores is dropped (`drop-unscored.js`) and found
    again next run; a new product left under 6 reviews is removed (`drop-thin-products.js`).
+   3b. `scripts/write-comparisons.js` writes the "Which should you get" paragraph and "Key differences" for each
+   `/compare/` page into `data/comparisons.json`: OpenAI writes from the two products' verified data only (critics' take,
+   loved, gripes, specs, review quotes), Gemini checks every claim against the same facts, and copy that fails twice is
+   not saved. A page is published only once its copy passed (`src/lib/compare.ts`), so a new pair can wait a day or two.
+   An entry is rewritten when its inputs change (`hash`). Which pairs get a page: `scripts/lib/matchups.js`, one rule
+   for the site and the pipeline. A failure here is noted in problems.txt and never blocks the rest of the run.
 4. `npm run build` validates the data, copy rules included. The workflow commits `data/` to main only if it passed.
 5. Anything that went wrong (a failed launch search, more than a third of product searches failing, a
    rejected import, or a failed run) opens or updates a GitHub issue labelled `refresh-failed`, which
