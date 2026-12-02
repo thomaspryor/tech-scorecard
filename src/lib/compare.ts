@@ -5,12 +5,21 @@ import type { ScoredReview } from './engine';
 const MIN_REVIEWS = 8;
 /** Outlets that reviewed both: the head-to-head table is the page's reason to exist. */
 const MIN_SHARED = 7;
-/** Shoppers weigh products of one generation and price band against each other. */
-const MAX_RELEASE_GAP_DAYS = 200;
-const MAX_PRICE_RATIO = 1.5;
-const MAX_PER_PRODUCT = 2;
-const MAX_PER_CATEGORY = 4;
-const MAX_MATCHUPS = 20;
+/** Rivals: other brands of one generation and price band, the products shoppers weigh against each other. */
+const RIVAL_MAX_GAP_DAYS = 200;
+const RIVAL_MAX_PRICE_RATIO = 1.5;
+/** Rival pages per product and per category, so a few popular products do not take every slot. */
+const RIVAL_MAX_PER_PRODUCT = 3;
+const RIVAL_MAX_PER_CATEGORY = 6;
+/**
+ * Family: one brand's models of the same kind, this year's lineup ("iPhone 17 vs iPhone 17 Pro") and last year's
+ * against this year's ("iPhone 17 Pro vs iPhone 18 Pro"). Every pair that qualifies gets a page. A price gap over 2x
+ * (a budget phone against a flagship) is not a choice people make.
+ */
+const FAMILY_MAX_GAP_DAYS = 400;
+const FAMILY_MAX_PRICE_RATIO = 2;
+/** Release dates this close count as one lineup; further apart, it is older against newer. */
+const SAME_LINEUP_DAYS = 60;
 /** Scores this close read as a tie in the verdict line. */
 export const TIE_WITHIN = 2;
 
@@ -22,6 +31,8 @@ export interface SharedOutlet {
 export interface Matchup {
   /** URL segment under /compare/: "<a-slug>-vs-<b-slug>". */
   slug: string;
+  /** rival: two brands; lineup: one brand, released together; generations: one brand, an older model against a newer one. */
+  kind: 'rival' | 'lineup' | 'generations';
   a: ScoredProduct;
   b: ScoredProduct;
   /** Outlets that reviewed both, best known first. */
@@ -39,44 +50,60 @@ function sharedOutlets(a: ScoredProduct, b: ScoredProduct): SharedOutlet[] {
 }
 
 /**
- * Pairs a shopper would weigh against each other: same category and form factor, same generation, similar
- * launch price, both well reviewed, and many outlets in common. Most shared outlets first, capped per product
- * and per category so the set stays varied. Pure so tests can feed it small lists.
+ * Pairs a shopper would weigh against each other, all in one category and form factor, both well reviewed, with
+ * many outlets in common. Same-brand pairs (lineup and upgrade) are all kept; rival pairs are capped per product
+ * and per category, most shared outlets first. Pure so tests can feed it small lists.
  */
 export function buildMatchups(products: ScoredProduct[]): Matchup[] {
   const eligible = products.filter((p) => p.reviewCount >= MIN_REVIEWS && p.launchPrice != null);
-  const candidates: Matchup[] = [];
+  const family: Matchup[] = [];
+  const rivals: Matchup[] = [];
   for (let i = 0; i < eligible.length; i++) {
     for (let j = i + 1; j < eligible.length; j++) {
       const [x, y] = [eligible[i], eligible[j]];
       if (x.category !== y.category || x.art.kind !== y.art.kind) continue;
-      if (days(x.releaseDate, y.releaseDate) > MAX_RELEASE_GAP_DAYS) continue;
-      const lo = Math.min(x.launchPrice!, y.launchPrice!);
-      const hi = Math.max(x.launchPrice!, y.launchPrice!);
-      if (hi / lo > MAX_PRICE_RATIO) continue;
-      // The better-known product (more reviews) goes first, as people type it.
-      const [a, b] = x.reviewCount >= y.reviewCount ? [x, y] : [y, x];
+      const sameBrand = x.brand === y.brand;
+      // Wearables mix glasses, rings, bands and headsets, so two brands there are rarely the same kind of thing.
+      if (!sameBrand && x.category === 'wearable') continue;
+      const gap = days(x.releaseDate, y.releaseDate);
+      const ratio = Math.max(x.launchPrice!, y.launchPrice!) / Math.min(x.launchPrice!, y.launchPrice!);
+      if (gap > (sameBrand ? FAMILY_MAX_GAP_DAYS : RIVAL_MAX_GAP_DAYS)) continue;
+      if (ratio >= (sameBrand ? FAMILY_MAX_PRICE_RATIO : RIVAL_MAX_PRICE_RATIO)) continue;
+      const kind = !sameBrand ? 'rival' : gap <= SAME_LINEUP_DAYS ? 'lineup' : 'generations';
+      // Generations read old then new ("iPhone 17 Pro vs iPhone 18 Pro"); otherwise the better-known product goes first.
+      const [a, b] =
+        kind === 'generations'
+          ? x.releaseDate < y.releaseDate
+            ? [x, y]
+            : [y, x]
+          : x.reviewCount >= y.reviewCount
+            ? [x, y]
+            : [y, x];
       const shared = sharedOutlets(a, b);
       if (shared.length < MIN_SHARED) continue;
-      candidates.push({ slug: `${a.slug}-vs-${b.slug}`, a, b, shared });
+      (sameBrand ? family : rivals).push({ slug: `${a.slug}-vs-${b.slug}`, kind, a, b, shared });
     }
   }
-  candidates.sort((m, n) => n.shared.length - m.shared.length || m.slug.localeCompare(n.slug));
+  const byShared = (m: Matchup, n: Matchup) => n.shared.length - m.shared.length || m.slug.localeCompare(n.slug);
+  rivals.sort(byShared);
 
   const perProduct = new Map<string, number>();
   const perCategory = new Map<string, number>();
-  const out: Matchup[] = [];
-  for (const m of candidates) {
-    if (out.length >= MAX_MATCHUPS) break;
+  const keptRivals: Matchup[] = [];
+  for (const m of rivals) {
     const c = m.a.category;
-    if ((perProduct.get(m.a.id) ?? 0) >= MAX_PER_PRODUCT || (perProduct.get(m.b.id) ?? 0) >= MAX_PER_PRODUCT) continue;
-    if ((perCategory.get(c) ?? 0) >= MAX_PER_CATEGORY) continue;
-    out.push(m);
+    if (
+      (perProduct.get(m.a.id) ?? 0) >= RIVAL_MAX_PER_PRODUCT ||
+      (perProduct.get(m.b.id) ?? 0) >= RIVAL_MAX_PER_PRODUCT
+    )
+      continue;
+    if ((perCategory.get(c) ?? 0) >= RIVAL_MAX_PER_CATEGORY) continue;
+    keptRivals.push(m);
     perProduct.set(m.a.id, (perProduct.get(m.a.id) ?? 0) + 1);
     perProduct.set(m.b.id, (perProduct.get(m.b.id) ?? 0) + 1);
     perCategory.set(c, (perCategory.get(c) ?? 0) + 1);
   }
-  return out;
+  return [...family, ...keptRivals].sort(byShared);
 }
 
 let cache: Matchup[] | null = null;
