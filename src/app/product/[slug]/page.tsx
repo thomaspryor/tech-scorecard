@@ -18,6 +18,8 @@ import { ReviewList } from '@/components/ReviewRow';
 import { JsonLd } from '@/components/JsonLd';
 import { consensusSentences } from '@/lib/consensus';
 import { roundupsFor } from '@/lib/roundups';
+import { getMatchups } from '@/lib/compare';
+import { MatchupLinks } from '@/components/MatchupLinks';
 import { abs, breadcrumbLd, clip, fitTitle, socialMeta, titleCandidates } from '@/lib/seo';
 
 type Params = { slug: string };
@@ -57,6 +59,9 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
 
   const consensus = consensusSentences(product);
   const lists = roundupsFor(product);
+  const matchups = getMatchups()
+    .filter((m) => m.a.id === product.id || m.b.id === product.id)
+    .slice(0, 6);
   const categoryHasPage = indexableCategories().includes(product.category);
   const crumbs = [
     { name: 'Home', path: '/' },
@@ -252,6 +257,15 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           ))}
         </dl>
       </section>
+
+      {matchups.length > 0 && (
+        <section className="mt-10" aria-labelledby="head-to-head">
+          <h2 id="head-to-head" className="mb-3 text-lg font-bold">
+            Head to head
+          </h2>
+          <MatchupLinks items={matchups} />
+        </section>
+      )}
 
       <section className="mt-10" aria-labelledby="more">
         <h2 id="more" className="mb-3 text-lg font-bold">

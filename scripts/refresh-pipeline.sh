@@ -30,7 +30,13 @@ fi
 # the refresh above: note it and carry on.
 node scripts/refresh.js --backfill-only ${BACKFILL_ARGS[@]+"${BACKFILL_ARGS[@]}"} || echo "The backfill step crashed (see the run log)." >> "$OUT/problems.txt"
 # Nothing new to check, but a photo found for an older product (or the state files) may have changed data/: validate it.
-[ -s "$OUT/touched.txt" ] || { echo "nothing new"; npm run validate; exit 0; }
+# Comparison pages (/compare/): write the "Which should you get" copy for new pages and for pages whose reviews changed
+# (one model writes, a second checks every claim). A new page waits for its copy; a published one keeps its last checked
+# copy. It runs on quiet days too, so a page waiting for copy is retried daily. Capped at 25 minutes; a failure is noted.
+write_comparisons() {
+  timeout 25m node scripts/write-comparisons.js || echo "Writing the comparison page copy failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
+}
+[ -s "$OUT/touched.txt" ] || { echo "nothing new"; write_comparisons; npm run validate; exit 0; }
 IDS=$(cat "$OUT/touched.txt")
 
 # Quote check: a new review whose quote is missing (or whose page cannot be read) is dropped.
@@ -53,4 +59,5 @@ if [ -n "$IDS" ]; then
   node scripts/drop-unscored.js "$OUT/added.txt"
   node scripts/drop-thin-products.js
 fi
+write_comparisons
 npm run build

@@ -91,6 +91,12 @@ Status 2026-10-26 (from the SEO audit that day):
   - Google Search Console and Bing Webmaster Tools are verified (Oct 24); Google began showing the site in results the same day.
   - Step 10 (earning first links) is not something code can do; it stays an ongoing job.
 
+- Status 2026-12-02: head-to-head pages under `/compare/` (hub at `/compare/`), linked from product pages, `/best/` and
+  the sitemap. Rivals, same-brand lineups and older-vs-newer pairs (`scripts/lib/matchups.js`), each with a fact-checked
+  "Which should you get" paragraph, the outlets that reviewed both, and shared specs. Reviewed by GPT and Gemini before
+  launch (answer first, short outlet table, no duplicate headings, no page without its paragraph). No `Product` markup
+  (same policy as above). A page with checked copy is kept for good (the keys of `data/comparisons.json` are the keep list), and URLs list the older product first so a new review cannot flip them.
+
 ### Now (this week)
 
 1. Verify the site in Google Search Console and Bing Webmaster Tools (owner steps below), submit `sitemap.xml`.

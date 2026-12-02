@@ -1,0 +1,794 @@
+{
+  "airpods-pro-3-vs-sony-wf-1000xm6": {
+    "hash": "6252e3026d01d71f",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple AirPods Pro 3. Critics favor it overall, 95 to 90, and PCMag praised its noise cancellation. Pick Apple if you want the lower $249 price, heart rate sensing, and features that suit iPhone users. Pick Sony if you want detailed sound with a 10-band EQ and broad codec support, and can accept the higher $329.99 price and larger case.",
+    "differences": [
+      "Price: Apple $249; Sony $329.99",
+      "EQ: Apple has no EQ controls; Sony has a 10-band EQ",
+      "Health: Apple has heart rate sensing, Hearing Test, Hearing Aid",
+      "Case/battery: both up to 24 hours with case; Sony case is larger"
+    ]
+  },
+  "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
+    "hash": "ba1510dd4500e0bd",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple MacBook Pro with PROLED XDR Display if you want the one critics favor overall. It scores higher, 91 to 86, and 6 of 8 outlets that reviewed both preferred it, with PCMag calling it the mobile Mac workstation to beat. Get the MacBook Pro 14-Inch (M6) if you want the lower starting price and very long battery life in the familiar 14-inch Pro design.",
+    "differences": [
+      "Price: M6 starts at $1,999; PROLED XDR starts at $2,899",
+      "Weight: M6 is 3.4 lb; PROLED XDR 14-inch starts at 3.0 lb",
+      "Ports: M6 has Thunderbolt 4; PROLED XDR has Thunderbolt 5",
+      "Display: M6 is 14.2-inch mini-LED; PROLED XDR comes in 14.2-inch or 16.3-inch OLED"
+    ]
+  },
+  "apple-watch-series-11-vs-apple-watch-series-12": {
+    "hash": "c14c583a0f0d6701",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple Watch Series 12 if you are buying new. Critics rate both at 89/100, but 9 of 14 outlets scored Series 12 higher, citing its new heart rate sensing, faster chip, Readiness score, and quicker charging. If you own a Series 11, reviewers say skip it, since the design and 24-hour battery rating are unchanged.",
+    "differences": [
+      "Series 12 adds a new heart rate sensor with readings about every five seconds",
+      "Series 12 uses an S11-series chip; Series 11 uses the Apple S10",
+      "Series 12 adds a daily Readiness score in watchOS 27",
+      "Both start at $399, but 46mm is $449 on Series 12 and $429 on Series 11"
+    ]
+  },
+  "apple-watch-series-11-vs-pixel-watch-4": {
+    "hash": "15882adc2d9276fd",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Google Pixel Watch 4 overall. It has the slightly higher average score, 90 to 89, though the split is close, and CNET favors Google while Engadget favors Apple. Choose Apple Watch Series 11 if you use an iPhone and want its refined battery and health updates; choose Pixel Watch 4 if you use Android and want the top Wear OS pick with strong battery and charging.",
+    "differences": [
+      "Price: Apple Watch Series 11 from $399; Pixel Watch 4 from $349.99",
+      "Battery: Apple up to 24 hours; Pixel up to 30 hours or 40 hours",
+      "Sizes: Apple 42mm and 46mm; Pixel 41mm and 45mm",
+      "Weight: Apple 30.3g/37.8g; Pixel 31 g/36.8 g"
+    ]
+  },
+  "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
+    "hash": "343b7d50e934204a",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple Watch Ultra 3 if you already own it, or choose based on battery and health tools if you are buying new. Critics rate them about the same overall, and most say Ultra 3 owners can skip the Ultra 4 because the design, display, and price stay the same, though CNET called this year a possible exception. The Ultra 4 mainly adds up to 50 hours of battery life plus new health tracking and a Readiness score.",
+    "differences": [
+      "Battery: Ultra 3 up to 42 hours; Ultra 4 up to 50 hours",
+      "Price: both start at $799",
+      "Weight: Ultra 3 63.0 g or 63.1 g; Ultra 4 about 63 g",
+      "Release date: Ultra 3 2025-09-19; Ultra 4 2026-09-18"
+    ]
+  },
+  "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
+    "hash": "fe3372dc57648ae0",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple AirPods Pro 3 if you want the pair critics favor overall. They lead 95 to 91, and 9 of 14 shared-review outlets scored them higher. Pick the Bose QuietComfort Ultra Earbuds (2nd Gen) if top-tier noise canceling is your priority, as PCMag called them unmatched at silencing your surroundings; pick Apple if you want longer battery life and health features.",
+    "differences": [
+      "Critic score: Apple AirPods Pro 3 95/100; Bose QuietComfort Ultra Earbuds (2nd Gen) 91/100",
+      "Price: Apple AirPods Pro 3 $249; Bose QuietComfort Ultra Earbuds (2nd Gen) $299",
+      "Battery per charge: Apple AirPods Pro 3 up to 8 hours; Bose up to 6 hours",
+      "Weight per earbud: Apple AirPods Pro 3 5.6 g; Bose QuietComfort Ultra Earbuds (2nd Gen) about 7 g"
+    ]
+  },
+  "bose-qc-ultra-earbuds-2-vs-galaxy-buds-4-pro": {
+    "hash": "dde05baec37129ec",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall, especially for noise canceling. TechRadar and PCMag praise Bose for class-leading ANC. Pick the Samsung Galaxy Buds4 Pro if sound quality is your focus or if you have a recent Galaxy phone and want its Galaxy-only features at $249 instead of $299.",
+    "differences": [
+      "Critic score: Bose 91/100, Samsung 87/100",
+      "Price: Bose $299; Samsung $249",
+      "Battery with ANC: Bose up to 6 hours; Samsung up to 6 hours",
+      "Fit and extras: Bose buds are large; Samsung's best features need a recent Galaxy phone"
+    ]
+  },
+  "bose-qc-ultra-earbuds-2-vs-sony-wf-1000xm6": {
+    "hash": "8606dcf827ac2655",
+    "written": "2026-12-02",
+    "whichToGet": "They are about equally favored overall, with Bose at 91 and Sony at 90. Pick the Bose if top noise canceling matters most, a point praised by TechRadar. Pick the Sony if you want more detailed sound and longer battery life, though several reviews say fit can be fiddly.",
+    "differences": [
+      "Price: Bose $299; Sony $329.99",
+      "Battery: Bose up to 6 hours; Sony up to 8 hours",
+      "Weight: Bose 0.016 lb per bud; Sony weight not listed",
+      "Both have IPX4 water resistance"
+    ]
+  },
+  "dell-xps-14-2026-vs-macbook-air-m5": {
+    "hash": "dcf47be5acc534ba",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple MacBook Air (M5, 2026) for most people. Critics favor it overall, 90 to 84, and Engadget calls it the best Apple laptop for most people. Pick the Dell XPS 14 if you want a 14-inch machine with Intel Panther Lake performance or the tandem OLED option, but keep the shallow keyboard and higher starting price in mind.",
+    "differences": [
+      "Price: from $1,599.99 vs from $1,099",
+      "Weight: 3.0 lb vs 2.7 lb",
+      "Battery: Wired saw 20 hours vs Apple rates up to 18 hours video",
+      "Display size: 14-inch vs 13.6-inch"
+    ]
+  },
+  "dell-xps-14-2026-vs-zenbook-a16-x2": {
+    "hash": "fd2eee8b94c99205",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Asus Zenbook A16 overall. It has the higher critic score, 87 to 84, and outlets like Expert Reviews and Trusted Reviews were especially strong on it. Pick the Dell XPS 14 if you want a smaller 14-inch laptop and lower entry price at $1,599.99. Pick the Asus if you want a lighter 16-inch laptop, more included memory and storage, and more ports, but keep Windows on Arm compatibility in mind.",
+    "differences": [
+      "Dell starts at $1,599.99; Asus is $1,699.99",
+      "Dell is 14-inch and about 3.0 lb; Asus is 16-inch and 2.65 lb",
+      "Dell has 16GB or 32GB and 512GB or 1TB; Asus has 48GB and 1TB",
+      "Dell has 3x Thunderbolt 4; Asus has 2x USB4, USB-A, HDMI 2.1, and SD"
+    ]
+  },
+  "dell-xps-16-2026-vs-dell-xps-14-2026": {
+    "hash": "89e07847910e4458",
+    "written": "2026-12-02",
+    "whichToGet": "Overall, critics rate them about the same, but slightly more outlets favor the XPS 14. Of the 12 outlets that reviewed both, 7 scored the XPS 14 higher and 5 picked the XPS 16, with Tom's Guide and PCMag among those favoring the 14. Get the XPS 14 for a lighter, lower-priced pick with very strong battery life, and the XPS 16 for a bigger 16-inch screen and praised battery life and performance.",
+    "differences": [
+      "Price: XPS 16 from $1,749.99; XPS 14 from $1,599.99",
+      "Weight: XPS 16 3.65 lb OLED; XPS 14 3.0 lb OLED",
+      "Display size: XPS 16 is 16-inch; XPS 14 is 14-inch",
+      "Battery: both 70Whr; Engadget got 11:53 on XPS 16, Wired got 20h video on XPS 14"
+    ]
+  },
+  "dell-xps-16-2026-vs-thinkpad-x1-carbon-gen14": {
+    "hash": "f2f3b63556cec5ee",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Lenovo ThinkPad X1 Carbon Gen 14. Critics favor it overall, 91 to 84, and most shared outlets scored it higher, with PCMag and Tom's Hardware especially positive. Pick the Lenovo for a light business ultraportable with a praised keyboard and repairability, or the Dell if you want a larger 16-inch machine with strong battery life and an OLED option.",
+    "differences": [
+      "Critic score: Lenovo 91/100, Dell 84/100",
+      "Starting price: Dell $1,749.99; Lenovo $2,139",
+      "Weight: Lenovo 2.15 lb; Dell 3.65 lb OLED or 3.85 lb LCD",
+      "Size and battery: Dell 16-inch, 70Whr; Lenovo 14-inch, 58 Wh"
+    ]
+  },
+  "fitbit-air-vs-fitbit-edge": {
+    "hash": "5a0b8f5bc58ad502",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Google Fitbit Air if you want the one critics favor overall. It has the higher weighted score, 84 to 80, and Tom's Guide praised its light, comfortable, distraction-free design. Pick the Google Fitbit Edge if you want a screen and stronger workout features, with CNET calling it a Goldilocks pick.",
+    "differences": [
+      "Price: Air $99.99; Edge From $179.99",
+      "Battery: both rated up to 7 days",
+      "Display: Air none; Edge 1.34-inch display",
+      "GPS: Air uses phone GPS; Edge built-in GPS"
+    ]
+  },
+  "galaxy-a37-vs-galaxy-a57": {
+    "hash": "658ec6624a7af4dd",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy A57 if you want the critics' pick overall. It scores higher overall, and SamMobile called it Samsung's best mid-range phone yet. Get the Galaxy A37 5G if lower price matters more, or if you just want the basics and long support for less.",
+    "differences": [
+      "Critic score: A57 78/100 vs A37 5G 74/100",
+      "Price: A37 5G starts at $449; A57 starts at $549",
+      "Chip: A37 5G uses Exynos 1480; A57 uses Exynos 1680",
+      "Cameras: A37 5G has 8MP ultra wide; A57 has 12MP ultra wide"
+    ]
+  },
+  "galaxy-a37-vs-galaxy-s26-fe": {
+    "hash": "f189eb30ae2da3fb",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy A37 5G. Critics favor it overall, and 5 of 7 outlets that reviewed both scored it higher. Pick it if you want the lower price and strong battery life. Pick the Samsung Galaxy S26 FE if you want the faster Exynos 2500 and wireless charging.",
+    "differences": [
+      "Price: A37 5G starts at $449; S26 FE starts at $699",
+      "Battery: A37 5G 5,000mAh; S26 FE 4,900mAh",
+      "Chip: A37 5G uses Exynos 1480; S26 FE uses Exynos 2500",
+      "Charging: A37 5G has 45W wired; S26 FE adds 15W wireless"
+    ]
+  },
+  "galaxy-a57-vs-galaxy-s26-fe": {
+    "hash": "efedfa432adcce35",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy A57. Critics favor it overall, 78 vs 70, and 7 of 11 shared outlets scored it higher. Pick the A57 for a lower $549 price and a polished mid-range feel. Pick the S26 FE if you want seven years of updates and features like a telephoto camera and wireless charging.",
+    "differences": [
+      "Price: A57 starts at $549; S26 FE starts at $699",
+      "Updates: A57 has 6 years; S26 FE has 7 years",
+      "Battery: A57 5,000 mAh; S26 FE 4,900 mAh",
+      "Cameras: S26 FE adds an 8MP 3x telephoto; A57 has a 5MP macro"
+    ]
+  },
+  "galaxy-buds-4-vs-galaxy-buds-4-pro": {
+    "hash": "2920806ca5516d4e",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy Buds4 Pro. Critics favor it by a wide margin overall, and TechRadar praised its sound and ANC. Pick the Buds4 if you want the lower $179 price and like an open fit with warm, bass-heavy sound, but Expert Reviews and others said the fit can be unstable.",
+    "differences": [
+      "Critic score: Buds4 72/100, Buds4 Pro 87/100",
+      "Price: Buds4 $179; Buds4 Pro $249",
+      "Battery: Buds4 6h buds, 30h case; Buds4 Pro 6h ANC, 26h case",
+      "Water resistance: Buds4 IP54; Buds4 Pro IP57"
+    ]
+  },
+  "galaxy-s26-plus-vs-galaxy-s26-fe": {
+    "hash": "361ce1e3ec60b955",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy S26+. Critics favor it overall, 77 vs 70, and 8 of 11 outlets scored it higher. Pick it if you want the more polished flagship with 12GB RAM and 256GB base storage; choose the Galaxy S26 FE if you want a lower launch price and a big 6.7-inch Samsung phone, though Tech Advisor and Trusted Reviews say its value is a concern.",
+    "differences": [
+      "S26+ starts at $1,099; S26 FE starts at $699",
+      "S26+ has 12GB RAM and 256GB base storage; S26 FE has 8GB and 128GB",
+      "S26+ uses 50MP + 12MP + 10MP rear cameras; S26 FE uses 50MP + 12MP + 8MP",
+      "S26+ weighs 190g; S26 FE weighs 193g"
+    ]
+  },
+  "galaxy-s26-plus-vs-galaxy-s26-ultra": {
+    "hash": "3ef9d36daab02e35",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Galaxy S26 Ultra. Critics clearly favor it overall, 90 to 77, and 13 of 14 outlets that reviewed both scored it higher. Choose the S26+ if you want a big 6.7-inch screen and lower starting price at $1,099, while Android Headlines says it suits Samsung fans who want a bigger screen without paying a few hundred dollars more.",
+    "differences": [
+      "Price: S26+ starts at $1,099; S26 Ultra starts at $1,299.99",
+      "Size: S26+ has a 6.7-inch display; S26 Ultra has a 6.9-inch display",
+      "Battery/charging: 4,900mAh and 45W vs 5,000mAh and 60W wired",
+      "Cameras: S26+ 50MP main/12MP UW/10MP 3x; Ultra 200MP/50MP UW/50MP 5x/10MP 3x"
+    ]
+  },
+  "galaxy-s26-ultra-vs-galaxy-s26-fe": {
+    "hash": "caf7ce18b92aaca8",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Galaxy S26 Ultra. Critics favor it by a wide margin overall, and Engadget and Tom's Guide both scored it much higher. Pick the Ultra if you want the higher-rated all-around phone with praised performance, cameras, and Privacy Display. Pick the S26 FE if you want a lower launch price, a big 120Hz AMOLED screen, and seven years of updates.",
+    "differences": [
+      "Price: $1,299.99 vs $699",
+      "Battery: 5,000mAh vs 4,900mAh",
+      "Weight: 214g vs 193g",
+      "Display: 6.9-inch QHD+ vs 6.7-inch FHD+"
+    ]
+  },
+  "galaxy-s26-ultra-vs-iphone-18-pro": {
+    "hash": "84a556cb23dfcfa5",
+    "written": "2026-12-02",
+    "whichToGet": "Critics favor neither overall. They are tied at 90, though 12 of 22 shared-review outlets scored the Samsung higher and 9 scored the iPhone higher. Get the Galaxy S26 Ultra if you want the built-in Privacy Display, S Pen, and bigger 6.9-inch screen. Get the iPhone 18 Pro if you want a smaller 6.3-inch phone, manual camera controls, and a lower starting price.",
+    "differences": [
+      "Galaxy S26 Ultra starts at $1,299.99; iPhone 18 Pro starts at $1,199",
+      "Galaxy S26 Ultra has a 6.9-inch display; iPhone 18 Pro has a 6.3-inch display",
+      "Galaxy S26 Ultra has a built-in Privacy Display and S Pen",
+      "iPhone 18 Pro has a variable-aperture main camera with manual controls"
+    ]
+  },
+  "galaxy-s26-ultra-vs-pixel-11-pro": {
+    "hash": "b33adfe27914d4cb",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra if you want the option critics favor overall. It has the higher critic score, 90 to 79, and 19 of 21 outlets that reviewed both scored it higher. Pick the Pixel 11 Pro if you want a smaller 6.3-inch phone at $1,099 with strong cameras and software, as PCMag and Trusted Reviews highlight.",
+    "differences": [
+      "Samsung starts at $1,299.99; Pixel 11 Pro starts at $1,099",
+      "Samsung has a 6.9-inch display; Pixel 11 Pro has a 6.3-inch display",
+      "Samsung battery is 5,000mAh; Pixel 11 Pro battery is 4,850mAh",
+      "Samsung is 214 g; Pixel 11 Pro is 204 g"
+    ]
+  },
+  "galaxy-s26-vs-galaxy-a57": {
+    "hash": "68bdcd666ddb3054",
+    "written": "2026-12-02",
+    "whichToGet": "They are about equally favored overall, with the Galaxy A57 edging the Galaxy S26 by score, 78 to 77. Get the S26 if you want a compact, light phone with fast performance, as PCMag and SamMobile praise. Get the A57 if you want a lower launch price, a bigger screen, and a polished mid-range pick critics often call a solid buy.",
+    "differences": [
+      "Price: S26 from $899.99; A57 from $549",
+      "Size and weight: 6.3-inch, 167 g vs 6.7-inch, 179 g",
+      "Battery: 4,300mAh on S26 vs 5,000mAh on A57",
+      "Charging: 25W wired on S26 vs 45W wired on A57"
+    ]
+  },
+  "galaxy-s26-vs-galaxy-s26-fe": {
+    "hash": "b41614085e22dc52",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy S26. Critics favor it overall, 77 to 70, and 9 of 13 outlets that reviewed both scored it higher. Pick the S26 if you want the smaller, lighter phone and stronger overall reviews. Pick the S26 FE if you want a bigger screen, a bigger battery, and a lower starting price, though Tech Advisor and Engadget say its value is a weak spot.",
+    "differences": [
+      "S26 starts at $899.99; S26 FE starts at $699",
+      "S26 has a 6.3-inch display; S26 FE has a 6.7-inch display",
+      "S26 weighs 167 g; S26 FE weighs 193g",
+      "S26 battery is 4,300mAh and 25W; S26 FE is 4,900mAh and 45W"
+    ]
+  },
+  "galaxy-s26-vs-galaxy-s26-plus": {
+    "hash": "ac363e8dcc3dcd0a",
+    "written": "2026-12-02",
+    "whichToGet": "Critics rate these two about the same overall. Get the Galaxy S26 if you want the lighter, smaller phone. Get the Galaxy S26+ if you want a bigger 6.7-inch screen and faster 45W charging, though Tom's Guide was cooler on it while PCMag called it a balanced pick.",
+    "differences": [
+      "Galaxy S26 starts at $899.99; Galaxy S26+ starts at $1,099",
+      "S26 has a 6.3-inch display and weighs 167 g; S26+ is 6.7-inch and 190 g",
+      "S26 battery is 4,300mAh with 25W wired charging; S26+ is 4,900mAh with 45W",
+      "Both have 50MP + 12MP + 10MP rear cameras; critics say hardware is unchanged"
+    ]
+  },
+  "galaxy-s26-vs-galaxy-s26-ultra": {
+    "hash": "e5bc9b2cf0ae6415",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Galaxy S26 Ultra if you want the one critics favor overall. It scores 90 to the S26’s 77, and CNET praised its Privacy Display, battery life, and cameras. Pick the S26 if you want a lighter compact phone, while the Ultra suits buyers who want a bigger screen, bigger battery, and features like the S Pen.",
+    "differences": [
+      "Price: S26 from $899.99; S26 Ultra from $1,299.99",
+      "Weight: 167 g vs 214 g",
+      "Battery: 4,300mAh vs 5,000mAh",
+      "Screen: 6.3-inch vs 6.9-inch"
+    ]
+  },
+  "galaxy-s26-vs-pixel-11": {
+    "hash": "6fcf4d0b09051e71",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82 to 77, and outlets like CNET and Engadget scored it higher for most shoppers. Pick the Galaxy S26 if you want a lighter compact phone with fast performance, or the Pixel 11 if you want the higher-rated all-rounder with a stronger camera focus and useful Gemini tools.",
+    "differences": [
+      "Price: Galaxy S26 $899.99; Pixel 11 $899",
+      "Weight: Galaxy S26 167 g; Pixel 11 197 g",
+      "Battery: Galaxy S26 4,300mAh; Pixel 11 4,985 mAh",
+      "Rear telephoto: Galaxy S26 10MP 3x; Pixel 11 10.8MP 5x"
+    ]
+  },
+  "galaxy-watch-9-vs-apple-watch-series-12": {
+    "hash": "03793f783c661577",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple Watch Series 12 if you want the critics' favorite overall. It scores much higher, 89 to 75, and all seven outlets that reviewed both rated Apple higher, including Tom's Guide and PCMag. Choose the Galaxy Watch 9 if you want a solid Android or Samsung phone watch with broad health tracking at a lower starting price.",
+    "differences": [
+      "Critics score: Apple 89/100, Samsung 75/100",
+      "Starting price: Apple $399, Samsung $379.99",
+      "Battery: Apple about 24 hours; Samsung about a day to a day and a half",
+      "Sizes: Apple 42mm/46mm; Samsung 40mm/44mm"
+    ]
+  },
+  "galaxy-watch-9-vs-galaxy-watch-ultra-2": {
+    "hash": "2274f4bb76459769",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy Watch Ultra 2. Critics favor it overall, 86 to 75, and TechRadar calls it the best native watch for Samsung phone users. Pick the Galaxy Watch 9 if you want the lower price and a comfortable everyday watch with strong health tracking, or the Ultra 2 if you want longer battery life and a bigger, more rugged watch; SamMobile calls it Samsung’s most complete and capable smartwatch yet.",
+    "differences": [
+      "Price: Watch 9 from $379.99; Watch Ultra 2 costs $699.99",
+      "Battery: Watch 9 up to 30 hours AOD; Ultra 2 up to 60 hours AOD",
+      "Display brightness: Watch 9 up to 3,000 nits; Ultra 2 up to 5,000 nits",
+      "Size: Watch 9 comes in 40mm or 44mm; Ultra 2 has a 47 mm case"
+    ]
+  },
+  "galaxy-watch-9-vs-pixel-watch-5": {
+    "hash": "f3e963e57625e4ac",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Google Pixel Watch 5. Critics favor it overall, 84 to 75, and PCMag calls it the best smartwatch for Android users. Pick the Galaxy Watch 9 if you have a Samsung phone and want broad health tracking with no paywall. Pick the Pixel Watch 5 if you want a more polished Android watch with fast charging and about two days on the 45mm.",
+    "differences": [
+      "Galaxy Watch 9 starts at $379.99; Pixel Watch 5 starts at $399",
+      "Galaxy Watch 9 has 40mm and 44mm sizes; Pixel Watch 5 has 41mm and 45mm",
+      "Galaxy Watch 9 charging is 10W wired; Pixel Watch 5 has fast charging",
+      "Some Galaxy Watch 9 health features need a Samsung phone; Pixel coaching best features need Premium"
+    ]
+  },
+  "galaxy-z-fold-8-vs-iphone-duo": {
+    "hash": "673e92643754f336",
+    "written": "2026-12-02",
+    "whichToGet": "Overall, critics favor the Samsung Galaxy Z Fold 8. Get it if you want the lower-priced option with a lighter, wider foldable shape for video and games. Pick the Apple iPhone Duo if build quality and battery matter most, since Tom's Guide praised its design and PCMag called its battery life class-leading.",
+    "differences": [
+      "Price: Z Fold 8 starts at $1,899.99; iPhone Duo starts at $1,999",
+      "Weight: Z Fold 8 is 201 g; iPhone Duo is 254 g",
+      "Battery: Z Fold 8 has 4,800mAh; iPhone Duo is rated up to 24 hours",
+      "Water resistance: Z Fold 8 is IP48; iPhone Duo is IP68"
+    ]
+  },
+  "galaxy-z-fold-8-vs-pixel-11-pro-fold": {
+    "hash": "7a17c52801c7c5cf",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 to 75, and 11 of 13 outlets that reviewed both scored it higher. Pick Samsung if you want the better-reviewed foldable for video, games, and all-day battery. Pick the Pixel 11 Pro Fold if you want a 5x telephoto camera, IP68 build, and Pixel software with Gemini features.",
+    "differences": [
+      "Samsung scored 87 overall; Pixel scored 75 overall",
+      "Samsung has no telephoto; Pixel has a 10.8MP 5x telephoto",
+      "Samsung weighs 201 g; Pixel weighs 239 g",
+      "Samsung battery: 4,800mAh, 45W wired; Pixel: 4,806mAh, 30W wired"
+    ]
+  },
+  "galaxy-z-fold-8-vs-samsung-galaxy-z-fold-8-ultra": {
+    "hash": "987790b4c7c61078",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 to 84, and The Verge and Engadget both lean regular model. Pick the Z Fold 8 if you want the lower price and the wider passport-style shape for media; pick the Z Fold 8 Ultra if you want the 3x telephoto camera, bigger battery, and larger screens.",
+    "differences": [
+      "Z Fold 8 starts at $1,899.99; Z Fold 8 Ultra starts at $2,099.99",
+      "Z Fold 8 has no telephoto; Z Fold 8 Ultra has a 10MP 3x telephoto",
+      "Battery is 4,800mAh on Z Fold 8 and 5,000mAh on Z Fold 8 Ultra",
+      "Z Fold 8 is 201g; Z Fold 8 Ultra is 215g"
+    ]
+  },
+  "ipad-air-m4-vs-ipad-mini-8th-gen": {
+    "hash": "d82234dea50db536",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple iPad Air M4 (11-inch) if you want the one critics favor overall. Engadget and Tom's Guide say it is the best iPad for most people, while the iPad mini suits shoppers who want a smaller, lighter tablet for reading, media, notes, and portability.",
+    "differences": [
+      "Price: iPad Air M4 (11-inch) from $599; iPad mini (A20 Pro) from $699",
+      "Weight: iPad Air M4 (11-inch) about 460 g; iPad mini (A20 Pro) 255g",
+      "Battery: iPad Air M4 (11-inch) up to 10 hours; iPad mini battery praised by Tom's Guide",
+      "Size: iPad Air M4 (11-inch) 11-inch; iPad mini (A20 Pro) 8.5-inch"
+    ]
+  },
+  "ipad-pro-m5-vs-ipad-air-m4": {
+    "hash": "ff568c1754f7d945",
+    "written": "2026-12-02",
+    "whichToGet": "Critics rate them about the same, but the iPad Pro (M5) gets the overall edge. The Verge calls it the best iPad, while Engadget says the iPad Air M4 is the best iPad for most people. Pick the Pro for the top screen, thin build, and pro-focused power. Pick the Air for a lower starting price and strong everyday value.",
+    "differences": [
+      "Price: iPad Pro (M5) from $999; iPad Air M4 (11-inch) from $599",
+      "Display: Pro 11-inch/13-inch Tandem OLED up to 120Hz; Air 11-inch LCD 60Hz",
+      "Battery: Pro all-day, PCMag 8h 11m on 13-inch; Air rated up to 10 hours",
+      "Weight: Pro 13-inch Wi‑Fi 1.28 lb; Air 11-inch about 460 g"
+    ]
+  },
+  "ipad-pro-m5-vs-ipad-mini-8th-gen": {
+    "hash": "0bd13d0ae37cb161",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPad Pro (M5) if you want the critics' pick overall. It scores higher overall, and The Verge calls it the best iPad, while PCMag says it is the tablet to beat for creative professionals. Get the iPad mini (A20 Pro) if you want a smaller, lighter tablet for reading, media, notes, and portability.",
+    "differences": [
+      "iPad Pro starts at $999; iPad mini starts at $699",
+      "iPad Pro has 13-inch or 11-inch display; iPad mini has 8.5-inch display",
+      "iPad Pro has ProMotion 10-120Hz; iPad mini has 60Hz",
+      "iPad Pro has one Thunderbolt / USB 4 port; iPad mini has USB-C"
+    ]
+  },
+  "iphone-17-pro-vs-iphone-17e": {
+    "hash": "b2a0ffa0f161c754",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 17 Pro if you want the one critics favor overall. It scores higher overall, and 13 of 16 outlets that reviewed both rated it higher. Pick the iPhone 17e if price matters more. CNET says its trade-offs should not feel too glaring for most people, while Ars Technica says the 17 Pro is for buyers whose iPhone is their main or only camera.",
+    "differences": [
+      "Price: 17 Pro starts at $1,099; 17e starts at $599",
+      "Cameras: 17 Pro has triple 48MP rear cameras; 17e has one 48MP rear camera",
+      "Battery: 17 Pro up to 33 hours video; 17e up to 26 hours video",
+      "Screen: 17 Pro is 6.3-inch 120Hz; 17e is 6.1-inch 60Hz"
+    ]
+  },
+  "iphone-17-pro-vs-iphone-18-pro": {
+    "hash": "eeab4b8e1a872f5a",
+    "written": "2026-12-02",
+    "whichToGet": "Keep the iPhone 17 Pro unless you want the 18 Pro’s camera and battery gains. Critics rate them about the same overall, and more outlets scored the 17 Pro higher; The Verge called the 18 Pro “utterly iterative,” while Mashable said 17 Pro owners should not rush to upgrade. Choose the 18 Pro if manual camera controls, variable aperture, and longer battery life matter most.",
+    "differences": [
+      "18 Pro starts at $1,199; 17 Pro starts at $1,099",
+      "18 Pro battery: up to 36 hours video; 17 Pro: up to 33 hours",
+      "18 Pro adds variable-aperture main camera and manual controls",
+      "18 Pro is heavier at 211 g; 17 Pro weighs 206 g"
+    ]
+  },
+  "iphone-17-pro-vs-iphone-air": {
+    "hash": "cf70a90d01053348",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 17 Pro. Critics favor it overall by a wide margin, and all 19 outlets that reviewed both scored it higher; CNET and The Verge both rated the Pro above the Air. Pick the Pro for longer battery life and more flexible cameras, or the Air if thinness and low weight matter most.",
+    "differences": [
+      "17 Pro has triple 48MP rear cameras; Air has one 48MP rear camera",
+      "17 Pro battery is up to 33 hours video; Air is up to 27 hours",
+      "17 Pro starts at $1,099; Air starts at $999",
+      "17 Pro weighs 206 g; Air weighs 165 g"
+    ]
+  },
+  "iphone-17-vs-galaxy-s26": {
+    "hash": "23357efc01429626",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin overall, and CNET and Engadget both rated it well above the Galaxy S26. The iPhone 17 suits most buyers who want strong value, battery life, and a 120Hz always-on display for $799, while the Galaxy S26 suits shoppers who want a lighter compact phone and a rear telephoto camera.",
+    "differences": [
+      "iPhone 17 starts at $799; Galaxy S26 starts at $899.99",
+      "iPhone 17 has 256GB base storage at $799; Galaxy S26 has 256GB at $899.99",
+      "Galaxy S26 has a 10MP 3x telephoto; iPhone 17 has no telephoto lens",
+      "Galaxy S26 is lighter at 167 g; iPhone 17 weighs 177 g"
+    ]
+  },
+  "iphone-17-vs-iphone-17-pro": {
+    "hash": "7c05f186d4c39ea8",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 17 for most people. Critics rate these two about the same overall, but the iPhone 17 scores higher, and The Verge and PCMag both say it is the better buy for most people. Pick the iPhone 17 Pro if you want the sharper 4x telephoto camera, slightly longer battery life, and cooler performance under load.",
+    "differences": [
+      "Price: iPhone 17 starts at $799; iPhone 17 Pro starts at $1,099",
+      "Cameras: 17 Pro adds a 48MP 4x telephoto with 8x optical-quality",
+      "Battery: up to 30 hours video on 17; up to 33 hours on 17 Pro",
+      "Weight: iPhone 17 is 177 g; iPhone 17 Pro is 206 g"
+    ]
+  },
+  "iphone-17-vs-iphone-17e": {
+    "hash": "f11d1142d4eeae99",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 17. Critics favor it overall, 92 to 81, and all 18 outlets that reviewed both scored it higher. The Verge and PCMag say the iPhone 17 is the better buy if you can spend more, while the iPhone 17e fits budget buyers who want a basic iPhone for $599.",
+    "differences": [
+      "iPhone 17 starts at $799; iPhone 17e starts at $599",
+      "iPhone 17 has a 6.3-inch 120Hz always-on display; 17e is 6.1-inch 60Hz",
+      "iPhone 17 has main + ultrawide cameras; 17e has one 48MP rear camera",
+      "iPhone 17 is rated up to 30 hours video; iPhone 17e up to 26 hours"
+    ]
+  },
+  "iphone-17-vs-iphone-18-pro": {
+    "hash": "ab4a0f0e41e1d2c3",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 17. Critics rate these two about the same overall, but more outlets scored the iPhone 17 higher, and PCMag calls it the best iPhone for most people. Pick the iPhone 17 for better value at $799, or the iPhone 18 Pro if you want a 4x telephoto camera, longer battery life, and CNET's highlighted manual camera controls.",
+    "differences": [
+      "Price: iPhone 17 starts at $799; iPhone 18 Pro starts at $1,199",
+      "Battery: up to 30 hrs video on 17; up to 36 hrs on 18 Pro",
+      "Camera: 17 has no telephoto; 18 Pro adds a 48MP 4x telephoto",
+      "Weight: iPhone 17 is 177 g; iPhone 18 Pro is 211 g"
+    ]
+  },
+  "iphone-17-vs-iphone-air": {
+    "hash": "2115dda961730d72",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 17. Critics favor it overall, 92 to 78, and all 19 outlets that reviewed both scored it higher; PCMag and Wired say it is the one most people should buy. Choose the iPhone Air if thinness and low weight matter most, but choose the iPhone 17 for better value, longer battery life, and more camera flexibility.",
+    "differences": [
+      "iPhone 17 starts at $799; iPhone Air starts at $999",
+      "iPhone 17 has two rear cameras; iPhone Air has one rear camera",
+      "Battery: iPhone 17 up to 30 hours video; iPhone Air up to 27 hours",
+      "iPhone Air is thinner and lighter: 5.64 mm, 165 g vs 177 g"
+    ]
+  },
+  "iphone-air-vs-iphone-17e": {
+    "hash": "0ec66cf5488b5934",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple iPhone 17e if you want the one critics favor overall. It has the higher score, 81 to 78, and 12 of 19 shared-review outlets rated it higher; CNET also said its compromises should not feel too glaring for most people. Choose the iPhone Air if thinness is your top priority, since reviewers say that is its main appeal.",
+    "differences": [
+      "Price: iPhone Air from $999; iPhone 17e from $599",
+      "Weight: iPhone Air 165 g; iPhone 17e 169 g",
+      "Battery: iPhone Air up to 27 hrs video; iPhone 17e up to 26 hrs",
+      "Display: iPhone Air 6.5-inch; iPhone 17e 6.1-inch"
+    ]
+  },
+  "macbook-air-m5-vs-apple-macbook-pro-14-inch-m6": {
+    "hash": "e11e978355efb809",
+    "written": "2026-12-02",
+    "whichToGet": "Get the MacBook Air (M5, 2026) if you want the critics' favorite overall. It has the higher score, and Engadget calls it the best Apple laptop for most people. Pick the MacBook Pro 14-Inch (M6) if you want the Pro design, display, ports, and endurance, while Tom's Hardware praised its performance, battery life, and build.",
+    "differences": [
+      "Price: From $1,099 vs From $1999",
+      "Weight: 2.7 lb vs 3.4 pounds (1.55 kg)",
+      "Battery: up to 18 hours video vs very long battery life",
+      "Display: 13.6-inch 60Hz vs 14.2-inch 120Hz"
+    ]
+  },
+  "macbook-air-m5-vs-macbook-neo": {
+    "hash": "a1cb5b23a3cca468",
+    "written": "2026-12-02",
+    "whichToGet": "Get the MacBook Air M5 for most people, and the MacBook Neo for students and light everyday use. Critics rate them about the same overall, though 6 of 13 outlets scored the Neo higher and 5 preferred the Air. Engadget calls the Air the best Apple laptop for most people, while TechRadar says the Neo is the best budget laptop you can buy.",
+    "differences": [
+      "Price: Air from $1,099; Neo $599 at launch, $699 since June 2026",
+      "Battery: Air up to 18 hours video; Neo up to 16 hours video",
+      "Storage: Air starts at 512GB SSD; Neo starts at 256GB SSD",
+      "Size/weight: Air 13.6-inch and 2.7 lb; Neo 13-inch and 2.7 lb"
+    ]
+  },
+  "macbook-pro-14-m5-vs-apple-macbook-pro-14-inch-m6": {
+    "hash": "32b4c735eaee9061",
+    "written": "2026-12-02",
+    "whichToGet": "Get the MacBook Pro 14-inch (M5) overall. Critics rate it higher, 89 to 86, and it starts at $1,599 instead of $1999. The M6 brings Wi‑Fi 7, a 12-core CPU/GPU, 1TB storage, and a higher price, while PCMag calls it a marked improvement over M5 and TechRadar says many recent owners can skip it.",
+    "differences": [
+      "M5 starts at $1,599; M6 starts at $1999",
+      "M5 has 512GB SSD standard; M6 has 1TB SSD",
+      "M5 uses Wi‑Fi 6E and Bluetooth 5.3; M6 has Wi‑Fi 7 and Bluetooth 6",
+      "M5 has a 10-core CPU/GPU; M6 has a 12-core CPU and 12-core GPU"
+    ]
+  },
+  "macbook-pro-14-m5-vs-dell-xps-14-2026": {
+    "hash": "91947bab8ba0f4b5",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple MacBook Pro 14-inch (M5) if you want the critics' overall pick. It scores higher overall, 89 to 84, and 9 of 12 outlets that reviewed both scored it higher; The Verge called it a powerful new machine. Pick the Dell XPS 14 (2026) if you want a lighter 14-inch laptop; Tom's Guide called it a welcome return.",
+    "differences": [
+      "Critic score: Apple 89/100, Dell 84/100",
+      "Starting price: Apple $1599, Dell $1,599.99",
+      "Weight: Apple 3.4 lb, Dell 3.0 lb OLED or 3.05 lb LCD",
+      "Battery: Apple up to 24 hours video streaming, Dell 20 hours video playback"
+    ]
+  },
+  "macbook-pro-14-m5-vs-macbook-air-m5": {
+    "hash": "ed6798a7bc49c138",
+    "written": "2026-12-02",
+    "whichToGet": "Get the MacBook Air (M5, 2026) if you want the critics' slight overall favorite. It scores 90 to 89, and 7 of 12 shared-review outlets rated it higher, with Engadget calling it the best Apple laptop for most people. Pick the MacBook Pro 14-inch (M5) if you want more power-focused features and longer battery life, as The Verge recommends it for buyers coming from much older laptops.",
+    "differences": [
+      "Air starts at $1,099; Pro starts at $1,599",
+      "Pro has a 14.2-inch up to 120Hz mini-LED display; Air is 13.6-inch 60Hz",
+      "Pro is rated up to 24 hours video streaming; Air up to 18 hours video playback",
+      "Air weighs 2.7 lb; Pro weighs 3.4 lb"
+    ]
+  },
+  "macbook-pro-14-m5-vs-macbook-pro-16-m5": {
+    "hash": "985bff3cef698032",
+    "written": "2026-12-02",
+    "whichToGet": "Get the 16-inch if you need the most CPU and GPU power, a bigger screen, and newer connectivity. Critics rate them almost the same overall, but the 16-inch is newer, starts at $2,699, and adds Thunderbolt 5, Wi‑Fi 7, and Bluetooth 6; Tom's Guide praised its performance, while Macworld said many buyers should wait.",
+    "differences": [
+      "14-inch starts at $1,599; 16-inch starts at $2,699",
+      "14.2-inch, 3.4 lb vs 16.2-inch, 4.7 lb",
+      "M5 14-inch has Thunderbolt 4 and Wi‑Fi 6E; 16-inch has Thunderbolt 5 and Wi‑Fi 7",
+      "16-inch starts at 24GB RAM/1TB SSD; 14-inch starts at 16GB RAM/512GB SSD"
+    ]
+  },
+  "macbook-pro-14-m5-vs-zenbook-a16-x2": {
+    "hash": "ff72d08cb563a9e9",
+    "written": "2026-12-02",
+    "whichToGet": "Critics rate them about the same, with a slight edge to the MacBook Pro 14-inch (M5) overall. Pick Apple if you want the one critics favor a bit more and value long battery life, with praise from The Verge and PCMag. Pick the Zenbook A16 if you want a lighter 16-inch laptop with a 3K OLED screen, but note mixed battery and Windows on Arm compatibility comments.",
+    "differences": [
+      "Price: MacBook Pro from $1,599; Zenbook A16 $1,699.99",
+      "Weight: MacBook Pro 3.4 lb; Zenbook A16 2.65 lbs",
+      "Screen: 14.2-inch 3024 x 1964 vs 16-inch 2880 x 1800",
+      "Battery: up to 24 hours video streaming vs 10 h 26 min test"
+    ]
+  },
+  "macbook-pro-16-m5-vs-macbook-pro-with-proled-xdr-display": {
+    "hash": "d4d37addf664cfdb",
+    "written": "2026-12-02",
+    "whichToGet": "Get either with confidence. Critics rate them about the same overall, though Notebookcheck leaned to the PROLED model while PetaPixel scored the 16-inch M5 slightly higher. Pick the 16-inch M5 Pro or M5 Max for big performance gains and full-day battery, or the PROLED model for the lighter design and standout tandem OLED screen.",
+    "differences": [
+      "Critic score: 90/100 vs 91/100",
+      "Launch price: $2699 vs $2899",
+      "Weight: 4.7 lb vs 16-inch from 4.0 lb",
+      "Battery: up to 24 hours video streaming vs battery gains praised by critics"
+    ]
+  },
+  "motorola-razr-ultra-2026-vs-razr-2026": {
+    "hash": "43f320ccefbf9b08",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 75, and 6 of 7 outlets that reviewed both scored it higher, including CNET and Android Authority. Pick it if you want the lower-priced flip phone with a useful cover screen and strong battery life; choose the Razr Ultra if you want the more premium option with stronger performance and a larger 5,000mAh battery.",
+    "differences": [
+      "Price: Razr Ultra $1,499.99; Razr $799.99",
+      "Battery: 5,000mAh on Razr Ultra; 4,800 mAh on Razr",
+      "Weight: Razr Ultra 199 g; Razr 188 g",
+      "Main display: 7-inch on Razr Ultra; 6.9-inch on Razr"
+    ]
+  },
+  "oneplus-15-vs-oneplus-15r": {
+    "hash": "b2cd90ddc61c6952",
+    "written": "2026-12-02",
+    "whichToGet": "Get the OnePlus 15. Critics favor it overall, 86 to 80, and 5 of 8 outlets that reviewed both scored it higher, including TechRadar and Trusted Reviews. Pick it if you want the stronger all-around flagship, especially for battery life and performance; choose the OnePlus 15R if you want to spend less and mainly care about speed and two-day battery life.",
+    "differences": [
+      "OnePlus 15 starts at $899; OnePlus 15R starts at $699.99",
+      "OnePlus 15 has a 50MP 3.5x telephoto; 15R has no telephoto lens",
+      "OnePlus 15 has 50W wireless charging; 15R has no wireless charging",
+      "OnePlus 15: 6.78-inch, 211g; OnePlus 15R: 6.83-inch, 213g/219g"
+    ]
+  },
+  "pixel-10-pro-fold-vs-pixel-11-pro-fold": {
+    "hash": "4b8692c90a99370c",
+    "written": "2026-12-02",
+    "whichToGet": "Keep the Pixel 10 Pro Fold if you already own it, and choose based on size and price more than review scores. Critics rate them almost the same overall, and 6 of 10 outlets scored the Pixel 10 Pro Fold higher. The Pixel 11 Pro Fold is lighter, thinner, and brighter, but costs $100 more and PCMag says owners should skip upgrading.",
+    "differences": [
+      "Pixel 11 Pro Fold is lighter: 239 g vs 258 g",
+      "Pixel 11 Pro Fold costs more: $1,899 vs $1,799",
+      "Battery is smaller on Pixel 11 Pro Fold: 4,806mAh vs 5,015mAh",
+      "Cover screen is 6.5-inch on 11 vs 6.4-inch on 10"
+    ]
+  },
+  "pixel-11-pro-fold-vs-iphone-duo": {
+    "hash": "1f1aeb33a82b63f9",
+    "written": "2026-12-02",
+    "whichToGet": "Critics favor the Apple iPhone Duo overall. Tom's Guide praised its design, while PCMag called its battery life class-leading, so it fits buyers who want the stronger-reviewed foldable and can accept $1,999, extra weight, and app optimization trade-offs. Get the Google Pixel 11 Pro Fold if you want a lighter foldable with a bigger 8-inch inner screen, clean software, and useful Gemini features for $1,899.",
+    "differences": [
+      "Price: Pixel 11 Pro Fold $1,899; iPhone Duo $1,999",
+      "Weight: Pixel 239 g; iPhone Duo 254 g",
+      "Inner screen: Pixel 8-inch; iPhone Duo 7.6-inch",
+      "Camera: Pixel has a 5x telephoto; iPhone Duo has no telephoto"
+    ]
+  },
+  "pixel-11-vs-iphone-18-pro": {
+    "hash": "d778f32fa4136e03",
+    "written": "2026-12-02",
+    "whichToGet": "Get the iPhone 18 Pro if you want the one critics favor overall. It has the higher average score, 90 to 82, and outlets like Tom's Guide praised it strongly. Get the Pixel 11 if you want the lower price and a compact phone with a strong main camera and useful Gemini features.",
+    "differences": [
+      "Critic score: iPhone 18 Pro 90/100, Pixel 11 82/100",
+      "Price: Pixel 11 from $899; iPhone 18 Pro from $1,199",
+      "Weight: Pixel 11 197 g; iPhone 18 Pro 211 g",
+      "Battery: Pixel 11 4,985 mAh; iPhone 18 Pro up to 36 hours video"
+    ]
+  },
+  "pixel-11-vs-pixel-11-pro": {
+    "hash": "80149f5e771aee36",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82 to 79, and 14 of 19 outlets scored it higher. The Pixel 11 suits most shoppers who want the better-reviewed value pick, while the Pixel 11 Pro fits buyers who want the more premium compact option with strong cameras and, as The Verge noted, top voice-to-text.",
+    "differences": [
+      "Price: From $899 vs $1,099",
+      "Weight: 197 g vs 204 g",
+      "Battery: 4,985 mAh vs 4,850 mAh",
+      "Rear cameras: 48MP+13MP+10.8MP vs 50MP+48MP+48MP"
+    ]
+  },
+  "pixel-watch-4-vs-pixel-watch-5": {
+    "hash": "d25e5386afa135f7",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Google Pixel Watch 4 overall. Critics rate it higher, and most say the Pixel Watch 5 is a small update that costs $50 more. CNET and Android Central say Pixel Watch 4 owners can skip the move, though the 5 adds more accurate GPS and heart rate tracking.",
+    "differences": [
+      "Pixel Watch 4 starts at $349.99; Pixel Watch 5 starts at $399",
+      "Pixel Watch 4 has 2GB RAM/32GB storage; Pixel Watch 5 has 3GB/64GB",
+      "Pixel Watch 4 runs Wear OS 6; Pixel Watch 5 runs Wear OS 7",
+      "Pixel Watch 5 gets more accurate GPS and heart rate tracking"
+    ]
+  },
+  "pixel-watch-5-vs-apple-watch-series-12": {
+    "hash": "1bdd755b59f6f254",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It has the higher average score, and 7 of 8 outlets that reviewed both picked it over the Pixel Watch 5, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the best fit for Android, especially for its GPS, fast charging, and health coaching.",
+    "differences": [
+      "Critic score: Apple 89/100, Pixel 84/100",
+      "Both start at $399",
+      "Battery rating: Pixel up to 30 or 40 hours; Apple about 24 hours",
+      "Sizes: Pixel 41mm/45mm; Apple 42mm/46mm"
+    ]
+  },
+  "razr-fold-2026-vs-galaxy-z-fold-8": {
+    "hash": "f771ace6e4611a3e",
+    "written": "2026-12-02",
+    "whichToGet": "Get the one that fits your priorities. Critics rate them about the same overall, though 12 of 19 outlets that reviewed both scored the Motorola higher. Pick the Motorola if you want bigger screens, a 6,000mAh battery, and a 50MP 3x telephoto; pick the Samsung if you want a lighter device and a wider design that Engadget praised for video and games.",
+    "differences": [
+      "Price: Motorola $1899; Samsung $1,899.99",
+      "Weight: Motorola 243 g; Samsung 201 g",
+      "Battery: Motorola 6,000mAh; Samsung 4,800mAh",
+      "Inner display: Motorola 8.1-inch; Samsung 7.6-inch"
+    ]
+  },
+  "razr-fold-2026-vs-iphone-duo": {
+    "hash": "714e26f219534ddf",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Motorola Razr Fold (2026) if you want the critics' overall pick. It has the higher average score, and 9to5Google calls it the best foldable you can buy in the US right now. Pick the iPhone Duo if you want the foldable critics praise for build and display, but Wired and CNN say many buyers should wait for apps to catch up.",
+    "differences": [
+      "Motorola: 89 score, $1,899. Apple: 82 score, from $1,999",
+      "Motorola has a 50MP 3x telephoto. Apple has no telephoto camera",
+      "Motorola has a 6,000mAh battery. Apple is rated up to 24 hours typical use",
+      "Motorola is 243 g. Apple is heavier at 254 g"
+    ]
+  },
+  "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {
+    "hash": "c36c0c57a9220c92",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model overall. Critics score it higher on average, mainly for its OLED screen and comfort, but many say performance stays close to the Ally X and the higher price hurts value. PCMag says there is little reason to upgrade, while IGN calls it the new king of gaming handhelds.",
+    "differences": [
+      "Critic score: 79/100 vs 82/100",
+      "Launch price: $999 vs From $1299",
+      "Release date: 2025-10-16 vs 2026-10-15",
+      "Screen size: 7-inch vs 0.4-inch larger"
+    ]
+  },
+  "samsung-galaxy-z-fold-7-vs-galaxy-z-fold-8": {
+    "hash": "043b2265f4834e4b",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Galaxy Z Fold 7 overall. Critics rate the two close, but the Z Fold 7 scores higher on average and won 12 of 17 head-to-head reviews, while the Z Fold 8 mainly appeals if you want its wider passport-style shape and lower $1,899.99 price. PCMag called the Z Fold 7 the foldable to buy, while The Verge said it would pick the Z Fold 8 among Samsung's new foldables.",
+    "differences": [
+      "Z Fold 8 starts at $1,899.99; Z Fold 7 starts at $1,999.99",
+      "Z Fold 7 has an 8-inch inner display; Z Fold 8 has a 7.6-inch 4:3 inner display",
+      "Z Fold 7 rear cameras: 200MP+12MP+10MP; Z Fold 8: 50MP+50MP and no telephoto",
+      "Z Fold 8 gets praise for all-day battery; Z Fold 7 is often called average on battery"
+    ]
+  },
+  "samsung-galaxy-z-fold-7-vs-pixel-10-pro-fold": {
+    "hash": "58514f884874ffbf",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it by a wide margin overall, and PCMag and Tom's Guide call it the best foldable you can buy. Pick Samsung if you want the thinner, lighter design, stronger performance, and improved cameras. Pick the Pixel 10 Pro Fold if durability, Qi2 wireless charging with Pixelsnap magnets, and a lower starting price matter more.",
+    "differences": [
+      "Price: Z Fold 7 $1999.99; Pixel 10 Pro Fold $1799",
+      "Weight: Pixel 10 Pro Fold 258 g; critics call Z Fold 7 thinner and lighter",
+      "Battery: Z Fold 7 13h 10m tested; Pixel 10 Pro Fold 5,015mAh",
+      "Rear cameras: Z Fold 7 200MP/12MP/10MP; Pixel 48MP/10.5MP/10.8MP 5x"
+    ]
+  },
+  "samsung-galaxy-z-fold-7-vs-samsung-galaxy-z-fold-8-ultra": {
+    "hash": "587ce68495ad4acf",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it overall, 89 vs 84, and 8 of 10 outlets that reviewed both scored it higher, with PCMag and Tom's Guide especially positive. Pick the Z Fold 7 if you want the better-reviewed foldable with a thin, light feel and strong multitasking. Pick the Z Fold 8 Ultra if you want brighter screens, a 5,000mAh battery, and are fine paying more for a refined update.",
+    "differences": [
+      "Price: Z Fold 7 from $1999.99; Z Fold 8 Ultra from $2099.99",
+      "Battery: Z Fold 7 13h 10m tested; Z Fold 8 Ultra 5,000mAh",
+      "Weight: Z Fold 8 Ultra is 215g; Z Fold 7 weight isn't listed here",
+      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 Ultra 200MP+50MP+10MP"
+    ]
+  },
+  "sony-linkbuds-clip-vs-sony-wf-1000xm6": {
+    "hash": "fcd4614c284d7dbf",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Sony WF-1000XM6. Critics favor it by a wide margin overall, and CNET praised its sound, noise canceling, and voice calling. Pick the LinkBuds Clip if you want an open-ear clip-on fit with comfort and awareness, or the WF-1000XM6 if you want stronger sound and noise canceling and can accept a higher price and possible fit issues.",
+    "differences": [
+      "WF-1000XM6 scored higher with critics: 90 vs 71",
+      "LinkBuds Clip is $229.99; WF-1000XM6 is $329.99",
+      "LinkBuds Clip is open-ear clip-on; WF-1000XM6 has noise cancelling",
+      "Battery claim: LinkBuds Clip 9h, 37h with case; WF-1000XM6 8h, 24h case"
+    ]
+  },
+  "sony-wf-1000xm6-vs-galaxy-buds-4-pro": {
+    "hash": "15ee6e8d546cbb2f",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Sony WF-1000XM6 if you want the pair critics favor overall. It has the higher average score, 90 to 87, and won 7 of 11 shared reviews, with CNET and What Hi-Fi? rating it higher. Pick the Samsung Galaxy Buds4 Pro if you want the lower price, a more comfortable fit for most, or Galaxy-only features.",
+    "differences": [
+      "Sony scored higher overall: 90 vs 87",
+      "Price: Sony $329.99; Samsung $249",
+      "Battery with ANC: Sony up to 8 hours; Samsung up to 6 hours",
+      "Samsung's best features need a recent Galaxy phone"
+    ]
+  },
+  "sony-wh-1000xm6-vs-bose-qc-ultra-headphones-2": {
+    "hash": "8f8f1b93c6c7ab81",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Sony WH-1000XM6. Critics favor it overall, 93 to 85, and 9 of 11 outlets that reviewed both scored Sony higher; PCMag called it the best noise-cancelling headphones you can buy. Pick Bose if your top priorities are comfort and class-leading ANC, as TechRadar praised, plus wired USB-C audio and charge-while-listening.",
+    "differences": [
+      "Critic score: Sony 93/100, Bose 85/100",
+      "Price: Sony $449.99; Bose $449",
+      "Battery with ANC: Sony 30 hours; Bose up to 30 hours",
+      "Weight: Sony 254 g; Bose 250 g"
+    ]
+  },
+  "zenbook-a14-x2-elite-vs-zenbook-a16-x2": {
+    "hash": "69c1d6fe7d712019",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Zenbook A16 if you want the model more outlets preferred overall, though critics rate these two about the same; Windows Central and Trusted Reviews both scored it higher. Pick the Zenbook A14 if low weight matters most and you want the cheaper option. Pick the A16 if you want the bigger screen and 48GB RAM with 1TB storage included.",
+    "differences": [
+      "Price: A14 $1,149.99; A16 $1,699.99",
+      "Weight: A14 about 990 g; A16 2.65 lbs",
+      "Battery: both 70Wh; Asus says 33+ hours video on A14",
+      "Display: A14 14-inch 1920x1200 60Hz; A16 16-inch 2880 x 1800 120Hz"
+    ]
+  },
+  "zenbook-a16-x2-vs-proart-p16-rtx-spark": {
+    "hash": "204e2e94ab4a2802",
+    "written": "2026-12-02",
+    "whichToGet": "Get the Asus Zenbook A16 overall. It has the higher critic score, 87 vs 84, and Expert Reviews called it the best full-sized slim and superlight laptop. Pick the ProArt P16 if you need a premium 16-inch creator machine with strong AI, creative, and gaming performance, but it starts much higher at $2,799.",
+    "differences": [
+      "Price: Zenbook A16 $1,699.99; ProArt P16 starts at $2,799",
+      "Weight: Zenbook A16 is 2.65 lbs; ProArt P16 is described as slim, lightweight",
+      "Battery: Zenbook had 10 h 26 min in Tom's Hardware test; ProArt battery is middling",
+      "Webcam: ProArt P16 has a mediocre 1080p webcam; Zenbook webcam not stated"
+    ]
+  }
+}
