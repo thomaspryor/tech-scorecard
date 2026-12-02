@@ -108,7 +108,9 @@ never sent to a paid service.
    3b. `scripts/write-comparisons.js` writes the "Which should you get" paragraph and "Key differences" for each
    `/compare/` page into `data/comparisons.json`: OpenAI writes from the two products' verified data only (critics' take,
    loved, gripes, specs, review quotes), Gemini checks every claim against the same facts, and copy that fails twice is
-   not saved. A page is published only once its copy passed (`src/lib/compare.ts`), so a new pair can wait a day or two.
+   not saved. A page is published only once its copy passed (`src/lib/compare.ts`), so a new pair can wait a day or two;
+   a published page keeps its last checked copy (and its URL) if a rewrite fails. It also runs on days with nothing new,
+   capped at 25 minutes.
    An entry is rewritten when its inputs change (`hash`). Which pairs get a page: `scripts/lib/matchups.js`, one rule
    for the site and the pipeline. A failure here is noted in problems.txt and never blocks the rest of the run.
 4. `npm run build` validates the data, copy rules included. The workflow commits `data/` to main only if it passed.

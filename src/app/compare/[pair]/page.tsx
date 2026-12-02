@@ -153,7 +153,7 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
               ))}
             </ul>
             <p className="mt-3 text-xs text-ink-faint">
-              Summarised from the {reviews} published reviews below and checked against them by a second AI model. We do
+              Summarized from the {reviews} published reviews below and checked against them by a second AI model. We do
               not test products ourselves.{' '}
               <Link href="/methodology/" className="underline underline-offset-2 hover:text-ink">
                 How this works
@@ -190,7 +190,7 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
             </tr>
           </thead>
           <tbody>
-            <ScoreRows rows={m.shared.slice(0, TABLE_FIRST)} />
+            <ScoreRows rows={m.shared.slice(0, TABLE_FIRST)} names={{ a: m.a.name, b: m.b.name }} />
           </tbody>
         </table>
         {m.shared.length > TABLE_FIRST && (
@@ -200,8 +200,15 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
             </summary>
             <table className="w-full table-fixed text-sm">
               <ScoreCols />
+              <thead className="sr-only">
+                <tr>
+                  <th>Outlet</th>
+                  <th>{m.a.name}</th>
+                  <th>{m.b.name}</th>
+                </tr>
+              </thead>
               <tbody>
-                <ScoreRows rows={m.shared.slice(TABLE_FIRST)} />
+                <ScoreRows rows={m.shared.slice(TABLE_FIRST)} names={{ a: m.a.name, b: m.b.name }} />
               </tbody>
             </table>
           </details>
@@ -268,9 +275,16 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
   );
 }
 
-/** Column headers have little room: drop the brand when the name starts with it. */
+/**
+ * Column headers have little room: drop the brand when the name starts with it, unless what is left would not stand
+ * alone ("15" for the OnePlus 15, "Watch Series 12" for the Apple Watch, "360" for the Beats 360).
+ */
 function shortName(p: ScoredProduct): string {
-  return p.name.startsWith(`${p.brand} `) ? p.name.slice(p.brand.length + 1) : p.name;
+  if (!p.name.startsWith(`${p.brand} `)) return p.name;
+  const rest = p.name.slice(p.brand.length + 1);
+  if (/^\d/.test(rest) || rest.length < 5 || /^(watch|buds|pad|phone|tv|headphones?|earbuds)\b/i.test(rest))
+    return p.name;
+  return rest;
 }
 
 function ProductSide({ product }: { product: ScoredProduct }) {
@@ -316,24 +330,35 @@ function ScoreCols() {
   );
 }
 
-function ScoreRows({ rows }: { rows: Matchup['shared'] }) {
+function ScoreRows({ rows, names }: { rows: Matchup['shared']; names: { a: string; b: string } }) {
   return rows.map((s) => (
     <tr key={s.a.outletId} className="border-b border-line">
-      <td className="truncate py-2.5 pr-2 font-medium text-ink">{s.a.outlet.name}</td>
-      <ScoreCell review={s.a} wins={s.a.score > s.b.score} />
-      <ScoreCell review={s.b} wins={s.b.score > s.a.score} />
+      <th scope="row" className="truncate py-2.5 pr-2 text-left font-medium text-ink">
+        {s.a.outlet.name}
+      </th>
+      <ScoreCell review={s.a} product={names.a} wins={s.a.score > s.b.score} />
+      <ScoreCell review={s.b} product={names.b} wins={s.b.score > s.a.score} />
     </tr>
   ));
 }
 
-function ScoreCell({ review, wins }: { review: ScoredProduct['reviews'][number]; wins: boolean }) {
+function ScoreCell({
+  review,
+  product,
+  wins,
+}: {
+  review: ScoredProduct['reviews'][number];
+  product: string;
+  wins: boolean;
+}) {
   return (
-    <td className="px-1 py-1.5 text-center">
+    <td className="px-1 py-1 text-center">
       <a
         href={review.url}
         target="_blank"
         rel="noopener noreferrer"
-        className={`inline-flex min-h-9 min-w-11 items-center justify-center rounded-md px-2 tabular-nums ${
+        aria-label={`${review.outlet.name} review of the ${product}: ${review.score} (opens in a new tab)`}
+        className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-2 tabular-nums ${
           wins ? 'bg-score-great/15 font-bold text-score-great' : 'text-ink-muted hover:text-ink'
         }`}
       >

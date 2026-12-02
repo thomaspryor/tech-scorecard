@@ -23,9 +23,24 @@ const SAME_LINEUP_DAYS = 60;
 
 /**
  * @typedef {{outletId: string, outlet: {tier: number, name: string}}} MatchReview
- * @typedef {{id: string, slug: string, category: string, brand: string, art: {kind: string}, releaseDate: string,
+ * @typedef {{id: string, slug: string, name: string, category: string, brand: string, art: {kind: string}, releaseDate: string,
  *   launchPrice: number | null, reviews: MatchReview[]}} MatchProduct
  */
+
+/**
+ * The product line a name belongs to: brand, numbers, years and brackets removed, so "iPhone 17 Pro" and "iPhone 18
+ * Pro" match but "iPhone 17 Pro" and "iPhone 17e" do not. Only two models of one line are older against newer.
+ * @param {{name: string, brand: string}} p
+ */
+function productLine(p) {
+  return p.name
+    .toLowerCase()
+    .replace(p.brand.toLowerCase(), '')
+    .replace(/\(.*?\)/g, ' ')
+    .replace(/\d+/g, ' ')
+    .replace(/[^a-z]+/g, ' ')
+    .trim();
+}
 
 /** @param {string} x @param {string} y */
 const days = (x, y) => Math.abs(Date.parse(x) - Date.parse(y)) / 864e5;
@@ -48,9 +63,9 @@ function sharedOutlets(a, b) {
 /**
  * Pairs a shopper would weigh against each other, all in one category and form factor, both well reviewed, with
  * many outlets in common. Same-brand pairs (lineup and generations) are all kept; rival pairs are capped per product
- * and per category, most shared outlets first. `keep` holds published slugs (src/config/compare-slugs.json): those
- * stay while both products still have MIN_REVIEWS reviews, so a URL Google has indexed does not turn into a 404
- * when counts or prices shift. Pure, so tests can feed it small lists.
+ * and per category, most shared outlets first. `keep` holds published slugs (the keys of data/comparisons.json): those
+ * stay while both products are still on the site with MIN_REVIEWS reviews, a launch price and the same category and
+ * form factor, so a URL Google has indexed does not turn into a 404 when counts or prices shift. Pure, so tests can feed it small lists.
  * @template {MatchProduct} P
  * @param {P[]} products
  * @param {string[]} [keep]
@@ -73,19 +88,19 @@ function buildMatchups(products, keep = []) {
       const sameBrand = x.brand === y.brand;
       const gap = days(x.releaseDate, y.releaseDate);
       /** @type {'rival' | 'lineup' | 'generations'} */
-      const kind = !sameBrand ? 'rival' : gap <= SAME_LINEUP_DAYS ? 'lineup' : 'generations';
-      // Generations read old then new ("iPhone 17 Pro vs iPhone 18 Pro"); otherwise the better-known product goes first,
-      // and on a tie the slugs decide, so the site and the refresh (which list products in different orders) agree.
-      const [a, b] =
-        kind === 'generations'
-          ? x.releaseDate < y.releaseDate
-            ? [x, y]
-            : [y, x]
-          : x.reviews.length > y.reviews.length || (x.reviews.length === y.reviews.length && x.slug < y.slug)
-            ? [x, y]
-            : [y, x];
+      const kind = !sameBrand
+        ? 'rival'
+        : gap > SAME_LINEUP_DAYS && productLine(x) === productLine(y)
+          ? 'generations'
+          : 'lineup';
+      // The older product goes first (a tie goes to the slug), an order a new review or price change cannot flip, so an
+      // indexed URL stays put. A published slug keeps whichever order it was published in.
+      let [a, b] =
+        x.releaseDate < y.releaseDate || (x.releaseDate === y.releaseDate && x.slug < y.slug) ? [x, y] : [y, x];
+      if (kept.has(`${b.slug}-vs-${a.slug}`)) [a, b] = [b, a];
       const slug = `${a.slug}-vs-${b.slug}`;
       const shared = sharedOutlets(a, b);
+      // Kept pages still need both products here: on the site, in one category and form factor, with enough reviews.
       if (kept.has(slug) && shared.length > 0) {
         sticky.push({ slug, kind, a, b, shared });
         continue;
@@ -132,4 +147,4 @@ function buildMatchups(products, keep = []) {
   return [...sticky, ...family, ...keptRivals].sort(byShared);
 }
 
-module.exports = { buildMatchups, MIN_REVIEWS, MIN_SHARED };
+module.exports = { buildMatchups, productLine, MIN_REVIEWS, MIN_SHARED };

@@ -1,6 +1,5 @@
 import { getScoredProducts, type ScoredProduct } from './data';
 import type { ScoredReview } from './engine';
-import compareSlugs from '@/config/compare-slugs.json';
 import comparisonsJson from '../../data/comparisons.json';
 // One selection rule for the site and the daily refresh (which writes each page's copy): see that file.
 import { buildMatchups as pick } from '../../scripts/lib/matchups';
@@ -52,8 +51,10 @@ let cache: Matchup[] | null = null;
 
 export function getMatchups(): Matchup[] {
   // A page is published only with its "Which should you get" copy, which passed the fact check: without it the page
-  // repeats the two product pages and reads as thin. scripts/write-comparisons.js tries again on every daily run.
-  return (cache ??= buildMatchups(getScoredProducts(), compareSlugs.slugs).filter((m) => copy[m.slug]));
+  // repeats the two product pages and reads as thin. Every page with copy is also kept (the keep list is the copy's
+  // keys), so a published URL survives price and review-count changes. scripts/write-comparisons.js writes new copy on
+  // each daily run, and a published page keeps its last checked copy if a rewrite fails.
+  return (cache ??= buildMatchups(getScoredProducts(), Object.keys(copy)).filter((m) => copy[m.slug]));
 }
 
 export function getMatchup(slug: string): Matchup | undefined {

@@ -95,7 +95,7 @@ Status 2026-10-26 (from the SEO audit that day):
   the sitemap. Rivals, same-brand lineups and older-vs-newer pairs (`scripts/lib/matchups.js`), each with a fact-checked
   "Which should you get" paragraph, the outlets that reviewed both, and shared specs. Reviewed by GPT and Gemini before
   launch (answer first, short outlet table, no duplicate headings, no page without its paragraph). No `Product` markup
-  (same policy as above). Published slugs go in `src/config/compare-slugs.json` once live, like roundups.
+  (same policy as above). A page with checked copy is kept for good (the keys of `data/comparisons.json` are the keep list), and URLs list the older product first so a new review cannot flip them.
 
 ### Now (this week)
 
