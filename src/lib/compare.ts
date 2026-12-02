@@ -128,3 +128,30 @@ export function tally(m: Matchup) {
   }
   return { a, b, tie };
 }
+
+/** Spec labels that mean the same thing, so "Battery life" on one product lines up with "Battery" on the other. */
+const SPEC_ALIASES: Record<string, string> = {
+  'battery life': 'battery',
+  'battery (earbuds)': 'battery',
+  'noise cancellation': 'noise cancelling',
+  'noise control': 'noise cancelling',
+  'water and dust resistance': 'water resistance',
+  processor: 'chip',
+};
+const specKey = (label: string) => {
+  const l = label.trim().toLowerCase();
+  return SPEC_ALIASES[l] ?? l;
+};
+/** Fewer matching rows than this and the table says too little to show. */
+export const MIN_SPEC_ROWS = 3;
+
+/**
+ * Spec rows both products have, in A's order. A spec only one product lists is left out: a blank cell would read as
+ * "does not have it", which the data does not say.
+ */
+export function specRows(m: Pick<Matchup, 'a' | 'b'>): { label: string; a: string; b: string }[] {
+  const b = new Map(m.b.specs.map((s) => [specKey(s.label), s.value]));
+  return m.a.specs
+    .filter((s) => b.has(specKey(s.label)))
+    .map((s) => ({ label: s.label, a: s.value, b: b.get(specKey(s.label))! }));
+}

@@ -4,12 +4,14 @@ import type { Metadata } from 'next';
 import { getScoreTier } from '@/config/score-buckets';
 import type { ScoredProduct } from '@/lib/data';
 import { formatDate, formatPrice } from '@/lib/format';
-import { getMatchup, getMatchups, tally, TIE_WITHIN, type Matchup } from '@/lib/compare';
+import { getMatchup, getMatchups, MIN_SPEC_ROWS, specRows, tally, TIE_WITHIN, type Matchup } from '@/lib/compare';
 import { ProductImage, ScoreBadge } from '@/components/product-cards';
 import { JsonLd } from '@/components/JsonLd';
 import { abs, breadcrumbLd, clip, fitTitle, socialMeta } from '@/lib/seo';
 
 type Params = { pair: string };
+
+const MORE_LIMIT = 8;
 
 export function generateStaticParams(): Params[] {
   return getMatchups().map((m) => ({ pair: m.slug }));
@@ -63,8 +65,15 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
   const path = `/compare/${m.slug}/`;
   const t = tally(m);
   const price = priceLine(m);
-  const more = getMatchups().filter((x) => x.slug !== m.slug && x.a.category === m.a.category);
+  // Other comparisons with either product, then the rest of the category, most shared outlets first.
+  const ids = new Set([m.a.id, m.b.id]);
+  const others = getMatchups().filter((x) => x.slug !== m.slug && x.a.category === m.a.category);
+  const more = [
+    ...others.filter((x) => ids.has(x.a.id) || ids.has(x.b.id)),
+    ...others.filter((x) => !ids.has(x.a.id) && !ids.has(x.b.id)),
+  ].slice(0, MORE_LIMIT);
   const reviews = m.a.reviewCount + m.b.reviewCount;
+  const specs = specRows(m);
 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-4 pt-6 sm:px-6">
@@ -121,14 +130,14 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
           {m.shared.length} outlets reviewed both. {t.a} scored the {m.a.name} higher, {t.b} the {m.b.name}
           {t.tie > 0 ? `, and ${t.tie} gave them the same score` : ''}.
         </p>
-        <SplitBar a={t.a} tie={t.tie} b={t.b} />
+        <SplitBar a={t.a} tie={t.tie} b={t.b} nameA={shortName(m.a)} nameB={shortName(m.b)} />
 
         <table className="mt-4 w-full text-sm">
           <thead>
             <tr className="border-b border-line text-left text-xs text-ink-faint">
               <th className="py-2 pr-2 font-medium">Outlet</th>
-              <th className="w-20 px-1 py-2 text-center font-medium sm:w-28">{shortName(m.a)}</th>
-              <th className="w-20 px-1 py-2 text-center font-medium sm:w-28">{shortName(m.b)}</th>
+              <th className="w-[30%] px-1 py-2 text-center font-medium leading-tight sm:w-28">{shortName(m.a)}</th>
+              <th className="w-[30%] px-1 py-2 text-center font-medium leading-tight sm:w-28">{shortName(m.b)}</th>
             </tr>
           </thead>
           <tbody>
@@ -154,6 +163,37 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
         <Said product={m.a} />
         <Said product={m.b} />
       </section>
+
+      {specs.length >= MIN_SPEC_ROWS && (
+        <section className="card mt-4 p-4 sm:p-6" aria-labelledby="specs">
+          <h2 id="specs" className="section-label">
+            Specs side by side
+          </h2>
+          <table className="mt-3 w-full table-fixed text-sm">
+            <thead>
+              <tr className="border-b border-line text-left text-xs text-ink-faint">
+                <th className="w-1/4 py-2 pr-2 font-medium">Spec</th>
+                <th className="py-2 pr-2 font-medium">{shortName(m.a)}</th>
+                <th className="py-2 font-medium">{shortName(m.b)}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {specs.map((row) => (
+                <tr key={row.label} className="border-b border-line align-top last:border-0">
+                  <th scope="row" className="py-2.5 pr-2 text-left text-xs font-medium text-ink-faint">
+                    {row.label}
+                  </th>
+                  <td className="break-words py-2.5 pr-2 text-ink">{row.a}</td>
+                  <td className="break-words py-2.5 text-ink">{row.b}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="mt-3 text-xs text-ink-faint">
+            Only specs listed for both are shown. Full specs are on each product&apos;s page.
+          </p>
+        </section>
+      )}
 
       {more.length > 0 && (
         <section className="mt-10" aria-labelledby="more">
@@ -233,13 +273,26 @@ function ScoreCell({ review, wins }: { review: ScoredProduct['reviews'][number];
   );
 }
 
-function SplitBar({ a, tie, b }: { a: number; tie: number; b: number }) {
+function SplitBar({ a, tie, b, nameA, nameB }: { a: number; tie: number; b: number; nameA: string; nameB: string }) {
   const total = a + tie + b;
   return (
-    <div className="mt-3 flex h-2.5 overflow-hidden rounded-full bg-line" aria-hidden="true">
-      <div className="bg-ink" style={{ width: `${(a / total) * 100}%` }} />
-      <div className="bg-ink-faint/40" style={{ width: `${(tie / total) * 100}%` }} />
-      <div className="bg-brand" style={{ width: `${(b / total) * 100}%` }} />
+    <div className="mt-3" aria-hidden="true">
+      <div className="flex justify-between gap-3 text-xs font-semibold">
+        <span className="flex items-center gap-1.5 text-ink">
+          <span className="inline-block h-2.5 w-2.5 rounded-full bg-ink" />
+          {nameA}: {a}
+        </span>
+        {tie > 0 && <span className="text-ink-faint">Tied: {tie}</span>}
+        <span className="flex items-center gap-1.5 text-right text-ink">
+          {nameB}: {b}
+          <span className="inline-block h-2.5 w-2.5 rounded-full bg-brand" />
+        </span>
+      </div>
+      <div className="mt-1.5 flex h-2.5 overflow-hidden rounded-full bg-line">
+        <div className="bg-ink" style={{ width: `${(a / total) * 100}%` }} />
+        <div className="bg-ink-faint/40" style={{ width: `${(tie / total) * 100}%` }} />
+        <div className="bg-brand" style={{ width: `${(b / total) * 100}%` }} />
+      </div>
     </div>
   );
 }
