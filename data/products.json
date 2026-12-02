@@ -8679,5 +8679,249 @@
     },
     "autoAdded": "2026-11-30",
     "backfilled": "2026-11-30"
+  },
+  {
+    "id": "status-pro-x",
+    "slug": "status-pro-x",
+    "name": "Status Pro X",
+    "brand": "Status",
+    "category": "earbuds",
+    "releaseDate": "2025-09-16",
+    "launchPrice": 299,
+    "officialUrl": "https://www.status.co/products/pro-x",
+    "criticsTake": "Reviewers agree the Status Pro X delivers very good to excellent sound quality, with a comfortable fit and solid noise cancelling. The main drawbacks mentioned across reviews are battery life, call and wind performance, and some control or app quirks.",
+    "loved": [
+      "Very good sound quality",
+      "Comfortable, stable fit",
+      "Effective ANC and transparency",
+      "Touch and physical controls"
+    ],
+    "gripes": [
+      "Battery life can be short",
+      "Call quality in loud places",
+      "Wind noise with ANC",
+      "Controls can be fiddly",
+      "App lacks some options"
+    ],
+    "specs": [
+      {
+        "label": "Drivers",
+        "value": "Triple-driver setup with a 12mm dynamic driver and dual Knowles balanced armature drivers in each earbud"
+      },
+      {
+        "label": "Noise cancelling",
+        "value": "Hybrid ANC, claimed to block up to 52dB of noise"
+      },
+      {
+        "label": "Transparency mode",
+        "value": "Yes, with 4 levels"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "label": "Codec support",
+        "value": "SBC, AAC, LDAC"
+      },
+      {
+        "label": "Water resistance",
+        "value": "IP55"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 8 hours per charge with ANC off, 24 hours total"
+      },
+      {
+        "label": "Charging case",
+        "value": "Wireless charging supported"
+      },
+      {
+        "label": "App",
+        "value": "Status Hub app with customizable touch controls and EQ options"
+      },
+      {
+        "label": "Price",
+        "value": "From $299"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-02",
+    "backfilled": "2026-12-02",
+    "image": {
+      "src": "/images/products/status-pro-x/main.webp",
+      "thumb": "/images/products/status-pro-x/thumb.webp",
+      "alt": "Status Pro X, official Status photo",
+      "credit": "Status",
+      "sourceUrl": "https://www.status.co/products/pro-x"
+    }
+  },
+  {
+    "id": "shokz-openfit-pro",
+    "slug": "shokz-openfit-pro",
+    "name": "Shokz OpenFit Pro",
+    "brand": "Shokz",
+    "category": "earbuds",
+    "releaseDate": "2026-01-22",
+    "launchPrice": 249.95,
+    "officialUrl": "https://shokz.com/products/openfit-pro",
+    "criticsTake": "Reviewers broadly agree the OpenFit Pro delivers some of the best sound yet from open-ear earbuds, with secure comfort, strong battery life and useful app features. The main criticism is the Noise Reduction mode: it can reduce everyday noise, but several reviews say it is limited for the added cost and can create an uncomfortable pressure sensation.",
+    "loved": [
+      "Best-in-class open-ear sound",
+      "Comfortable, secure earhook fit",
+      "Long battery life",
+      "Useful app with EQ and multipoint"
+    ],
+    "gripes": [
+      "Noise Reduction is limited",
+      "Pressure sensation with Noise Reduction",
+      "Large charging case",
+      "Sound leakage at higher volumes",
+      "Mic quality can struggle in wind or loud areas"
+    ],
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Open-ear earbuds with over-ear hook design"
+      },
+      {
+        "label": "Noise reduction",
+        "value": "Open-Ear Noise Reduction mode with 3 AI microphones"
+      },
+      {
+        "label": "Driver",
+        "value": "Dual-diaphragm driver"
+      },
+      {
+        "label": "Spatial audio",
+        "value": "Dolby Atmos support with head tracking"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 12 hours per charge, 50 hours total with case"
+      },
+      {
+        "label": "Charging",
+        "value": "USB-C and wireless charging support"
+      },
+      {
+        "label": "Water resistance",
+        "value": "IP55"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 6.1 with multipoint pairing"
+      },
+      {
+        "label": "Price",
+        "value": "From $249.95"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-02",
+    "backfilled": "2026-12-02",
+    "image": {
+      "src": "/images/products/shokz-openfit-pro/main.webp",
+      "thumb": "/images/products/shokz-openfit-pro/thumb.webp",
+      "alt": "Shokz OpenFit Pro, official Shokz photo",
+      "credit": "Shokz",
+      "sourceUrl": "https://shokz.com/products/openfit-pro"
+    }
+  },
+  {
+    "id": "sony-bravia-9-ii",
+    "slug": "sony-bravia-9-ii",
+    "name": "Sony Bravia 9 II",
+    "brand": "Sony",
+    "category": "tv",
+    "releaseDate": "2026-05-27",
+    "launchPrice": 3599.99,
+    "officialUrl": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k65xr90m2",
+    "criticsTake": "Reviewers say the Sony Bravia 9 II delivers some of the best picture quality yet from an RGB LED TV, with strong HDR brightness, color accuracy, local dimming, and Sony’s image processing. The main reservations are its high price, OLED models still having deeper blacks and better contrast, and some limits with off-axis viewing and gaming features.",
+    "loved": [
+      "Excellent color accuracy",
+      "Very bright HDR picture",
+      "Strong local dimming",
+      "Great bright-room performance"
+    ],
+    "gripes": [
+      "Expensive flagship pricing",
+      "OLED TVs still have deeper blacks",
+      "Some blooming remains visible",
+      "Limited off-axis viewing",
+      "Fewer gaming-focused features"
+    ],
+    "specs": [
+      {
+        "label": "Display tech",
+        "value": "RGB Mini LED"
+      },
+      {
+        "label": "Resolution",
+        "value": "4K"
+      },
+      {
+        "label": "HDR brightness",
+        "value": "4,000-nit HDR brightness"
+      },
+      {
+        "label": "Smart TV platform",
+        "value": "Google TV"
+      },
+      {
+        "label": "Audio system",
+        "value": "Acoustic Multi-Audio+ with 80W of power"
+      },
+      {
+        "label": "Screen finish",
+        "value": "Matte screen"
+      },
+      {
+        "label": "TV sizes",
+        "value": "65, 75, 85, and 115 inches"
+      },
+      {
+        "label": "65-inch weight",
+        "value": "30.6kg"
+      },
+      {
+        "label": "Price",
+        "value": "From $3599.99"
+      }
+    ],
+    "art": {
+      "kind": "tv",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-02",
+    "backfilled": "2026-12-02",
+    "image": {
+      "src": "/images/products/sony-bravia-9-ii/main.webp",
+      "thumb": "/images/products/sony-bravia-9-ii/thumb.webp",
+      "alt": "Sony Bravia 9 II, official Sony photo",
+      "credit": "Sony",
+      "sourceUrl": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k65xr90m2"
+    }
   }
 ]

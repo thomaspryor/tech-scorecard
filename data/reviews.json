@@ -37282,5 +37282,719 @@
     },
     "scoreReason": "Excellent sound, ANC, comfort and value; only minor ecosystem and design drawbacks hold it back.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-edge",
+    "outletId": "eftm",
+    "critic": "Daniel Tyson",
+    "url": "https://eftm.com/2026/12/google-fitbit-edge-review-a-compelling-middle-ground-between-fitbit-air-and-pixel-watch-284278",
+    "date": "2026-12-01",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "There’s some missing features like NFC, but for the most part this is a feature packed fitness band and app combo that will help you achieve your fitness goals.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Impressive, feature-packed fitness band with strong battery and tracking, but missing NFC and minor comfort issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-ultra-2026",
+    "outletId": "phonearena",
+    "critic": "Victor Hristov",
+    "url": "https://www.phonearena.com/reviews/motorola-razr-ultra-2026-review_id7948",
+    "date": "2026-06-04",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "$1,500 is a lot of money for a phone that hasn't changed much from its previous generation, so the Motorola Razr Ultra 2026 doesn't make much sense at its full retail price.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Great flip phone overall, but high price clearly tempers the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-ultra-2026",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/2026/06/motorola-razr-ultra-2026-review-same-phone-higher-price-one-big-problem.html",
+    "date": "2026-06-01",
+    "rating": "4/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "It’s a great flip phone, maybe even the best flip phone, but you should wait for a discount.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Best flip phone praise, but price hike, weak update policy, and charging bug make full-price purchase hard to recommend.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-fold-2026",
+    "outletId": "phonearena",
+    "critic": "Victor Hristov",
+    "url": "https://www.phonearena.com/reviews/motorola-razr-fold-review_id7958",
+    "date": "2026-06-10",
+    "rating": "7.3/10",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "I am not particularly impressed by Motorola's take on AI, but its clean software and absolute dominance in areas like battery life and charging, plus a capable camera system make this one an easy recommendation.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 80
+    },
+    "scoreReason": "Verdict text is missing, so only a minimally positive takeaway is possible.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-fold-2026",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/motorola-razr-fold-review",
+    "date": "2026-05-14",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Motorola Razr Fold is the company’s first crack at a book-style foldable, and somehow they got more right on attempt one than most brands manage in three generations.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Highly enthusiastic first-gen foldable praise, with minor software, camera, and stylus cost caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-fold-2026",
+    "outletId": "tech-advisor",
+    "critic": "Jon Mundy",
+    "url": "https://www.techadvisor.com/article/3151994/motorola-razr-fold-review.html",
+    "date": "2026-06-02",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Motorola brings its customary sense of style to the full-sized foldable game, supplying a beautifully poised device that stands toe-to-toe with its rivals.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for design, displays, cameras and battery, with only price and older chip holding it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-fold-2026",
+    "outletId": "mobile-syrup",
+    "critic": "Dean Daley",
+    "url": "https://mobilesyrup.com/2026/06/05/motorola-razr-fold-review/",
+    "date": "2026-06-05",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "In a world where money was no object, I'd recommend the Razr Fold to commuters who watch a lot of content on the go, need a reliable battery and only need a good enough camera.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Strong battery, good performance and design, but high price, weaker cameras and durability concerns limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "viture-beast",
+    "outletId": "androidguys",
+    "critic": null,
+    "url": "https://androidguys.com/reviews/wearable-reviews/viture-beast-xr-glasses/",
+    "date": "2026-07-31",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "The VITURE Beast is one of the most convincing wearable displays available for Android users, handheld gamers, and frequent travelers.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Strong praise for travel and gaming use, with notable caveats on optics, battery drain, and cost.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-a57",
+    "outletId": "amateur-photographer",
+    "critic": "Joshua Waller",
+    "url": "https://amateurphotographer.com/review/samsung-galaxy-a57-review/",
+    "date": "2026-06-09",
+    "rating": "4/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "For those looking for a camera phone that looks good, performs well, and won’t break the bank, the A57 will be a great option, specifically when the price drops.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 72
+    },
+    "scoreReason": "Strong design and solid main camera, but overpriced now and badly let down by the macro lens.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "earfun-air-pro-4",
+    "outletId": "expert-reviews",
+    "critic": "Simon Cocks",
+    "url": "https://www.expertreviews.co.uk/technology/headphones-audio/earfun-air-pro-4-plus-review",
+    "date": "2026-03-24",
+    "rating": "5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "Yes, if you're after a pair of feature-packed earbuds in 2026, these are the new budget benchmark.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended as the new budget benchmark, with only minor downsides and excellent value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "earfun-air-pro-4",
+    "outletId": "notebookcheck",
+    "critic": "Vineet Washington",
+    "url": "https://www.notebookcheck.net/EarFun-Air-Pro-4-wireless-earbuds-review-Solid-sound-ANC-and-some-quirks-on-a-budget.1185965.0.html",
+    "date": "2025-12-15",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "If EarFun can fix these random, possibly isolated issues, the Air Pro 4+ are an easy recommendation, and great value regardless.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Great sound, ANC, battery, and value, with minor software bugs and occasional dual-device issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "toms-guide",
+    "critic": "Erin Bashford",
+    "url": "https://www.tomsguide.com/audio/earbuds/status-pro-x-review",
+    "date": "2026-02-04",
+    "rating": "4/5",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "These unique-looking earbuds from a relatively unknown audio brand pack a major punch, with decadent bass that oozes personality and an electric, undeniable mid-range that’ll leave you breathless.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent sound and comfort, but overpriced and light on premium features for many buyers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "techradar",
+    "critic": "Tom Bedford",
+    "url": "https://www.techradar.com/audio/earbuds-airpods/status-audio-pro-x-anc-review",
+    "date": "2025-09-27",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "The Status Audio Pro X certainly aren't cheap, but you'll understand why when you hear them.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound and premium design, but weak battery life and sparse features limit the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "trusted-reviews",
+    "critic": "Kob Monney",
+    "url": "https://www.trustedreviews.com/reviews/status-audio-pro-x",
+    "date": "2026-02-18",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "An improvement on the slightly flawed Between 3ANC; the Status Pro X come with a few flaws of their own (battery life, call quality); but they offer a comfortable fit, effective noise-cancellation and very good sound quality",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent sound and strong ANC, but battery life and call quality hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "windows-central",
+    "critic": "Jez Corden",
+    "url": "https://www.windowscentral.com/accessories/headphones/status-pro-x-earbuds-review",
+    "date": "2025-11-27",
+    "rating": "4.5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "Immaculate design, a stunning amount of tech, piles of features, and truly impeccable audio make for a headset that well and truly feels worth the price tag.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 99
+    },
+    "scoreReason": "Extremely enthusiastic praise for sound, comfort, and features, with only minor app and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "soundguys",
+    "critic": "Jhaycee Calvez",
+    "url": "https://www.soundguys.com/status-pro-x-review-146418/",
+    "date": "2025-12-18",
+    "rating": "7.9/10",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "For those invested in sound performance rather than convenience, the Status Pro X is a great-sounding pair of earbuds, despite being wireless.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 72
+    },
+    "scoreReason": "Great sound, but wind noise, app flaws, and sale-only advice bring major reservations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "notebookcheck",
+    "critic": "Vineet Washington",
+    "url": "https://www.notebookcheck.net/Status-Pro-X-wireless-earbuds-review-Exceptional-audio-excellent-ANC-polarising-design.1222861.0.html",
+    "date": "2026-02-09",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "If you are in the market for $250 to $300 wireless earbuds, the Pro X will thoroughly impress.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent sound and strong features, with drawbacks in ANC battery life and weak wind noise reduction.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2025/status-pro-x-anc-earphones/",
+    "date": "2025-11-24",
+    "rating": "4.2/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "If you want to stand out with quality sound, these earphones are ace.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound and design, but price, ANC, battery, and controls stop a stronger recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "slashgear",
+    "critic": "Rob Rich",
+    "url": "https://www.slashgear.com/2006480/status-pro-x-review/",
+    "date": "2025-10-24",
+    "rating": null,
+    "score": 69,
+    "scoreSource": "text",
+    "excerpt": "Considering the price point you'll probably want to look elsewhere if you prioritize sound quality or uncompromising noise cancellation (and other common high end earbud features), but there's nothing wrong with being all-around good, either.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 65
+    },
+    "scoreReason": "Good comfort and solid overall performance, but pricey with only average ANC and finicky multipoint.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "cgmagonline",
+    "critic": "Matt Keith",
+    "url": "https://www.cgmagonline.com/review/hardware/status-pro-x-earbuds-review/",
+    "date": "2025-09-29",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "The Status Pro X earbuds are some of the best premium earbuds I’ve tested and ones I would highly recommend.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent sound, comfort, ANC, and features; strongly recommended with virtually no meaningful drawbacks mentioned.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "toms-guide",
+    "critic": "Nick Harris-Fry",
+    "url": "https://www.tomsguide.com/audio/earbuds/shokz-openfit-pro-review",
+    "date": "2026-01-06",
+    "rating": "3.5/5",
+    "score": 74,
+    "scoreSource": "rating",
+    "excerpt": "These are great open headphones for workouts and general use, but the price is higher than rival options, and the noise reduction is nothing to write home about.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 75,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent sound and fit, but weak noise reduction and high price limit the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "techradar",
+    "critic": "Jouri Altorf",
+    "url": "https://global.techradar.com/nl-nl/audio/earbuds-airpods/shokz-openfit-pro-review-nl",
+    "date": "2026-01-06",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "De Shokz OpenFit Pro zijn zonder twijfel de best klinkende open-ear oordopjes die ik tot nu toe heb getest.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound and comfort, but overpriced and the ANC feels unnecessary and unpleasant.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "trusted-reviews",
+    "critic": "Kob Monney",
+    "url": "https://www.trustedreviews.com/reviews/shokz-openfit-pro",
+    "date": "2026-03-12",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "It’s no shock that Shokz deliver solid open-ear experiences and the OpenFit Pro is the best so far with good sound (for its type), comfort, long battery life and an effective Noise Reduction mode.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise as best open-ear all-rounder, with noticeable limits in sound, noise reduction lag, and calls.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "wired",
+    "critic": "Simon Cohen",
+    "url": "https://www.wired.com/review/shokz-openfit-pro/",
+    "date": "2026-01-10",
+    "rating": "6/10",
+    "score": 58,
+    "scoreSource": "rating",
+    "excerpt": "But if you're in need of some quiet-er time at work or in other places where you typically prefer open buds and you don't want to swap buds, these are an interesting option.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 56,
+      "gemini": 60
+    },
+    "scoreReason": "Good sound, comfort, and calls, but ANC is limited and can feel unpleasant; try before buying.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "soundguys",
+    "critic": "Adam Birney",
+    "url": "https://www.soundguys.com/shokz-openfit-pro-review-151300/",
+    "date": "2026-01-22",
+    "rating": "6.3/10",
+    "score": 52,
+    "scoreSource": "rating",
+    "excerpt": "The OpenFit Pro delivers noise reduction on open-ear earbuds with Shokz's best sound quality yet, but the uncomfortable ANC pressure sensation and $50 premium make them a tough sell unless you specifically need partial noise dampening.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 52,
+      "gemini": 52
+    },
+    "scoreReason": "Innovative and capable, but pressure discomfort and weak value make it hard to recommend broadly.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "t3",
+    "critic": "Lee Bell",
+    "url": "https://www.t3.com/active/shokz-openfit-pro-review",
+    "date": "2026-02-09",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "Nevertheless, if you’re committed to open-ear and want the best-sounding, most capable version Shokz currently makes, the OpenFit Pro smashes it out of the park.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Excellent open-ear sound and fit, but expensive and noise reduction has clear limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "expert-reviews",
+    "critic": "Andy White",
+    "url": "https://www.expertreviews.co.uk/technology/headphones-audio/shokz-openfit-pro-review",
+    "date": "2026-01-06",
+    "rating": "5/5",
+    "score": 92,
+    "scoreSource": "rating",
+    "excerpt": "If you want the best-sounding, most fully-featured, longest-lasting open-ear headphones, and extras like noise reduction and Dolby Atmos with Head Tracking matter to you, then the Shokz OpenFit Pro are the headphones to buy.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent sound and features, but pricey, limited noise reduction, sound leakage, and weak microphones temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "runmorph",
+    "critic": "RunMorph",
+    "url": "https://runmorph.com/en/reviews/shokz-openfit-pro-review",
+    "date": "2026-07-12",
+    "rating": null,
+    "score": 93,
+    "scoreSource": "text",
+    "excerpt": "The Shokz OpenFit Pro is the most accomplished running audio product of 2026.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 93
+    },
+    "scoreReason": "Strong praise as best running audio product, with only price limiting an otherwise excellent verdict.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "toms-guide",
+    "critic": "Kate Kozuch",
+    "url": "https://www.tomsguide.com/tvs/4k-tvs/sony-bravia-9-ii-true-rgb-tv-review",
+    "date": "2026-08-05",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "That said, if you have a bright living space and want the absolute peak of cinematic color and brightness finesse, the RGB LED-powered Bravia 9 II is worth every single penny.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Stunning picture and brightness with only minor port and viewing-angle drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "techradar",
+    "critic": "James Davidson",
+    "url": "https://www.techradar.com/televisions/sony-bravia-9-ii-review",
+    "date": "2026-10-17",
+    "rating": "4.5/5",
+    "score": 94,
+    "scoreSource": "rating",
+    "excerpt": "The Sony Bravia 9 II is a showcase for what RGB panels can do for backlit TVs, delivering OLED-rivaling contrast and black tones, along with big brightness and stunning colors.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 92
+    },
+    "scoreReason": "Superb picture, sound, and gaming, but the very high price and some limitations temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "pcmag",
+    "critic": "Will Greenwald",
+    "url": "https://www.pcmag.com/reviews/sony-65-inch-bravia-9-ii",
+    "date": "2026-08-05",
+    "rating": "3.5/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The Sony Bravia 9 II is the best RGB LED TV we've tested, with excellent brightness levels and a strong sound system, but alternatives using better-established technology still offer superior overall performance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 71
+    },
+    "scoreReason": "Excellent brightness and sound, but major blooming, viewing-angle, and color limitations make recommendation hesitant.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "cnet",
+    "critic": "Ty Pendlebury",
+    "url": "https://www.cnet.com/tech/home-entertainment/sony-bravia-9-ii-tv-review/",
+    "date": "2026-08-28",
+    "rating": "8.2/10",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "It’s a great performer with excellent color reproduction — the next best thing to an OLED — but you’ll pay for it.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 81
+    },
+    "scoreReason": "Best non-OLED picture and strong color, but expensive and often less compelling than cheaper OLEDs.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "trusted-reviews",
+    "critic": "Kob Monney",
+    "url": "https://www.trustedreviews.com/reviews/sony-bravia-9-ii",
+    "date": "2026-09-24",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "If you’re a cineaste, there’s no better TV on the market than the Sony Bravia 9 II.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding picture and class-leading sound, with notable Dolby Vision and off-axis issues holding it back slightly.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "digital-trends",
+    "critic": "Faiz Aly",
+    "url": "https://www.digitaltrends.com/home-theater/sony-bravia-9-ii-review-one-of-the-best-hdr-tvs-ive-tested/",
+    "date": "2026-08-25",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "It doesn't replace OLED, but it gives OLED its toughest competition yet.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Exceptional picture and HDR performance, with OLED-like caveats on blacks, angles, and price.",
+    "scoredFromFullText": true
   }
 ]
