@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-02",
+  "lastRun": "2026-12-03",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -27,7 +27,7 @@
       "pausedUntil": null
     },
     "tv": {
-      "misses": 0,
+      "misses": 1,
       "pausedUntil": null
     },
     "camera": {
@@ -40,7 +40,7 @@
     "nothing-ear-3": "2026-11-15",
     "tcl-qm8l": "2026-11-27",
     "apple-macbook-pro-14-inch-m6": "2026-11-20",
-    "oneplus-buds-4": "2026-11-30",
+    "oneplus-buds-4": "2026-12-03",
     "tcl-qm8k": "2026-12-02",
     "nothing-ear-3a": "2026-11-25",
     "oppo-find-x10-pro-max": "2026-11-29",

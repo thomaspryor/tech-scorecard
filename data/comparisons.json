@@ -131,6 +131,17 @@
       "Size and battery: Dell 16-inch, 70Whr; Lenovo 14-inch, 58 Wh"
     ]
   },
+  "dell-xps-16-2026-vs-zenbook-a16-x2": {
+    "hash": "530fb57715683ff9",
+    "written": "2026-12-03",
+    "whichToGet": "Get the Asus Zenbook A16 overall. It has the higher critic score, 87 vs 84, and won 8 of 13 head-to-head reviews; PCMag and Engadget scored it higher. Pick the Dell XPS 16 if you want critics' praised tandem OLED option, Panther Lake performance, and long battery life in a thin 16-inch design.",
+    "differences": [
+      "Critic score: Asus 87/100, Dell 84/100",
+      "Price: Asus $1,699.99, Dell from $1,749.99",
+      "Weight: Asus 2.65 lbs, Dell 3.65 lb OLED or 3.85 lb LCD",
+      "Battery/tested: Dell 11h 53m, Asus 10h 26m"
+    ]
+  },
   "fitbit-air-vs-fitbit-edge": {
     "hash": "5a0b8f5bc58ad502",
     "written": "2026-12-02",
@@ -228,6 +239,17 @@
       "Galaxy S26 Ultra has a 6.9-inch display; iPhone 18 Pro has a 6.3-inch display",
       "Galaxy S26 Ultra has a built-in Privacy Display and S Pen",
       "iPhone 18 Pro has a variable-aperture main camera with manual controls"
+    ]
+  },
+  "galaxy-s26-ultra-vs-pixel-11": {
+    "hash": "293bfe82f553151d",
+    "written": "2026-12-03",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra if you want the critics’ favorite overall. It scores higher overall, and 17 of 22 outlets that reviewed both preferred it; CNET praised its Privacy Display, battery life, and cameras. Pick the Google Pixel 11 if you want a lighter, more compact phone with a lower starting price and critics like The Guardian or CNN’s “best for most people” angle.",
+    "differences": [
+      "Price: S26 Ultra starts at $1,299.99; Pixel 11 starts at $899",
+      "Weight: S26 Ultra 214 g; Pixel 11 197 g",
+      "Battery: S26 Ultra 5,000mAh; Pixel 11 4,985 mAh",
+      "Screen size: S26 Ultra 6.9-inch; Pixel 11 6.3-inch"
     ]
   },
   "galaxy-s26-ultra-vs-pixel-11-pro": {
@@ -494,6 +516,17 @@
       "Display: iPhone Air 6.5-inch; iPhone 17e 6.1-inch"
     ]
   },
+  "iphone-air-vs-iphone-18-pro": {
+    "hash": "9d63634c57a7063d",
+    "written": "2026-12-03",
+    "whichToGet": "Get the Apple iPhone 18 Pro. Critics favor it overall, 90 to 78, and Engadget praised its cameras and performance while CNET praised its cameras and battery. Pick the iPhone Air if thinness and low weight matter most. Pick the iPhone 18 Pro for stronger battery life, faster charging, and more camera control.",
+    "differences": [
+      "Price: iPhone Air from $999; iPhone 18 Pro from $1,199",
+      "Weight: iPhone Air 165 g; iPhone 18 Pro 211 g",
+      "Battery: up to 27 hrs video vs up to 36 hrs video",
+      "Charging: 50% in 30 min vs about 15 min"
+    ]
+  },
   "macbook-air-m5-vs-apple-macbook-pro-14-inch-m6": {
     "hash": "e11e978355efb809",
     "written": "2026-12-02",
@@ -560,6 +593,17 @@
       "16-inch starts at 24GB RAM/1TB SSD; 14-inch starts at 16GB RAM/512GB SSD"
     ]
   },
+  "macbook-pro-14-m5-vs-macbook-pro-with-proled-xdr-display": {
+    "hash": "ac868dffd18f6468",
+    "written": "2026-12-03",
+    "whichToGet": "Get the MacBook Pro 14-inch (M5) if you want the lower-priced pick for older-laptop upgraders. Get the MacBook Pro with PROLED XDR Display if its display and lighter chassis matter most, though critics also flag its much higher price. Overall, critics rate them about the same, with PCMag favoring the M5 and The Independent favoring the PROLED model.",
+    "differences": [
+      "Price: from $1,599 vs from $2899",
+      "Weight: 3.4 lb vs 14-inch from 3.0 lb",
+      "Wireless: Wi-Fi 6E, Bluetooth 5.3 vs Wi‑Fi 7, Bluetooth 6, Thread",
+      "Ports: 3x Thunderbolt 4 vs three Thunderbolt 5"
+    ]
+  },
   "macbook-pro-14-m5-vs-zenbook-a16-x2": {
     "hash": "ff72d08cb563a9e9",
     "written": "2026-12-02",
@@ -613,6 +657,17 @@
       "Pixel 11 Pro Fold costs more: $1,899 vs $1,799",
       "Battery is smaller on Pixel 11 Pro Fold: 4,806mAh vs 5,015mAh",
       "Cover screen is 6.5-inch on 11 vs 6.4-inch on 10"
+    ]
+  },
+  "pixel-10a-vs-pixel-11": {
+    "hash": "85cab10105c08861",
+    "written": "2026-12-03",
+    "whichToGet": "Get the Pixel 10a if price matters most. Overall, critics rate these two about the same, though 10 of 17 outlets scored the Pixel 10a higher; Android Police called it the best phone you can buy new for $500. Pick the Pixel 11 if you want the stronger camera setup and a more compact flagship-style phone, and CNET praised its camera and value.",
+    "differences": [
+      "Price: Pixel 10a $499; Pixel 11 from $899 (256GB)",
+      "Battery: 5,100mAh on Pixel 10a; 4,985mAh on Pixel 11",
+      "Rear cameras: 10a 48MP+13MP; 11 48MP+13MP+10.8MP 5x",
+      "Memory: Pixel 10a 8GB RAM; Pixel 11 12GB RAM"
     ]
   },
   "pixel-11-pro-fold-vs-iphone-duo": {
@@ -770,14 +825,14 @@
     ]
   },
   "zenbook-a14-x2-elite-vs-zenbook-a16-x2": {
-    "hash": "69c1d6fe7d712019",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Zenbook A16 if you want the model more outlets preferred overall, though critics rate these two about the same; Windows Central and Trusted Reviews both scored it higher. Pick the Zenbook A14 if low weight matters most and you want the cheaper option. Pick the A16 if you want the bigger screen and 48GB RAM with 1TB storage included.",
+    "hash": "492e91e881711f78",
+    "written": "2026-12-03",
+    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate it higher, 87 vs 84, and 6 of 7 outlets that reviewed both preferred it, including PCMag and Trusted Reviews. Pick the A14 if very low weight and long battery life matter most; pick the A16 if you want the higher-rated big-screen option with stronger review consensus.",
     "differences": [
       "Price: A14 $1,149.99; A16 $1,699.99",
       "Weight: A14 about 990 g; A16 2.65 lbs",
-      "Battery: both 70Wh; Asus says 33+ hours video on A14",
-      "Display: A14 14-inch 1920x1200 60Hz; A16 16-inch 2880 x 1800 120Hz"
+      "Display: A14 14-inch 1920x1200 60Hz OLED; A16 16-inch 2880 x 1800 120Hz OLED",
+      "Battery: both 70Wh; Asus claims 33+ hours video on A14, Tom's Hardware got 10 h 26 min on A16"
     ]
   },
   "zenbook-a16-x2-vs-proart-p16-rtx-spark": {

@@ -37996,5 +37996,152 @@
     },
     "scoreReason": "Exceptional picture and HDR performance, with OLED-like caveats on blacks, angles, and price.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "zdnet",
+    "critic": "Jack Wallen",
+    "url": "https://www.zdnet.com/article/finally-wireless-earbuds-that-can-easily-replace-my-bose-and-sony-for-all-day-listening/",
+    "date": "2025-10-10",
+    "rating": null,
+    "score": 95,
+    "scoreSource": "text",
+    "excerpt": "These are, hands down, the best pair of earbuds I've tested at this price point.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 98
+    },
+    "scoreReason": "Exceptional sound and top recommendation, with only minor fit and LDAC connection issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-x6",
+    "outletId": "digital-camera-world",
+    "critic": "Adam Juniper",
+    "url": "https://www.digitalcameraworld.com/cameras/360-cameras/insta360-x6-review",
+    "date": "2026-08-17",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "If you can handle the price, this is absolutely the 360-degree camera to have.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent, category-leading 360 camera with premium features and software, but expensive and not perfect in every mode.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "zenbook-a14-x2-elite",
+    "outletId": "slashgear",
+    "critic": "Hisan Kidwai",
+    "url": "https://www.slashgear.com/2311377/asus-zenbook-a14-2026-review/",
+    "date": "2026-11-09",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "And after using it for about a month, I can confidently say it's a fantastic Windows ultrabook.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent ultrabook performance and battery, but high price and a few notable drawbacks limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "phonearena",
+    "critic": "Preslav Kateliev",
+    "url": "https://www.phonearena.com/reviews/nothing-phone-4a-pro-review_id7911",
+    "date": "2026-03-23",
+    "rating": "6.6/10",
+    "score": 68,
+    "scoreSource": "rating",
+    "excerpt": "Nothing seems to have another midrange winner on its hands.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 66,
+      "gemini": 70
+    },
+    "scoreReason": "Calls it a midrange winner, showing clear praise with only implied caveats.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "tech-advisor",
+    "critic": "Jon Mundy",
+    "url": "https://www.techadvisor.com/article/3093072/nothing-phone-4a-pro-review.html",
+    "date": "2026-03-19",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The Nothing Phone (4a) Pro is a boldly styled alternative to all those me-too mid-rangers, and a well-balanced phone to boot.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 74
+    },
+    "scoreReason": "Stylish and well-rounded, but value concerns and regular model recommendation temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "android-authority",
+    "critic": "Paul Jones",
+    "url": "https://www.androidauthority.com/nothing-phone-4a-pro-review-3651036/",
+    "date": "2026-04-04",
+    "rating": "8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Stylish and distinctive, the Nothing Phone 4a Pro pairs excellent design, a slick UI, and strong battery life with solid value.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong design, software, battery, and value, but camera, carrier, charging, and update drawbacks temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/nothing-4a-pro-review/",
+    "date": "2026-03-19",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Phone 4a Pro looks sleek, has convincing mid-range hardware and takes a decent snap, while the Glyph Matrix keeps things weird in all the right ways.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Highly recommended for design, display and software, with only modest camera and update-policy caveats.",
+    "scoredFromFullText": true
   }
 ]
