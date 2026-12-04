@@ -8923,5 +8923,161 @@
       "credit": "Sony",
       "sourceUrl": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k65xr90m2"
     }
+  },
+  {
+    "id": "motorola-signature-27",
+    "slug": "motorola-signature-27",
+    "name": "Motorola Signature 27",
+    "brand": "Motorola",
+    "category": "phone",
+    "releaseDate": "2026-11-09",
+    "launchPrice": 1600,
+    "officialUrl": "https://www.motorola.com/us/smartphones-motorola-signature-27/p",
+    "criticsTake": "Reviewers agree the Motorola Signature 27 is a powerful, ambitious flagship with a standout design, bright 6.8-inch tandem OLED display, and excellent battery life. The main drawbacks mentioned across reviews are its high $1,600 price, missing Qi2 support, and some inconsistency in camera results or software extras.",
+    "loved": [
+      "Bright 6.8-inch tandem OLED display",
+      "Strong performance with Snapdragon 8 Elite Extreme Gen 6",
+      "7,000mAh battery with two-day life",
+      "Distinctive textured design and good grip"
+    ],
+    "gripes": [
+      "Very expensive",
+      "No Qi2 wireless charging",
+      "Inconsistent camera output",
+      "Bloatware",
+      "Curved display edges can hinder gestures"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "6.8-inch tandem OLED"
+      },
+      {
+        "label": "Resolution",
+        "value": "2772 x 1272"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "1-120Hz variable refresh rate"
+      },
+      {
+        "label": "Processor",
+        "value": "Qualcomm Snapdragon 8 Elite Extreme Gen 6"
+      },
+      {
+        "label": "Memory",
+        "value": "12GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB"
+      },
+      {
+        "label": "Battery",
+        "value": "7000mAh silicon-carbon battery"
+      },
+      {
+        "label": "Charging",
+        "value": "90W wired and up to 50W wireless charging"
+      },
+      {
+        "label": "Durability",
+        "value": "IP68/IP69 dust and water resistance"
+      },
+      {
+        "label": "Price",
+        "value": "From $1600"
+      }
+    ],
+    "art": {
+      "kind": "phone",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-04"
+  },
+  {
+    "id": "ricoh-gr-iv",
+    "slug": "ricoh-gr-iv",
+    "name": "Ricoh GR IV",
+    "brand": "Ricoh",
+    "category": "camera",
+    "releaseDate": "2025-09-12",
+    "launchPrice": 1499.95,
+    "officialUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/",
+    "criticsTake": "Reviewers agree the GR IV is a refined update to Ricoh’s pocket APS-C compact formula, with better image quality, stabilization, autofocus, and handling. It is widely praised for fitting in a pocket while delivering strong photo quality, but several reviews also call out limited video, short battery life, and missing features like a viewfinder or weather sealing.",
+    "loved": [
+      "Pocketable APS-C design",
+      "Strong image quality",
+      "5-axis image stabilization",
+      "Fast, intuitive controls"
+    ],
+    "gripes": [
+      "Video only 1080p",
+      "Battery life is modest",
+      "No viewfinder",
+      "No weather sealing",
+      "microSD slot can be fiddly"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "25.6MP APS-C BSI CMOS"
+      },
+      {
+        "label": "Lens",
+        "value": "18.3mm f/2.8 lens, 28mm equivalent"
+      },
+      {
+        "label": "Stabilization",
+        "value": "5-axis in-body image stabilization"
+      },
+      {
+        "label": "Storage",
+        "value": "53GB internal storage plus microSD"
+      },
+      {
+        "label": "Screen",
+        "value": "3-inch touchscreen LCD, fixed"
+      },
+      {
+        "label": "Video",
+        "value": "1080p up to 60 fps"
+      },
+      {
+        "label": "Battery",
+        "value": "DB-120, about 250 shots"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi, Bluetooth, USB-C"
+      },
+      {
+        "label": "Price",
+        "value": "From $1499.95"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-04",
+    "backfilled": "2026-12-04",
+    "image": {
+      "src": "/images/products/ricoh-gr-iv/main.webp",
+      "thumb": "/images/products/ricoh-gr-iv/thumb.webp",
+      "alt": "Ricoh GR IV, official Ricoh photo",
+      "credit": "Ricoh",
+      "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/"
+    }
   }
 ]

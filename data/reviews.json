@@ -38143,5 +38143,656 @@
     },
     "scoreReason": "Highly recommended for design, display and software, with only modest camera and update-policy caveats.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "razer-blade-16-2026",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/razer-blade-16-2026-review/",
+    "date": "2026-07-17",
+    "rating": "5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "It's a money-no-object purchase, but the Blade 16 (2026) is otherwise hard to fault.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Lavish praise throughout, with price the only major drawback and little else to criticize.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-18-pro",
+    "outletId": "phonearena",
+    "critic": "Victor Hristov",
+    "url": "https://www.phonearena.com/reviews/iphone-18-pro-review_id8043",
+    "date": "2026-09-24",
+    "rating": "8.1/10",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "As usual, I would not recommend those on the iPhone 17 Pro to upgrade, but if you have an iPhone 16 Pro or older, I think the upgrades will be noticeable.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 81
+    },
+    "scoreReason": "No actual review verdict provided, so only minimal confidence within the outlet's rating band.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-ultra-4",
+    "outletId": "appleinsider",
+    "critic": "Wesley Hilliard",
+    "url": "https://appleinsider.com/articles/26/09/25/apple-watch-ultra-4-review-an-end-to-end-health-ecosystem",
+    "date": "2026-09-25",
+    "rating": "4/5",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "Otherwise, this is a great Apple Watch upgrade and I can easily recommend one, even if you're coming from the previous model.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 87,
+      "gemini": 85
+    },
+    "scoreReason": "Strong recommendation with praise for health upgrades and battery, tempered by stale design and few Ultra-specific advances.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-ultra-4",
+    "outletId": "zdnet",
+    "critic": "Matthew Miller",
+    "url": "https://www.zdnet.com/tech/apple-watch-ultra-4-review/",
+    "date": "2026-11-30",
+    "rating": "4.5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "If you are an iPhone user and want the best smartwatch available, you'll be very pleased with the Apple Watch Ultra 4.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 98
+    },
+    "scoreReason": "Strong praise and essential for iPhone users, with only minor wishlist improvements.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "hothardware",
+    "critic": "Myriam Joire",
+    "url": "https://hothardware.com/reviews/samsung-galaxy-s26-ultra-review",
+    "date": "2026-03-17",
+    "rating": "4/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "Samsung's Galaxy S26 Ultra improves a tried and true flagship with a Snapdragon 8 Elite Gen 5 for Galaxy and a trick Privacy Display, but is no match for the latest Chinese competition.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Solid flagship improvements, but notable reservations about competitiveness limit enthusiasm.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "pokde",
+    "critic": "Aiman Maulana",
+    "url": "https://pokde.net/review/samsung-galaxy-s26-ultra-review",
+    "date": "2026-03-21",
+    "rating": "7.8/10",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "The Samsung Galaxy S26 Ultra is a refined flagship that blends subtle design improvements with standout innovations like the Privacy Display and enhanced camera performance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Strong flagship praise, but notable concerns on thermals, charging, AI clutter, price, and upgrade appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "gadgetguy",
+    "critic": "Adam Turner",
+    "url": "https://www.gadgetguy.com.au/samsung-galaxy-s26-ultra-review/",
+    "date": "2026-03-18",
+    "rating": "8.9/10",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "With tons of grunt, great cameras and AI smarts, the Samsung Galaxy S26 Ultra is one with the lot.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 82
+    },
+    "scoreReason": "Strong praise for performance, display and cameras, with main caveats being high price, size and battery charging limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26",
+    "outletId": "digit",
+    "critic": "Siddharth Malhotra",
+    "url": "https://www.digit.in/reviews/mobile-phones/samsung-galaxy-s26-review-this-phone-is-almost-perfect-almost.html",
+    "date": "2026-03-30",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "At Rs 87,999, it may not be perfect, but it is polished, capable and dependable in all the ways that actually matter.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Highly polished compact flagship with excellent display and performance, but battery life, charging, and price hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26",
+    "outletId": "smartprix",
+    "critic": "Shikhar Mehrotra",
+    "url": "https://www.smartprix.com/bytes/galaxy-s26-long-term-review-exynos-2600-pros-and-consdoes-the-exynos-2600-amp-one-ui-8-5-make-it-the-compact-flagship-to-beat/",
+    "date": "2026-04-29",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "The Galaxy S26 5G is a brilliant phone that plays it safe in places it shouldn’t.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent compact flagship with strong display, performance, cameras and software, but dated charging, older camera hardware and middling battery.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "ign",
+    "critic": "Mark Knapp",
+    "url": "https://www.ign.com/articles/apple-iphone-17e-review",
+    "date": "2026-03-20",
+    "rating": "7/10",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The iPhone 17e keeps it simple to keep the price down, and that’s a viable formula for a good phone many people will be content with.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 76,
+      "gemini": 80
+    },
+    "scoreReason": "Good everyday phone with long support, but basic cameras, dated features, and value concerns limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "cnn",
+    "critic": "Mike Andronico",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/iphone-17e",
+    "date": "2026-03-09",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "The iPhone 17e is one of the best smartphones you can get for less than $600, giving you nearly everything that makes the iPhone 17 great for a very enticing price.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 81,
+      "gemini": 82
+    },
+    "scoreReason": "Strong value with excellent performance and battery, but camera and 60Hz display hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/iphone-17e-review/",
+    "date": "2026-03-09",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "The Apple iPhone 17e impressed me as a value-minded iPhone pick.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value pick with smart upgrades, good performance and camera, but missing premium features and has minor drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "the-independent",
+    "critic": "David Phelan",
+    "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/phones-accessories/iphone-17e-review-b2934923.html",
+    "date": "2026-03-20",
+    "rating": "4/5",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "The upgrades mentioned above make it a significant improvement over last year’s model and a great phone for any user wanting a premium phone at a much less than premium price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 76
+    },
+    "scoreReason": "Very good affordable iPhone, but reviewer says many should spend more for the iPhone 17.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "hardwarezone",
+    "critic": "Kenny Yeo",
+    "url": "https://www.hardwarezone.com.sg/mobile/smartphones/apple-iphone-17e-review-excellent-entry-level-iphone-it-has-one-problem",
+    "date": "2026-04-19",
+    "rating": null,
+    "score": 73,
+    "scoreSource": "text",
+    "excerpt": "The iPhone 17e is a solid phone, but the iPhone 17 is the better option if you can afford it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 74
+    },
+    "scoreReason": "Solid entry-level iPhone with meaningful upgrades, but notable omissions make the pricier iPhone 17 preferable.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-air-m5",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-macbook-air-m5-review/",
+    "date": "2026-07-18",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "The Apple MacBook Air (M5) is a balanced option that combines the best of all worlds: It features intuitive software, a gorgeous display, excellent battery life and more in a sleek, portable package.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Strongly recommended for most users, with excellent battery, display and performance, but limited for heavy workloads.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-air-m5",
+    "outletId": "cnn",
+    "critic": "Henry T. Casey",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/apple-macbook-air-m5",
+    "date": "2026-03-17",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "Even though it’s $100 more than before, I still think the M5 MacBook Air is pretty much the perfect laptop for most people.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Called nearly perfect for most people, with better speed and battery, but minor upgrades and higher price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-air-m5",
+    "outletId": "mobile-syrup",
+    "critic": "Jonathan Lamont",
+    "url": "https://mobilesyrup.com/2026/03/20/apple-m5-macbook-air-canada-review/",
+    "date": "2026-03-20",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "On the other hand, the M5 Air was the ultimate do-it-all machine for me, and I think it should be a top consideration for anyone who relies on their laptop to get stuff done.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent laptop with great performance, but iterative upgrade, disappointing battery life, and higher price hurt enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "asus-rog-xbox-ally-x20",
+    "outletId": "wired",
+    "critic": "Matt Kamen",
+    "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+    "date": "2026-12-03",
+    "rating": "8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "For gamers with money to burn and who want one of the best portable gaming experiences possible, this is an incredible package—but it comes at an even more incredible price, putting it firmly out of reach for most players.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 74
+    },
+    "scoreReason": "Excellent handheld with standout screen and controls, but the huge price limits who should buy it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "wired",
+    "critic": "Simon Hill",
+    "url": "https://www.wired.com/review/motorola-signature-27/",
+    "date": "2026-12-03",
+    "rating": "7/10",
+    "score": 74,
+    "scoreSource": "rating",
+    "excerpt": "Ultimately, despite my complaints, the Motorola Signature 27 is a very good phone.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 76,
+      "gemini": 71
+    },
+    "scoreReason": "Excellent battery and specs, but software, cameras, and especially price make waiting the better choice.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "engadget",
+    "critic": "Sam Rutherford",
+    "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
+    "date": "2026-12-03",
+    "rating": "9/10",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "But for people who appreciate nice hardware, Motorola has assembled a collection of high-end components and put them in a surprisingly sophisticated chassis long before its rivals have even had a chance to match it.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Exceptional hardware and performance, but very high price and some minor quirks temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "pcmag",
+    "critic": "Kimberly Gedeon",
+    "url": "https://www.pcmag.com/reviews/motorola-signature-27",
+    "date": "2026-12-03",
+    "rating": "3.5/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "If you're a Motorola fan, it's a great pick, but most people will be better off saving $200 and sticking with the S26 Ultra, which has better AI and a more consistent update schedule.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent hardware and battery, but the very high price makes it hard to recommend broadly.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "zdnet",
+    "critic": "Kerry Wan",
+    "url": "https://www.zdnet.com/tech/motorola-signature-27-review/",
+    "date": "2026-12-03",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Motorola’s flagship phone fields specs that power users dream of, but it won't be an impulsive buy for most.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent specs and battery with strong performance, but very high price and some design-camera quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "hothardware",
+    "critic": "Myriam Joire",
+    "url": "https://hothardware.com/reviews/motorola-signature-27-snapdragon-8-elite-extreme-gen-6-tandem-oled",
+    "date": "2026-12-03",
+    "rating": "4.75/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "It delivers an ultra-bright display, superb cameras, blazing performance, outstanding battery life, and no major compromises - for a price.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Strong flagship praise across the board, with price as the only notable drawback.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "yanko-design",
+    "critic": null,
+    "url": "https://www.yankodesign.com/2026/12/03/motorola-signature-27-review-a-flagship-comeback-with-a-style-of-its-own/",
+    "date": "2026-12-03",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "The Signature 27 gives Motorola’s flagship lineup a distinct identity, with thoughtful design and an emphasis on the everyday experience.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Strong design, display, audio, and battery, but camera tuning and missing pro video features hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "techradar",
+    "critic": "Jon Mundy",
+    "url": "https://www.techradar.com/phones/motorola-phones/motorola-signature-27-review",
+    "date": "2026-11-21",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "However, unlike many other phones launched in late 2026, it’s quite plain to see where that extra money is going, with the Signature 27 offering a stunning design, a knockout display, and epic battery life.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 96
+    },
+    "scoreReason": "Strong praise across design, display, battery and performance, with notable camera consistency and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ricoh-gr-iv",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://me.pcmag.com/en/cameras-1/35272/ricoh-gr-iv",
+    "date": "2026-02-12",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Ricoh GR IV is an excellent pocket-friendly APS-C camera with a prime lens and intuitive controls, delivering exceptional image quality for serious shutterbugs on the go.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise and Editors' Choice, with only moderate omissions and weak video holding it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ricoh-gr-iv",
+    "outletId": "techradar",
+    "critic": "Timothy Coleman",
+    "url": "https://www.techradar.com/cameras/compact-cameras/ricoh-gr-iv-review",
+    "date": "2025-12-19",
+    "rating": "4/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "It's not quite the upgrade I'd hoped for, but there are also some nice surprises here, with improvements that weren't on my radar, and which improve the overall photography experience.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent pocketable image quality, but high price and missing key upgrades temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ricoh-gr-iv",
+    "outletId": "cnet",
+    "critic": "Geoffrey Morrison",
+    "url": "https://www.cnet.com/tech/computing/ricoh-gr-iv-review-compact-camera/",
+    "date": "2026-02-25",
+    "rating": "8.9/10",
+    "score": 89,
+    "scoreSource": "rating",
+    "excerpt": "For travel or street photography, the GR IV is a gem, which is why it's an Editors' Choice award winner.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 89,
+      "gemini": 89
+    },
+    "scoreReason": "Strong praise and Editors' Choice, with only mild update and weak app/video as caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ricoh-gr-iv",
+    "outletId": "wired",
+    "critic": "Scott Gilbertson",
+    "url": "https://www.wired.com/review/ricoh-gr-iv-camera/",
+    "date": "2025-12-26",
+    "rating": "8/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "If you want an APS-C sensor that legitimately fits in your pocket, offers amazing one-handed control, and produces excellent images, the the Ricoh GR IV is for you.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly recommended for pocket photography, with only battery, video, and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ricoh-gr-iv",
+    "outletId": "petapixel",
+    "critic": "Chris Niccolls",
+    "url": "https://petapixel.com/2025/08/28/ricoh-gr-iv-review-a-successor-worth-waiting-for/",
+    "date": "2025-08-28",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "This is a smart and sleek companion for any street shooter, and the GR IV is the most pleasant and capable GR experience so far.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with broad praise; autofocus and battery remain notable but not deal-breaking flaws.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ricoh-gr-iv",
+    "outletId": "digital-camera-world",
+    "critic": "Paul Burrows",
+    "url": "https://www.digitalcameraworld.com/cameras/compact-cameras/ricoh-gr-iv-review",
+    "date": "2025-12-09",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "It isn’t perfect, and its video mode remains an afterthought, but for stills shooters the GR IV is a brilliant, pocket-sized photographic tool and the strongest GR model yet.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 81,
+      "gemini": 80
+    },
+    "scoreReason": "Strong stills-focused praise, but notable caveats on video, controls, screen, and premium price.",
+    "scoredFromFullText": true
   }
 ]
