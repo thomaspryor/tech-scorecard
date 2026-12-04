@@ -38794,5 +38794,425 @@
     },
     "scoreReason": "Strong stills-focused praise, but notable caveats on video, controls, screen, and premium price.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "cnet",
+    "critic": "Andrew Lanxon",
+    "url": "https://www.cnet.com/tech/mobile/oppo-find-x10-pro-max-review/",
+    "date": "2026-10-21",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "But company strategy aside, the X10 Pro Max is excellent, offering everything you'd need from a flagship phone right now.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent flagship with strong camera and battery, but confusing positioning, high price, and software clutter temper praise.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "android-central",
+    "critic": "Nirave Gondhia",
+    "url": "https://www.androidcentral.com/phones/oppo-phones/oppo-find-x10-pro-max-review-mic-drop",
+    "date": "2026-10-26",
+    "rating": "5/5",
+    "score": 99,
+    "scoreSource": "rating",
+    "excerpt": "There’s no doubt that Oppo built the most complete Android phone ever made.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 100
+    },
+    "scoreReason": "Overwhelming praise, called best Android phone ever used; only minor complaints about price, charging, and updates.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-series-12",
+    "outletId": "cnn",
+    "critic": "Rick Stella",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/apple-watch-series-12",
+    "date": "2026-09-29",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "The Apple Watch Series 12 is an impressive release that isn’t a mere iterative update to the long-running Series line.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 90
+    },
+    "scoreReason": "Major update with impressive features and strong recommendation, despite privacy concerns and a few limited-use additions.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-5",
+    "outletId": "macworld",
+    "critic": "David Price",
+    "url": "https://www.macworld.com/article/3265031/airpods-5-review.html",
+    "date": "2026-10-20",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "While other devices overcomplicate and push prices ever higher, the AirPods 5 do the key things well while remaining affordable.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for value, sound, battery, and design, with only moderate ANC and minor feature complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-5",
+    "outletId": "cnn",
+    "critic": "Mike Andronico",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/apple-airpods-5",
+    "date": "2026-09-15",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "But even at their priciest, the AirPods 5 are the best, most value-packed version of Apple’s basic earbuds yet, and a fantastic pickup for anyone who needs an affordable upgrade.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 90,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent sound, strong noise cancellation, and great value outweigh fit, battery, and feature-lock caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "stuff",
+    "critic": "Dan Grabham",
+    "url": "https://www.stuff.tv/review/apple-macbook-neo-review/",
+    "date": "2026-03-10",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The MacBook Neo’s compromises just aren’t issues for the vast majority of users and as such what is on offer here is an absolutely bargainous no-brainer.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended for most users, with notable but clearly secondary compromises on RAM and battery claims.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "t3",
+    "critic": "Mat Gallagher",
+    "url": "https://www.t3.com/tech/laptops/macbook-neo-review",
+    "date": "2026-03-14",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Much as the iPhone 17 is the phone for most people, the MacBook Neo is the laptop for the masses, and PC makers are right to be worried.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended for most users, with only modest compromises to hit the low price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-buds-4",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/oneplus-buds-4-review/",
+    "date": "2025-08-11",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Lots of features for the money make the OnePlus Buds 4 capable all-rounder earbuds, but there are plenty of rivals to pick from if you demand the best battery life or sound quality above all else.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Good value with strong ANC and features, but touch controls, battery life, and competition limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "can-buy-or-not",
+    "critic": "Vincent Chang",
+    "url": "https://www.canbuyornot.com/reviews/pc/acer-predator-atlas-8-review-price/",
+    "date": "2026-12-04",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "But seeing as the higher-end version is already out of stock, you may want to snag this Acer handheld as soon as you can on Shopee and Lazada.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong gaming performance and value, but heavy, hot, battery-hungry, with weak software and some hardware flaws.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "expert-reviews",
+    "critic": "Reece Bithrey",
+    "url": "https://www.expertreviews.co.uk/technology/gaming/acer-predator-atlas-8-review",
+    "date": "2026-12-02",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "So, although it may not be an all-conquering class leader, it should definitely be on your shortlist if you're considering splurging on a handheld gaming PC.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent performance and comfort, but drab screen and Windows setup issues temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "engadget",
+    "critic": "Sam Rutherford",
+    "url": "https://www.engadget.com/2326961/acer-predator-atlas-8-review/",
+    "date": "2026-11-25",
+    "rating": "8.2/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "However, for mobile gaming enthusiasts trying to find the sweet spot between price, performance and portability, Acer has carved out an interesting niche with the Predator Atlas 8.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 81
+    },
+    "scoreReason": "Strong value and performance praise, with minor hardware and audio drawbacks plus high price concerns.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "pc-gamer",
+    "critic": "James Bentley",
+    "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/acer-predator-atlas-8-g3-extreme-review/",
+    "date": "2026-11-10",
+    "rating": "86/100",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "If you've gotta buy soon, this offers perhaps the best price-to-performance ratio above $1,000.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 86
+    },
+    "scoreReason": "Excellent gaming performance and value for its class, but storage, D-pad, weight, and software issues temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "windows-central",
+    "critic": "Cale Hunt",
+    "url": "https://www.windowscentral.com/hardware/acer/acer-predator-atlas-8-review",
+    "date": "2026-11-16",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Acer's Predator Atlas 8 undercuts the other Intel Arc G3 Extreme handhelds by a fair margin, making it an attractive choice for PC gamers who want industry-leading performance for less.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent performance and value, with notable software bugs and battery-tuning caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "toms-guide",
+    "critic": "Darragh Murphy",
+    "url": "https://www.tomsguide.com/gaming/handheld-gaming/acer-predator-atlas-8-review",
+    "date": "2026-11-08",
+    "rating": "4/5",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "In any case, that doesn't take away from the Acer Predator Atlas 8 being the best gaming handheld I've tested, so if you're looking for the ultimate gaming experience on the move, this will certainly fit the bill.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strongly recommended for performance and value, with notable comfort, control and Windows quirks holding it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://uk.pcmag.com/cameras-1/161953/hasselblad-x2d-ii-100c",
+    "date": "2025-12-10",
+    "rating": "3.5/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The Hasselblad X2D II 100C is as gorgeous as the images it captures, and is especially of interest for photographers who specialize in landscapes, portraiture, and other scenes that benefit from its resolution, color depth, and fast flash sync speed.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 74
+    },
+    "scoreReason": "Beautiful design and superb image quality, but weather sealing, battery life, speed, and value concerns limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "techradar",
+    "critic": "Timothy Coleman",
+    "url": "https://www.techradar.com/cameras/mirrorless-cameras/i-tested-the-minimalist-hasselblad-x2d-ii-100c-its-my-dream-portrait-and-landscape-photography-camera-that-sets-the-image-quality-bar",
+    "date": "2025-08-26",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The X2D II is still a pricey photography-only mirrorless model, but my dream camera feels one step closer to reality.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly praised for image quality, design and autofocus, with notable limits in video, speed and battery life.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "toms-guide",
+    "critic": "Peter Wolinski",
+    "url": "https://www.tomsguide.com/cameras-photography/mirrorless-cameras/hasselblad-x2d-ii-100c-review",
+    "date": "2025-09-05",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "It’s the best camera the brand has made so far, and if you’re new to the Hasselblad system, it’s the model to get.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Superb image quality and meaningful fixes, with notable speed and usability limits versus rivals.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "petapixel",
+    "critic": "Jeremy Gray",
+    "url": "https://petapixel.com/2025/08/26/hasselblad-x2d-ii-100c-review-hasselblad-finally-delivers-on-its-medium-format-promise/",
+    "date": "2025-08-26",
+    "rating": "8.5/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "For photographers who prioritize image quality and the user experience above all else -- speed be damned -- the Hasselblad X2D II 100C is a spectacular camera.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 81,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent image quality and usability, but costly and hard to recommend outside Hasselblad loyalists.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "digital-camera-world",
+    "critic": "James Artaius",
+    "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/hasselblad-x2d-ii-100c-review",
+    "date": "2025-08-26",
+    "rating": "5/5",
+    "score": 100,
+    "scoreSource": "rating",
+    "excerpt": "I cannot fault the Hasselblad X2D II 100C – this is the company’s finest camera in its 84 years of making them.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 100,
+      "gemini": 100
+    },
+    "scoreReason": "Rapturous verdict, calls it the ultimate stills camera with essentially no meaningful weaknesses.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "fstoppers",
+    "critic": null,
+    "url": "https://fstoppers.com/reviews/perfection-improved-review-hasselblad-x2d-ii-100c-710921",
+    "date": "2025-09-09",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "You buy this because you want the best image quality, and you know that is what you are getting.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Exceptional image quality, design, stabilization, and improved autofocus, with minor complaints about startup speed and battery.",
+    "scoredFromFullText": true
   }
 ]

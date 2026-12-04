@@ -9079,5 +9079,158 @@
       "credit": "Ricoh",
       "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/"
     }
+  },
+  {
+    "id": "acer-predator-atlas-8",
+    "slug": "acer-predator-atlas-8",
+    "name": "Acer Predator Atlas 8",
+    "brand": "Acer",
+    "category": "console",
+    "releaseDate": "2026-11-04",
+    "launchPrice": 1300,
+    "officialUrl": "https://www.acer.com/us-en/predator/handheld-gaming/predator-atlas/predator-atlas-8",
+    "criticsTake": "Reviewers agree the Acer Predator Atlas 8 delivers strong gaming performance from Intel's Arc G3 Extreme chip at a lower price than some similarly powerful rivals. They also note tradeoffs including a middling IPS screen, a mushy D-pad, speakers that sound weak or distorted, and a chassis that is still heavy and expensive.",
+    "loved": [
+      "Strong gaming performance",
+      "Comfortable Xbox-style controls",
+      "Bright 8-inch 120Hz display",
+      "Dual Thunderbolt 4 ports"
+    ],
+    "gripes": [
+      "Mushy D-pad",
+      "Speakers sound tinny or distort",
+      "Still heavy",
+      "Screen trails OLED rivals",
+      "Can run warmer than some rivals"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "8-inch IPS LCD touchscreen"
+      },
+      {
+        "label": "Resolution",
+        "value": "1920 x 1200"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "120Hz"
+      },
+      {
+        "label": "Brightness",
+        "value": "500 nits"
+      },
+      {
+        "label": "Processor",
+        "value": "Intel Arc G3 Extreme"
+      },
+      {
+        "label": "Memory",
+        "value": "24GB LPDDR5X RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB SSD"
+      },
+      {
+        "label": "Ports",
+        "value": "2x Thunderbolt 4 USB-C, microSD card reader, 3.5mm audio jack"
+      },
+      {
+        "label": "Battery",
+        "value": "80Wh"
+      },
+      {
+        "label": "Price",
+        "value": "From $1300"
+      }
+    ],
+    "art": {
+      "kind": "console",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-04"
+  },
+  {
+    "id": "hasselblad-x2d-ii-100c",
+    "slug": "hasselblad-x2d-ii-100c",
+    "name": "Hasselblad X2D II 100C",
+    "brand": "Hasselblad",
+    "category": "camera",
+    "releaseDate": "2025-09-12",
+    "launchPrice": 7399,
+    "officialUrl": "https://www.hasselblad.com/x-system/x2d-ii-100c/",
+    "criticsTake": "Reviewers agree the X2D II 100C delivers exceptional still-image quality from a stabilized 100MP medium format sensor, with strong color, dynamic range, and a refined shooting experience. They also note meaningful handling and autofocus improvements such as the new joystick and LiDAR-assisted AF, while flagging tradeoffs including no video, limited weather protection, and autofocus that still lags faster full-frame cameras.",
+    "loved": [
+      "100MP stabilized medium format sensor",
+      "16-bit Raw and HDR JPG output",
+      "Joystick, LiDAR and improved AF",
+      "Built-in 1TB SSD and fast flash sync"
+    ],
+    "gripes": [
+      "No video capability",
+      "Not fully weather-sealed",
+      "Battery life is middling",
+      "Autofocus still relatively slow for action",
+      "Rear display tilts but does not swivel"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "100MP 33 x 44mm medium format BSI CMOS"
+      },
+      {
+        "label": "Image stabilization",
+        "value": "5-axis IBIS, rated up to 10 stops"
+      },
+      {
+        "label": "Autofocus",
+        "value": "Phase detection AF with LiDAR, subject detection, and 425 zones"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "5.76M-dot OLED EVF with 1.00x magnification"
+      },
+      {
+        "label": "Rear display",
+        "value": "3.6-inch tilting touchscreen OLED with 1,400 nits peak brightness"
+      },
+      {
+        "label": "Storage",
+        "value": "Built-in 1TB SSD plus 1x CFexpress Type B slot"
+      },
+      {
+        "label": "Flash sync",
+        "value": "Leaf shutter lenses support 1/4,000-second flash sync"
+      },
+      {
+        "label": "ISO range",
+        "value": "ISO 50 to 25,600"
+      },
+      {
+        "label": "Video",
+        "value": "None"
+      },
+      {
+        "label": "Price",
+        "value": "From $7399"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-04",
+    "backfilled": "2026-12-04"
   }
 ]

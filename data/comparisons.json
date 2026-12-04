@@ -22,14 +22,14 @@
     ]
   },
   "apple-watch-series-11-vs-apple-watch-series-12": {
-    "hash": "c14c583a0f0d6701",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Apple Watch Series 12 if you are buying new. Critics rate both at 89/100, but 9 of 14 outlets scored Series 12 higher, citing its new heart rate sensing, faster chip, Readiness score, and quicker charging. If you own a Series 11, reviewers say skip it, since the design and 24-hour battery rating are unchanged.",
+    "hash": "69a8941544eb38bd",
+    "written": "2026-12-04",
+    "whichToGet": "Get the Apple Watch Series 12 if you are choosing new, but Series 11 owners can skip it. Critics rate them the same overall, yet 9 of 14 outlets that reviewed both scored Series 12 higher. Tom's Guide praised the faster chip and heart rate upgrades, while reviewers say the 24-hour battery and design are largely unchanged.",
     "differences": [
-      "Series 12 adds a new heart rate sensor with readings about every five seconds",
-      "Series 12 uses an S11-series chip; Series 11 uses the Apple S10",
-      "Series 12 adds a daily Readiness score in watchOS 27",
-      "Both start at $399, but 46mm is $449 on Series 12 and $429 on Series 11"
+      "Critic score: 89 vs 89",
+      "Launch price: $399 vs $399",
+      "Battery life: up to/about 24 hours on both",
+      "46mm GPS price: Series 11 $429; Series 12 $449"
     ]
   },
   "apple-watch-series-11-vs-pixel-watch-4": {
@@ -231,14 +231,14 @@
     ]
   },
   "galaxy-s26-ultra-vs-iphone-18-pro": {
-    "hash": "84a556cb23dfcfa5",
-    "written": "2026-12-02",
-    "whichToGet": "Critics favor neither overall. They are tied at 90, though 12 of 22 shared-review outlets scored the Samsung higher and 9 scored the iPhone higher. Get the Galaxy S26 Ultra if you want the built-in Privacy Display, S Pen, and bigger 6.9-inch screen. Get the iPhone 18 Pro if you want a smaller 6.3-inch phone, manual camera controls, and a lower starting price.",
+    "hash": "103cf817d5a39d08",
+    "written": "2026-12-04",
+    "whichToGet": "Get the one that fits your needs best. Critics rate them about the same overall, though more of the outlets that reviewed both scored the Samsung higher, 13 to 9. Pick the Galaxy S26 Ultra for a bigger screen, built-in S Pen, and Privacy Display praised by CNET; pick the iPhone 18 Pro for a smaller, lighter phone and manual camera controls praised by CNET.",
     "differences": [
-      "Galaxy S26 Ultra starts at $1,299.99; iPhone 18 Pro starts at $1,199",
-      "Galaxy S26 Ultra has a 6.9-inch display; iPhone 18 Pro has a 6.3-inch display",
-      "Galaxy S26 Ultra has a built-in Privacy Display and S Pen",
-      "iPhone 18 Pro has a variable-aperture main camera with manual controls"
+      "Price: Galaxy S26 Ultra $1,299.99; iPhone 18 Pro $1,199",
+      "Weight: Galaxy 214 g; iPhone 211 g",
+      "Screen size: Galaxy 6.9-inch; iPhone 6.3-inch",
+      "Battery/charging: Galaxy 5,000mAh, 60W; iPhone up to 36 hours video, 50% in 15 min"
     ]
   },
   "galaxy-s26-ultra-vs-pixel-11": {
@@ -319,14 +319,14 @@
     ]
   },
   "galaxy-watch-9-vs-apple-watch-series-12": {
-    "hash": "03793f783c661577",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Apple Watch Series 12 if you want the critics' favorite overall. It scores much higher, 89 to 75, and all seven outlets that reviewed both rated Apple higher, including Tom's Guide and PCMag. Choose the Galaxy Watch 9 if you want a solid Android or Samsung phone watch with broad health tracking at a lower starting price.",
+    "hash": "585def702150f17d",
+    "written": "2026-12-04",
+    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It leads 89 to 75, and all 7 outlets that reviewed both scored it higher; Tom's Guide praised its faster chip and improved heart rate monitoring. Pick the Galaxy Watch 9 if you want a lower starting price and a solid Android watch, especially with a Samsung phone, though TechRadar said battery life and some inaccurate metrics limit enthusiasm.",
     "differences": [
-      "Critics score: Apple 89/100, Samsung 75/100",
-      "Starting price: Apple $399, Samsung $379.99",
-      "Battery: Apple about 24 hours; Samsung about a day to a day and a half",
-      "Sizes: Apple 42mm/46mm; Samsung 40mm/44mm"
+      "Critic score: Apple Watch Series 12 89/100; Galaxy Watch 9 75/100",
+      "Price: Galaxy Watch 9 from $379.99; Apple Watch Series 12 from $399",
+      "Battery: Galaxy Watch 9 up to 30 hours; Apple Watch Series 12 about 24 hours",
+      "Sizes: Galaxy Watch 9 40mm/44mm; Apple Watch Series 12 42mm/46mm"
     ]
   },
   "galaxy-watch-9-vs-galaxy-watch-ultra-2": {
@@ -550,14 +550,14 @@
     ]
   },
   "macbook-air-m5-vs-macbook-neo": {
-    "hash": "88caeba04b03cac2",
+    "hash": "946304d788fd7ab1",
     "written": "2026-12-04",
-    "whichToGet": "They are about equally liked overall, with the MacBook Neo a point ahead on aggregate and more head-to-head wins. Get the MacBook Air if you want the model many reviewers still call the best Mac for most people, with Engadget praising its broad appeal. Get the MacBook Neo if value, student use, and everyday tasks matter most, as Tom's Guide calls it unmatched for bang for your buck.",
+    "whichToGet": "Critics rate them about the same overall. Get the MacBook Air if you want the pick many reviewers still call best for most people, with more speed and storage. Get the MacBook Neo if you want the budget choice for students and light use. Engadget favored the Air for most people, while The Verge called the Neo the default budget laptop.",
     "differences": [
       "Price: Air from $1,099; Neo $599 at launch, $699 since June 2026",
       "Battery: Air up to 18 hours video; Neo up to 16 hours video",
-      "Storage: Air starts at 512GB; Neo starts at 256GB",
-      "Display size: Air 13.6-inch; Neo 13-inch"
+      "Storage: Air starts at 512GB SSD; Neo starts at 256GB SSD",
+      "Size/weight: Air 13.6-inch and 2.7 lb; Neo 13-inch and 2.7 lb"
     ]
   },
   "macbook-pro-14-m5-vs-apple-macbook-pro-14-inch-m6": {
@@ -693,14 +693,14 @@
     ]
   },
   "pixel-11-vs-iphone-18-pro": {
-    "hash": "d778f32fa4136e03",
-    "written": "2026-12-02",
-    "whichToGet": "Get the iPhone 18 Pro if you want the one critics favor overall. It has the higher average score, 90 to 82, and outlets like Tom's Guide praised it strongly. Get the Pixel 11 if you want the lower price and a compact phone with a strong main camera and useful Gemini features.",
+    "hash": "a620a941665d6f31",
+    "written": "2026-12-04",
+    "whichToGet": "Get the iPhone 18 Pro if you want the one critics favor overall. It has the higher average score, 90 to 82, and Tom's Guide called it overall one of the best phones you can buy. Pick the Pixel 11 if you want the lower starting price, a compact build, and strong camera value.",
     "differences": [
-      "Critic score: iPhone 18 Pro 90/100, Pixel 11 82/100",
       "Price: Pixel 11 from $899; iPhone 18 Pro from $1,199",
       "Weight: Pixel 11 197 g; iPhone 18 Pro 211 g",
-      "Battery: Pixel 11 4,985 mAh; iPhone 18 Pro up to 36 hours video"
+      "Battery: Pixel 11 4,985 mAh; iPhone 18 Pro up to 36 hours video playback",
+      "Rear cameras: Pixel 48MP+13MP+10.8MP 5x; iPhone 48MP+48MP+48MP 4x"
     ]
   },
   "pixel-11-vs-pixel-11-pro": {
@@ -726,14 +726,14 @@
     ]
   },
   "pixel-watch-5-vs-apple-watch-series-12": {
-    "hash": "1bdd755b59f6f254",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It has the higher average score, and 7 of 8 outlets that reviewed both picked it over the Pixel Watch 5, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the best fit for Android, especially for its GPS, fast charging, and health coaching.",
+    "hash": "d992bb1605f3560c",
+    "written": "2026-12-04",
+    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It has the higher average score, 89 to 84, and 7 of 8 outlets that reviewed both scored it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the smartwatch critics call the best for Android, with praise for its display, GPS, and health coaching.",
     "differences": [
-      "Critic score: Apple 89/100, Pixel 84/100",
-      "Both start at $399",
-      "Battery rating: Pixel up to 30 or 40 hours; Apple about 24 hours",
-      "Sizes: Pixel 41mm/45mm; Apple 42mm/46mm"
+      "Critic score: Pixel Watch 5 84/100; Apple Watch Series 12 89/100",
+      "Price: both start at $399",
+      "Battery: Pixel Watch 5 up to 30 or 40 hours; Series 12 about 24 hours",
+      "Sizes: Pixel Watch 5 41mm/45mm; Series 12 42mm/46mm"
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {
@@ -759,14 +759,14 @@
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {
-    "hash": "c36c0c57a9220c92",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model overall. Critics score it higher on average, mainly for its OLED screen and comfort, but many say performance stays close to the Ally X and the higher price hurts value. PCMag says there is little reason to upgrade, while IGN calls it the new king of gaming handhelds.",
+    "hash": "24733b017b1aa91f",
+    "written": "2026-12-04",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model overall. Critics rate it higher, 82 vs 79, but many say the move from the Ally X is small and the price jump is hard to justify; PCMag says there is little reason to upgrade, while GamesRadar+ calls it a strong upgrade.",
     "differences": [
       "Critic score: 79/100 vs 82/100",
       "Launch price: $999 vs From $1299",
       "Release date: 2025-10-16 vs 2026-10-15",
-      "Screen size: 7-inch vs 0.4-inch larger"
+      "Screen: 7-inch 1080p 120Hz IPS vs OLED, 0.4-inch larger"
     ]
   },
   "rog-xbox-ally-x-vs-lenovo-legion-go-2": {
@@ -844,6 +844,17 @@
       "Price: Sony $449.99; Bose $449",
       "Battery with ANC: Sony 30 hours; Bose up to 30 hours",
       "Weight: Sony 254 g; Bose 250 g"
+    ]
+  },
+  "valve-steam-machine-vs-asus-rog-xbox-ally-x20": {
+    "hash": "64282408600edf81",
+    "written": "2026-12-04",
+    "whichToGet": "Critics favor the Asus ROG Xbox Ally X20 overall, 82 to 63, and outlets like Wired and Tom's Hardware scored it higher. Get the Asus if you want a Windows handheld critics liked for its OLED screen, comfort, and strong performance. Get the Valve Steam Machine if you want a tiny, near-silent living-room PC with SteamOS and couch play.",
+    "differences": [
+      "Critic score: Asus 82/100, Valve 63/100",
+      "Price: Asus from $1299; Valve $1,049 or $1,349",
+      "Memory: Asus 24GB LPDDR5X; Valve 16GB DDR5",
+      "Storage: Asus 1TB SSD; Valve 512GB or 2TB"
     ]
   },
   "zenbook-a14-x2-elite-vs-zenbook-a16-x2": {
