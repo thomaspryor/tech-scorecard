@@ -1,13 +1,13 @@
 {
   "airpods-pro-3-vs-sony-wf-1000xm6": {
-    "hash": "6252e3026d01d71f",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Apple AirPods Pro 3. Critics favor it overall, 95 to 90, and PCMag praised its noise cancellation. Pick Apple if you want the lower $249 price, heart rate sensing, and features that suit iPhone users. Pick Sony if you want detailed sound with a 10-band EQ and broad codec support, and can accept the higher $329.99 price and larger case.",
+    "hash": "d3d49bbdbde17573",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Apple AirPods Pro 3 overall. Critics rate it higher, 95 to 90, and 8 of 12 outlets that reviewed both scored Apple higher. Pick Apple for class-leading noise cancellation and heart rate sensing, praised by PCMag. Pick Sony for detailed, well-balanced sound and a 10-band EQ, with sound praised by What Hi-Fi?.",
     "differences": [
       "Price: Apple $249; Sony $329.99",
-      "EQ: Apple has no EQ controls; Sony has a 10-band EQ",
-      "Health: Apple has heart rate sensing, Hearing Test, Hearing Aid",
-      "Case/battery: both up to 24 hours with case; Sony case is larger"
+      "Battery per charge: both up to 8 hours",
+      "Battery with case: Apple up to 24 hours; Sony about 24 hours",
+      "Water resistance: Apple IP57; Sony IPX4"
     ]
   },
   "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
@@ -66,36 +66,36 @@
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-galaxy-buds-4-pro": {
-    "hash": "dde05baec37129ec",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall, especially for noise canceling. TechRadar and PCMag praise Bose for class-leading ANC. Pick the Samsung Galaxy Buds4 Pro if sound quality is your focus or if you have a recent Galaxy phone and want its Galaxy-only features at $249 instead of $299.",
+    "hash": "be2459c2424c484f",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall, 91 to 86, with class-leading ANC praised by TechRadar. Pick the Samsung Galaxy Buds4 Pro if sound quality is your main focus or you use a recent Galaxy phone, as Tom's Guide and Android Central rate them especially highly for Samsung users.",
     "differences": [
-      "Critic score: Bose 91/100, Samsung 87/100",
       "Price: Bose $299; Samsung $249",
       "Battery with ANC: Bose up to 6 hours; Samsung up to 6 hours",
-      "Fit and extras: Bose buds are large; Samsung's best features need a recent Galaxy phone"
+      "Critic score: Bose 91/100; Samsung 86/100",
+      "Water resistance: Bose IPX4; Samsung IP57"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-sony-wf-1000xm6": {
-    "hash": "8606dcf827ac2655",
-    "written": "2026-12-02",
-    "whichToGet": "They are about equally favored overall, with Bose at 91 and Sony at 90. Pick the Bose if top noise canceling matters most, a point praised by TechRadar. Pick the Sony if you want more detailed sound and longer battery life, though several reviews say fit can be fiddly.",
+    "hash": "fa39ba463594dafa",
+    "written": "2026-12-05",
+    "whichToGet": "They are about even overall, with Bose at 91 and Sony at 90, though more shared-review outlets scored Sony higher. Get the Bose if top noise canceling matters most, as Wired and PCMag praised its class-leading ANC. Get the Sony if you want more battery life and detailed, well-balanced sound, but fit can be fiddly.",
     "differences": [
       "Price: Bose $299; Sony $329.99",
       "Battery: Bose up to 6 hours; Sony up to 8 hours",
-      "Weight: Bose 0.016 lb per bud; Sony weight not listed",
-      "Both have IPX4 water resistance"
+      "Water resistance: both IPX4",
+      "Bluetooth: both 5.3 with multipoint"
     ]
   },
   "dell-xps-14-2026-vs-macbook-air-m5": {
-    "hash": "690b9149c8e80196",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Apple MacBook Air (M5, 2026). Critics favor it overall, 90 to 84, and Engadget and Wired still call it the pick for most people thanks to its speed, battery life, and keyboard. Choose the Dell XPS 14 (2026) if you want a 14-inch laptop with Intel Panther Lake performance or the tandem OLED option, but know keyboard and price complaints are common.",
+    "hash": "ef124d96d27d666a",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Apple MacBook Air (M5, 2026) if you want the critics' favorite overall. It scores higher overall, 90 to 84, and beat the Dell at 13 of 16 shared outlets; Engadget and Wired still call it the Mac most people should buy. Pick the Dell XPS 14 (2026) if you want a 14-inch laptop with Intel Panther Lake performance and the tandem OLED option, but many reviewers warn about its shallow keyboard.",
     "differences": [
-      "Price: Dell from $1,599.99; MacBook Air from $1,099",
-      "Weight: Dell 3.0 lb; MacBook Air 2.7 lb",
-      "Battery: Dell measured 20 hours video; MacBook Air up to 18 hours video",
-      "Display size: Dell 14-inch; MacBook Air 13.6-inch"
+      "Price: Dell from $1,599.99; Apple from $1,099",
+      "Weight: Dell 3.0 lb; Apple 2.7 lb",
+      "Battery: Dell 20 hours video in Wired test; Apple up to 18 hours video",
+      "Display size: Dell 14-inch; Apple 13.6-inch"
     ]
   },
   "dell-xps-14-2026-vs-zenbook-a16-x2": {
@@ -110,14 +110,14 @@
     ]
   },
   "dell-xps-16-2026-vs-dell-xps-14-2026": {
-    "hash": "89e07847910e4458",
-    "written": "2026-12-02",
-    "whichToGet": "Overall, critics rate them about the same, but slightly more outlets favor the XPS 14. Of the 12 outlets that reviewed both, 7 scored the XPS 14 higher and 5 picked the XPS 16, with Tom's Guide and PCMag among those favoring the 14. Get the XPS 14 for a lighter, lower-priced pick with very strong battery life, and the XPS 16 for a bigger 16-inch screen and praised battery life and performance.",
+    "hash": "fd1cebabf133de9a",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Dell XPS 14 (2026) if you want the safer pick. Critics rate both at 84/100 overall, but the XPS 14 won more head-to-head reviews, 7 to 5, with Tom's Guide and PCMag scoring it higher. Pick the XPS 16 for a bigger 16-inch screen and strong battery life in a still light build.",
     "differences": [
+      "Critic scores: both 84/100 overall; head-to-head, XPS 14 leads 7 reviews to 5",
       "Price: XPS 16 from $1,749.99; XPS 14 from $1,599.99",
-      "Weight: XPS 16 3.65 lb OLED; XPS 14 3.0 lb OLED",
-      "Display size: XPS 16 is 16-inch; XPS 14 is 14-inch",
-      "Battery: both 70Whr; Engadget got 11:53 on XPS 16, Wired got 20h video on XPS 14"
+      "Weight: XPS 16 starts at 3.65 lb OLED; XPS 14 at 3.0 lb OLED",
+      "Battery: both 70Whr; Engadget got 11h 53m on XPS 16, Wired got 20h video on XPS 14"
     ]
   },
   "dell-xps-16-2026-vs-thinkpad-x1-carbon-gen14": {
@@ -143,14 +143,14 @@
     ]
   },
   "fitbit-air-vs-fitbit-edge": {
-    "hash": "5a0b8f5bc58ad502",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Google Fitbit Air if you want the one critics favor overall. It has the higher weighted score, 84 to 80, and Tom's Guide praised its light, comfortable, distraction-free design. Pick the Google Fitbit Edge if you want a screen and stronger workout features, with CNET calling it a Goldilocks pick.",
+    "hash": "f729ab2e4985937a",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Google Fitbit Air if you want the one critics favor overall. It has the higher critic score, 84 to 80, and Tom's Guide praised its lightweight, comfortable, easy-to-use design. Pick the Google Fitbit Edge if you want a tracker with a screen and broader workout tools. PCMag praised its accurate health metrics and vibrant screen.",
     "differences": [
+      "Critic score: Air 84/100, Edge 80/100",
       "Price: Air $99.99; Edge From $179.99",
       "Battery: both rated up to 7 days",
-      "Display: Air none; Edge 1.34-inch display",
-      "GPS: Air uses phone GPS; Edge built-in GPS"
+      "Display: Air none; Edge 1.34-inch display"
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
@@ -187,14 +187,14 @@
     ]
   },
   "galaxy-buds-4-vs-galaxy-buds-4-pro": {
-    "hash": "2920806ca5516d4e",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Samsung Galaxy Buds4 Pro. Critics favor it by a wide margin overall, and TechRadar praised its sound and ANC. Pick the Buds4 if you want the lower $179 price and like an open fit with warm, bass-heavy sound, but Expert Reviews and others said the fit can be unstable.",
+    "hash": "dbdb4b4bc12c9eb9",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Samsung Galaxy Buds4 Pro. Critics favor it overall by a wide margin, and TechRadar and Expert Reviews both rated it much higher. Pick the Buds4 Pro if you want stronger ANC, more detailed sound, and a comfortable fit for most people. Pick the Buds4 if you want the open fit, warm bass-heavy sound, and the lower $179 price.",
     "differences": [
-      "Critic score: Buds4 72/100, Buds4 Pro 87/100",
-      "Price: Buds4 $179; Buds4 Pro $249",
-      "Battery: Buds4 6h buds, 30h case; Buds4 Pro 6h ANC, 26h case",
-      "Water resistance: Buds4 IP54; Buds4 Pro IP57"
+      "Critic score: Buds4 72/100, Buds4 Pro 86/100",
+      "Price: $179 vs $249",
+      "Battery with ANC: 5 hours vs up to 6 hours",
+      "Water resistance: IP54 vs IP57"
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-fe": {
@@ -264,14 +264,14 @@
     ]
   },
   "galaxy-s26-vs-galaxy-a57": {
-    "hash": "68bdcd666ddb3054",
-    "written": "2026-12-02",
-    "whichToGet": "They are about equally favored overall, with the Galaxy A57 edging the Galaxy S26 by score, 78 to 77. Get the S26 if you want a compact, light phone with fast performance, as PCMag and SamMobile praise. Get the A57 if you want a lower launch price, a bigger screen, and a polished mid-range pick critics often call a solid buy.",
+    "hash": "cd43a187e535ea25",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Galaxy S26 if you want the smaller, lighter phone and flagship-level speed. Get the Galaxy A57 if you want to spend less and prefer a larger screen and battery. Critics rate them about the same overall, though SamMobile was very positive on the A57 and Engadget said the S26 is a solid phone but too iterative.",
     "differences": [
       "Price: S26 from $899.99; A57 from $549",
-      "Size and weight: 6.3-inch, 167 g vs 6.7-inch, 179 g",
-      "Battery: 4,300mAh on S26 vs 5,000mAh on A57",
-      "Charging: 25W wired on S26 vs 45W wired on A57"
+      "Weight: S26 167 g; A57 179 g",
+      "Battery: S26 4,300mAh; A57 5,000 mAh",
+      "Screen size: S26 6.3-inch; A57 6.7-inch"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-fe": {
@@ -594,14 +594,14 @@
     ]
   },
   "macbook-pro-14-m5-vs-macbook-pro-16-m5": {
-    "hash": "985bff3cef698032",
-    "written": "2026-12-02",
-    "whichToGet": "Get the 16-inch if you need the most CPU and GPU power, a bigger screen, and newer connectivity. Critics rate them almost the same overall, but the 16-inch is newer, starts at $2,699, and adds Thunderbolt 5, Wi‑Fi 7, and Bluetooth 6; Tom's Guide praised its performance, while Macworld said many buyers should wait.",
+    "hash": "0a0354ea543c223e",
+    "written": "2026-12-05",
+    "whichToGet": "Get the 16-inch if you want the newer model and more screen, but critics rate these two about the same overall. The 14-inch stays the better fit for value and portability at $1,599, while the 16-inch starts at $2,699 and is heavier. Tom's Guide recommends the 16-inch for buyers coming from older models, while 14-inch reviews say M4 owners have little reason to upgrade.",
     "differences": [
-      "14-inch starts at $1,599; 16-inch starts at $2,699",
-      "14.2-inch, 3.4 lb vs 16.2-inch, 4.7 lb",
-      "M5 14-inch has Thunderbolt 4 and Wi‑Fi 6E; 16-inch has Thunderbolt 5 and Wi‑Fi 7",
-      "16-inch starts at 24GB RAM/1TB SSD; 14-inch starts at 16GB RAM/512GB SSD"
+      "Price: $1,599 vs $2,699",
+      "Weight: 3.4 lb vs 4.7 lb",
+      "Display size: 14.2-inch vs 16.2-inch",
+      "Battery claim: up to 24 hours vs up to 24 hours"
     ]
   },
   "macbook-pro-14-m5-vs-macbook-pro-with-proled-xdr-display": {
@@ -814,25 +814,25 @@
     ]
   },
   "sony-linkbuds-clip-vs-sony-wf-1000xm6": {
-    "hash": "fcd4614c284d7dbf",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Sony WF-1000XM6. Critics favor it by a wide margin overall, and CNET praised its sound, noise canceling, and voice calling. Pick the LinkBuds Clip if you want an open-ear clip-on fit with comfort and awareness, or the WF-1000XM6 if you want stronger sound and noise canceling and can accept a higher price and possible fit issues.",
+    "hash": "bb6c1d130e66c101",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Sony WF-1000XM6. Critics favor it by a wide margin overall, and CNET praised its performance across sound, noise canceling, and voice calling. Pick the LinkBuds Clip if you want an open-ear clip-on fit with light comfort and app customization, or the WF-1000XM6 if you want stronger all-round sound and noise canceling, though fit can be fiddly.",
     "differences": [
-      "WF-1000XM6 scored higher with critics: 90 vs 71",
-      "LinkBuds Clip is $229.99; WF-1000XM6 is $329.99",
-      "LinkBuds Clip is open-ear clip-on; WF-1000XM6 has noise cancelling",
-      "Battery claim: LinkBuds Clip 9h, 37h with case; WF-1000XM6 8h, 24h case"
+      "Price: LinkBuds Clip $229.99; WF-1000XM6 $329.99",
+      "Battery: 9h/37h case vs 8h/24h case",
+      "Weight: 6.4 g per earbud vs no earbud weight stated",
+      "Critic score: 71/100 vs 90/100"
     ]
   },
   "sony-wf-1000xm6-vs-galaxy-buds-4-pro": {
-    "hash": "15ee6e8d546cbb2f",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Sony WF-1000XM6 if you want the pair critics favor overall. It has the higher average score, 90 to 87, and won 7 of 11 shared reviews, with CNET and What Hi-Fi? rating it higher. Pick the Samsung Galaxy Buds4 Pro if you want the lower price, a more comfortable fit for most, or Galaxy-only features.",
+    "hash": "62bc5bccce8bb944",
+    "written": "2026-12-05",
+    "whichToGet": "Get the Sony WF-1000XM6 if you want the critics' overall pick. It has the higher average score, 90 to 86, and 9 of 13 outlets that reviewed both scored it higher, including CNET and What Hi-Fi?. Pick the Samsung Galaxy Buds4 Pro if you want the lower $249 price and are a Samsung user who will benefit from its Galaxy-focused features.",
     "differences": [
-      "Sony scored higher overall: 90 vs 87",
+      "Critic score: Sony 90/100, Samsung 86/100",
       "Price: Sony $329.99; Samsung $249",
       "Battery with ANC: Sony up to 8 hours; Samsung up to 6 hours",
-      "Samsung's best features need a recent Galaxy phone"
+      "Battery with case: Sony about 24 hours; Samsung 26 hours"
     ]
   },
   "sony-wh-1000xm6-vs-bose-qc-ultra-headphones-2": {
