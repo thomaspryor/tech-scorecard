@@ -175,6 +175,9 @@ Same as `image.sourceUrl` in `data/products.json`.
 | oura-ring-5                         | Oura           | https://ouraring.com/newsroom                                                                                                                                          |
 | airpods-5                           | Apple          | https://www.apple.com/newsroom/2026/09/apple-introduces-airpods-5-with-best-in-class-open-ear-active-noise-cancellation/                                               |
 | headphone-1-pro                     | Nothing        | https://us.nothing.tech/products/headphone-1-pro                                                                                                                       |
+| oneplus-buds-4                      | OnePlus        | https://www.oneplus.com/global/oneplus-buds-4 (caretaker 2026-12-05, after 15 days without a photo)                                                                    |
+| tcl-qm8k                            | TCL            | https://us.tcl.com/products/qm8k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv (angled product shot; caretaker 2026-12-05)                                    |
+| ricoh-gr-iv                         | Ricoh          | https://us.ricoh-imaging.com/product/gr-iv/ (caretaker 2026-12-05 replaced the auto-picked share image, which was mostly a GR logo)                                    |
 
 ## Daily refresh
 

@@ -8037,7 +8037,14 @@
       ]
     },
     "autoAdded": "2026-11-20",
-    "backfilled": "2026-11-20"
+    "backfilled": "2026-11-20",
+    "image": {
+      "src": "/images/products/oneplus-buds-4/main.webp",
+      "thumb": "/images/products/oneplus-buds-4/thumb.webp",
+      "alt": "OnePlus Buds 4 earbuds and charging case",
+      "credit": "OnePlus",
+      "sourceUrl": "https://www.oneplus.com/global/oneplus-buds-4"
+    }
   },
   {
     "id": "tcl-qm8k",
@@ -8114,7 +8121,14 @@
       ]
     },
     "autoAdded": "2026-11-20",
-    "backfilled": "2026-11-20"
+    "backfilled": "2026-11-20",
+    "image": {
+      "src": "/images/products/tcl-qm8k/main.webp",
+      "thumb": "/images/products/tcl-qm8k/thumb.webp",
+      "alt": "TCL QM8K TV",
+      "credit": "TCL",
+      "sourceUrl": "https://us.tcl.com/products/qm8k-series-qd-mini-led-qled-4k-uhd-smart-tv-with-google-tv"
+    }
   },
   {
     "id": "insta360-luna-ultra",
@@ -9075,9 +9089,9 @@
     "image": {
       "src": "/images/products/ricoh-gr-iv/main.webp",
       "thumb": "/images/products/ricoh-gr-iv/thumb.webp",
-      "alt": "Ricoh GR IV, official Ricoh photo",
+      "alt": "Ricoh GR IV camera, front view",
       "credit": "Ricoh",
-      "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/"
+      "sourceUrl": "https://us.ricoh-imaging.com/product/gr-iv/"
     }
   },
   {
