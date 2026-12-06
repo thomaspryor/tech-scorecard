@@ -9404,6 +9404,13 @@
       ]
     },
     "autoAdded": "2026-12-06",
-    "backfilled": "2026-12-06"
+    "backfilled": "2026-12-06",
+    "image": {
+      "src": "/images/products/dji-osmo-action-6/main.webp",
+      "thumb": "/images/products/dji-osmo-action-6/thumb.webp",
+      "alt": "DJI Osmo Action 6, official DJI press photo",
+      "credit": "DJI",
+      "sourceUrl": "https://www.dji.com/osmo-action-6"
+    }
   }
 ]
