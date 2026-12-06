@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-04",
+  "lastRun": "2026-12-06",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -23,7 +23,7 @@
       "pausedUntil": null
     },
     "earbuds": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "tv": {
@@ -45,6 +45,8 @@
     "nothing-ear-3a": "2026-11-25",
     "oppo-find-x10-pro-max": "2026-11-29",
     "huawei-freebuds-pro-5": "2026-12-05",
-    "motorola-signature-27": "2026-12-05"
+    "motorola-signature-27": "2026-12-05",
+    "acer-predator-atlas-8": "2026-12-06",
+    "hasselblad-x2d-ii-100c": "2026-12-06"
   }
 }

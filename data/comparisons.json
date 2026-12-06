@@ -99,14 +99,14 @@
     ]
   },
   "dell-xps-14-2026-vs-zenbook-a16-x2": {
-    "hash": "fd2eee8b94c99205",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Asus Zenbook A16 overall. It has the higher critic score, 87 to 84, and outlets like Expert Reviews and Trusted Reviews were especially strong on it. Pick the Dell XPS 14 if you want a smaller 14-inch laptop and lower entry price at $1,599.99. Pick the Asus if you want a lighter 16-inch laptop, more included memory and storage, and more ports, but keep Windows on Arm compatibility in mind.",
+    "hash": "1d0b53c80c215d39",
+    "written": "2026-12-06",
+    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate it higher, 87 to 84, and outlets like Expert Reviews and Trusted Reviews were especially positive. Pick the Dell XPS 14 if you want a smaller 14-inch laptop and critics' praised Panther Lake performance; pick the Asus if you want a lighter big-screen 16-inch with a 3K OLED and 48GB RAM.",
     "differences": [
-      "Dell starts at $1,599.99; Asus is $1,699.99",
-      "Dell is 14-inch and about 3.0 lb; Asus is 16-inch and 2.65 lb",
-      "Dell has 16GB or 32GB and 512GB or 1TB; Asus has 48GB and 1TB",
-      "Dell has 3x Thunderbolt 4; Asus has 2x USB4, USB-A, HDMI 2.1, and SD"
+      "Critic score: Dell 84/100, Asus 87/100",
+      "Price: Dell from $1,599.99; Asus $1,699.99",
+      "Weight: Dell 3.0 lb OLED or 3.05 lb LCD; Asus 2.65 lbs",
+      "Display: Dell 14-inch; Asus 16-inch"
     ]
   },
   "dell-xps-16-2026-vs-dell-xps-14-2026": {
@@ -395,6 +395,17 @@
       "Z Fold 8 is 201g; Z Fold 8 Ultra is 215g"
     ]
   },
+  "insta360-luna-ultra-vs-insta360-x6": {
+    "hash": "bcfd1e09eea70118",
+    "written": "2026-12-06",
+    "whichToGet": "Critics rate them about the same overall, though 5 of 8 outlets that reviewed both scored the Luna Ultra higher. Get the Luna Ultra if you want a versatile gimbal camera for vlogging and solo shooting, with strong praise from PCMag and Tom's Guide. Get the X6 if you want a consumer 360 camera with top image quality and low-light results.",
+    "differences": [
+      "Price: Luna Ultra $769.99; X6 $699.99",
+      "8K video: Luna Ultra 30fps; X6 50fps",
+      "Storage: both have 47GB internal, expandable via microSD",
+      "Screen: Luna Ultra 2-inch; X6 2.3-inch"
+    ]
+  },
   "ipad-air-m4-vs-ipad-mini-8th-gen": {
     "hash": "d82234dea50db536",
     "written": "2026-12-02",
@@ -572,14 +583,14 @@
     ]
   },
   "macbook-pro-14-m5-vs-dell-xps-14-2026": {
-    "hash": "91947bab8ba0f4b5",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Apple MacBook Pro 14-inch (M5) if you want the critics' overall pick. It scores higher overall, 89 to 84, and 9 of 12 outlets that reviewed both scored it higher; The Verge called it a powerful new machine. Pick the Dell XPS 14 (2026) if you want a lighter 14-inch laptop; Tom's Guide called it a welcome return.",
+    "hash": "0037f5a6bedeff3b",
+    "written": "2026-12-06",
+    "whichToGet": "Get the Apple MacBook Pro 14-inch (M5) if you want the critics' favorite overall. It has the higher average score, 89 to 84, and 9 of 12 outlets scored it higher. Pick the Dell XPS 14 (2026) if you want a lighter 14-inch laptop with strong Panther Lake performance and a praised OLED option, though Engadget said its keyboard hurts daily use.",
     "differences": [
       "Critic score: Apple 89/100, Dell 84/100",
-      "Starting price: Apple $1599, Dell $1,599.99",
-      "Weight: Apple 3.4 lb, Dell 3.0 lb OLED or 3.05 lb LCD",
-      "Battery: Apple up to 24 hours video streaming, Dell 20 hours video playback"
+      "Price: Apple from $1,599; Dell from $1,599.99",
+      "Weight: Apple 3.4 lb; Dell 3.0 lb OLED, 3.05 lb LCD",
+      "Battery: Apple up to 24 hours video; Dell measured 20 hours video on OLED"
     ]
   },
   "macbook-pro-14-m5-vs-macbook-air-m5": {
@@ -649,14 +660,14 @@
     ]
   },
   "oneplus-15-vs-oneplus-15r": {
-    "hash": "b2cd90ddc61c6952",
-    "written": "2026-12-02",
-    "whichToGet": "Get the OnePlus 15. Critics favor it overall, 86 to 80, and 5 of 8 outlets that reviewed both scored it higher, including TechRadar and Trusted Reviews. Pick it if you want the stronger all-around flagship, especially for battery life and performance; choose the OnePlus 15R if you want to spend less and mainly care about speed and two-day battery life.",
+    "hash": "fe2bc3d5b959fb0a",
+    "written": "2026-12-06",
+    "whichToGet": "Get the OnePlus 15. Critics favor it overall, 86 vs 80, and 7 of 10 outlets that reviewed both scored it higher, including TechRadar and Trusted Reviews. Pick the 15 for the stronger all-round flagship value, especially battery and performance; pick the 15R if you want to spend less and mainly care about battery life, speed, and a 165Hz display.",
     "differences": [
-      "OnePlus 15 starts at $899; OnePlus 15R starts at $699.99",
-      "OnePlus 15 has a 50MP 3.5x telephoto; 15R has no telephoto lens",
-      "OnePlus 15 has 50W wireless charging; 15R has no wireless charging",
-      "OnePlus 15: 6.78-inch, 211g; OnePlus 15R: 6.83-inch, 213g/219g"
+      "Price: OnePlus 15 from $899; OnePlus 15R starts at $699.99",
+      "Battery: 7,300mAh on OnePlus 15; 7,400mAh on OnePlus 15R",
+      "Weight: 211 g on OnePlus 15; 213g or 219g on OnePlus 15R",
+      "Rear cameras: 50MP+50MP+50MP vs 50MP+8MP"
     ]
   },
   "pixel-10-pro-fold-vs-pixel-11-pro-fold": {

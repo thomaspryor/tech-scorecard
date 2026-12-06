@@ -9168,7 +9168,14 @@
         "#e3e8f3"
       ]
     },
-    "autoAdded": "2026-12-04"
+    "autoAdded": "2026-12-04",
+    "image": {
+      "src": "/images/products/acer-predator-atlas-8/main.webp",
+      "thumb": "/images/products/acer-predator-atlas-8/thumb.webp",
+      "alt": "Acer Predator Atlas 8, official Acer photo",
+      "credit": "Acer",
+      "sourceUrl": "https://news.acer.com/acer-expands-gaming-portfolio-with-predator-atlas-8-handheld-powered-by-intel"
+    }
   },
   {
     "id": "hasselblad-x2d-ii-100c",
@@ -9246,5 +9253,157 @@
     },
     "autoAdded": "2026-12-04",
     "backfilled": "2026-12-04"
+  },
+  {
+    "id": "gopro-mission-1-pro",
+    "slug": "gopro-mission-1-pro",
+    "name": "GoPro Mission 1 Pro",
+    "brand": "GoPro",
+    "category": "camera",
+    "releaseDate": "2026-05-28",
+    "launchPrice": 699.99,
+    "officialUrl": "https://gopro.com/en/us/shop/cameras/buy/mission-1-pro/CHDHW-011-master.html",
+    "criticsTake": "Reviewers say the Mission 1 Pro delivers some of the best action-cam video quality available, with strong low-light performance, effective stabilization, and very high frame rates. They also note that it is heavier than some rivals and expensive for this category.",
+    "loved": [
+      "8K60 and 4K240 video",
+      "Strong low-light image quality",
+      "Effective digital stabilization",
+      "Long battery life"
+    ],
+    "gripes": [
+      "High price",
+      "Heavier than rivals",
+      "No add-on lens support",
+      "No built-in storage"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "Type 1 50MP CMOS"
+      },
+      {
+        "label": "Video",
+        "value": "Up to 8K60 and 4K240"
+      },
+      {
+        "label": "Open Gate",
+        "value": "8K30 in 4:3 open gate"
+      },
+      {
+        "label": "Lens view",
+        "value": "156-degree field of view"
+      },
+      {
+        "label": "Waterproofing",
+        "value": "Waterproof to 66 feet"
+      },
+      {
+        "label": "Battery life",
+        "value": "Close to two hours at 4K60 without overheating"
+      },
+      {
+        "label": "Displays",
+        "value": "1.4-inch front LCD and 2.59-inch rear OLED"
+      },
+      {
+        "label": "Storage",
+        "value": "1 microSDXC card slot"
+      },
+      {
+        "label": "Price",
+        "value": "From $699.99"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-06",
+    "backfilled": "2026-12-06",
+    "image": {
+      "src": "/images/products/gopro-mission-1-pro/main.webp",
+      "thumb": "/images/products/gopro-mission-1-pro/thumb.webp",
+      "alt": "GoPro Mission 1 Pro, official GoPro photo",
+      "credit": "GoPro",
+      "sourceUrl": "https://gopro.com/en/us/shop/cameras/buy/mission-1-pro/CHDHW-011-master.html"
+    }
+  },
+  {
+    "id": "dji-osmo-action-6",
+    "slug": "dji-osmo-action-6",
+    "name": "DJI Osmo Action 6",
+    "brand": "DJI",
+    "category": "camera",
+    "releaseDate": "2025-11-18",
+    "launchPrice": 436,
+    "officialUrl": "https://www.dji.com/osmo-action-6",
+    "criticsTake": "Reviewers describe the DJI Osmo Action 6 as a strong action camera with standout low-light performance, long battery life, and flexible framing from its square sensor. They also note that its app and cloud features trail GoPro, and that its lower resolution and some feature limits can matter depending on how you shoot.",
+    "loved": [
+      "Clean low-light video",
+      "Square sensor for horizontal and vertical crops",
+      "Very good battery life",
+      "Front and rear touchscreens"
+    ],
+    "gripes": [
+      "Lower resolution than some rivals",
+      "App and cloud features behind GoPro",
+      "Manual aperture control is limited",
+      "Smartphones are better in low light",
+      "Zoom can't be activated while filming"
+    ],
+    "specs": [
+      {
+        "label": "Video",
+        "value": "Up to 4K120 and 8K30 recording"
+      },
+      {
+        "label": "Sensor",
+        "value": "1/1.1-inch square CMOS sensor with 38MP resolution"
+      },
+      {
+        "label": "Lens",
+        "value": "Variable aperture F2 to F4 lens"
+      },
+      {
+        "label": "Aspect ratios",
+        "value": "Supports 16:9, 4:3, and 1:1"
+      },
+      {
+        "label": "Displays",
+        "value": "Front and rear touch displays"
+      },
+      {
+        "label": "Storage",
+        "value": "50GB internal storage plus microSDXC card support"
+      },
+      {
+        "label": "Waterproofing",
+        "value": "Waterproof to 65.6 feet without an external housing"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi, Bluetooth, and USB-C"
+      },
+      {
+        "label": "Price",
+        "value": "From $436"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-06",
+    "backfilled": "2026-12-06"
   }
 ]

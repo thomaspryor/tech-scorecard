@@ -39487,5 +39487,320 @@
     },
     "scoreReason": "Comfort and battery improve meaningfully, but high price, subscription, and limited upgrade value temper enthusiasm.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-15r",
+    "outletId": "phonearena",
+    "critic": "Peter Kostadinov",
+    "url": "https://www.phonearena.com/reviews/oneplus-15r-review_id7790",
+    "date": "2026-01-08",
+    "rating": "7.2/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "Sure, it does cut some corners in comparison with its predecessor while also increasing the price tag, but viewed in.a vacuum, it's one that you should consider if your budget is around $800.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Solid option around $800, but price increase and cut corners temper the recommendation.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "oneplus-15r",
+    "outletId": "tech-advisor",
+    "critic": "Alex Walker-Todd",
+    "url": "https://www.techadvisor.com/article/3005763/oneplus-15r-review.html",
+    "date": "2025-12-22",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "In classic OnePlus style, the OnePlus 15R is a high-performance phone tailored to gaming, backed by excellent longevity and a clean user experience with genuinely handy AI additions.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 81
+    },
+    "scoreReason": "Strong praise for performance, battery, and software, with notable but mostly minor compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-luna-ultra",
+    "outletId": "forbes",
+    "critic": "Ben Sin",
+    "url": "https://www.forbes.com/sites/bensin/2026/06/11/insta360-luna-ultra-review-a-game-changing-camera-that-can-dethrone-dji/",
+    "date": "2026-06-11",
+    "rating": null,
+    "score": 93,
+    "scoreSource": "text",
+    "excerpt": "Whatever the case, the first real alternative to the DJI Pocket is here, and it has exceeded all my expectations.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 90,
+      "gemini": 95
+    },
+    "scoreReason": "Exceeded expectations with game-changing remote screen, excellent optics, and replaced his main camera for everyday shooting.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-pad-go-2",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/oneplus-pad-go-2-review",
+    "date": "2025-12-19",
+    "rating": "4/5",
+    "score": 87,
+    "scoreSource": "rating",
+    "excerpt": "For most people looking for a capable Android tablet without iPad money, the OnePlus Pad Go 2 is an easy recommendation.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 88
+    },
+    "scoreReason": "Strongly recommended for most buyers, with minor compromises in charging, cameras, and high-end gaming.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-pad-go-2",
+    "outletId": "tech-advisor",
+    "critic": "Luke Baker",
+    "url": "https://www.techadvisor.com/article/3006785/oneplus-pad-go-2-review.html",
+    "date": "2025-12-17",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The OnePlus Pad Go 2 is a capable tablet at a very affordable price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Very positive on display, battery, software and value, with notable gaming, camera and charging compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://uk.pcmag.com/cameras-1/165518/gopro-mission-1-pro",
+    "date": "2026-06-11",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "The GoPro Mission 1 Pro delivers outstanding video, extreme slow-motion effects, and the virtually indestructible construction we expect from the brand.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent video and battery life, but the high price and some feature omissions temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "toms-guide",
+    "critic": "Peter Wolinski",
+    "url": "https://www.tomsguide.com/cameras-photography/gopro-action-cameras/gopro-mission-1-pro-review",
+    "date": "2026-05-29",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The M1 Pro's core video and audio performance is excellent, but crucially, this is a camera that gives professionals a level of versatility otherwise unseen in the action camera market.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Exceptional video, audio, battery and pro features; only meaningful drawback is the high price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "engadget",
+    "critic": "Steve Dent",
+    "url": "https://www.engadget.com/2180965/gopro-mission-1-pro-review/",
+    "date": "2026-05-26",
+    "rating": "8.7/10",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "After testing the Mission 1 Pro, though, I believe that the higher quality will easily be worth the extra cash for certain action shooters.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 82
+    },
+    "scoreReason": "Excellent video quality and battery life, but high price and no internal storage limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "forbes",
+    "critic": "Prakhar Khanna",
+    "url": "https://www.forbes.com/sites/prakharkhanna/2026/07/13/i-took-the-gopro-mission-1-pro-on-three-trips-and-i-didnt-want-to-put-it-down/",
+    "date": "2026-07-13",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "The Mission 1 Pro is GoPro's best action camera yet.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Best GoPro yet with major upgrades and strong praise, but expensive with a few usability drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "wired",
+    "critic": "Scott Gilbertson",
+    "url": "https://www.wired.com/review/gopro-mission-1-pro/",
+    "date": "2026-07-25",
+    "rating": "9/10",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Mission 1 Pro blows every other action camera out of the water and will deliver footage that no other action camera can match.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended as the best action camera, with caveats about price and post-processing needs.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "techradar",
+    "critic": "Peter Fenech",
+    "url": "https://www.techradar.com/cameras/action-cameras/dji-osmo-action-6-review",
+    "date": "2025-11-18",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "With the Osmo Action 6, DJI cements its position as a real threat to GoPro’s dominance in the action camera market.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for image quality, usability and stabilization, with only modest ecosystem and voice-control caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://me.pcmag.com/en/cameras-1/36826/dji-osmo-action-6",
+    "date": "2026-04-29",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The DJI Osmo Action 6 is one of the best small video cameras for action sports, and its square format recording is ideal for content creators and vloggers.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended with excellent video, battery, and creator-friendly format, despite some minor feature and low-light caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "toms-guide",
+    "critic": "Peter Wolinski",
+    "url": "https://www.tomsguide.com/cameras-photography/gopro-action-cameras/dji-osmo-action-6-review",
+    "date": "2026-02-20",
+    "rating": "5/5",
+    "score": 100,
+    "scoreSource": "rating",
+    "excerpt": "Whether you’re a pro, a content creator or just a casual shooter, there really isn’t a better action camera out there.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 99,
+      "gemini": 100
+    },
+    "scoreReason": "Extremely enthusiastic, calls it the best all-round action camera, with only minor drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "engadget",
+    "critic": null,
+    "url": "https://www.engadget.com/cameras/dji-osmo-action-6-review-an-action-camera-that-excels-in-low-light-143027343.html",
+    "date": "2025-11-21",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "These are all great choices, but if low-light capability is more important than resolution, choose the Osmo Action 6.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Innovative and best for low light, but lower resolution and limited aperture control hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "wired",
+    "critic": "Scott Gilbertson",
+    "url": "https://www.wired.com/review/dji-action-6/",
+    "date": "2026-01-16",
+    "rating": "8/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "If I had to do that right now, the Osmo Action 6 would be my pick for its low light performance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Strong recommendation with standout low-light gains, tempered by support uncertainty and a few feature limitations.",
+    "scoredFromFullText": true
   }
 ]
