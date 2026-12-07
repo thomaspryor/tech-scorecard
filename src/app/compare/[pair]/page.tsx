@@ -291,12 +291,14 @@ function ProductSide({ product }: { product: ScoredProduct }) {
   const tier = getScoreTier(product.criticScore);
   const price = formatPrice(product.launchPrice);
   return (
-    <Link href={`/product/${product.slug}/`} className="card flex flex-col p-3 hover:border-ink sm:p-4">
+    <Link href={`/product/${product.slug}/`} className="card flex min-w-0 flex-col p-3 hover:border-ink sm:p-4">
       <div className="overflow-hidden rounded-lg border border-line">
         <ProductImage product={product} className="aspect-4/3 w-full" />
       </div>
-      <p className="mt-3 text-sm font-bold leading-snug text-ink sm:text-base">{product.name}</p>
-      <div className="mt-2 flex items-center gap-2.5">
+      <p className="mt-3 text-sm font-bold leading-snug text-ink wrap-break-word hyphens-auto sm:text-base">
+        {product.name}
+      </p>
+      <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1">
         <ScoreBadge score={product.criticScore} size="sm" />
         <div className="min-w-0">
           <p className={`text-sm font-bold leading-tight ${tier.textClass}`}>{tier.label}</p>

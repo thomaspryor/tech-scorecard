@@ -40,3 +40,5 @@ jobs:
         run: npm run build
         env:
           NEXT_TELEMETRY_DISABLED: 1
+      - name: No page scrolls sideways on a 320px phone
+        run: npx playwright install --with-deps chromium && npm run check:phone

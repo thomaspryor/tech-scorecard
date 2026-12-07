@@ -16,7 +16,8 @@
     "test:watch": "vitest",
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "check:phone": "node scripts/check-phone-width.js"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",
@@ -31,6 +32,7 @@
     "@types/react": "^19.3.3",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.6",
+    "playwright": "1.63.0",
     "postcss": "^8.5.34",
     "prettier": "^3.10.1",
     "sharp": "^0.35.5",
