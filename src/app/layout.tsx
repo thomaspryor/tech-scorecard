@@ -44,8 +44,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={inter.variable}>
       <body className="min-h-screen font-sans">
         <JsonLd data={[websiteLd, organizationLd]} />
+        {/* Keyboard and screen-reader users jump past the header. Hidden until focused.
+            Ported from Broadway Scorecard (BRO-8463): <main> needs tabIndex={-1} so focus
+            really moves there, and scroll-mt-16 so the sticky 64px header does not cover it. */}
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:inline-flex focus:min-h-11 focus:items-center focus:rounded-lg focus:bg-ink focus:px-4 focus:text-white"
+        >
+          Skip to main content
+        </a>
         <Header />
-        <main>{children}</main>
+        <main id="main-content" tabIndex={-1} className="scroll-mt-16 focus:outline-none">
+          {children}
+        </main>
         <Footer />
         <Analytics />
         <PostHogAnalytics />
