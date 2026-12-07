@@ -25,6 +25,10 @@ squash-merge it yourself, confirm the production deploy is READY on Vercel).
 - If an API key is rejected (401/403 from OpenAI or Gemini), only the owner can fix that. Report it with
   the last-line format below.
 
+- **CI red on main after a refresh push** with "scroll sideways" in the `No page scrolls sideways on a 320px
+phone` step: a new product's name or text is too wide for a 320px phone. The refresh deploys before CI
+  runs, so the page is already live. Fix the layout (not the data), land it, and confirm the step is green.
+
 ## 2. Pull requests nobody is merging
 
 - **Dependabot PRs**: `dependabot-merge.yml` merges these once CI passes. If one is red, find out why.
