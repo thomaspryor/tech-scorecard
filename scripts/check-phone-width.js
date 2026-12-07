@@ -26,10 +26,16 @@ const TYPES = /** @type {Record<string,string>} */ ({
 
 /** Serves out/ the way Vercel does with trailingSlash: /a/ -> out/a/index.html. */
 const server = http.createServer((req, res) => {
-  let p = decodeURIComponent((req.url || '/').split('?')[0]);
+  let p;
+  try {
+    p = decodeURIComponent((req.url || '/').split('?')[0]);
+  } catch {
+    res.writeHead(400).end();
+    return;
+  }
   if (p.endsWith('/')) p += 'index.html';
   const file = path.join(OUT, path.normalize(p));
-  if (!file.startsWith(OUT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
+  if (!file.startsWith(OUT + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
     res.writeHead(404).end();
     return;
   }
