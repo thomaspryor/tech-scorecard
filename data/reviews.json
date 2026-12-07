@@ -39802,5 +39802,383 @@
     },
     "scoreReason": "Strong recommendation with standout low-light gains, tempered by support uncertainty and a few feature limitations.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/motorola-signature-27-review",
+    "date": "2026-12-07",
+    "rating": "5/5",
+    "score": 92,
+    "scoreSource": "rating",
+    "excerpt": "Once that first discount hits, the Signature 27 is an easy recommendation.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 91
+    },
+    "scoreReason": "Outstanding hardware, but very high price and update trust concerns make waiting for a discount wiser.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "t3",
+    "critic": "Mat Gallagher",
+    "url": "https://www.t3.com/tech/laptops/macbook-pro-proled-m5-pro-review",
+    "date": "2026-12-07",
+    "rating": "5/5",
+    "score": 99,
+    "scoreSource": "rating",
+    "excerpt": "If you want a top-spec MacBook, this is the one to go for.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 100
+    },
+    "scoreReason": "Strongly enthusiastic, recommends it as the top-spec MacBook despite minor touch and accessory caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "forbes",
+    "critic": "Ben Sin",
+    "url": "https://www.forbes.com/sites/bensin/2026/11/30/the-best-thing-about-the-macbook-pro-proled-xdr-may-not-be-the-screen/",
+    "date": "2026-11-30",
+    "rating": null,
+    "score": 93,
+    "scoreSource": "text",
+    "excerpt": "And this laptop is the best of the best.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 90,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding display, lighter design, huge power and battery life, with only minor touchscreen and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "digital-camera-world",
+    "critic": "Ian Evenden",
+    "url": "https://www.digitalcameraworld.com/tech/laptops/macbook-pro-16-proled-xdr-display-review",
+    "date": "2026-12-07",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "One day, perhaps, all MacBooks will be like this, but for now it’s an expensive, premium addition to the range.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent screen, speed and battery life, but touchscreen usefulness and very high price temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "evening-standard",
+    "critic": "David Phelan",
+    "url": "https://www.standard.co.uk/shopping/esbest/gadgets-tech/apple-macbook-pro-oled-review-b1303707.html",
+    "date": "2026-11-06",
+    "rating": null,
+    "score": 98,
+    "scoreSource": "text",
+    "excerpt": "This is an expensive laptop, but it looks astonishing, performs at speed and just keeps going.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 100
+    },
+    "scoreReason": "Reviewer calls it the best laptop out there, praising display, speed, battery and design despite high price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-macbook-pro-14-inch-m6",
+    "outletId": "expert-reviews",
+    "critic": "Jonathan Bray",
+    "url": "https://www.expertreviews.co.uk/technology/laptops/14-inch-macbook-pro-m6-2026-review",
+    "date": "2026-12-07",
+    "rating": "4/5",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "If you need a new mobile creative workhorse and you can stomach the price rise, you won't go far wrong with it.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent laptop, but steep price hike and advice to wait heavily temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "the-shortcut",
+    "critic": "Kevin Lee",
+    "url": "https://theshortcut.com/p/gopro-mission-1-pro-review",
+    "date": "2026-05-26",
+    "rating": "80/100",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The GoPro Mission 1 Pro is a fantastic pocket cinema camera, but it isn’t the everything camera I was hoping for.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent video and durability, but poor photos keep it from being an all-around camera.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "amateur-photographer",
+    "critic": "Jon Stapley",
+    "url": "https://amateurphotographer.com/review/dji-osmo-action-6-review/",
+    "date": "2026-09-26",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The DJI Osmo Action 6 further refines a winning formula, resulting in an attractive action camera that strikes an impressive balance between capability and ease of use.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended as the action camera to beat, with only minor nitpicks and feature omissions.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "digital-camera-world",
+    "critic": "Adam Juniper",
+    "url": "https://www.digitalcameraworld.com/cameras/action-cameras/dji-osmo-action-6-review",
+    "date": "2025-11-18",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The Osmo Action 6 is much more 'pro' than its predecessor, with almost every feature you could ask for in this camera category.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Outstanding action camera with broad praise; only minor concerns about US availability and long-term aperture durability.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17",
+    "outletId": "the-independent",
+    "critic": "David Phelan",
+    "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/phones-accessories/apple-iphone-17-review-b2829052.html",
+    "date": "2025-09-19",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "This year, it’s easy to say that the most affordable phone in the iPhone 17 series is the best value, as well as being a sensational phone.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 99
+    },
+    "scoreReason": "Major upgrade with strong praise, great value, and only minor compromises versus Pro models.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17",
+    "outletId": "evening-standard",
+    "critic": "David Phelan",
+    "url": "https://www.standard.co.uk/shopping/esbest/gadgets-tech/phones/iphone-17-review-apple-smartphone-b1248182.html",
+    "date": "2025-09-18",
+    "rating": null,
+    "score": 91,
+    "scoreSource": "text",
+    "excerpt": "For most, this is the ideal smartphone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent upgrade with standout display, cameras, speed and battery, with only minor missing Pro features.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17-pro",
+    "outletId": "appleinsider",
+    "critic": "Andrew O'Hara",
+    "url": "https://appleinsider.com/articles/25/12/17/iphone-17-pro-review-three-months-later-still-fresh",
+    "date": "2025-12-17",
+    "rating": "4.5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "It's still the best choice and balance of size, cost, battery life, and features.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Strong enthusiasm and few complaints, though some buyers can skip if upgrading from recent models.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "momentum-true-wireless-5",
+    "outletId": "ecoustics",
+    "critic": "Aaron Sigal",
+    "url": "https://www.ecoustics.com/reviews/sennheiser-momentum-true-wireless-5/",
+    "date": "2026-10-21",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "The Sennheiser MOMENTUM True Wireless 5 is a capable and thoroughly convincing flagship wireless earbud, delivering meaningful improvements in sound quality, features, and design over its predecessor.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 87,
+      "gemini": 92
+    },
+    "scoreReason": "Strongly praised sound, features, comfort, and replaceable batteries, with only moderate ANC and treble caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "momentum-true-wireless-5",
+    "outletId": "techradar",
+    "critic": "Simon Cocks",
+    "url": "https://www.techradar.com/audio/earbuds-airpods/sennheisers-eco-conscious-addition-to-the-momentum-true-wireless-5-earbuds-is-commendable-but-their-sound-alone-makes-them-the-buds-to-beat",
+    "date": "2026-09-27",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The Momentum True Wireless 5 deliver all the right upgrades over their predecessors to become the new premium champions with terrific sound quality, sleek looks, comfortable fit, competitive ANC, handy features, and longevity by design.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Exceptional sound, features, comfort, and repairability; only minor ANC and fit caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "momentum-true-wireless-5",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/sennheiser-momentum-true-wireless-5-review/",
+    "date": "2026-09-03",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "This is easily a strong contender for best \"all-in-one\" package, especially if sound quality is your top priority.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Excellent sound and big improvements, with only minor caveats on price, bass tuning, ANC, and mic quality.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-3a",
+    "outletId": "soundguys",
+    "critic": "Christian Thomas",
+    "url": "https://www.soundguys.com/nothing-ear-3a-review-159720/",
+    "date": "2026-07-17",
+    "rating": "8/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Nothing Ear (3a) is exactly what you should expect for spending $99, and that’s high praise coming from me.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong value and features, with solid overall performance, but default tuning needs adjustment and minor quirks remain.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-air",
+    "outletId": "slashgear",
+    "critic": "Adam Doud",
+    "url": "https://www.slashgear.com/1979458/iphone-air-review-2025/",
+    "date": "2025-09-26",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "Beyond that, there is no reason to not buy this phone, and I would argue that the design and the novelty are very good reasons to buy this phone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Strong praise for design and usability, with major battery compromise and a few camera feature limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "viture-beast",
+    "outletId": "pocket-tactics",
+    "critic": "Sam Comrie",
+    "url": "https://www.pockettactics.com/viture-beast-xr-glasses-review",
+    "date": "2026-12-07",
+    "rating": "8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The VITURE Beast XR glasses offer a genuinely exciting way to experience your favorite games, combining a huge 174-inch virtual display with impressive Micro-OLED visuals, spatial audio, and excellent versatility.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for immersion and versatility, but high cost and comfort limits narrow its appeal.",
+    "scoredFromFullText": true
   }
 ]
