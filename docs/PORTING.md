@@ -136,7 +136,7 @@ Plain English, no em dashes. Never invent data or results.
 
 ## Port log
 
-Last reviewed through: 2026-11-30 (Broadwayscore main `39d3a2ebd`).
+Last reviewed through: 2026-12-07 (Broadwayscore main `6b0f6b89b`).
 
 | Date       | Broadway change                                     | Tech Scorecard change                                                                      |
 | ---------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -148,6 +148,7 @@ Last reviewed through: 2026-11-30 (Broadwayscore main `39d3a2ebd`).
 | 2026-11-16 | 44px touch targets (global link rule, 2026-11-04)   | review cards: "Full review" link is 44px tall (was 16px)                                   |
 | 2026-11-23 | BRO-5984 PostHog reverse proxy                      | analytics go through `/ingest` on this site; CSP no longer allows posthog.com (#49, #50)   |
 | 2026-11-30 | BRO-8387 cramped phone filter controls, 44px rule   | sort labels and category chips 44px tall (were 16-42px); `test/touch-targets.test.ts`      |
+| 2026-12-07 | BRO-8463 skip link (focusable `<main>`)             | "Skip to main content" link, first Tab stop, 44px; `test/skip-link.test.ts`                |
 
 ## Catch-up inventory (2026-09-22 to 2026-10-22)
 
@@ -251,3 +252,23 @@ No commit carried a `PORT-TECH:` line and no Linear card had the `port-tech` lab
 | BRO-8463 "Skip to main content" does nothing on phones (open, Todo) | watch          | this site has no skip link; revisit once Broadway settles how its own should behave |
 
 Counts: 9 candidates. 1 ported, 1 already done, 6 do not apply, 1 watch.
+
+## Review 2026-12-07 (Broadway commits 2026-11-30 to 2026-12-07)
+
+About 11,500 commits on Broadway main, 1,628 by people or sessions; 28 of those touched site code
+(`src`, `public`, config). No commit carried a `PORT-TECH:` line and no Linear card had the
+`port-tech` label. No open Broadway card on SEO, performance, accessibility, mobile or security.
+
+| Broadway change                                                    | Verdict        | Why                                                                              |
+| ------------------------------------------------------------------ | -------------- | -------------------------------------------------------------------------------- |
+| BRO-8463 "Skip to main content" (last week's watch item, now Done) | ported         | live check: this site had no skip link; Broadway settled on a focusable `<main>` |
+| BRO-8416 bundle size check (lazy chunks in My Shows, diary)        | does not apply | accounts features this site lacks                                                |
+| BRO-8650 tour city picker poster fallback                          | does not apply | no tours or posters                                                              |
+| BRO-8417 Australian Theatre footer link                            | does not apply | market-specific footer link                                                      |
+| BRO-825, BRO-8802 /biz health tier and at-risk average             | does not apply | no commercial pages                                                              |
+| BRO-8535 regional TodayTix links                                   | does not apply | no ticket links                                                                  |
+| BRO-8056 homepage reads the per-show store (ISR)                   | does not apply | static export, no ISR                                                            |
+| BRO-8843 diary page rating controls                                | does not apply | no accounts                                                                      |
+| BRO-6836, BRO-8660, BRO-8701, BRO-8351 show art fixes              | does not apply | Broadway's poster pipeline; this site's photos follow docs/IMAGES.md             |
+
+Counts: 9 candidates. 1 ported, 0 already done, 8 do not apply, 0 watch.
