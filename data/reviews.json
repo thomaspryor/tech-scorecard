@@ -40180,5 +40180,531 @@
     },
     "scoreReason": "Strong praise for immersion and versatility, but high cost and comfort limits narrow its appeal.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-edge",
+    "outletId": "tech-advisor",
+    "critic": "Chris Martin",
+    "url": "https://www.techadvisor.com/article/3308744/google-fitbit-edge-review.html",
+    "date": "2026-12-08",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Fitbit Edge is a well-rounded fitness tracker and about the closest we may ever get to a budget Pixel Watch.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Very positive overall, but price, missing NFC and paid features stop a stronger recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "even-realities-g2",
+    "outletId": "engadget",
+    "critic": "Daniel Cooper",
+    "url": "https://www.engadget.com/2288658/even-realities-g2-smart-glasses-review/",
+    "date": "2026-10-19",
+    "rating": "6.9/10",
+    "score": 53,
+    "scoreSource": "rating",
+    "excerpt": "But I'd otherwise preach that maybe waiting for the next generation of hardware, hopefully solving these issues in a more elegant way, is a better approach.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 54,
+      "gemini": 52
+    },
+    "scoreReason": "Great display and features, but unreliable controls and advice to wait make it a weak recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "even-realities-g2",
+    "outletId": "wareable",
+    "critic": null,
+    "url": "https://www.wareable.com/wearable-tech/even-realities-g2-r1-review",
+    "date": "2026-08-14",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "But as a design object, a privacy-conscious alternative to Meta's camera-first approach, and a platform with genuine momentum, the G2 is a legitimate option for those looking to pick up a pair of smart glasses.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Strong design and improved software, but expensive, niche, and still imperfect for many buyers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "even-realities-g2",
+    "outletId": "phonearena",
+    "critic": "Stanislav Serbezov",
+    "url": "https://www.phonearena.com/reviews/even-realities-g2-ar-glasses-review_id8089",
+    "date": "2026-11-17",
+    "rating": null,
+    "score": 62,
+    "scoreSource": "text",
+    "excerpt": "At the same time, I can’t honestly say that the experience matches the expectations that such a high asking price sets.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 68,
+      "gemini": 55
+    },
+    "scoreReason": "Interesting product, but the reviewer says the expensive price sets expectations it does not meet.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "even-realities-g2",
+    "outletId": "techcrunch",
+    "critic": null,
+    "url": "https://techcrunch.com/2026/07/11/smart-glasses-without-a-camera-even-realities-bets-productivity-beats-recording-everyone/",
+    "date": "2026-07-11",
+    "rating": null,
+    "score": 64,
+    "scoreSource": "text",
+    "excerpt": "The hardware itself is good, but outside of jobs that require constant translation or teleprompting, it's hard to find a clear everyday use case for smart glasses like these.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 55
+    },
+    "scoreReason": "Good hardware and useful niche features, but unreliable software and limited everyday value hold it back.",
+    "scoredFromFullText": true,
+    "modelsDisagree": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11-ultra",
+    "outletId": "phonearena",
+    "critic": "Peter Kostadinov",
+    "url": "https://www.phonearena.com/reviews/samsung-galaxy-tab-s11-ultra-review_id7700",
+    "date": "2025-10-03",
+    "rating": "7.1/10",
+    "score": 74,
+    "scoreSource": "rating",
+    "excerpt": "If you desire the best and largest Android tablet available in 2025, consider this one, but also casually check for deals on the Galaxy Tab S10 Ultra: it's basically the same, and you might save some cash.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 75,
+      "gemini": 73
+    },
+    "scoreReason": "Strong flagship tablet, but only modestly improved and many buyers should seek discounts or the older model.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11-ultra",
+    "outletId": "what-hi-fi",
+    "critic": "Verity Burns",
+    "url": "https://www.whathifi.com/smartphones-tablets/tablets/samsung-galaxy-tab-s11-ultra",
+    "date": "2026-08-21",
+    "rating": "5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "But if you’ve got the budget and the space, this is the Android tablet to beat for movies and music on the go.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Highly praised as the Android tablet to beat, with size, price and some AV compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11-ultra",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/samsung-galaxy-tab-s11-ultra-review/",
+    "date": "2025-10-17",
+    "rating": "5/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "Still huge, still powerful, still quite niche: the Galaxy Tab S11 Ultra is the new Android tablet high point, but good as it is there’s nothing here that screams widespread appeal.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 92
+    },
+    "scoreReason": "Excellent Android tablet, but very expensive and niche, with software limits and modest year-on-year upgrades.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-qc-ultra-earbuds-2",
+    "outletId": "cnn",
+    "critic": "Mike Andronico",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/bose-quietcomfort-ultra-earbuds-2",
+    "date": "2025-09-01",
+    "rating": null,
+    "score": 81,
+    "scoreSource": "text",
+    "excerpt": "The QuietComfort Ultra Earbuds 2 offer best-in-class noise cancellation and excellent audio quality, though their bulky fit, just-OK battery life and high price might not be for everyone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 78
+    },
+    "scoreReason": "Best-in-class noise canceling and strong sound, but bulky fit, short battery life, and high price limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-qc-ultra-earbuds-2",
+    "outletId": "runmorph",
+    "critic": "RunMorph",
+    "url": "https://runmorph.com/en/reviews/bose-quietcomfort-ultra-earbuds-2-review",
+    "date": "2026-09-23",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "IPX4, no heart rate sensor and average battery life make them a passion pick rather than a rational one for a regular outdoor runner.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Exceptional ANC and comfort, but limited water resistance and sport features make it only conditionally recommended.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-pro-m5",
+    "outletId": "cnn",
+    "critic": "Mike Andronico",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/ipad-pro-m5",
+    "date": "2025-10-22",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "The iPad Pro M5 is unquestionably the best tablet that Apple’s made; there’s just a very good chance you don’t need it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent tablet performance and display, but upgrades are minor, price is very high, and most people do not need it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-14-m5",
+    "outletId": "appleinsider",
+    "critic": "Andrew O'Hara",
+    "url": "https://appleinsider.com/articles/25/10/31/macbook-pro-m5-review-iterative-yes-but-worth-every-penny",
+    "date": "2025-10-31",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The new MacBook Pro with Apple's M5 chip is here, and while it doesn't look any different, the AI and GPU upgrades are worth the upgrade cost.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 96
+    },
+    "scoreReason": "Strong recommendation overall, with minor complaints about stale design and missing newer wireless standards.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "powerup",
+    "critic": "Kizito Katawonga",
+    "url": "https://powerup-gaming.com/oppo-find-x10-pro-max-review-when-pro-goes-too-far-for-most/",
+    "date": "2026-12-08",
+    "rating": "5/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "The OPPO Find X10 Pro Max is the best Android phone of the year by far.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 91
+    },
+    "scoreReason": "Outstanding camera flagship, but too niche, bulky, expensive, and unnecessary for most buyers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "pcmag",
+    "critic": "Florence Ion",
+    "url": "https://www.pcmag.com/reviews/google-pixel-tag",
+    "date": "2026-12-08",
+    "rating": "3.5/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Google Pixel Tag's low price and precise location capabilities make it a great option for Google Pixel phone users.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong choice for Pixel owners, but slower alerts and weaker network than Apple limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "9to5google",
+    "critic": "Damien Wilde",
+    "url": "https://9to5google.com/2026/12/07/pixel-tag-review/",
+    "date": "2026-12-07",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "The entire experience was vastly better than it ought to be, and I had zero issues keeping track of my possessions.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Good Android tracker with smooth setup and solid real-world performance, but notable caveats on features, accessories, and value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "engadget",
+    "critic": "Sam Rutherford",
+    "url": "https://www.engadget.com/2319280/google-pixel-tag-review/",
+    "date": "2026-11-17",
+    "rating": "8.3/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "But for all the Android device users out there, if all you want is a simple, no-nonsense tracker for quickly locating your gear, the Pixel Tag is exactly what you need.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 83
+    },
+    "scoreReason": "Strong recommendation for Android users, with minor attachment and tracking quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "zdnet",
+    "critic": "Taylor Clemons",
+    "url": "https://www.zdnet.com/tech/google-pixel-tag-review/",
+    "date": "2026-11-10",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Pixel Tag is an accurate location tracker, and particularly good for tracking something moving in real time.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 81,
+      "gemini": 80
+    },
+    "scoreReason": "Stylish, accurate tracker with useful features, but pairing issues and no attachment option temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/google-pixel-tag-review/",
+    "date": "2026-11-10",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The Google Pixel Tag is a slick but sensibly priced Bluetooth tracker with more features than main rival Apple.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Highly enthusiastic Android recommendation, with only minor launch accessory complaint.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "toms-guide",
+    "critic": "John Velasco",
+    "url": "https://www.tomsguide.com/phones/google-pixel-tag-review",
+    "date": "2026-11-10",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Pixel Tag delivers an outstanding tracking experience for Android users, matching the AirTag’s $29 price point while beating it out with superior Precision Finding range and persistent alerts when the batter level gets low.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 96
+    },
+    "scoreReason": "Excellent Android tracker with standout finding performance; only weak accessory support tempers the praise.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "flashback-one35-v2",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://uk.pcmag.com/cameras-1/163446/flashback-one35-v2",
+    "date": "2026-02-27",
+    "rating": "3/5",
+    "score": 55,
+    "scoreSource": "rating",
+    "excerpt": "The Flashback One35 V2 delivers a convincingly analog look and charming film-inspired experience, but its buggy app, artificial limits, and unreliable flash limit the camera's appeal.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 57,
+      "gemini": 53
+    },
+    "scoreReason": "Charming film feel and convincing photos, but buggy app, artificial limits, and poor flash weaken the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "flashback-one35-v2",
+    "outletId": "cnet",
+    "critic": "Geoffrey Morrison",
+    "url": "https://www.cnet.com/tech/computing/flashback-one35-v2-review-digital-disposable-film-camera/",
+    "date": "2026-02-03",
+    "rating": "7.3/10",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "As long as you're not expecting more than a disposable film camera that's secretly a non-disposable digital camera, I think you'll get your money's worth.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Charming retro concept and decent photos, but novelty, flimsy controls and framing limits bring real caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "flashback-one35-v2",
+    "outletId": "digital-camera-world",
+    "critic": "Hillary K. Grigonis",
+    "url": "https://www.digitalcameraworld.com/cameras/compact-cameras/flashback-one35-v2-review-this-retro-disposable-camera-dupe-is-so-good-i-didnt-miss-my-iphone-snapshots",
+    "date": "2026-06-18",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "But, considering the price, the Flashback One35 V2 is an excellent disposable film camera alternative with less waste and zero film developing costs – without completely giving up the retro charm.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Charming retro results and fun experience, but overexposure, inaccurate viewfinder, and app dependence hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "flashback-one35-v2",
+    "outletId": "petapixel",
+    "critic": "Matt Growcoot",
+    "url": "https://petapixel.com/2026/02/20/flashback-one35-v2-review-this-non-disposable-digital-camera-is-chaotic-fun/",
+    "date": "2026-02-20",
+    "rating": "8/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "I had great fun with this camera, and it caught the eye of many other people who were curious about this nostalgic and novel device.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly positive and fun-focused, with notable app, handling, and framing flaws.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "flashback-one35-v2",
+    "outletId": "fstoppers",
+    "critic": null,
+    "url": "https://fstoppers.com/reviews/flashback-v2-bringing-disposable-film-camera-experience-digital-age-722367",
+    "date": "2026-03-06",
+    "rating": null,
+    "score": 81,
+    "scoreSource": "text",
+    "excerpt": "For anyone looking to inject a bit of joy into photography or to step away from constant screen time, the Flashback ONE35 V2 does something refreshingly different, and it does it well.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Reviewer found it fun, well-executed, and refreshing despite clear image quality and viewfinder drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "flashback-one35-v2",
+    "outletId": "amateur-photographer",
+    "critic": "Damien Demolder",
+    "url": "https://amateurphotographer.com/review/flashback-one35-v2-camera-review-a-fun-digital-twist-on-the-disposable-camera/",
+    "date": "2026-04-11",
+    "rating": "3.5/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "The Flashback ONE35 V2 definitely is not for everyone, but it presents an enjoyable novelty for those who appreciate such things.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 73
+    },
+    "scoreReason": "Fun and effective for its niche, but image quality and usability limits make it a selective recommendation.",
+    "scoredFromFullText": true
   }
 ]

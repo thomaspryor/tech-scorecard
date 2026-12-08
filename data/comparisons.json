@@ -55,36 +55,36 @@
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
-    "hash": "fe3372dc57648ae0",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Apple AirPods Pro 3 if you want the pair critics favor overall. They lead 95 to 91, and 9 of 14 shared-review outlets scored them higher. Pick the Bose QuietComfort Ultra Earbuds (2nd Gen) if top-tier noise canceling is your priority, as PCMag called them unmatched at silencing your surroundings; pick Apple if you want longer battery life and health features.",
+    "hash": "025b52140d038077",
+    "written": "2026-12-08",
+    "whichToGet": "Get the Apple AirPods Pro 3. Critics favor them overall, 95 to 91, and 9 of 14 outlets that reviewed both scored Apple higher. Pick Bose if top-tier noise cancellation is your main goal, as PCMag praised its unmatched silence, or Apple if you want heart rate sensing and longer earbud battery life.",
     "differences": [
-      "Critic score: Apple AirPods Pro 3 95/100; Bose QuietComfort Ultra Earbuds (2nd Gen) 91/100",
-      "Price: Apple AirPods Pro 3 $249; Bose QuietComfort Ultra Earbuds (2nd Gen) $299",
-      "Battery per charge: Apple AirPods Pro 3 up to 8 hours; Bose up to 6 hours",
-      "Weight per earbud: Apple AirPods Pro 3 5.6 g; Bose QuietComfort Ultra Earbuds (2nd Gen) about 7 g"
+      "Price: Bose $299; Apple $249",
+      "Earbud battery: Bose up to 6 hours; Apple up to 8 hours",
+      "Weight per bud: Bose about 7 g; Apple 5.6 g",
+      "Critic score: Bose 91/100; Apple 95/100"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-galaxy-buds-4-pro": {
-    "hash": "be2459c2424c484f",
-    "written": "2026-12-05",
-    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall, 91 to 86, with class-leading ANC praised by TechRadar. Pick the Samsung Galaxy Buds4 Pro if sound quality is your main focus or you use a recent Galaxy phone, as Tom's Guide and Android Central rate them especially highly for Samsung users.",
+    "hash": "6fc24129eb95bd22",
+    "written": "2026-12-08",
+    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall. TechRadar and PCMag praised Bose for class-leading noise cancellation, while Samsung Galaxy Buds4 Pro suits Samsung users who want detailed, balanced sound, strong ANC, and Galaxy-focused features.",
     "differences": [
-      "Price: Bose $299; Samsung $249",
-      "Battery with ANC: Bose up to 6 hours; Samsung up to 6 hours",
-      "Critic score: Bose 91/100; Samsung 86/100",
-      "Water resistance: Bose IPX4; Samsung IP57"
+      "Critic score: Bose 91/100, Samsung 86/100",
+      "Price: Bose $299, Samsung $249",
+      "Battery with ANC: Bose up to 6 hours, Samsung up to 6 hours",
+      "Water resistance: Bose IPX4, Samsung IP57"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-sony-wf-1000xm6": {
-    "hash": "fa39ba463594dafa",
-    "written": "2026-12-05",
-    "whichToGet": "They are about even overall, with Bose at 91 and Sony at 90, though more shared-review outlets scored Sony higher. Get the Bose if top noise canceling matters most, as Wired and PCMag praised its class-leading ANC. Get the Sony if you want more battery life and detailed, well-balanced sound, but fit can be fiddly.",
+    "hash": "49df278f39fd36b5",
+    "written": "2026-12-08",
+    "whichToGet": "Critics rate these about the same overall, with Bose at 91 and Sony at 90. Get the Bose if top noise canceling matters most, a point praised by Wired and PCMag. Get the Sony if you want detailed, well-balanced sound, about 8 hours of battery life, and a 10-band EQ.",
     "differences": [
       "Price: Bose $299; Sony $329.99",
       "Battery: Bose up to 6 hours; Sony up to 8 hours",
       "Water resistance: both IPX4",
-      "Bluetooth: both 5.3 with multipoint"
+      "Critic score: Bose 91/100; Sony 90/100"
     ]
   },
   "dell-xps-14-2026-vs-macbook-air-m5": {
@@ -143,14 +143,14 @@
     ]
   },
   "fitbit-air-vs-fitbit-edge": {
-    "hash": "f729ab2e4985937a",
-    "written": "2026-12-05",
-    "whichToGet": "Get the Google Fitbit Air if you want the one critics favor overall. It has the higher critic score, 84 to 80, and Tom's Guide praised its lightweight, comfortable, easy-to-use design. Pick the Google Fitbit Edge if you want a tracker with a screen and broader workout tools. PCMag praised its accurate health metrics and vibrant screen.",
+    "hash": "f6838d4ad9709a05",
+    "written": "2026-12-08",
+    "whichToGet": "Get the Google Fitbit Air. Critics favor it overall, 84 to 80, and Tom's Guide and PCMag were among outlets that scored it very highly. Choose Air for a light, screenless, low-cost tracker focused on sleep and health; choose Edge for a bigger screen, built-in GPS, and broader workout tools.",
     "differences": [
-      "Critic score: Air 84/100, Edge 80/100",
-      "Price: Air $99.99; Edge From $179.99",
-      "Battery: both rated up to 7 days",
-      "Display: Air none; Edge 1.34-inch display"
+      "Price: Air $99.99; Edge from $179.99",
+      "Battery: both are rated up to 7 days",
+      "Display: Air has none; Edge has a 1.34-inch display",
+      "GPS: Air uses phone GPS; Edge has built-in GPS"
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
@@ -418,25 +418,25 @@
     ]
   },
   "ipad-pro-m5-vs-ipad-air-m4": {
-    "hash": "ff568c1754f7d945",
-    "written": "2026-12-02",
-    "whichToGet": "Critics rate them about the same, but the iPad Pro (M5) gets the overall edge. The Verge calls it the best iPad, while Engadget says the iPad Air M4 is the best iPad for most people. Pick the Pro for the top screen, thin build, and pro-focused power. Pick the Air for a lower starting price and strong everyday value.",
+    "hash": "9d15cb747b298959",
+    "written": "2026-12-08",
+    "whichToGet": "Critics rate them almost the same, with a slight edge to the iPad Pro (M5) overall. Get the Pro if you want Apple’s best iPad and top display and performance, as The Verge and PCMag put it. Get the iPad Air M4 if you want the best fit for most people and stronger value at $599, as Engadget says.",
     "differences": [
       "Price: iPad Pro (M5) from $999; iPad Air M4 (11-inch) from $599",
-      "Display: Pro 11-inch/13-inch Tandem OLED up to 120Hz; Air 11-inch LCD 60Hz",
-      "Battery: Pro all-day, PCMag 8h 11m on 13-inch; Air rated up to 10 hours",
-      "Weight: Pro 13-inch Wi‑Fi 1.28 lb; Air 11-inch about 460 g"
+      "Battery: Pro 8h 11m in PCMag test; Air rated up to 10 hours",
+      "Weight: Pro 13-inch Wi-Fi 1.28 lb; Air 11-inch about 460 g",
+      "Display: Pro 11/13-inch Tandem OLED 10-120Hz; Air 11-inch LCD 60Hz"
     ]
   },
   "ipad-pro-m5-vs-ipad-mini-8th-gen": {
-    "hash": "0bd13d0ae37cb161",
-    "written": "2026-12-02",
-    "whichToGet": "Get the iPad Pro (M5) if you want the critics' pick overall. It scores higher overall, and The Verge calls it the best iPad, while PCMag says it is the tablet to beat for creative professionals. Get the iPad mini (A20 Pro) if you want a smaller, lighter tablet for reading, media, notes, and portability.",
+    "hash": "a6570287eae0546a",
+    "written": "2026-12-08",
+    "whichToGet": "Get the iPad Pro (M5) if you want the one critics favor overall. It has the higher average score, 90 to 83, and The Verge calls it the best iPad. Pick the iPad mini (A20 Pro) if you want a smaller tablet for reading, media, notes, and portability, with Gizmodo saying it may be the best tablet for most users.",
     "differences": [
-      "iPad Pro starts at $999; iPad mini starts at $699",
-      "iPad Pro has 13-inch or 11-inch display; iPad mini has 8.5-inch display",
-      "iPad Pro has ProMotion 10-120Hz; iPad mini has 60Hz",
-      "iPad Pro has one Thunderbolt / USB 4 port; iPad mini has USB-C"
+      "Critic score: Pro 90/100, mini 83/100",
+      "Price: Pro from $999; mini from $699",
+      "Weight: Pro 1.28 lb; mini 255g",
+      "Display: Pro 13-inch or 11-inch, 10-120Hz; mini 8.5-inch, 60Hz"
     ]
   },
   "iphone-17-pro-vs-iphone-17e": {
@@ -572,20 +572,20 @@
     ]
   },
   "macbook-pro-14-m5-vs-apple-macbook-pro-14-inch-m6": {
-    "hash": "ba215159006b11f8",
-    "written": "2026-12-07",
-    "whichToGet": "Get the MacBook Pro 14-inch (M5) overall. Critics rate it higher, and many see the M6 as a familiar refresh with moderate gains and a higher starting price. PCMag called the M6 a marked improvement, but Macworld said the gains are modest.",
+    "hash": "517f0d8634ea8431",
+    "written": "2026-12-08",
+    "whichToGet": "Get the MacBook Pro 14-inch (M5) unless you want the M6's newer chip and Wi‑Fi 7. Critics favor the M5 overall, and the M6 costs more for a familiar update. PCMag called the M6 a marked improvement over M5, but Macworld said its gains are modest and many buyers should wait.",
     "differences": [
-      "Price: M5 from $1599; M6 from $1999",
+      "Price: M5 from $1,599; M6 from $1999",
       "Storage: M5 512GB SSD; M6 1TB SSD",
-      "Weight: both 3.4 lb (1.55 kg)",
-      "Wireless: M5 Wi-Fi 6E/Bluetooth 5.3; M6 Wi‑Fi 7/Bluetooth 6"
+      "Wireless: M5 Wi‑Fi 6E, Bluetooth 5.3; M6 Wi‑Fi 7, Bluetooth 6",
+      "Chip: M5 10-core CPU/10-core GPU; M6 12-core CPU/12-core GPU"
     ]
   },
   "macbook-pro-14-m5-vs-dell-xps-14-2026": {
-    "hash": "0037f5a6bedeff3b",
-    "written": "2026-12-06",
-    "whichToGet": "Get the Apple MacBook Pro 14-inch (M5) if you want the critics' favorite overall. It has the higher average score, 89 to 84, and 9 of 12 outlets scored it higher. Pick the Dell XPS 14 (2026) if you want a lighter 14-inch laptop with strong Panther Lake performance and a praised OLED option, though Engadget said its keyboard hurts daily use.",
+    "hash": "3c3d4fbd5cc15fbf",
+    "written": "2026-12-08",
+    "whichToGet": "Get the Apple MacBook Pro 14-inch (M5) if you want the one critics favor overall. It has the higher average score, 89 to 84, and 9 of 12 shared-review outlets scored it higher. The Verge recommends it for older-laptop upgraders who want a powerful new machine, while Tom's Guide calls the Dell XPS 14 (2026) a welcome return.",
     "differences": [
       "Critic score: Apple 89/100, Dell 84/100",
       "Price: Apple from $1,599; Dell from $1,599.99",
@@ -594,58 +594,58 @@
     ]
   },
   "macbook-pro-14-m5-vs-macbook-air-m5": {
-    "hash": "5f58add445ebd5a8",
-    "written": "2026-12-04",
-    "whichToGet": "Get the MacBook Air (M5, 2026) if you want the safer pick for most people. Critics rate them about the same, but the Air is slightly ahead overall at 90 vs 89, and Engadget and Wired both call it the MacBook they recommend for most people. Pick the MacBook Pro 14-inch (M5) if you need more power and battery life, as The Verge and Expert Reviews praise it for older-laptop upgraders and workstation use.",
+    "hash": "a1732a8ef35f4819",
+    "written": "2026-12-08",
+    "whichToGet": "Get the MacBook Air (M5, 2026) if you want the pick for most people. Critics rate these two about the same overall, but Engadget and Wired call the Air the better fit for most buyers. Get the MacBook Pro 14-inch (M5) if you need more power and longer battery life, with The Verge and Expert Reviews praising it for older-laptop upgraders and workstation use.",
     "differences": [
-      "Price: from $1,599 vs from $1,099",
-      "Weight: 3.4 lb vs 2.7 lb",
-      "Battery: up to 24 hours video streaming vs up to 18 hours video playback",
-      "Display: 14.2-inch 3024 x 1964 up to 120Hz vs 13.6-inch 60Hz"
+      "Price: Pro from $1,599; Air from $1,099",
+      "Weight: Pro 3.4 lb; Air 2.7 lb",
+      "Battery: Pro up to 24 hrs video; Air up to 18 hrs video",
+      "Display: Pro 14.2-inch up to 120Hz; Air 13.6-inch 60Hz"
     ]
   },
   "macbook-pro-14-m5-vs-macbook-pro-16-m5": {
-    "hash": "0a0354ea543c223e",
-    "written": "2026-12-05",
-    "whichToGet": "Get the 16-inch if you want the newer model and more screen, but critics rate these two about the same overall. The 14-inch stays the better fit for value and portability at $1,599, while the 16-inch starts at $2,699 and is heavier. Tom's Guide recommends the 16-inch for buyers coming from older models, while 14-inch reviews say M4 owners have little reason to upgrade.",
+    "hash": "31dbbadcf1d3dbfc",
+    "written": "2026-12-08",
+    "whichToGet": "Get the one that fits your work and budget. Critics rate them about the same overall, but the 16-inch is the newer pick for bigger CPU and GPU gains and full-day battery, while the 14-inch keeps a much lower $1,599 starting price in a compact body. Tom's Guide praised the 16-inch's performance, while Macworld called the 14-inch an incremental update with big graphics and SSD gains.",
     "differences": [
-      "Price: $1,599 vs $2,699",
+      "Price: from $1,599 vs from $2,699",
       "Weight: 3.4 lb vs 4.7 lb",
-      "Display size: 14.2-inch vs 16.2-inch",
-      "Battery claim: up to 24 hours vs up to 24 hours"
+      "Battery: up to 24 hours video streaming on both",
+      "Display size: 14.2-inch vs 16.2-inch"
     ]
   },
   "macbook-pro-14-m5-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "ac868dffd18f6468",
-    "written": "2026-12-03",
-    "whichToGet": "Get the MacBook Pro 14-inch (M5) if you want the lower-priced pick for older-laptop upgraders. Get the MacBook Pro with PROLED XDR Display if its display and lighter chassis matter most, though critics also flag its much higher price. Overall, critics rate them about the same, with PCMag favoring the M5 and The Independent favoring the PROLED model.",
+    "hash": "99575bcd31717fd1",
+    "written": "2026-12-08",
+    "whichToGet": "Get the MacBook Pro 14-inch (M5) if you want the lower-priced pick with praised GPU, SSD, and battery life. Get the MacBook Pro with PROLED XDR Display if you want the standout screen and a lighter chassis, especially for creative work, as PCMag says. Critics rate them about the same overall, with the split review count nearly even.",
     "differences": [
-      "Price: from $1,599 vs from $2899",
+      "Price: From $1,599 vs From $2899",
       "Weight: 3.4 lb vs 14-inch from 3.0 lb",
-      "Wireless: Wi-Fi 6E, Bluetooth 5.3 vs Wi‑Fi 7, Bluetooth 6, Thread",
-      "Ports: 3x Thunderbolt 4 vs three Thunderbolt 5"
+      "Battery: up to 24 hours video streaming vs battery gains praised",
+      "Wireless: Wi-Fi 6E, Bluetooth 5.3 vs Wi‑Fi 7, Bluetooth 6"
     ]
   },
   "macbook-pro-14-m5-vs-zenbook-a16-x2": {
-    "hash": "ff72d08cb563a9e9",
-    "written": "2026-12-02",
-    "whichToGet": "Critics rate them about the same, with a slight edge to the MacBook Pro 14-inch (M5) overall. Pick Apple if you want the one critics favor a bit more and value long battery life, with praise from The Verge and PCMag. Pick the Zenbook A16 if you want a lighter 16-inch laptop with a 3K OLED screen, but note mixed battery and Windows on Arm compatibility comments.",
+    "hash": "3c82da4c550e79a9",
+    "written": "2026-12-08",
+    "whichToGet": "They are about equally favored overall by critics. Get the MacBook Pro if long battery life and strong GPU and SSD gains matter most, with The Verge calling it a strong pick for older-laptop upgraders. Get the Zenbook A16 if you want a very light 16-inch laptop with a 3K OLED screen, though Engadget and others note Windows on Arm compatibility caveats.",
     "differences": [
       "Price: MacBook Pro from $1,599; Zenbook A16 $1,699.99",
       "Weight: MacBook Pro 3.4 lb; Zenbook A16 2.65 lbs",
-      "Screen: 14.2-inch 3024 x 1964 vs 16-inch 2880 x 1800",
-      "Battery: up to 24 hours video streaming vs 10 h 26 min test"
+      "Battery: MacBook Pro up to 24 hours video; Zenbook A16 10 h 26 min in Tom's Hardware",
+      "Display: 14.2-inch 3024 x 1964 mini-LED vs 16-inch 2880 x 1800 OLED"
     ]
   },
   "macbook-pro-16-m5-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "d4d37addf664cfdb",
-    "written": "2026-12-02",
-    "whichToGet": "Get either with confidence. Critics rate them about the same overall, though Notebookcheck leaned to the PROLED model while PetaPixel scored the 16-inch M5 slightly higher. Pick the 16-inch M5 Pro or M5 Max for big performance gains and full-day battery, or the PROLED model for the lighter design and standout tandem OLED screen.",
+    "hash": "d890f4fd4899097e",
+    "written": "2026-12-08",
+    "whichToGet": "Critics rate these about the same overall, so pick by fit. Get the 16-inch M5 Pro or M5 Max if you want the lower starting price and long battery life; Tom's Guide praised its performance, battery, display, and ports. Get the PROLED XDR model if the display and lighter chassis matter most; PCMag called it the most improved MacBook Pro in years.",
     "differences": [
-      "Critic score: 90/100 vs 91/100",
-      "Launch price: $2699 vs $2899",
+      "Price: from $2,699 vs from $2899",
       "Weight: 4.7 lb vs 16-inch from 4.0 lb",
-      "Battery: up to 24 hours video streaming vs battery gains praised by critics"
+      "Battery: up to 24 hours video streaming vs battery gains praised",
+      "Display: 16.2-inch Liquid Retina XDR vs 16.3-inch tandem OLED"
     ]
   },
   "motorola-razr-ultra-2026-vs-razr-2026": {
@@ -789,6 +789,17 @@
       "Battery: 80Wh vs 74Wh",
       "Weight: about 715g vs 2.03 lb (920 g)",
       "Screen: 7-inch 1080p 120Hz IPS vs 8.8-inch 1920x1200 144Hz OLED"
+    ]
+  },
+  "samsung-galaxy-tab-s11-ultra-vs-galaxy-tab-s12-ultra": {
+    "hash": "5b9ef252d0c1630c",
+    "written": "2026-12-08",
+    "whichToGet": "Get the Galaxy Tab S12 Ultra if you want the newer model, but most Tab S11 Ultra owners can skip the upgrade. Critics rate them about the same, and many call the S12 Ultra a small update with a higher $1,399.99 starting price. PCMag strongly favored the S12 Ultra, while PhoneArena said most buyers should grab the cheaper S11 Ultra.",
+    "differences": [
+      "Price: $1,199.99 on Tab S11 Ultra vs $1,399.99 on Tab S12 Ultra",
+      "Chip: Dimensity 9400+ on Tab S11 Ultra vs Dimensity 9500 on Tab S12 Ultra",
+      "Battery: both have 11,600mAh batteries",
+      "Memory: 12GB on Tab S11 Ultra; Tab S12 Ultra has 12GB, 16GB on 1TB"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-galaxy-z-fold-8": {

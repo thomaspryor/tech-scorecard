@@ -9412,5 +9412,168 @@
       "credit": "DJI",
       "sourceUrl": "https://www.dji.com/osmo-action-6"
     }
+  },
+  {
+    "id": "google-pixel-tag",
+    "slug": "google-pixel-tag",
+    "name": "Google Pixel Tag",
+    "brand": "Google",
+    "category": "wearable",
+    "releaseDate": "2026-11-11",
+    "launchPrice": 29.99,
+    "officialUrl": "https://store.google.com/product/pixel_tag",
+    "criticsTake": "Reviewers say the Pixel Tag is a simple, effective tracker for Android users, with especially good integration in Google's Find Hub and an easy setup process. They also note some limitations, including the lack of a built-in keyring hole, a fairly basic feature set, and tracking tools that can be inconsistent at times.",
+    "loved": [
+      "Easy Fast Pair setup",
+      "Tight Find Hub integration",
+      "Replaceable battery",
+      "IP67 dust and water resistance"
+    ],
+    "gripes": [
+      "No built-in keyring hole",
+      "Limited customization options",
+      "Nearby arrows can be inconsistent",
+      "Left-behind alerts can be slow or sporadic",
+      "No indicator LED on the tag"
+    ],
+    "specs": [
+      {
+        "label": "Phone compatibility",
+        "value": "Works with Android 9 or newer"
+      },
+      {
+        "label": "Setup",
+        "value": "Starts with Fast Pair after removing the battery tab and bringing it near your phone"
+      },
+      {
+        "label": "App",
+        "value": "Uses Google's Find Hub app"
+      },
+      {
+        "label": "Battery",
+        "value": "Replaceable button-cell or coin-cell battery"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to one year"
+      },
+      {
+        "label": "Water resistance",
+        "value": "IP67 dust and water resistance"
+      },
+      {
+        "label": "Precision finding",
+        "value": "Supports ultra wideband on compatible phones with arrows and directional cues"
+      },
+      {
+        "label": "Speaker",
+        "value": "Built-in speaker for playing a sound to help locate it"
+      },
+      {
+        "label": "Sharing",
+        "value": "Can share location data or ownership with up to 10 people"
+      },
+      {
+        "label": "Price",
+        "value": "From $29.99"
+      }
+    ],
+    "art": {
+      "kind": "glasses",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-08",
+    "image": {
+      "src": "/images/products/google-pixel-tag/main.webp",
+      "thumb": "/images/products/google-pixel-tag/thumb.webp",
+      "alt": "Google Pixel Tag, official Google photo",
+      "credit": "Google",
+      "sourceUrl": "https://store.google.com/product/pixel_tag"
+    }
+  },
+  {
+    "id": "flashback-one35-v2",
+    "slug": "flashback-one35-v2",
+    "name": "Flashback One35 V2",
+    "brand": "Flashback",
+    "category": "camera",
+    "releaseDate": "2025-11-27",
+    "launchPrice": 119,
+    "officialUrl": "https://joinflashback.co/en-us/products/flashback-one35-v2-camera",
+    "criticsTake": "Reviewers agree the Flashback One35 V2 captures a disposable-camera style shooting experience with film-inspired looks, a screen-free design, and compact portability. They also point to limits that affect day-to-day use, including the 27-shot cap, heavy reliance on the app, inaccurate viewfinder framing, and exposure issues such as overexposure in bright sun.",
+    "loved": [
+      "Retro screen-free shooting",
+      "Film-style presets",
+      "Compact, pocket-friendly body",
+      "Easy phone transfers"
+    ],
+    "gripes": [
+      "Only 27 photos at a time",
+      "App can be buggy",
+      "Viewfinder framing is inaccurate",
+      "Overexposes in bright sun",
+      "Flash is unreliable outdoors"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $119"
+      },
+      {
+        "label": "Resolution",
+        "value": "13MP"
+      },
+      {
+        "label": "Lens",
+        "value": "Approx. 30mm equivalent fixed-focus lens"
+      },
+      {
+        "label": "Aperture",
+        "value": "f/2.2"
+      },
+      {
+        "label": "Storage",
+        "value": "Built-in storage, 27 photos before developing/download"
+      },
+      {
+        "label": "Transfers",
+        "value": "Wi-Fi and USB-C"
+      },
+      {
+        "label": "Battery",
+        "value": "Internal rechargeable battery via USB-C"
+      },
+      {
+        "label": "Screen",
+        "value": "No rear screen, monochrome LCD with picture count"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "Optical viewfinder"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-08",
+    "backfilled": "2026-12-08",
+    "image": {
+      "src": "/images/products/flashback-one35-v2/main.webp",
+      "thumb": "/images/products/flashback-one35-v2/thumb.webp",
+      "alt": "Flashback One35 V2, official Flashback photo",
+      "credit": "Flashback",
+      "sourceUrl": "https://joinflashback.co/en-us/products/flashback-one35-v2-camera"
+    }
   }
 ]
