@@ -40272,7 +40272,7 @@
     "url": "https://techcrunch.com/2026/07/11/smart-glasses-without-a-camera-even-realities-bets-productivity-beats-recording-everyone/",
     "date": "2026-07-11",
     "rating": null,
-    "score": 64,
+    "score": 62,
     "scoreSource": "text",
     "excerpt": "The hardware itself is good, but outside of jobs that require constant translation or teleprompting, it's hard to find a clear everyday use case for smart glasses like these.",
     "scoreBand": [
@@ -40285,7 +40285,9 @@
     },
     "scoreReason": "Good hardware and useful niche features, but unreliable software and limited everyday value hold it back.",
     "scoredFromFullText": true,
-    "modelsDisagree": true
+    "modelsDisagree": true,
+    "adjudicatedScore": 62,
+    "adjudicationReason": "Praises the light, well-made hardware and translation, but finds the software unreliable and no clear everyday use at $599; a mixed verdict."
   },
   {
     "productId": "samsung-galaxy-tab-s11-ultra",
