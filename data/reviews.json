@@ -40708,5 +40708,257 @@
     },
     "scoreReason": "Fun and effective for its niche, but image quality and usability limits make it a selective recommendation.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "the-shortcut",
+    "critic": "Max Buondonno",
+    "url": "https://www.theshortcut.com/p/moto-signature-27-review",
+    "date": "2026-12-08",
+    "rating": "80/100",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "The Signature 27 isn’t perfect, but it’s a viable alternative to the Galaxy S26 Ultra and Pixel 11 Pro XL.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly recommended for performance and battery, but camera inconsistency and software issues hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "phonearena",
+    "critic": "Peter Kostadinov",
+    "url": "https://www.phonearena.com/reviews/motorola-signature-27-review_id8092",
+    "date": "2026-12-09",
+    "rating": "8.2/10",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "And, to add to that surprise, both issues are fixed, and now the Motorola Signature 27 is just about the perfect Android device.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 82
+    },
+    "scoreReason": "Review text is incomplete, offering almost no verdict beyond minor software caveat.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-mini-8th-gen",
+    "outletId": "expert-reviews",
+    "critic": "Jonathan Bray",
+    "url": "https://www.expertreviews.co.uk/technology/tablets-ereaders/apple-ipad-mini-2026-review",
+    "date": "2026-12-08",
+    "rating": "4/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "The iPad mini is just too expensive for a compact tablet, no matter how good it is.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 74
+    },
+    "scoreReason": "Excellent hardware and usability, but the reviewer says the high price seriously undermines the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nintendo-switch-2",
+    "outletId": "the-shortcut",
+    "critic": "Matt Swider",
+    "url": "https://www.theshortcut.com/p/nintendo-switch-2-review",
+    "date": "2025-06-11",
+    "rating": "100/100",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "Not that we believe you should wait – the Switch 2 is, aside from a few nitpicks, a fantastic piece of hardware.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Extremely enthusiastic overall, with only minor complaints about battery, pricing, and launch lineup.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wh-1000xm6",
+    "outletId": "cnn",
+    "critic": "Henry T. Casey",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/sony-wh-1000xm6-headphones",
+    "date": "2025-05-15",
+    "rating": null,
+    "score": 92,
+    "scoreSource": "text",
+    "excerpt": "They’re great, if not the best, at everything that truly matters.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 92
+    },
+    "scoreReason": "Excellent sound, class-leading noise canceling, comfort and battery life outweigh price and minor app issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wh-1000xm6",
+    "outletId": "hardwarezone",
+    "critic": "Kenny Yeo",
+    "url": "https://www.hardwarezone.com.sg/lifestyle/audio/sony-wh-1000xm6-headphones-review-return-king",
+    "date": "2025-05-31",
+    "rating": null,
+    "score": 92,
+    "scoreSource": "text",
+    "excerpt": "If its price doesn’t put you off, the WH-1000XM6 gets an easy and wholehearted recommendation from me.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 92
+    },
+    "scoreReason": "Wholehearted recommendation, best Sony ANC headphone yet, with only minor complaints about price and portability.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wh-1000xm6",
+    "outletId": "the-independent",
+    "critic": "Alex Lee",
+    "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/headphones-earphones/sony-wh1000xm6-headphones-review-b2763024.html",
+    "date": "2025-06-03",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The Sony WH-1000XM6 aren’t just a slight tweak on a winning formula, they might be the best all-around headphones I’ve used so far.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Strong enthusiasm and top-tier praise, with only minor comfort, battery and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wh-1000xm6",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/sony-wh-1000xm6-review/",
+    "date": "2025-05-23",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "The Sony WH-1000XM6 is the best-sounding Sony ANC headphone to date, and slightly improves on world-class noise cancelling performance.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent ANC, strong sound after EQ, great features and usability, but notable soundstage, comfort, and build caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-pro-3",
+    "outletId": "the-guardian",
+    "critic": "Samuel Gibbs",
+    "url": "https://www.theguardian.com/technology/2025/oct/07/airpods-pro-3-review-battery-earbuds-apple-buds",
+    "date": "2025-10-07",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "The AirPods Pro 3 take what was great about the ubiquitous second-generation models and improves almost everything.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound, comfort and noise cancelling, with repairability and ecosystem limits preventing a higher score.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-7",
+    "outletId": "t3",
+    "critic": "Mike Lowe",
+    "url": "https://www.t3.com/tech/phones/samsung-galaxy-z-fold-7-review",
+    "date": "2025-07-16",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The Galaxy Z Fold 7 is far more than an iterative update, it's Samsung's arrival at the top of the folding phone game.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Strongly enthusiastic, calls it the best foldable, with only a few niche caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-7",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/samsung-galaxy-z-fold-7-review",
+    "date": "2025-07-22",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "With the Galaxy Z Fold 7, Samsung finally nailed the foldable.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 82
+    },
+    "scoreReason": "Excellent foldable with strong praise, but high price and a few compromises limit recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-duo",
+    "outletId": "man-of-many",
+    "critic": "Ben McKimm",
+    "url": "https://manofmany.com/tech/smartphones/apple-iphone-duo-review",
+    "date": "2026-12-09",
+    "rating": null,
+    "score": 73,
+    "scoreSource": "text",
+    "excerpt": "When you factor in the price and the reality that Apple will likely refine the battery, hinge, cameras, and display within 12 months, the Duo becomes a tough sell for everyday buyers.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 68
+    },
+    "scoreReason": "Innovative and excellent for productivity, but first-generation compromises, weak cameras, and huge price limit its appeal.",
+    "scoredFromFullText": true
   }
 ]
