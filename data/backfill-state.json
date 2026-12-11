@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-10",
+  "lastRun": "2026-12-11",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -31,10 +31,14 @@
       "pausedUntil": "2026-12-21"
     },
     "camera": {
+      "misses": 0,
+      "pausedUntil": "2026-12-25"
+    },
+    "e-reader": {
       "misses": 2,
       "pausedUntil": null
     },
-    "e-reader": {
+    "handheld": {
       "misses": 1,
       "pausedUntil": null
     }
@@ -48,8 +52,8 @@
     "tcl-qm8k": "2026-12-05",
     "nothing-ear-3a": "2026-11-25",
     "oppo-find-x10-pro-max": "2026-11-29",
-    "huawei-freebuds-pro-5": "2026-12-08",
-    "motorola-signature-27": "2026-12-08",
+    "huawei-freebuds-pro-5": "2026-12-11",
+    "motorola-signature-27": "2026-12-11",
     "acer-predator-atlas-8": "2026-12-06",
     "hasselblad-x2d-ii-100c": "2026-12-10"
   }

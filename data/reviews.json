@@ -40960,5 +40960,278 @@
     },
     "scoreReason": "Innovative and excellent for productivity, but first-generation compromises, weak cameras, and huge price limit its appeal.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "9to5google",
+    "critic": "Nicholas Sutrich",
+    "url": "https://9to5google.com/2026/12/10/motorola-signature-27-review/",
+    "date": "2026-12-10",
+    "rating": "4/5",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "Even with that thrown into the equation, though, this is still a phenomenal phone and the best overall flagship phone North America has today.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise for design, display, battery, and cameras, with notable telephoto and software quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-10-pro-fold",
+    "outletId": "reviews-org",
+    "critic": "Georgia Dixon",
+    "url": "https://www.reviews.org/au/mobile/google-pixel-10-pro-fold-review/",
+    "date": "2025-10-15",
+    "rating": "3.75/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The Google Pixel 10 Pro Fold might as well be called the Pixel 10 Fold, because there’s nothing all that “Pro” about it.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 75
+    },
+    "scoreReason": "Good displays, durability, battery, and cameras, but expensive with underwhelming upgrades and weak multitasking performance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "rog-xbox-ally-x",
+    "outletId": "cnet",
+    "critic": "Lori Grunin",
+    "url": "https://www.cnet.com/tech/gaming/rog-xbox-ally-x-review/",
+    "date": "2025-10-15",
+    "rating": "8.1/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "Whether or not the Ally X deserves your $1,000 depends on how diverse your launcher needs are: If you're mostly a Steam gamer, it might not be worth it.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Flexible multi-store handheld with better Windows experience, but expensive with mixed performance and many interface annoyances.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "rog-xbox-ally-x",
+    "outletId": "pcworld",
+    "critic": "Mattias Inghe",
+    "url": "https://www.pcworld.com/article/2957450/asus-rog-xbox-ally-x-review.html",
+    "date": "2025-11-07",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "It's not the purely handheld Xbox that many had hoped for, but something better.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong handheld praise for design and usability, tempered by modest performance gains and average battery life.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "toms-guide",
+    "critic": "John Velasco",
+    "url": "https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-flip-7-hands-on-review-feels-like-flip-phone-perfection",
+    "date": "2025-07-09",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Despite coming up short in the last few years, Samsung is back on top among foldable phones with the incredibly powerful Galaxy Z Flip 7.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended as the best foldable, with mild camera and charging drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/samsung-galaxy-z-flip-7-review/",
+    "date": "2025-09-26",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "It’s a well-balanced package with a lovely design, a decent chipset, a good set of cameras and that DeX software to improve access and efficiency to all your apps.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Praised design, DeX and value, but noted slower processor and a few practical limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-fe",
+    "outletId": "digit",
+    "critic": "Bhaskar Sharma",
+    "url": "https://www.digit.in/reviews/mobile-phones/samsung-galaxy-s26-fe-review-good-phone-but-is-it-worth-the-upgrade.html",
+    "date": "2026-09-20",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "After spending real time with it, both running it through benchmarks and using it as my daily phone, I feel that Samsung has definitely refined its fan edition formula.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Strong display, design, software and daily performance, but battery, camera upgrades and USB downgrade limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-8-ultra",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2232955/galaxy-z-fold-8-ultra-review/",
+    "date": "2026-08-08",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "Regardless, again, the Galaxy Z Fold 8 Ultra is indeed a great phone, and if you're looking for a foldable phone with all the latest bells and whistles, it's an excellent option.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Great foldable with strong hardware and displays, but pricey and less compelling than its siblings.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-8-ultra",
+    "outletId": "tech-advisor",
+    "critic": "Anyron Copeman",
+    "url": "https://www.techadvisor.com/article/3222165/samsung-galaxy-z-fold-8-ultra-review.html",
+    "date": "2026-08-31",
+    "rating": "3.5/5",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "It's one of the best phones I've ever tried that I simply can't recommend.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 71
+    },
+    "scoreReason": "Excellent hardware, but high price and limited appeal make the reviewer hard to recommend it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-8-ultra",
+    "outletId": "t3",
+    "critic": "Mike Lowe",
+    "url": "https://www.t3.com/tech/phones/samsung-galaxy-z-fold-8-ultra-review",
+    "date": "2026-08-10",
+    "rating": "4/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "Samsung has undoubtedly created its most technologically adept foldable ever, but the competition is now abundant, and we're atop a precipice of imminent change.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 72
+    },
+    "scoreReason": "Highly refined and impressive, but expensive, narrow design and better-value alternatives temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-8-ultra",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/samsung-galaxy-z-fold-8-ultra-review/",
+    "date": "2026-09-01",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "If you’re seeking a book-style foldable phone and want a flagship experience that offers every extra feature, then the Samsung Galaxy Z Fold 8 Ultra is the phone to get.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for display, cameras, battery and multitasking, but niche appeal and price/size caveats remain.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "notebookcheck",
+    "critic": "Daniel Schmidt",
+    "url": "https://www.notebookcheck.net/The-Tensor-is-still-the-stumbling-block-Google-Pixel-11-Pro-review.1473960.0.html",
+    "date": "2026-12-10",
+    "rating": "87/100",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "While everyday performance and AI capabilities are best described as solid, the graphics performance falls short of what one would expect from a smartphone in this price range.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 79
+    },
+    "scoreReason": "Excellent cameras, display, and support, but weak graphics, slow storage, PWM concerns, and high price hurt value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-ultra-4",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2342289/apple-watch-ultra-4-review/",
+    "date": "2026-12-10",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "But if you like the look of the device and want something with longer battery life and better durability, the Apple Watch Ultra 4 is an excellent smartwatch.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent smartwatch with strong praise, only limited by high price and minor upgrade appeal.",
+    "scoredFromFullText": true
   }
 ]
