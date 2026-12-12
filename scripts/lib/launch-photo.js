@@ -10,11 +10,11 @@ const NOT_A_PHOTO = /(^|[^a-z])(logos?|icons?|favicon|sprite|placeholder|badges?
 /** Smaller than this (in either direction) makes a blurry tile. */
 const MIN_SIZE = 500;
 /** How many candidates are downloaded and shown to the model at most. */
-const MAX_CANDIDATES = 4;
+const MAX_CANDIDATES = 6;
 
 /**
- * Candidate photo URLs on a brand page, best first: Open Graph and Twitter share images, then the
- * image of a JSON-LD Product. Relative URLs are resolved; only https is kept.
+ * Candidate photo URLs on a brand page, best first: Open Graph and Twitter share images, the image of a JSON-LD
+ * Product, then large <img> images in the page. Relative URLs are resolved; only https is kept.
  * @param {string} html
  * @param {string} pageUrl
  * @returns {string[]}
@@ -47,6 +47,23 @@ function photoCandidates(html, pageUrl) {
     } catch {
       // A broken JSON-LD block just offers no candidates.
     }
+  }
+  // Then large images in the page itself (a press release's photos, a product page's gallery), in page order. Only
+  // ones the page marks as wide, or does not size at all, so icons and thumbnails are skipped.
+  // Menus, headers and footers hold other products and badges, so they are skipped; and only images on the page's
+  // own site count (never a retailer's or a review site's).
+  const body = html.replace(/<(nav|header|footer)\b[\s\S]*?<\/\1>/gi, '');
+  const site = siteOf(pageUrl);
+  for (const tag of body.match(/<img\b[^>]*>/gi) || []) {
+    const src = /\s(?:data-src|src)\s*=\s*["']([^"']+\.(?:jpe?g|png|webp)(?:\?[^"']*)?)["']/i.exec(tag)?.[1];
+    const width = Number(/\swidth\s*=\s*["']?(\d+)/i.exec(tag)?.[1] || 0);
+    let host = '';
+    try {
+      host = siteOf(new URL(decodeEntities(src || '').replace(/^\/\//, 'https://'), pageUrl).toString());
+    } catch {
+      continue;
+    }
+    if (src && (!width || width >= MIN_SIZE) && host === site) found.push(src);
   }
   /** @type {string[]} */
   const out = [];
@@ -134,7 +151,7 @@ async function findLaunchPhoto(c, io) {
       const verdict = io.parse(
         await io.judge(
           `This image is from the official web page of the ${c.brand} product "${c.name}". Could it be used as the product's photo on a review site?
-Answer yes only if it clearly shows that product itself, large and recognizable. Answer no for a logo, a wordmark, a banner that is mostly text, a photo of a different or older product, a lineup of several different products, an abstract graphic, or a scene where the product is small or hidden.
+Answer yes only if it clearly shows that product itself, large and recognizable. Answer no for a logo, a wordmark, a banner that is mostly text, a graphic or logo covering most of the product, a photo of a different or older product, a lineup of several different products, an abstract graphic, or a scene where the product is small or hidden.
 Reply JSON only: {"ok": true or false, "reason": "a few words"}`,
           jpeg,
         ),

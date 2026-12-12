@@ -1,6 +1,7 @@
 import productsJson from '../../data/products.json';
 import reviewsJson from '../../data/reviews.json';
 import outletsJson from '../../data/outlets.json';
+import photoStudioJson from '../../data/photo-studio.json';
 import { computeProduct, type ComputedProduct } from './engine';
 import type { Category, Outlet, Product, Review } from './data-types';
 import { CATEGORY_ORDER } from './format';
@@ -31,6 +32,14 @@ export function getAllProducts(): ComputedProduct[] {
       .sort((a, b) => (b.criticScore ?? -1) - (a.criticScore ?? -1));
   }
   return cache;
+}
+
+/**
+ * True when the product's photo was retouched into the studio look by an image model (scripts/restyle-images.js),
+ * so the credit line can say so.
+ */
+export function isPhotoRetouched(slug: string): boolean {
+  return (photoStudioJson as Record<string, { how?: string }>)[slug]?.how === 'studio';
 }
 
 export function getProduct(slug: string): ComputedProduct | undefined {

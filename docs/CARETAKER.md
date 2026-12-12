@@ -58,6 +58,11 @@ phone` step: a new product's name or text is too wide for a 320px phone. The ref
   has waited more than 14 days gets a photo from you: `scripts/add-product-image.js`, following docs/IMAGES.md.
 - If a photo shows the wrong product, or is mostly logo or text, replace it with
   `scripts/add-product-image.js`, following docs/IMAGES.md (an official brand image, credited).
+- Photo studio (docs/IMAGES.md): products in `data/photo-studio.json` with `"how": "kept"` still show their old,
+  unstyled photo; `"framed"` ones show the original, framed, which may still be a lineup, cut off or carry a graphic
+  (see the reason). If one stays like that after a retry, look at the original in `assets/product-photos/`. If it is a
+  poor source (a lineup, a banner, a product too small to see), replace it with `scripts/add-product-image.js`; the
+  next refresh restyles the new photo. Entries marked `noProduct` had their photo removed; the photo search retries.
 
 ## 5. The backfill adding nothing
 

@@ -1,0 +1,955 @@
+{
+  "acer-predator-atlas-8": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "cc41a94919fc"
+  },
+  "airpods-5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "2a76d64a8dcf"
+  },
+  "airpods-pro-3": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "aeda7e17c0b5"
+  },
+  "apple-macbook-pro-14-inch-m6": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "noProduct": true,
+    "reason": "the original is the M6 logo over a sliver of the laptop (removed by hand after two failed checks)",
+    "date": "2026-12-12",
+    "source": "4974e47cfc23"
+  },
+  "apple-vision-pro-m5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "3e40320c0437"
+  },
+  "apple-watch-series-11": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f45edb8350fe"
+  },
+  "apple-watch-series-12": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "c1acafa437c6"
+  },
+  "apple-watch-ultra-3": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "61586c63a3ba"
+  },
+  "apple-watch-ultra-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "36b3b7179c9f"
+  },
+  "asus-rog-xbox-ally-x20": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "1e1770eea046"
+  },
+  "beats-360": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "a2cdd405cb73"
+  },
+  "beats-powerbeats-fit": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "315bff2307dd"
+  },
+  "bose-qc-ultra-earbuds-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "b140a1537ef5"
+  },
+  "bose-qc-ultra-headphones-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "2b786e852298"
+  },
+  "dell-xps-14-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "68d0cada011b"
+  },
+  "dell-xps-16-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "764b6273a951"
+  },
+  "dji-osmo-action-6": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "90dce74bb467"
+  },
+  "earfun-air-pro-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "9f95ceaa948e"
+  },
+  "even-realities-g2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "4df454b34ca7"
+  },
+  "fitbit-air": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "a862762fe824"
+  },
+  "fitbit-edge": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "08f4588240de"
+  },
+  "flashback-one35-v2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "8352c53ea055"
+  },
+  "galaxy-a37": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: The product in image 2 is cut off at the bottom.",
+    "date": "2026-12-12",
+    "source": "b08358bcc6dc"
+  },
+  "galaxy-a57": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "920276d0120b"
+  },
+  "galaxy-book6-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "88e28049b390"
+  },
+  "galaxy-buds-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "0e8e41b8ac41"
+  },
+  "galaxy-buds-4-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "365d160d0f5c"
+  },
+  "galaxy-s26": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "a07155d63409"
+  },
+  "galaxy-s26-fe": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "227e76878a25"
+  },
+  "galaxy-s26-plus": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "7356800bda8a"
+  },
+  "galaxy-s26-ultra": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "901eaabf755a"
+  },
+  "galaxy-tab-s12-ultra": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "cf97e7dbea90"
+  },
+  "galaxy-watch-9": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "fe27a6878bed"
+  },
+  "galaxy-watch-ultra-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "6955ba0c2b06"
+  },
+  "galaxy-z-flip-8": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "2b4ac9406a1c"
+  },
+  "galaxy-z-fold-8": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "ae0d156ff198"
+  },
+  "galaxy-z-trifold": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "14ff316d6453"
+  },
+  "garmin-cirqa": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "eb27ecea175a"
+  },
+  "garmin-fenix-9-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "3bfbc53d4225"
+  },
+  "garmin-forerunner-170": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "bf6416af671b"
+  },
+  "garmin-forerunner-70": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "129914f337f1"
+  },
+  "garmin-venu-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "009f9509a3dc"
+  },
+  "google-pixel-tag": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "a12fef4ebc66"
+  },
+  "gopro-mission-1-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "53f2d6e571b4"
+  },
+  "headphone-1-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "2870e6d78fde"
+  },
+  "hisense-u7sg": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "6fc6fb442f31"
+  },
+  "hp-omnibook-ultra-14-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "5cfdcdb425d4"
+  },
+  "insta360-luna-ultra": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f35927a955f8"
+  },
+  "insta360-x6": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f76b33d2428e"
+  },
+  "ipad-air-m4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "82363384ef30"
+  },
+  "ipad-mini-8th-gen": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "0916a5e0cd72"
+  },
+  "ipad-pro-m5": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: The text on the screen in image 2 is garbled and unreadable, indicating it is AI-generated.",
+    "date": "2026-12-12",
+    "source": "8c3388d2c71b"
+  },
+  "iphone-17": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "e47d41303460"
+  },
+  "iphone-17-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "c0045b839735"
+  },
+  "iphone-17e": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "35eab86a35fe"
+  },
+  "iphone-18-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "73bcc70c7d34"
+  },
+  "iphone-air": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "1c43ec7f37b8"
+  },
+  "iphone-duo": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "fbae8599dcde"
+  },
+  "kindle-scribe-colorsoft": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "e962e55362fd"
+  },
+  "lenovo-legion-go-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "5bb2bd9e54c3"
+  },
+  "macbook-air-m5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f2b057b5d736"
+  },
+  "macbook-neo": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f553271ad1a7"
+  },
+  "macbook-pro-14-m5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "295415dabf19"
+  },
+  "macbook-pro-16-m5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "8d7ad4e59ec0"
+  },
+  "macbook-pro-with-proled-xdr-display": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "1ddb4129ad70"
+  },
+  "meta-ray-ban-display": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "cc36b2401883"
+  },
+  "momentum-true-wireless-5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "63cdc92b129f"
+  },
+  "moto-g-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "95ace30a3548"
+  },
+  "motorola-razr-ultra-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f246a0588a69"
+  },
+  "msi-claw-8-ex-ai-plus": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "c32aad26505e"
+  },
+  "nintendo-switch-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "a33473f55fe2"
+  },
+  "nothing-ear-3": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "9b28fbf8c1aa"
+  },
+  "nothing-ear-3a": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "5bb2c3c8952f"
+  },
+  "nothing-headphone-a": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "04921dd959a2"
+  },
+  "nothing-phone-4a-pro": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: The text on the back of the phone in image 2 is garbled and unreadable, unlike the clear text in image 1.",
+    "date": "2026-12-12",
+    "source": "f6674e678d5e"
+  },
+  "oakley-meta-vanguard": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "88c861f3f87a"
+  },
+  "oneplus-15": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "65e008b19eeb"
+  },
+  "oneplus-15r": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "efb77f8deef7"
+  },
+  "oneplus-buds-4": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: Image 2 has a graphic overlay of sound waves.",
+    "date": "2026-12-12",
+    "source": "c25793e2b6f1"
+  },
+  "oneplus-pad-go-2": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: The purple tablet is missing in the second image.",
+    "date": "2026-12-12",
+    "source": "812382479c6e"
+  },
+  "oppo-find-x10-pro-max": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "51dd479cb503"
+  },
+  "oura-ring-5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "0c333b157243"
+  },
+  "panasonic-z95b-oled": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "7442b8bd1f1c"
+  },
+  "pixel-10-pro-fold": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "9625ce5bcc63"
+  },
+  "pixel-10a": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "2a076c8ff55d"
+  },
+  "pixel-11": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "06c36296c1f4"
+  },
+  "pixel-11-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "8921c4448ebf"
+  },
+  "pixel-11-pro-fold": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "e1696f1e7a4a"
+  },
+  "pixel-buds-2a": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "4a9e5b6bc8f6"
+  },
+  "pixel-watch-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "7214ba85e996"
+  },
+  "pixel-watch-5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "9e6115081f0d"
+  },
+  "proart-p16-rtx-spark": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "7cdf2c07e046"
+  },
+  "razer-blade-16-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "c4b22ef60d74"
+  },
+  "razr-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "27c3e5899897"
+  },
+  "razr-fold-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "3168183f35ce"
+  },
+  "ricoh-gr-iv": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "b08ba90d18ac"
+  },
+  "rog-xbox-ally": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "76fc10788d15"
+  },
+  "rog-xbox-ally-x": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "9546b127131e"
+  },
+  "rog-zephyrus-g14-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f8844403be87"
+  },
+  "samsung-galaxy-tab-s11-ultra": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "643ec4ca274a"
+  },
+  "samsung-galaxy-watch-8": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "d62fa72598a5"
+  },
+  "samsung-galaxy-xr": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "a3fd4a01b98c"
+  },
+  "samsung-galaxy-z-flip-7": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "4dfa87182a00"
+  },
+  "samsung-galaxy-z-fold-7": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "48a183821ab6"
+  },
+  "samsung-galaxy-z-fold-8-ultra": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "6b640fd75e1d"
+  },
+  "shokz-openfit-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "9878bd3a1d86"
+  },
+  "sony-bravia-9-ii": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "5f261e0ecb42"
+  },
+  "sony-linkbuds-clip": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "1db9e66ddb0d"
+  },
+  "sony-wf-1000xm6": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "80c81b8c2910"
+  },
+  "sony-wh-1000xm6": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "4b5b55f4b1f4"
+  },
+  "status-pro-x": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "979ad1a91db8"
+  },
+  "steam-frame": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "f1bcb1e93659"
+  },
+  "tcl-qm8k": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "55f919b1133d"
+  },
+  "tcl-qm8l": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "ed6e41b04808"
+  },
+  "thinkpad-x1-carbon-gen14": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "70b8b6fe053d"
+  },
+  "valve-steam-machine": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "6643640532fa"
+  },
+  "viture-beast": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "01ad1feae593"
+  },
+  "zenbook-a14-x2-elite": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "d3b35b648ca5"
+  },
+  "zenbook-a16-x2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "56c1002ac2f8"
+  }
+}

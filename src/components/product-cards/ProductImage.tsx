@@ -1,9 +1,10 @@
 import type { Product } from '@/lib/data-types';
+import { DeviceIcon } from './DeviceIcon';
 
 type Variant = 'hero' | 'thumb';
 
-// Every tile is 3:4. Photos sit inside it with object-contain on a neutral
-// background, so press shots with different backdrops look the same.
+// Every tile is 3:4 on the studio background (#f3f3f5, the color scripts/lib/product-studio.js bakes into each
+// photo), so photos and the no-photo tile look like one set.
 // `sizes` is the slot's rendered width: the hero is w-28 (112px) on phones and sm:w-44 (176px)
 // on the product page, so small screens can take the 300px thumbnail.
 const SIZE: Record<Variant, { width: number; height: number; sizes?: string }> = {
@@ -12,7 +13,7 @@ const SIZE: Record<Variant, { width: number; height: number; sizes?: string }> =
 };
 
 /**
- * The brand's press photo when the product has one, otherwise a plain tile with the brand name.
+ * The brand's press photo when the product has one, otherwise a tile with a drawing of the kind of device and the brand.
  * `priority` loads the image straight away (the product page hero); everything else loads lazily.
  */
 export function ProductImage({
@@ -21,7 +22,7 @@ export function ProductImage({
   priority = false,
   className = 'h-full w-full',
 }: {
-  product: Pick<Product, 'brand' | 'name' | 'image'>;
+  product: Pick<Product, 'brand' | 'name' | 'image'> & { art?: Pick<Product['art'], 'kind'> };
   variant?: Variant;
   priority?: boolean;
   className?: string;
@@ -32,9 +33,12 @@ export function ProductImage({
       <div
         role="img"
         aria-label={`${product.name}, no photo yet`}
-        className={`${className} flex items-center justify-center bg-[#f4f4f6] p-2 text-center text-xs font-semibold uppercase tracking-wide text-ink-faint`}
+        className={`${className} flex flex-col items-center justify-center gap-[6%] bg-[#f3f3f5] p-2 text-center`}
       >
-        {product.brand}
+        <DeviceIcon kind={product.art?.kind} className="w-[42%] max-w-24 text-[#b9b9c2]" />
+        <span className="max-w-full truncate text-xs font-semibold uppercase tracking-wide text-ink-faint">
+          {product.brand}
+        </span>
       </div>
     );
   const { width, height, sizes } = SIZE[variant];
@@ -53,7 +57,7 @@ export function ProductImage({
     />
   );
   return (
-    <div className={`${className} bg-white`}>
+    <div className={`${className} bg-[#f3f3f5]`}>
       {/* React turns an eager <img> into a preload hint in the page's prefetch data, so every product link
           scrolled past would download that product's photo. Inside <picture> it emits no hint. */}
       {priority ? <picture className="contents">{img}</picture> : img}

@@ -22,6 +22,18 @@ describe('photoCandidates', () => {
     expect(photoCandidates(html, 'https://a.example.com/')).toEqual(['https://a.example.com/s27-flagship-hero.jpg']);
   });
 
+  it('adds large page images after the share images, skipping small ones and icons', () => {
+    const html = `<meta property="og:image" content="https://a.example.com/share.jpg">
+<nav><img src="/media/other-model.jpg"></nav>
+<img src="/media/hero-front.jpg" width="1600"><img src="/media/tiny.png" width="64"><img data-src="https://img.example.com/side.webp?w=2000">
+<img src="https://shop.retailer.com/x.jpg"><img src="/media/brand-logo.png"><img src="/media/diagram.svg">`;
+    expect(photoCandidates(html, 'https://a.example.com/p/')).toEqual([
+      'https://a.example.com/share.jpg',
+      'https://a.example.com/media/hero-front.jpg',
+      'https://img.example.com/side.webp?w=2000',
+    ]);
+  });
+
   it('upgrades http and skips broken JSON-LD', () => {
     const html = `<meta content="http://a.example.com/p.jpg" property="og:image"><script type="application/ld+json">{bad</script>`;
     expect(photoCandidates(html, 'https://a.example.com/')).toEqual(['https://a.example.com/p.jpg']);
