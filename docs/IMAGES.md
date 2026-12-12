@@ -83,7 +83,17 @@ plain cutouts, a logo instead of a product). Since then every photo gets one uni
    (its original moved to `assets/product-photos/rejected/`, the entry marked `noProduct`) and the daily photo search
    looks again. If the search finds the same image again, it is removed again at once.
 
-`scripts/restyle-images.js` runs it. The daily refresh restyles up to 15 photos a run: new photos, and every photo
+Photo files have content-hashed names (`main-<hash>.webp`, `thumb-<hash>.webp`; `scripts/fingerprint-photos.js`,
+run after every photo step). Writers write `main.webp` and the fingerprint step renames it. Owner report 2026-12-12:
+after the restyle, phones kept showing old cached photos because the file names had not changed. A new name is a new
+address, so no cache can serve an old photo.
+
+Products without a photo: the photo search reads the official page (share images, structured data, large page images,
+thumbnail addresses asked for at full size), then up to 5 pages on the brand's own sites found by search (official site
+or sites named after the brand, such as motorolanews.com or blog.google). New launches use both steps. The "Photo
+studio" workflow runs this for every product without a photo (`refresh.js --photos-only`) before restyling.
+
+`scripts/restyle-images.js` runs the studio. The daily refresh restyles up to 15 photos a run: new photos, and every photo
 whenever `STUDIO_VERSION` is bumped. The "Photo studio" workflow does all of them at once. It runs on any pull request
 that changes `scripts/lib/product-studio.js` and commits the new photos to that pull request, or by hand
 (`workflow_dispatch`, optional slugs and redo).

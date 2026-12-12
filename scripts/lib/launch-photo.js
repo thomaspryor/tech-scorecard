@@ -8,7 +8,7 @@ const { decodeEntities } = require('./page');
 /** Image URLs that are site furniture, never a product photo. */
 const NOT_A_PHOTO = /(^|[^a-z])(logos?|icons?|favicon|sprite|placeholder|badges?|flags?)([^a-z]|$)/i;
 /** Smaller than this (in either direction) makes a blurry tile. */
-const MIN_SIZE = 500;
+const MIN_SIZE = 350;
 /** How many candidates are downloaded and shown to the model at most. */
 const MAX_CANDIDATES = 6;
 
@@ -76,10 +76,22 @@ function photoCandidates(html, pageUrl) {
     }
     if (u.protocol === 'http:') u.protocol = 'https:';
     const href = u.toString();
-    if (u.protocol !== 'https:' || NOT_A_PHOTO.test(u.pathname.split('/').pop() || '') || out.includes(href)) continue;
-    out.push(href);
+    if (u.protocol !== 'https:' || NOT_A_PHOTO.test(u.pathname.split('/').pop() || '')) continue;
+    // A thumbnail address that names its size is asked for large first (Google's image CDN, width parameters).
+    for (const v of [upsized(href), href]) if (v && !out.includes(v)) out.push(v);
   }
   return out;
+}
+
+/**
+ * The same image asked for at a large size, when its address names a small one: Google's image CDN (`=w160`,
+ * `=s400-c`) and common width parameters (`?w=300`, `?width=300`, `?wid=300`). Null when there is nothing to change.
+ * @param {string} href
+ */
+function upsized(href) {
+  let out = href.replace(/=(?:[ws]\d+[^/?#]*)$/, '=w2000');
+  out = out.replace(/([?&](?:w|width|wid))=(\d{1,3})(?=&|$)/i, (m, k) => `${k}=2000`);
+  return out === href ? null : out;
 }
 
 /** The site a URL belongs to ("news.samsung.com" -> "samsung.com"), or "" when it does not parse. @param {string} url */
@@ -95,8 +107,27 @@ function siteOf(url) {
   }
 }
 
+/**
+ * Whether a page is on the brand's own web: the official page's site, or a site named after the brand (news.samsung.com,
+ * motorolanews.com, blog.google, press.asus.com). Never a retailer or review site.
+ * @param {string} url
+ * @param {string} site the official page's site
+ * @param {string} brand
+ */
+function brandOwned(url, site, brand) {
+  if (siteOf(url) === site) return true;
+  const b = brand.toLowerCase().replace(/[^a-z0-9]/g, '');
+  if (b.length < 3) return false;
+  try {
+    const labels = new URL(url).hostname.toLowerCase().split('.');
+    return labels.some((l) => l === b || new RegExp(`^${b}(news|newsroom|press|media|global)$`).test(l));
+  } catch {
+    return false;
+  }
+}
+
 /** How many press pages found by the fallback search are read. */
-const MAX_PRESS_PAGES = 3;
+const MAX_PRESS_PAGES = 5;
 
 /**
  * The first candidate that downloads, is big enough, and the judge accepts. The product's official page comes
@@ -166,7 +197,7 @@ Reply JSON only: {"ok": true or false, "reason": "a few words"}`,
   if (official || !io.pressPages) return official;
   log('  no photo on the official page, trying the brand press pages');
   const site = siteOf(c.officialUrl);
-  const pages = (await io.pressPages(c)).filter((u) => u !== c.officialUrl && site && siteOf(u) === site);
+  const pages = (await io.pressPages(c)).filter((u) => u !== c.officialUrl && site && brandOwned(u, site, c.brand));
   for (const pageUrl of pages.slice(0, MAX_PRESS_PAGES)) {
     const found = await fromPage(pageUrl);
     if (found) return found;
@@ -174,4 +205,4 @@ Reply JSON only: {"ok": true or false, "reason": "a few words"}`,
   return null;
 }
 
-module.exports = { photoCandidates, findLaunchPhoto, siteOf };
+module.exports = { photoCandidates, findLaunchPhoto, siteOf, brandOwned, upsized };

@@ -1,6 +1,6 @@
 name: Photo studio
 
-# Gives product photos the site's uniform look (docs/IMAGES.md, scripts/restyle-images.js) in one go, instead of
+# Looks for photos for products that have none, then gives product photos the site's uniform look (docs/IMAGES.md, scripts/restyle-images.js) in one go, instead of
 # the daily refresh's few a day. Runs on a pull request that changes the studio itself (so the new look is applied
 # and committed to that pull request, where it can be looked at before merging), or by hand. Its commit is pushed with
 # the workflow token, which starts no CI: push one more commit to the pull request afterwards so CI checks the photos.
@@ -43,6 +43,18 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: Find photos for products that have none
+        # A failed search leaves those products as they are; the restyle below still runs.
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SCRAPINGDOG_API_KEY: ${{ secrets.SCRAPINGDOG_API_KEY }}
+          SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
+          BRIGHTDATA_TOKEN: ${{ secrets.BRIGHTDATA_TOKEN }}
+          BRIGHTDATA_ZONE: ${{ secrets.BRIGHTDATA_ZONE }}
+        run: node scripts/refresh.js --photos-only
       - name: Restyle photos
         timeout-minutes: 140
         env:
@@ -54,6 +66,7 @@ jobs:
           [ -n "$SLUGS" ] && ARGS+=("--slug=$SLUGS")
           [ "$REDO" = true ] && ARGS+=(--redo)
           node scripts/restyle-images.js "${ARGS[@]}"
+          node scripts/fingerprint-photos.js
           npm run validate
       - name: Commit the new photos
         env:

@@ -41,6 +41,8 @@ write_comparisons() {
 # and never costs the rest of the run.
 photo_studio() {
   timeout 30m node scripts/restyle-images.js --limit=15 --problems="$OUT/problems.txt" || echo "The product photo studio step failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
+  # Every photo file gets a content-hashed name, so a changed photo is never served from a cache.
+  node scripts/fingerprint-photos.js
 }
 [ -s "$OUT/touched.txt" ] || { echo "nothing new"; photo_studio; write_comparisons; npm run validate; exit 0; }
 IDS=$(cat "$OUT/touched.txt")

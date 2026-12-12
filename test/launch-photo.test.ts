@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
-import { findLaunchPhoto, photoCandidates, siteOf } from '../scripts/lib/launch-photo';
+import { brandOwned, findLaunchPhoto, photoCandidates, siteOf, upsized } from '../scripts/lib/launch-photo';
 
 const page = `<html><head>
 <meta property="og:image" content="/img/hero.jpg?v=1&amp;w=1200">
@@ -140,5 +140,26 @@ describe('findLaunchPhoto press page fallback', () => {
     expect(siteOf('https://news.samsung.com/us/x')).toBe('samsung.com');
     expect(siteOf('https://www.samsung.co.uk/x')).toBe('samsung.co.uk');
     expect(siteOf('nonsense')).toBe('');
+  });
+});
+
+describe('upsized', () => {
+  it('asks image CDNs for a large copy', () => {
+    expect(upsized('https://lh3.googleusercontent.com/abc=w160')).toBe('https://lh3.googleusercontent.com/abc=w2000');
+    expect(upsized('https://lh3.googleusercontent.com/abc=s400-c')).toBe('https://lh3.googleusercontent.com/abc=w2000');
+    expect(upsized('https://cdn.example.com/p.jpg?w=300&q=80')).toBe('https://cdn.example.com/p.jpg?w=2000&q=80');
+    expect(upsized('https://cdn.example.com/p.jpg')).toBeNull();
+  });
+});
+
+describe('brandOwned', () => {
+  it("accepts the brand's own sites and rejects others", () => {
+    const site = 'motorola.com';
+    expect(brandOwned('https://www.motorola.com/us/x', site, 'Motorola')).toBe(true);
+    expect(brandOwned('https://motorolanews.com/press/x', site, 'Motorola')).toBe(true);
+    expect(brandOwned('https://blog.google/products/x', 'google.com', 'Google')).toBe(true);
+    expect(brandOwned('https://news.samsung.com/us/x', 'samsung.com', 'Samsung')).toBe(true);
+    expect(brandOwned('https://www.bestbuy.com/motorola-x', site, 'Motorola')).toBe(false);
+    expect(brandOwned('https://motorolafans.com/x', site, 'Motorola')).toBe(false);
   });
 });

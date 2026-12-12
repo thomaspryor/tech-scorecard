@@ -210,3 +210,28 @@ describe('withRetry', () => {
     expect(m).toBe(1);
   });
 });
+
+describe('fingerprintPhotos', () => {
+  it('renames the newest photo to a content-hashed name and points the product at it', async () => {
+    const fs = await import('fs');
+    const os = await import('os');
+    const path = await import('path');
+    const { fingerprintPhotos } = await import('../scripts/lib/product-image');
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fp-'));
+    const folder = path.join(dir, 'x');
+    fs.mkdirSync(folder);
+    fs.writeFileSync(path.join(folder, 'main-0000000000.webp'), 'old');
+    fs.writeFileSync(path.join(folder, 'thumb-0000000000.webp'), 'old');
+    fs.writeFileSync(path.join(folder, 'main.webp'), 'new main');
+    fs.writeFileSync(path.join(folder, 'thumb.webp'), 'new thumb');
+    const products = [{ slug: 'x', image: { src: '/images/products/x/main-0000000000.webp', thumb: 't' } }];
+    expect(fingerprintPhotos(products, dir)).toBe(1);
+    const files = fs.readdirSync(folder).sort();
+    expect(files).toHaveLength(2);
+    expect(files[0]).toMatch(/^main-[a-f0-9]{10}\.webp$/);
+    expect(products[0].image.src).toBe(`/images/products/x/${files[0]}`);
+    expect(products[0].image.thumb).toBe(`/images/products/x/${files[1]}`);
+    // Nothing new: nothing changes.
+    expect(fingerprintPhotos(products, dir)).toBe(0);
+  });
+});
