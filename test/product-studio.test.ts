@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
-import { BACKGROUND, BOX, CANVAS, frameProduct, studioPhoto } from '../scripts/lib/product-studio';
+import { BACKGROUND, BOX, CANVAS, closestRatio, frameProduct, studioPhoto } from '../scripts/lib/product-studio';
 import { pickImageModel } from '../scripts/lib/models';
 import { studioCandidates } from '../scripts/restyle-images';
 
@@ -114,6 +114,15 @@ describe('studioPhoto', () => {
     });
     expect(r.ok).toBe(false);
     expect(judged).toBe(0);
+  });
+});
+
+describe('closestRatio', () => {
+  it('matches the photo shape', () => {
+    expect(closestRatio(1920, 1080)).toBe('16:9');
+    expect(closestRatio(1000, 1000)).toBe('1:1');
+    expect(closestRatio(900, 1200)).toBe('3:4');
+    expect(closestRatio(1200, 1000)).toBe('5:4');
   });
 });
 

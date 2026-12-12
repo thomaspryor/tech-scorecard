@@ -101,7 +101,7 @@ async function main() {
     const log = (/** @type {string} */ m) => console.log(`${p.slug}:${m}`);
     try {
       const r = await studioPhoto(p, source, {
-        edit: (prompt, jpeg) => geminiImageEdit(prompt, jpeg),
+        edit: (prompt, jpeg, aspectRatio) => geminiImageEdit(prompt, jpeg, { aspectRatio }),
         judge: geminiImagesText,
         parse: parseJsonReply,
         log,

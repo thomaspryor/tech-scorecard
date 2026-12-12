@@ -43,7 +43,7 @@ Rules:
  */
 function judgePrompt(c) {
   return `Image 1 is an official photo of the ${c.brand} product "${c.name}". Image 2 is meant to show that same product, cut out onto a plain light background for a review site. Check strictly:
-- source_has_product: does image 1 actually show the product itself, large enough to see what it looks like? (false for a logo, a wordmark, abstract art, a screen graphic or a box)
+- source_has_product: does image 1 actually show the product itself, large enough to see what it looks like? (false for a logo, a wordmark, abstract art, a screen graphic or a box, or when a logo or graphic covers most of the product)
 - same_product: is the product in image 2 the same product as in image 1, with the same shape, proportions, color, camera, button and port layout and markings? Lighting changes are fine; any redesigned, added, missing or distorted part is not.
 - clean: does image 2 show only the product (one unit, with any pieces that come with it) on a plain background, with no text overlays, hands, props or other products?
 - whole: is the product complete, nothing cut off?
@@ -139,6 +139,24 @@ async function frameProduct(input) {
     .toBuffer();
 }
 
+/** Aspect ratios the image model can return. */
+const RATIOS = ['1:1', '3:4', '4:3', '2:3', '3:2', '4:5', '5:4', '9:16', '16:9'];
+
+/**
+ * The supported aspect ratio closest to the photo's own, so a wide product (a TV, a laptop) is not squeezed into a
+ * tall frame where it would touch the edges. The framing step makes every result 3:4 anyway.
+ * @param {number} width
+ * @param {number} height
+ */
+function closestRatio(width, height) {
+  const target = Math.log(width / height);
+  const value = (/** @type {string} */ r) => {
+    const [a, b] = r.split(':').map(Number);
+    return Math.abs(Math.log(a / b) - target);
+  };
+  return RATIOS.reduce((best, r) => (value(r) < value(best) ? r : best));
+}
+
 /** How often the image model is asked before a photo is given up on for this run. */
 const ATTEMPTS = 2;
 
@@ -147,7 +165,7 @@ const ATTEMPTS = 2;
  * @param {{name: string, brand: string, category?: string}} c
  * @param {Buffer} source the original photo
  * @param {{
- *   edit: (prompt: string, jpeg: Buffer) => Promise<{image: Buffer, model: string}>,
+ *   edit: (prompt: string, jpeg: Buffer, aspectRatio: string) => Promise<{image: Buffer, model: string}>,
  *   judge: (prompt: string, jpegs: Buffer[]) => Promise<string>,
  *   parse: (text: string) => any,
  *   log?: (msg: string) => void,
@@ -157,10 +175,12 @@ const ATTEMPTS = 2;
 async function studioPhoto(c, source, io) {
   const log = io.log || (() => {});
   const original = await toJpeg(source);
+  const { width = 1, height = 1 } = await sharp(original).metadata();
+  const ratio = closestRatio(width, height);
   let reason = '';
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
     // A failing model call throws: an outage must reach the run's alert, not read as a rejected photo.
-    const { image, model } = await io.edit(editPrompt(c), original);
+    const { image, model } = await io.edit(editPrompt(c), original, ratio);
     let framed;
     try {
       framed = await frameProduct(image);
@@ -188,6 +208,7 @@ module.exports = {
   BOX,
   editPrompt,
   judgePrompt,
+  closestRatio,
   frameProduct,
   studioPhoto,
 };

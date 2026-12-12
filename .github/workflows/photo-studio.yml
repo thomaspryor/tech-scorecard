@@ -49,7 +49,7 @@ jobs:
           REDO: ${{ inputs.redo }}
         run: |
           ARGS=(--limit=500 --concurrency=4)
-          SLUGS="${SLUGS:-apple-macbook-pro-14-inch-m6,earfun-air-pro-4,flashback-one35-v2,galaxy-s26,google-pixel-tag,hisense-u7sg,insta360-x6,ipad-mini-8th-gen,iphone-18-pro,macbook-neo,macbook-pro-with-proled-xdr-display,oppo-find-x10-pro-max}" # TEMP sample run
+          SLUGS="${SLUGS:-apple-macbook-pro-14-inch-m6,flashback-one35-v2,hisense-u7sg,iphone-18-pro,iphone-17-pro,macbook-pro-14-m5,tcl-qm8l,apple-watch-ultra-4,nothing-ear-3,galaxy-z-flip-8,pixel-10a,status-pro-x,sony-bravia-9-ii,razer-blade-16-2026}" REDO=true # TEMP sample run
           [ -n "$SLUGS" ] && ARGS+=("--slug=$SLUGS")
           [ "$REDO" = true ] && ARGS+=(--redo)
           node scripts/restyle-images.js "${ARGS[@]}"

@@ -6,7 +6,7 @@ newsroom, then the brand's own product or store page. Never retailer, review-sit
 stays as the record of what each brand's pages actually say: for most brands the terms do NOT grant this use, so treat it
 as removable on request, and get written permission before the site is public.
 
-Status: a product without a photo shows a plain tile with the brand name (`ProductImage`). Owner decision 2026-11-11: a
+Status: a product without a photo shows a tile with a line drawing of its kind of device and the brand name (`ProductImage`). Owner decision 2026-11-11: a
 photo is wanted but never holds reviews back. The refresh adds a new product even when no usable official photo turns up,
 and `fillMissingPhotos` (`scripts/refresh.js`, part of the daily backfill step) looks again every 3 days, a few products a
 run, until it finds one. `npm run backfill:status` lists the products still waiting.
@@ -63,20 +63,31 @@ press@nothing.tech, press@ouraring.com, press@beatsbydre.com, press@meta.com), s
 product photo on a review page), and keep the reply. After that, flip the brand to ALLOWED here, with the
 reply's wording as the credit and restrictions.
 
-## Image processing
+## Image processing: the studio look
 
-Default: resize to WebP only. Where a press image had empty margins, a black background or a cutout-friendly
-subject, we changed only the background and framing, never the product:
+Owner request 2026-12-12: photos were a mix of styles (dark promo art, marketing banners with headlines, color lineups,
+plain cutouts, a logo instead of a product). Since then every photo gets one uniform "studio" look:
 
-- Trimmed empty margins (lossless crop, 6% breathing room): most products with a plain white background.
-- Padded onto a 3:4 canvas in the photo's own background color: iPhone 18 Pro, iPhone 17 Pro, MacBook Pro 14-inch and
-  Apple Watch Ultra 4 (dark backgrounds).
-- Background removed (automatic segmentation, each result checked by eye, trimmed): iPad Pro M5, iPhone 17, Galaxy S26,
-  S26+, S26 Ultra, Galaxy Z Flip 8, Oura Ring 5, Beats 360. Where removal damaged the product (iPhone 18 Pro, iPhone 17 Pro,
-  MacBook Pro 14, Apple Watch Ultra 3 and 4) the original pixels are kept.
-- Cropped to the device only (plain rectangle, text or other devices cut off): Pixel 11 Pro, Pixel Watch 5, Galaxy S26 FE, Galaxy Tab S12 Ultra.
+1. The original is kept in `assets/product-photos/<slug>.webp` (not deployed). Every way a photo is added saves it.
+2. An image model (Gemini's best image model, picked from the account's model list; `GEMINI_IMAGE_MODEL` overrides)
+   retouches it into a packshot: the product alone, unchanged, on white. Text, scenery, hands, props, other products and
+   extra color units are removed (`editPrompt` in `scripts/lib/product-studio.js`).
+3. Code frames it the same way for every product: cropped to the product, fitted into the same box (84% of the width,
+   74% of the height) on a 1200x1600 canvas, background `#f3f3f5`. That color is also the site's tile color.
+4. A second model (Gemini Pro) compares the result with the original and rejects anything that is not the same
+   product (shape, color, camera, buttons, markings), not clean, cut off or not realistic. Two tries per photo.
+5. Outcomes are recorded in `data/photo-studio.json`. `how: "studio"` = retouched (the product page credit then reads
+   "Image: Brand, retouched"). `framed` = the model's version was rejected, so the original (plain white background) was
+   only framed by code. `kept` = neither worked and the old file stays; retried after 14 days. If the checker says the
+   original shows no product at all (a logo or a banner), the photo is removed, and the daily photo search looks again.
 
-Brands whose terms forbid alteration would need these steps redone as resize-only.
+`scripts/restyle-images.js` runs it. The daily refresh restyles up to 15 photos a run: new photos, and every photo
+whenever `STUDIO_VERSION` is bumped. The "Photo studio" workflow does all of them at once. It runs on any pull request
+that changes `scripts/lib/product-studio.js` and commits the new photos to that pull request, or by hand
+(`workflow_dispatch`, optional slugs and redo).
+
+Brands whose terms forbid alteration would need their photos left at `framed`. Before the studio look (until
+2026-12-12) photos were only trimmed, padded or background-removed by hand.
 
 ## Source URLs per product
 
