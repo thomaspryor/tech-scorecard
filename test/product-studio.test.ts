@@ -102,7 +102,7 @@ describe('studioPhoto', () => {
       parse,
     });
     expect(r).toMatchObject({ ok: false, noProduct: false });
-    expect(edits).toBe(2);
+    expect(edits).toBe(3);
   });
 
   it('does not judge an edit that cannot be framed', async () => {

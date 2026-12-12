@@ -75,7 +75,7 @@ plain cutouts, a logo instead of a product). Since then every photo gets one uni
 3. Code frames it the same way for every product: cropped to the product, fitted into the same box (84% of the width,
    74% of the height) on a 1200x1600 canvas, background `#f3f3f5`. That color is also the site's tile color.
 4. A second model (Gemini Pro) compares the result with the original and rejects anything that is not the same
-   product (shape, color, camera, buttons, markings), not clean, cut off or not realistic. Two tries per photo.
+   product (shape, color, camera, buttons, markings), not clean, cut off or not realistic. Three tries per photo.
 5. Outcomes are recorded in `data/photo-studio.json`. `how: "studio"` = retouched (the product page credit then reads
    "Image: Brand, retouched"). `framed` = the model's version was rejected, so the original (plain white background) was
    only framed by code. `kept` = neither worked and the old file stays; retried after 14 days. If the checker says the

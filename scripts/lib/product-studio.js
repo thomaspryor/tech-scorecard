@@ -30,7 +30,7 @@ function editPrompt(c) {
 Output: the product alone on a pure white (#FFFFFF) seamless background.
 
 Rules:
-- Keep the product exactly as it appears in the photo: same model, shape, proportions, color and finish, materials, buttons, ports, camera layout, the logos and markings printed on the device itself, and whatever its screen shows. Do not redesign, restyle or "improve" it, and do not invent parts.
+- Keep the product exactly as it appears in the photo, seen from the same angle: same model, shape, proportions, color and finish, materials, buttons, ports, camera layout, the logos and markings printed on the device itself, and whatever its screen shows. Do not redesign, restyle or "improve" it, and do not invent parts.
 - Remove everything that is not the product: background, scenery, props, hands and people, marketing text, headlines, prices, badges, awards, banners, watermarks, other products, reflections and floor shadows.
 - If the photo shows several units of the product (a lineup of colors, or front and back views), keep only the single most prominent unit, complete. Pieces that come with the product stay with it (for example both earbuds and their case).
 - Show the whole product, centered, with a wide empty margin on every side; nothing may touch the edge of the image.
@@ -43,12 +43,31 @@ Rules:
  */
 function judgePrompt(c) {
   return `Image 1 is an official photo of the ${c.brand} product "${c.name}". Image 2 is meant to show that same product, cut out onto a plain light background for a review site. Check strictly:
-- source_has_product: does image 1 actually show the product itself, large enough to see what it looks like? (false for a logo, a wordmark, abstract art, a screen graphic or a box, or when a logo or graphic covers most of the product)
+- source_has_product: does image 1 actually show the product itself, so that a shopper could tell what it looks like? (false for a logo, a wordmark, abstract art, a screen graphic or a box, or when a logo or graphic covers most of the product)
 - same_product: is the product in image 2 the same product as in image 1, with the same shape, proportions, color, camera, button and port layout and markings? Lighting changes are fine; any redesigned, added, missing or distorted part is not.
 - clean: does image 2 show only the product (one unit, with any pieces that come with it) on a plain background, with no text overlays, hands, props or other products?
 - whole: is the product complete, nothing cut off?
 - realistic: does image 2 look like a real photo, without warped geometry, melted details or garbled lettering on the device?
 Reply JSON only: {"source_has_product": true or false, "same_product": true or false, "clean": true or false, "whole": true or false, "realistic": true or false, "reason": "a few words"}`;
+}
+
+/**
+ * The photo with a margin of its own background color on every side, so a product that fills the frame (a TV in a
+ * banner) has room to be shown whole once retouched.
+ * @param {Buffer} input
+ */
+async function withMargin(input) {
+  const flat = await sharp(input)
+    .flatten({ background: '#fff' })
+    .removeAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const [r, g, b] = cornerMedian(flat.data, flat.info.width, flat.info.height);
+  const m = Math.round(Math.max(flat.info.width, flat.info.height) * 0.1);
+  return sharp(flat.data, { raw: { width: flat.info.width, height: flat.info.height, channels: 3 } })
+    .extend({ top: m, bottom: m, left: m, right: m, background: { r, g, b } })
+    .png()
+    .toBuffer();
 }
 
 /** A JPEG copy for a model (white behind any transparency, at most `width` wide). @param {Buffer} input @param {number} [width] */
@@ -158,7 +177,7 @@ function closestRatio(width, height) {
 }
 
 /** How often the image model is asked before a photo is given up on for this run. */
-const ATTEMPTS = 2;
+const ATTEMPTS = 3;
 
 /**
  * The studio version of one product photo.
@@ -175,12 +194,13 @@ const ATTEMPTS = 2;
 async function studioPhoto(c, source, io) {
   const log = io.log || (() => {});
   const original = await toJpeg(source);
-  const { width = 1, height = 1 } = await sharp(original).metadata();
+  const padded = await toJpeg(await withMargin(source));
+  const { width = 1, height = 1 } = await sharp(padded).metadata();
   const ratio = closestRatio(width, height);
   let reason = '';
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
     // A failing model call throws: an outage must reach the run's alert, not read as a rejected photo.
-    const { image, model } = await io.edit(editPrompt(c), original, ratio);
+    const { image, model } = await io.edit(editPrompt(c), padded, ratio);
     let framed;
     try {
       framed = await frameProduct(image);
