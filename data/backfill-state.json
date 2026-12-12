@@ -11,7 +11,7 @@
       "pausedUntil": "2026-12-14"
     },
     "foldable": {
-      "misses": 1,
+      "misses": 0,
       "pausedUntil": null
     },
     "watch": {
@@ -35,8 +35,8 @@
       "pausedUntil": "2026-12-25"
     },
     "e-reader": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2026-12-26"
     },
     "handheld": {
       "misses": 2,

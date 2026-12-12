@@ -9568,5 +9568,78 @@
       "credit": "Flashback",
       "sourceUrl": "https://joinflashback.co/en-us/products/flashback-one35-v2-camera"
     }
+  },
+  {
+    "id": "motorola-razr-2026",
+    "slug": "motorola-razr-2026",
+    "name": "Motorola Razr+ (2026)",
+    "brand": "Motorola",
+    "category": "foldable",
+    "releaseDate": "2026-05-21",
+    "launchPrice": 1099.99,
+    "officialUrl": "https://www.motorola.com/us/smartphones-motorola-razr-plus-2026/p",
+    "criticsTake": "Reviewers say the Razr+ (2026) makes practical improvements in battery life, durability, cameras, and software support while keeping a familiar design. The main complaints are the higher price and an older Snapdragon 8s Gen 3 chip that does not move forward from earlier Razr+ models.",
+    "loved": [
+      "Better battery life",
+      "Large outer display",
+      "Titanium hinge",
+      "Clean software with updates to 2032"
+    ],
+    "gripes": [
+      "Price increase",
+      "No SoC upgrade",
+      "Slow chip for the price",
+      "Only one color model",
+      "Inner screen crease is noticeable"
+    ],
+    "specs": [
+      {
+        "label": "Main display",
+        "value": "6.9-inch LTPO AMOLED, 1084 x 2640, adaptive 1Hz to 165Hz"
+      },
+      {
+        "label": "Cover display",
+        "value": "4.0-inch LTPS AMOLED, 1272 x 1080, 30Hz to 165Hz"
+      },
+      {
+        "label": "Processor",
+        "value": "Qualcomm Snapdragon 8s Gen 3"
+      },
+      {
+        "label": "Memory",
+        "value": "12GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB"
+      },
+      {
+        "label": "Durability",
+        "value": "IP48 rated"
+      },
+      {
+        "label": "Build",
+        "value": "Aluminum frame, titanium hinge, Gorilla Glass Victus front, vegan leather back"
+      },
+      {
+        "label": "Software support",
+        "value": "Promised updates until 2032"
+      },
+      {
+        "label": "Price",
+        "value": "From $1099.99"
+      }
+    ],
+    "art": {
+      "kind": "foldable",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-12",
+    "backfilled": "2026-12-12"
   }
 ]

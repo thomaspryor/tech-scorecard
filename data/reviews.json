@@ -41338,5 +41338,278 @@
     },
     "scoreReason": "Excellent hardware and battery, but pricey with notable camera, charging, software, and stylus drawbacks.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-macbook-pro-14-inch-m6",
+    "outletId": "reviews-org",
+    "critic": "Alex Choros",
+    "url": "https://www.reviews.org/au/technology/macbook-pro-m6-2026-review/",
+    "date": "2026-11-27",
+    "rating": "4/5",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "The new entry-level MacBook Pro M6 is more than enough MacBook for most, even if it isn't quite as flashy as the more expensive PROLED models.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 75
+    },
+    "scoreReason": "Excellent practical MacBook with strong praise, but price and likely redesign soon temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "mashable",
+    "critic": "Priya Singh",
+    "url": "https://in.mashable.com/tech/100163/samsung-galaxy-watch-8-galaxy-watch-8-classic-review-everyday-smart-or-classic-charm",
+    "date": "2025-09-23",
+    "rating": null,
+    "score": 81,
+    "scoreSource": "text",
+    "excerpt": "It’s not perfect, data overload in Samsung Health and only “okay” battery life, but for Android users who want a premium smartwatch that looks good and works hard, the Galaxy Watch 8 series hits the sweet spot.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly recommended for Android users, with premium design and features despite okay battery and minor design issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "notebookcheck",
+    "critic": "Benedikt Winkel",
+    "url": "https://www.notebookcheck.net/Brighter-and-slimmer-Samsung-Galaxy-Watch8-LTE-smartwatch-review.1121005.0.html",
+    "date": "2025-09-23",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "The Samsung Galaxy Watch8 shines with an extremely bright display and slimmer looks.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Strong display, features, and LTE independence, but short battery life and Samsung-only health limits hurt it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "asus-rog-xbox-ally-x20",
+    "outletId": "the-shortcut",
+    "critic": "Kevin Lee",
+    "url": "https://www.theshortcut.com/p/asus-rog-xbox-ally-x20-review",
+    "date": "2026-10-22",
+    "rating": "90/100",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Asus ROG Xbox Ally X20 demands one of the highest premiums we’ve seen on gaming handhelds so far, but it delivers a premium experience for the price.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for OLED, controls, and battery, tempered by high price and middling performance gains.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/google-pixel-11-pro-fold-review/",
+    "date": "2026-09-24",
+    "rating": "4.8/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "For content creators, it’s an excellent foldable phone, but if you don’t plan to use these extras, the phone may be somewhat overkill.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 96
+    },
+    "scoreReason": "Strong praise for cameras, display and creator tools, with minor issues around slipperiness, performance and niche appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-z-fold-8",
+    "outletId": "digit",
+    "critic": "Aman Rashid",
+    "url": "https://www.digit.in/reviews/mobile-phones/samsung-galaxy-z-fold-8-review-the-best-book-style-foldable-money-can-buy.html",
+    "date": "2026-08-24",
+    "rating": null,
+    "score": 92,
+    "scoreSource": "text",
+    "excerpt": "Overall, I feel Samsung has finally made a foldable phone that feels like a phone first and a foldable second.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 92
+    },
+    "scoreReason": "Enthusiastic praise for design and usability, with minor camera, app, and price drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-z-fold-8",
+    "outletId": "smartprix",
+    "critic": "Deepak Rajawat",
+    "url": "https://www.smartprix.com/bytes/samsung-galaxy-z-fold8-review/",
+    "date": "2026-07-29",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "The Fold 8 is the best foldable you can buy in India right now, but it still has real gaps.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "scoreReason": "Highly recommended as Samsung’s best Fold yet, with notable camera and gaming compromises.",
+    "scoredFromFullText": true,
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    }
+  },
+  {
+    "productId": "galaxy-z-fold-8",
+    "outletId": "mobile-syrup",
+    "critic": "Dean Daley",
+    "url": "https://mobilesyrup.com/2026/08/05/samsungs-galaxy-z-fold-8-review/",
+    "date": "2026-08-05",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "This phone is pretty superb, and while it's difficult to say whether a smartphone (folding or not) is worth a $2,399 price tag, maybe wait for a sale or something because this phone is pretty dope.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Enthusiastic praise calling it phone of the year, with minor concerns about price, typing, and cameras.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-2026",
+    "outletId": "pcmag",
+    "critic": "Kimberly Gedeon",
+    "url": "https://www.pcmag.com/reviews/motorola-razr-plus-2026",
+    "date": "2026-06-29",
+    "rating": "3/5",
+    "score": 53,
+    "scoreSource": "rating",
+    "excerpt": "The 2026 Razr+ delivers fantastic battery life that now catches its foldable rivals, but Motorola is charging more for a phone that essentially delivers the same experience as the 2024 and 2025 models.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 54,
+      "gemini": 51
+    },
+    "scoreReason": "Good battery and design, but reused hardware, software problems, price hike, and clear advice to buy another phone.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-2026",
+    "outletId": "android-central",
+    "critic": "Nicholas Sutrich",
+    "url": "https://www.androidcentral.com/phones/motorola/motorola-razr-plus-2026-review",
+    "date": "2026-05-25",
+    "rating": "4.25/5",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "The price increase stings, especially given that there's no SoC upgrade, and having only one color model is a bummer, but this is still the best flip phone for the price, especially with the new upgrades.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for battery, cameras, durability, and value, with notable price and upgrade caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-2026",
+    "outletId": "techradar",
+    "critic": "Jason Cipriani",
+    "url": "https://www.techradar.com/phones/motorola-phones/motorola-razr-plus-2026-review",
+    "date": "2026-06-30",
+    "rating": "3.5/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "Ultimately, the Razr Plus 2026 is an excellent clamshell flip phone that is incredibly fun to use, but its recycled hardware places it in an awkward position.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 72
+    },
+    "scoreReason": "Fun foldable with great displays and battery, but price, old chip, weak support, and mixed cameras hurt value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-2026",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2191021/motorola-razr-plus-2026-review/",
+    "date": "2026-06-09",
+    "rating": null,
+    "score": 75,
+    "scoreSource": "text",
+    "excerpt": "It's not really the best at anything it does, but it's good enough at everything it does.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 75,
+      "gemini": 74
+    },
+    "scoreReason": "Good overall flip phone, but awkwardly priced and not best in class.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-2026",
+    "outletId": "android-headlines",
+    "critic": "Jean Leon",
+    "url": "https://www.androidheadlines.com/motorola-razr-plus-2026-review",
+    "date": "2026-06-29",
+    "rating": "4/5",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "The Motorola Razr Plus 2026 is a flip-like foldable device that seeks to achieve the maximum possible balance in the segment while keeping a competitive price tag, achieving it in most departments.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise for design, cover screen, performance, battery, and software; camera and heat are the main caveats.",
+    "scoredFromFullText": true
   }
 ]

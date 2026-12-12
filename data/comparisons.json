@@ -11,14 +11,14 @@
     ]
   },
   "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "f37b7bb1e2e72834",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple MacBook Pro with PROLED XDR Display if you want the one critics favor overall. It leads 91 to 85 and won 7 of 9 head-to-head reviews, with PCMag praising its display for creators. Pick the MacBook Pro 14-Inch (M6) if you want the lower starting price and a familiar Pro fit with long battery life, as Tom's Hardware noted.",
+    "hash": "c1ae44f8b1bbd411",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Apple MacBook Pro with PROLED XDR Display if you want the one critics favor overall. PCMag and TechRadar praised its display and creator appeal. Pick the MacBook Pro 14-Inch (M6) if you want a lower starting price and a good fit for most tasks, with reviewers praising its long battery life, display, ports, and endurance.",
     "differences": [
       "Critic score: 85/100 vs 91/100",
-      "Price: From $1999 vs From $2899",
-      "Weight: 3.4 pounds vs 14-inch from 3.0 lb",
-      "Display: mini-LED 3024x1964 vs tandem OLED 3,024 x 1,986"
+      "Starting price: $1999 vs $2899",
+      "Weight: 3.4 lb vs 14-inch from 3.0 lb",
+      "Display: 14.2-inch 3024x1964 vs 14.2-inch 3,024 x 1,986"
     ]
   },
   "apple-watch-series-11-vs-apple-watch-series-12": {
@@ -363,14 +363,14 @@
     ]
   },
   "galaxy-z-fold-8-vs-iphone-duo": {
-    "hash": "21a09ca86e6e444b",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8 for most people. Critics favor it overall, 87 to 82, and outlets like CNET and The Verge rated it well for its wider design, bright displays, and solid battery life. Pick the iPhone Duo if you want the foldable critics praised for build and crease-hiding display, and can accept more weight and a higher starting price.",
+    "hash": "709ced7173d4e22e",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It has the higher average score, 87 to 82, and Engadget praised its redesign and value. Choose the Apple iPhone Duo if build and battery matter most to you, since Tom's Guide praised its foldable design and PCMag called its battery life class-leading.",
     "differences": [
-      "Price: Z Fold 8 starts at $1,899.99; iPhone Duo starts at $1,999",
+      "Price: Z Fold 8 from $1,899.99; iPhone Duo from $1,999",
       "Weight: Z Fold 8 201 g; iPhone Duo 254 g",
-      "Battery: Z Fold 8 4,800mAh; iPhone Duo up to 24 hours typical use",
-      "Folded thickness: Z Fold 8 9.7 mm; iPhone Duo 11.3 mm"
+      "Inner display: both 7.6-inch, AMOLED/OLED, up to 120Hz",
+      "Battery: Z Fold 8 4,800mAh; iPhone Duo up to 24 hours typical use"
     ]
   },
   "galaxy-z-fold-8-vs-pixel-11-pro-fold": {
@@ -385,14 +385,14 @@
     ]
   },
   "galaxy-z-fold-8-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "24b95053e1bcd8d8",
+    "hash": "b833521da13670c4",
     "written": "2026-12-12",
-    "whichToGet": "Get the Galaxy Z Fold 8 for most people. Critics favor it overall, and The Verge says it would be its pick from Samsung's new foldables. Choose the Z Fold 8 if you want the wider passport-style design for video and games, or the Z Fold 8 Ultra if you want a bigger battery, 3x telephoto camera, and a more refined thin-and-light design.",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 vs 84, and 12 of 19 outlets scored it higher; The Verge said it would be its pick. Choose it if you want the critics' favorite and a wider passport-style design for folded use, video, and games. Pick the Samsung Galaxy Z Fold 8 Ultra if you want a bigger battery, more camera reach, and a thinner build, but Engadget says most buyers should choose the regular model instead.",
     "differences": [
       "Price: $1,899.99 vs $2099.99",
-      "Battery: 4,800mAh vs 5,000mAh",
       "Weight: 201 g vs 215g",
-      "Rear cameras: 50MP+50MP vs 200MP+50MP+10MP 3x telephoto"
+      "Battery: 4,800mAh vs 5,000mAh",
+      "Rear cameras: 50MP + 50MP vs 200MP + 50MP + 10MP 3x telephoto"
     ]
   },
   "insta360-luna-ultra-vs-insta360-x6": {
@@ -550,13 +550,13 @@
     ]
   },
   "macbook-air-m5-vs-apple-macbook-pro-14-inch-m6": {
-    "hash": "811e6024d4b45730",
-    "written": "2026-12-07",
-    "whichToGet": "Get the MacBook Air (M5, 2026) for most people. Critics favor it overall, 90 vs 85, and Engadget calls it the best Apple laptop for most people. Pick the MacBook Pro 14-Inch (M6) if you want the Pro model’s design, display, ports, and very long battery life.",
+    "hash": "8683e50140926114",
+    "written": "2026-12-12",
+    "whichToGet": "Get the MacBook Air (M5, 2026) for most people. Critics favor it overall, 90 vs 85, and Engadget calls it the best Apple laptop for most people. Pick the MacBook Pro 14-Inch (M6) if you want the Pro design, display, ports, and endurance, while Tom's Guide says it has excellent performance, display, and battery life.",
     "differences": [
-      "Price: Air from $1,099; Pro from $1999",
+      "Price: Air from $1099; Pro from $1999",
       "Weight: Air 2.7 lb; Pro 3.4 pounds (1.55 kg)",
-      "Battery: Air up to 18 hours video; Pro has very long battery life",
+      "Battery: Air up to 18 hours video; Pro critics praise very long battery life",
       "Display: Air 13.6-inch 60Hz; Pro 14.2-inch 120Hz mini-LED"
     ]
   },
@@ -572,14 +572,14 @@
     ]
   },
   "macbook-pro-14-m5-vs-apple-macbook-pro-14-inch-m6": {
-    "hash": "517f0d8634ea8431",
-    "written": "2026-12-08",
-    "whichToGet": "Get the MacBook Pro 14-inch (M5) unless you want the M6's newer chip and Wi‑Fi 7. Critics favor the M5 overall, and the M6 costs more for a familiar update. PCMag called the M6 a marked improvement over M5, but Macworld said its gains are modest and many buyers should wait.",
+    "hash": "ed3e8a98d5c0d0be",
+    "written": "2026-12-12",
+    "whichToGet": "Get the MacBook Pro 14-inch (M5) unless you want the M6's newer chip and wireless updates. Critics favor the M5 overall, and many called its jump from earlier models modest, while PCMag called the M6 a marked improvement over the M5 model. The M6 brings more CPU and GPU cores, 1TB storage, and Wi‑Fi 7, but it starts at $1999 versus $1599.",
     "differences": [
-      "Price: M5 from $1,599; M6 from $1999",
+      "Price: M5 from $1599; M6 from $1999",
       "Storage: M5 512GB SSD; M6 1TB SSD",
-      "Wireless: M5 Wi‑Fi 6E, Bluetooth 5.3; M6 Wi‑Fi 7, Bluetooth 6",
-      "Chip: M5 10-core CPU/10-core GPU; M6 12-core CPU/12-core GPU"
+      "Chip: M5 10-core CPU/10-core GPU; M6 12-core CPU/12-core GPU",
+      "Wireless: M5 Wi-Fi 6E, Bluetooth 5.3; M6 Wi‑Fi 7, Bluetooth 6"
     ]
   },
   "macbook-pro-14-m5-vs-dell-xps-14-2026": {
@@ -682,9 +682,9 @@
     ]
   },
   "pixel-10-pro-fold-vs-pixel-11-pro-fold": {
-    "hash": "40b648675793b5fc",
-    "written": "2026-12-11",
-    "whichToGet": "Keep the Pixel 10 Pro Fold unless you want a lighter, thinner fold and are fine paying more. Critics rate them about the same overall, and 6 of 10 outlets that reviewed both scored the Pixel 10 Pro Fold higher. TechRadar liked the Pixel 11 Pro Fold's slimmer build, but PCMag said owners should skip upgrading.",
+    "hash": "bb3720f19a9b5c62",
+    "written": "2026-12-12",
+    "whichToGet": "Keep the Pixel 10 Pro Fold unless you want a lighter, thinner foldable and can accept paying more. Overall scores are very close, 74 vs 76, and among outlets that reviewed both, more scored the Pixel 10 Pro Fold higher. PCMag says owners should skip upgrading, while TechRadar calls the Pixel 11 Pro Fold a better, lighter update.",
     "differences": [
       "Price: $1,799 vs $1,899",
       "Weight: 258 g vs 239 g",
@@ -704,12 +704,12 @@
     ]
   },
   "pixel-11-pro-fold-vs-iphone-duo": {
-    "hash": "05379a492742f44c",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Apple iPhone Duo if you want the one critics favor overall. It scores 82/100 to the Google Pixel 11 Pro Fold's 75/100, and 10 of 12 outlets that reviewed both scored Apple higher; PCMag praised its hardware, performance, and battery life. Pick the Pixel 11 Pro Fold if you want a foldable that feels more like a regular phone when closed, as The Guardian put it, and prefer Google's clean software and Gemini features.",
+    "hash": "51b4032b37b60df7",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Apple iPhone Duo if you want the critics' favorite overall. It scores higher, 82 to 76, and 10 of 12 shared-review outlets preferred it; PCMag praised its hardware, performance, and battery life. Get the Google Pixel 11 Pro Fold if you want the lower starting price or a foldable that feels more like a regular phone when closed, as The Guardian put it.",
     "differences": [
-      "Price: Pixel 11 Pro Fold $1,899; iPhone Duo $1,999",
-      "Weight: Pixel 239 g; iPhone Duo 254 g",
+      "Price: Pixel 11 Pro Fold from $1,899; iPhone Duo from $1,999",
+      "Weight: Pixel 11 Pro Fold 239 g; iPhone Duo 254 g",
       "Battery: Pixel 4,806 mAh; iPhone Duo up to 24 hours typical use",
       "Inner display: Pixel 8-inch OLED; iPhone Duo 7.6-inch OLED"
     ]
@@ -759,14 +759,14 @@
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {
-    "hash": "f771ace6e4611a3e",
-    "written": "2026-12-02",
-    "whichToGet": "Get the one that fits your priorities. Critics rate them about the same overall, though 12 of 19 outlets that reviewed both scored the Motorola higher. Pick the Motorola if you want bigger screens, a 6,000mAh battery, and a 50MP 3x telephoto; pick the Samsung if you want a lighter device and a wider design that Engadget praised for video and games.",
+    "hash": "0372944421625a74",
+    "written": "2026-12-12",
+    "whichToGet": "Critics rate them about the same overall, with Motorola slightly ahead on score and more head-to-head wins. Pick the Razr Fold if you want battery life, larger displays, and a 3x telephoto camera, points praised by Trusted Reviews. Pick the Z Fold 8 if you want a lighter foldable with a wider shape for video and games, as Engadget liked.",
     "differences": [
-      "Price: Motorola $1899; Samsung $1,899.99",
-      "Weight: Motorola 243 g; Samsung 201 g",
-      "Battery: Motorola 6,000mAh; Samsung 4,800mAh",
-      "Inner display: Motorola 8.1-inch; Samsung 7.6-inch"
+      "Price: Razr Fold $1899; Galaxy Z Fold 8 $1,899.99",
+      "Battery: Razr Fold 6,000mAh; Galaxy Z Fold 8 4,800mAh",
+      "Weight: Razr Fold 243 g; Galaxy Z Fold 8 201 g",
+      "Inner display: Razr Fold 8.1-inch; Galaxy Z Fold 8 7.6-inch"
     ]
   },
   "razr-fold-2026-vs-iphone-duo": {
@@ -781,14 +781,14 @@
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {
-    "hash": "e540859f3c5781e1",
+    "hash": "2eddcbed964bbbca",
     "written": "2026-12-12",
-    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model. Critics rate it higher overall, but reviews say the main changes are the OLED screen and a 0.4-inch larger display, while performance stays close to the Ally X. If you own the Ally X, PCMag and Tom's Guide say the high $1,299 price makes the move hard to justify.",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model. Critics rate it higher overall, but many say the jump from the Ally X is small and hard to justify at $1299 versus $999. IGN praised the OLED upgrade, while PCMag said there is little reason for Ally X owners to move.",
     "differences": [
       "Critic score: 79/100 vs 82/100",
       "Launch price: $999 vs From $1299",
-      "Release date: 2025-10-16 vs 2026-10-15",
-      "Screen: 7-inch display vs 0.4-inch larger OLED display"
+      "Screen: 7-inch 1080p 120Hz IPS vs OLED, 0.4-inch larger",
+      "Battery: 80Wh on Ally X; X20 drew middling to limited battery notes"
     ]
   },
   "rog-xbox-ally-x-vs-lenovo-legion-go-2": {
@@ -814,14 +814,14 @@
     ]
   },
   "samsung-galaxy-z-flip-7-vs-galaxy-z-fold-8": {
-    "hash": "782afbb308bf2055",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Galaxy Z Fold 8 if you want the one critics favor overall. It has the higher average score, 87 to 84, and The Verge said it would be its pick of Samsung’s new foldables. Get the Galaxy Z Flip 7 if you want the lower starting price and a smaller flip-style foldable; PCMag called it the flip phone to beat.",
+    "hash": "856152559890f533",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It has the higher critic score, 87 vs 84, and outlets like The Verge and PCMag praised its redesign, displays, and battery. Pick the Galaxy Z Flip 7 if you want the lower starting price and a flip phone critics called polished and refined.",
     "differences": [
-      "Price: $1099 vs $1,899.99",
-      "Battery: 4,300mAh vs 4,800mAh",
-      "Rear cameras: 50MP+12MP ultra-wide vs 50MP wide+50MP ultra wide",
-      "Inner display: 6.9-inch vs 7.6-inch"
+      "Price: Z Flip 7 from $1099; Z Fold 8 from $1,899.99",
+      "Battery: 4,300mAh on Z Flip 7; 4,800mAh on Z Fold 8",
+      "Charging: 25W wired on Z Flip 7; 45W wired on Z Fold 8",
+      "Main display: 6.9-inch on Z Flip 7; 7.6-inch on Z Fold 8"
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-7": {
@@ -847,9 +847,9 @@
     ]
   },
   "samsung-galaxy-z-fold-7-vs-galaxy-z-fold-8": {
-    "hash": "424097c0c5696ce1",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Galaxy Z Fold 7 overall. Critics rate the two about the same, but the Z Fold 7 has the higher average and won 13 of 19 shared reviews. Pick the Z Fold 8 if you want the newer wider design and lower $1,899.99 starting price, though Tom's Guide and PCMag scored the Z Fold 7 higher.",
+    "hash": "4a8d2270d15cb282",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7 overall. Critics rate the two about the same, but the Z Fold 7 has the higher average score and won 13 of 19 head-to-head reviews, while the Z Fold 8 mainly brings a lower $1,899.99 price and a new wider design that Engadget and CNET liked for comfort and content. Z Fold 7 owners should upgrade only if that new shape matters more than the stronger critical consensus for the older model.",
     "differences": [
       "Price: Z Fold 7 from $1999.99; Z Fold 8 from $1,899.99",
       "Inner display: 8-inch on Z Fold 7; 7.6-inch on Z Fold 8",
@@ -913,14 +913,14 @@
     ]
   },
   "valve-steam-machine-vs-asus-rog-xbox-ally-x20": {
-    "hash": "64282408600edf81",
-    "written": "2026-12-04",
-    "whichToGet": "Critics favor the Asus ROG Xbox Ally X20 overall, 82 to 63, and outlets like Wired and Tom's Hardware scored it higher. Get the Asus if you want a Windows handheld critics liked for its OLED screen, comfort, and strong performance. Get the Valve Steam Machine if you want a tiny, near-silent living-room PC with SteamOS and couch play.",
+    "hash": "7752dbd99f49f4f8",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the critics' pick overall. It scores higher, 82 to 63, and 6 of 7 shared-review outlets rated it above the Valve Steam Machine, with IGN and Wired among them. Choose the Steam Machine if you want a tiny, near-silent living-room PC with SteamOS on a TV; choose the X20 for its OLED screen, comfort, and strong handheld Windows gaming.",
     "differences": [
-      "Critic score: Asus 82/100, Valve 63/100",
-      "Price: Asus from $1299; Valve $1,049 or $1,349",
-      "Memory: Asus 24GB LPDDR5X; Valve 16GB DDR5",
-      "Storage: Asus 1TB SSD; Valve 512GB or 2TB"
+      "Critic score: Asus 82/100 vs Valve 63/100",
+      "Price: Asus from $1299; Valve $1,049 (512GB), $1,349 (2TB)",
+      "Memory: Asus 24GB LPDDR5X vs Valve 16GB DDR5",
+      "Storage: Asus 1TB SSD vs Valve 512GB or 2TB"
     ]
   },
   "zenbook-a14-x2-elite-vs-zenbook-a16-x2": {
