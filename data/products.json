@@ -8692,7 +8692,14 @@
       ]
     },
     "autoAdded": "2026-11-30",
-    "backfilled": "2026-11-30"
+    "backfilled": "2026-11-30",
+    "image": {
+      "src": "/images/products/huawei-freebuds-pro-5/main-bd5afd35ab.webp",
+      "thumb": "/images/products/huawei-freebuds-pro-5/thumb-bd5afd35ab.webp",
+      "alt": "Huawei FreeBuds Pro 5, official Huawei photo",
+      "credit": "Huawei",
+      "sourceUrl": "https://consumer.huawei.com/en/headphones/freebuds-pro-5/"
+    }
   },
   {
     "id": "status-pro-x",
@@ -9012,7 +9019,14 @@
         "#e3e8f3"
       ]
     },
-    "autoAdded": "2026-12-04"
+    "autoAdded": "2026-12-04",
+    "image": {
+      "src": "/images/products/motorola-signature-27/main-6247bb96b2.webp",
+      "thumb": "/images/products/motorola-signature-27/thumb-6247bb96b2.webp",
+      "alt": "Motorola Signature 27, official Motorola photo",
+      "credit": "Motorola",
+      "sourceUrl": "https://motorolanews.com/motorola-signature-27-2/"
+    }
   },
   {
     "id": "ricoh-gr-iv",
@@ -9252,7 +9266,14 @@
       ]
     },
     "autoAdded": "2026-12-04",
-    "backfilled": "2026-12-04"
+    "backfilled": "2026-12-04",
+    "image": {
+      "src": "/images/products/hasselblad-x2d-ii-100c/main-d982fc7875.webp",
+      "thumb": "/images/products/hasselblad-x2d-ii-100c/thumb-d982fc7875.webp",
+      "alt": "Hasselblad X2D II 100C, official Hasselblad photo",
+      "credit": "Hasselblad",
+      "sourceUrl": "https://www.hasselblad.com/x-system/x2d-ii-100c/"
+    }
   },
   {
     "id": "gopro-mission-1-pro",
@@ -9647,7 +9668,14 @@
       ]
     },
     "autoAdded": "2026-12-12",
-    "backfilled": "2026-12-12"
+    "backfilled": "2026-12-12",
+    "image": {
+      "src": "/images/products/motorola-razr-2026/main-b16bafdd38.webp",
+      "thumb": "/images/products/motorola-razr-2026/thumb-b16bafdd38.webp",
+      "alt": "Motorola Razr+ (2026), official Motorola photo",
+      "credit": "Motorola",
+      "sourceUrl": "https://www.motorola.com/us/en/p/phones/razr/razr-plus-2026/pmipmjq44ms"
+    }
   },
   {
     "id": "suunto-race-2",

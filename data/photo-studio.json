@@ -359,6 +359,14 @@
     "model": "gemini-3-pro-image",
     "source": "53f2d6e571b4"
   },
+  "hasselblad-x2d-ii-100c": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "18c644c3eb0f"
+  },
   "headphone-1-pro": {
     "version": 1,
     "ok": true,
@@ -382,6 +390,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "5cfdcdb425d4"
+  },
+  "huawei-freebuds-pro-5": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "3a341596a5cb"
   },
   "insta360-luna-ultra": {
     "version": 1,
@@ -551,6 +567,14 @@
     "model": "gemini-3-pro-image",
     "source": "95ace30a3548"
   },
+  "motorola-razr-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "b34c5f1701c4"
+  },
   "motorola-razr-ultra-2026": {
     "version": 1,
     "ok": true,
@@ -558,6 +582,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "f246a0588a69"
+  },
+  "motorola-signature-27": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "d618ae1acece"
   },
   "msi-claw-8-ex-ai-plus": {
     "version": 1,
