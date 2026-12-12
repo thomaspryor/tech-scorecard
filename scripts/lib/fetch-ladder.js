@@ -114,6 +114,12 @@ function takeSerpRequest(limit) {
   return true;
 }
 
+/** True while this run may still search: under `limit` searches and SERP_TIME_CAP_S seconds. @param {number} limit */
+function serpBudgetLeft(limit) {
+  const usage = readUsage();
+  return usage.serp < limit && usage.serpMs < Number(process.env.SERP_TIME_CAP_S || DEFAULT_SERP_TIME_CAP_S) * 1000;
+}
+
 /** Records time spent searching, against SERP_TIME_CAP_S. @param {number} ms */
 const recordSerpTime = (ms) => record(`u${Math.round(ms)}`);
 
@@ -254,6 +260,7 @@ module.exports = {
   fetchLadder,
   looksBlocked,
   takeSerpRequest,
+  serpBudgetLeft,
   recordSerpTime,
   readUsage,
   dir,
