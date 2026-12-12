@@ -156,6 +156,14 @@ describe('findByOutletSearch', () => {
     expect(more).toHaveLength(1); // three searches were already used in this run, so only one more fits under 4
   });
 
+  it('reports a spent run budget as such, not as one failed search per remaining outlet', async () => {
+    const queries = google({});
+    const res = await findByOutletSearch(pixel10, outlets, { ...opts, runLimit: 0 });
+    expect(queries).toHaveLength(0);
+    expect(res.failed).toBe(0);
+    expect(res.capped).toBe(true);
+  });
+
   it('answers a repeated question from the cache, for free', async () => {
     const queries = google({
       'theverge.com': [

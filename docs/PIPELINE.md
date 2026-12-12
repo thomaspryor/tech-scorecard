@@ -57,14 +57,16 @@ never sent to a paid service.
    and a strict search with nothing usable gets one looser one. Gemini (with Google Search) is asked only when the outlet
    search found fewer than 6 outlets or could not run (no key, or 3 failed searches in a row); it often invents addresses,
    which the logs show as "page missing". Cost: a search is 30 ScrapingDog credits; at most 300 searches a run (`SERP_CAP`), of which the
-   refresh may use a third, and at most `SERP_TIME_CAP_S` (1200) seconds of searching, kept apart from the fetch ladder's time
+   refresh may use a third (30% of that third is kept for the new-launch candidates, which are searched last; a product whose
+   search hits the cap logs "the run's search budget is used up" rather than a failure), and at most `SERP_TIME_CAP_S` (1200) seconds of searching, kept apart from the fetch ladder's time
    for paid page reads; answers are cached for the run. Each product logs a line
    "outlet search: N outlet(s) searched, M page(s) from K outlet(s)". `node scripts/discovery-eval.js` measures it without
    writing anything: on 2026-11-21 it found the stored review on 71-81% of 48 major-outlet checks across 8 categories (three runs; Google's answers vary), with no page of another product kept. A page already on the site is skipped; a page judged not a review of the
    product (or dated outside its launch window) is listed in `data/refresh-rejected.json` and not sent to the
    model again for 30 days. Every candidate page, from a feed or from search, is read by the script itself: rating, critic and date come from the page's JSON-LD, and the quote must
    appear word for word in the page text. Only outlets in `data/outlets.json` are accepted. It also looks
-   for launches from the last 45 days and adds one only when 6 or more reviews pass these checks
+   for launches from the last 45 days (the log lists every name the launch search gave and why any was skipped; "wearable" is
+   described to it as covering glasses, headsets, rings, AI pins, pendants, charms and trackers) and adds one only when 6 or more reviews pass these checks
    (card text is written from the review texts only, with `autoAdded` set on the product).
    Before the model reads a page, `scripts/lib/page-guards.js` (ported from Broadway's `verifyFetchedUrl` and soft-404 checks, with the
    same tolerance) skips a page that is the outlet's error template, whose canonical address is another article or the home page,

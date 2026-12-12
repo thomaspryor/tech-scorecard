@@ -10,7 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { dir, takeSerpRequest, recordSerpTime, readUsage } = require('./fetch-ladder');
+const { dir, takeSerpRequest, recordSerpTime, readUsage, serpBudgetLeft } = require('./fetch-ladder');
 const { MODEL_WORD, matchProduct, mentionsSibling } = require('./feeds');
 const { outletFor } = require('./outlets');
 
@@ -168,7 +168,7 @@ function pickResults(results, product, outlet, outlets, others = [], { requireNa
  * @param {number} o.runLimit searches allowed in the whole run
  * @param {(o: {id: string, tier: number}) => number} [o.rank] lower first; defaults to the tier
  * @param {{id: string, name: string, brand: string}[]} [o.others] every product on the site (see pickResults)
- * @returns {Promise<{urls: string[], searchedIds: string[], failed: number}>}
+ * @returns {Promise<{urls: string[], searchedIds: string[], failed: number, capped: boolean}>}
  */
 async function findByOutletSearch(
   product,
@@ -184,8 +184,15 @@ async function findByOutletSearch(
   /** @type {string[]} */
   const searchedIds = [];
   let failed = 0;
+  let capped = false;
   for (const outlet of todo) {
     if (!available() || spent() >= maxQueries) break;
+    // The run's searches (or search time) are spent: the rest of the outlets would only be counted as failures (and were, until
+    // 2026-12-12).
+    if (!serpBudgetLeft(runLimit)) {
+      capped = true;
+      break;
+    }
     const onSite = (/** @type {string} */ u) => outletFor(u, outlets)?.id === outlet.id;
     // Titles with "review" in them first: that puts the outlet's review above its news, deals and how-to pages. The service
     // sometimes ignores site: (an answer with nothing from the outlet), so that question is asked once more. When it still gives
@@ -208,7 +215,7 @@ async function findByOutletSearch(
     if (complete) searchedIds.push(outlet.id);
     urls.push(...picks);
   }
-  return { urls, searchedIds, failed };
+  return { urls, searchedIds, failed, capped };
 }
 
 module.exports = { findByOutletSearch, pickResults, searchName, serpSearch, isListingUrl, isGoogleWrapper, available };
