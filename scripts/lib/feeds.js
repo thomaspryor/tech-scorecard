@@ -234,7 +234,7 @@ function leadName(title) {
     .replace(/^(?:my|our|in-depth|full|long-term)\s+/i, '')
     .replace(/\s+(?:long-term|in-depth|full|honest|video|final|quick|mini)$/i, '')
     .replace(/'s\b/gi, '')
-    .replace(/[\s:;,.!?-]+$/, '')
+    .replace(/[\s:;,.!?\u2013\u2014-]+$/, '')
     .trim();
   // Two to six words that start with a capital or a digit, no first-person words: a product name, not "I tested the X".
   const n = name.split(/\s+/);
