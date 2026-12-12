@@ -9,6 +9,7 @@
 // rejects keeps its current version (framed by code when its background is plain white) and is tried again after
 // RETRY_DAYS; a photo whose original shows no product at all (a logo, a banner) is removed, so the product shows the
 // no-photo tile and the daily photo search looks for a real one.
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const { DATA_DIR, loadData, writeData } = require('./lib/data-files');
@@ -26,7 +27,13 @@ const STATE_FILE = path.join(DATA_DIR, 'photo-studio.json');
 const RETRY_DAYS = 14;
 const TODAY = new Date().toISOString().slice(0, 10);
 
-/** @typedef {{version: number, ok: boolean, how?: 'studio' | 'framed' | 'kept', reason?: string, date: string, model?: string}} StudioEntry */
+/** @typedef {{version: number, ok: boolean, how?: 'studio' | 'framed' | 'kept', reason?: string, date: string, model?: string, source?: string}} StudioEntry */
+
+/** Short fingerprint of a product's kept original, so a new photo is restyled at once. "" when there is none yet. @param {string} slug */
+function sourceHash(slug) {
+  const f = sourcePath(slug);
+  return fs.existsSync(f) ? crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 12) : '';
+}
 
 /** @param {string[]} argv */
 function parseArgs(argv) {
@@ -43,20 +50,20 @@ function parseArgs(argv) {
 const addDays = (date, days) => new Date(Date.parse(date) + days * 864e5).toISOString().slice(0, 10);
 
 /**
- * The products whose photo should be (re)done now, in data order: no current-version entry, or a failed one older
- * than RETRY_DAYS. Products without a photo are left to the photo search.
+ * The products whose photo should be (re)done now, in data order: no entry for the current look and the current
+ * original (a new photo counts as new), or a failed one older than RETRY_DAYS. Products without a photo are left to
+ * the photo search.
  * @param {{slug: string, image?: unknown}[]} products
  * @param {Record<string, StudioEntry>} state
- * @param {{slugs?: string[], redo?: boolean, today?: string}} [opts]
+ * @param {{slugs?: string[], redo?: boolean, today?: string, hash?: (slug: string) => string}} [opts]
  */
-function studioCandidates(products, state, { slugs, redo = false, today = TODAY } = {}) {
+function studioCandidates(products, state, { slugs, redo = false, today = TODAY, hash = sourceHash } = {}) {
   return products.filter((p) => {
     if (!p.image) return false;
-    if (slugs)
-      return slugs.includes(p.slug) && (redo || state[p.slug]?.version !== STUDIO_VERSION || !state[p.slug].ok);
-    if (redo) return true;
     const s = state[p.slug];
-    if (!s || s.version !== STUDIO_VERSION) return true;
+    const stale = !s || s.version !== STUDIO_VERSION || (s.source || '') !== hash(p.slug);
+    if (slugs) return slugs.includes(p.slug) && (redo || stale || !s.ok);
+    if (redo || stale) return true;
     return !s.ok && s.date <= addDays(today, -RETRY_DAYS);
   });
 }
@@ -98,6 +105,7 @@ async function main() {
     if (!fs.existsSync(sourcePath(p.slug)))
       await saveSourcePhoto(p.slug, fs.readFileSync(path.join(IMAGES_DIR, p.slug, 'main.webp')));
     const source = fs.readFileSync(sourcePath(p.slug));
+    const hash = sourceHash(p.slug);
     const log = (/** @type {string} */ m) => console.log(`${p.slug}:${m}`);
     try {
       const r = await studioPhoto(p, source, {
@@ -108,13 +116,20 @@ async function main() {
       });
       if (r.ok) {
         await writeStudioImage(p.slug, r.image);
-        state[p.slug] = { version: STUDIO_VERSION, ok: true, how: 'studio', date: TODAY, model: r.model };
+        state[p.slug] = { version: STUDIO_VERSION, ok: true, how: 'studio', date: TODAY, model: r.model, source: hash };
         console.log(`${p.slug}: studio photo written`);
         return;
       }
       if (r.noProduct) {
         dropped.push(p.slug);
-        state[p.slug] = { version: STUDIO_VERSION, ok: false, how: 'kept', reason: r.reason, date: TODAY };
+        state[p.slug] = {
+          version: STUDIO_VERSION,
+          ok: false,
+          how: 'kept',
+          reason: r.reason,
+          date: TODAY,
+          source: hash,
+        };
         console.log(`${p.slug}: ${r.reason}; photo removed so the search looks again`);
         return;
       }
@@ -126,7 +141,7 @@ async function main() {
       } catch {
         // Not a plain background: the current file stays as it is.
       }
-      state[p.slug] = { version: STUDIO_VERSION, ok: false, how, reason: r.reason, date: TODAY };
+      state[p.slug] = { version: STUDIO_VERSION, ok: false, how, reason: r.reason, date: TODAY, source: hash };
       console.log(
         `${p.slug}: not restyled (${r.reason}); ${how === 'framed' ? 'original framed' : 'current photo kept'}`,
       );
@@ -160,4 +175,4 @@ if (require.main === module)
     process.exit(1);
   });
 
-module.exports = { studioCandidates };
+module.exports = { studioCandidates, sourceHash };

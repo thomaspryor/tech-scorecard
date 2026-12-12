@@ -154,16 +154,28 @@ describe('studioCandidates', () => {
     { slug: 'e', image: img },
   ];
   const state = {
-    b: { version: 1, ok: true, date: '2026-12-01' },
-    d: { version: 1, ok: false, date: '2026-12-10' },
-    e: { version: 1, ok: false, date: '2026-11-01' },
+    b: { version: 1, ok: true, date: '2026-12-01', source: 'h' },
+    d: { version: 1, ok: false, date: '2026-12-10', source: 'h' },
+    e: { version: 1, ok: false, date: '2026-11-01', source: 'h' },
   };
+  const hash = () => 'h';
 
   it('takes new photos and failed ones due a retry, never products without a photo', () => {
-    expect(studioCandidates(products, state, { today: '2026-12-12' }).map((p) => p.slug)).toEqual(['a', 'e']);
+    expect(studioCandidates(products, state, { today: '2026-12-12', hash }).map((p) => p.slug)).toEqual(['a', 'e']);
+  });
+
+  it('takes a product again at once when its original photo changed', () => {
+    const changed = (slug: string) => (slug === 'd' ? 'new' : 'h');
+    expect(studioCandidates(products, state, { today: '2026-12-12', hash: changed }).map((p) => p.slug)).toEqual([
+      'a',
+      'd',
+      'e',
+    ]);
   });
 
   it('redoes the named products on request', () => {
-    expect(studioCandidates(products, state, { slugs: ['b', 'c'], redo: true }).map((p) => p.slug)).toEqual(['b']);
+    expect(studioCandidates(products, state, { slugs: ['b', 'c'], redo: true, hash }).map((p) => p.slug)).toEqual([
+      'b',
+    ]);
   });
 });
