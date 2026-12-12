@@ -39,6 +39,14 @@
     "model": "gemini-3-pro-image",
     "source": "3e40320c0437"
   },
+  "apple-watch-se-3": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "286f708ffa96"
+  },
   "apple-watch-series-11": {
     "version": 1,
     "ok": true,

@@ -41716,5 +41716,194 @@
     },
     "scoreReason": "Highly polished sports watch with strong battery, display and tracking, but pricey with limited smart features.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "techradar",
+    "critic": "Jacob Krol",
+    "url": "https://www.techradar.com/health-fitness/smartwatches/apple-watch-se-3-review",
+    "date": "2025-09-16",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "After nearly a week with the Apple Watch SE 3, I’ve found it to be the best Apple Watch for most people if you can live without the latest design and advanced health features.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent value and performance, with minor display and advanced health feature compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "toms-guide",
+    "critic": "Kate Kozuch",
+    "url": "https://www.tomsguide.com/wellness/smartwatches/apple-watch-se-3-review",
+    "date": "2025-09-16",
+    "rating": "4/5",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "The Apple Watch SE 3 is Apple’s most complete budget-friendly smartwatch to date, finally adding an Always-On display, 5G connectivity, on-device Siri, and expanded health features.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value and features, but dated design and missing ECG bring meaningful caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "pcmag",
+    "critic": "Andrew Gebhart",
+    "url": "https://me.pcmag.com/en/smartwatches/32267/apple-watch-se-3",
+    "date": "2025-09-16",
+    "rating": "4/5",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "It's a strong, budget-friendly alternative to the Series 11.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 86
+    },
+    "scoreReason": "Strong value with many upgrades and excellent battery, but notable display and health feature compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "engadget",
+    "critic": null,
+    "url": "https://www.engadget.com/wearables/apple-watch-se-3-review-good-enough-for-most-people-133000008.html",
+    "date": "2025-11-10",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "But for those who currently have tight budgets and need to replace aging or broken smartwatches, the SE 3 is the way to go.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value and good enough for most people, despite minor screen, battery and durability compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "the-guardian",
+    "critic": "Samuel Gibbs",
+    "url": "https://www.theguardian.com/technology/2025/nov/04/apple-watch-se-3-review-bargain-smartwatch-iphone-screen-watchos-26",
+    "date": "2025-11-04",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "The Apple Watch SE 3 is the best deal in Apple’s smartwatch line this year, offering almost everything that’s great about the Series 11 but at a significantly cheaper price.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 90
+    },
+    "scoreReason": "Strongly recommended as Apple’s best-value smartwatch, with minor design and health feature compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "macworld",
+    "critic": "David Price",
+    "url": "https://www.macworld.com/article/2935472/apple-watch-se-3-review.html",
+    "date": "2025-10-10",
+    "rating": "4.5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The SE 3 has everything you need from a smartwatch at an affordable price, and I don't hesitate to recommend it.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Strongly recommended for value and upgrades, with only minor missing health features and older design caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "the-verge",
+    "critic": "Victoria Song",
+    "url": "https://www.theverge.com/smartwatch-review/778037/apple-watch-se-3-review-battery-specs-watchos-26-smartwatch-wearable",
+    "date": "2025-09-16",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Apple gave the people what they wanted, resulting in the most compelling update to the Apple Watch lineup this year.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 98
+    },
+    "scoreReason": "Strongly recommended for most buyers, with minor screen and battery compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "business-insider",
+    "critic": "Tyler Hayes",
+    "url": "https://www.businessinsider.com/guides/tech/apple-watch-se-3-review",
+    "date": "2026-02-20",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "However, if you're someone who just wants an Apple Watch to get started with, the SE 3 is a perfect choice.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value pick with solid upgrades and few real compromises for most buyers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "cnn",
+    "critic": "Rick Stella",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/apple-watch-se-3",
+    "date": "2025-11-06",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "For anyone looking for the best Apple Watch on a budget, it doesn’t get much better than the SE 3.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 90
+    },
+    "scoreReason": "Excellent budget smartwatch with strong praise, only minor complaints about battery and missing health features.",
+    "scoredFromFullText": true
   }
 ]

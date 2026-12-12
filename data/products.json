@@ -9727,5 +9727,85 @@
       "credit": "Suunto",
       "sourceUrl": "https://us.suunto.com/products/suunto-race-2-all-black"
     }
+  },
+  {
+    "id": "apple-watch-se-3",
+    "slug": "apple-watch-se-3",
+    "name": "Apple Watch SE 3",
+    "brand": "Apple",
+    "category": "watch",
+    "releaseDate": "2025-09-19",
+    "launchPrice": 249,
+    "officialUrl": "https://www.apple.com/apple-watch-se-3/",
+    "criticsTake": "Reviewers describe the Apple Watch SE 3 as the Apple Watch most people should buy if they want to spend less. Across the reviews, it closes much of the gap with pricier models by adding an always-on display, the S10 chip, faster charging, new gestures, and more health features, while keeping some omissions such as ECG, blood oxygen, and a larger, brighter screen.",
+    "loved": [
+      "Always-on display",
+      "S10 chip performance",
+      "Fast charging",
+      "Double tap and wrist flick"
+    ],
+    "gripes": [
+      "No ECG",
+      "No blood oxygen sensor",
+      "Large bezels",
+      "Screen is less bright than pricier models",
+      "Battery life could be better"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $249"
+      },
+      {
+        "label": "Case sizes",
+        "value": "40mm or 44mm"
+      },
+      {
+        "label": "Display",
+        "value": "Always-On LTPO OLED"
+      },
+      {
+        "label": "Processor",
+        "value": "Apple S10"
+      },
+      {
+        "label": "Battery life",
+        "value": "46 hours tested, about a day and a half of general use"
+      },
+      {
+        "label": "Charging",
+        "value": "Fast charging, about 70% in 30 minutes"
+      },
+      {
+        "label": "Storage",
+        "value": "64GB"
+      },
+      {
+        "label": "Connectivity",
+        "value": "GPS standard, optional 5G cellular, Wi-Fi 4, Bluetooth 5.3, NFC"
+      },
+      {
+        "label": "Health features",
+        "value": "Heart rate sensor, wrist or skin temperature sensing, sleep apnea notifications, retrospective ovulation estimates"
+      }
+    ],
+    "art": {
+      "kind": "watch",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-12",
+    "backfilled": "2026-12-12",
+    "image": {
+      "src": "/images/products/apple-watch-se-3/main.webp",
+      "thumb": "/images/products/apple-watch-se-3/thumb.webp",
+      "alt": "Apple Watch SE 3, official Apple photo",
+      "credit": "Apple",
+      "sourceUrl": "https://www.apple.com/apple-watch-se-3/"
+    }
   }
 ]
