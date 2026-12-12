@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { cleanUrl, feedLinks, isReviewTitle, matchProduct, parseFeed, sortFeedItems } from '../scripts/lib/feeds';
+import {
+  cleanUrl,
+  feedLinks,
+  isReviewTitle,
+  matchProduct,
+  parseFeed,
+  sortFeedItems,
+  leadName,
+  repeatedLeads,
+} from '../scripts/lib/feeds';
 
 const products = [
   { id: 'iphone-duo', name: 'iPhone Duo', brand: 'Apple' },
@@ -127,4 +136,40 @@ it('cleanUrl upgrades to https and drops tracking parameters only', () => {
   expect(cleanUrl('https://www.wsj.com/tech/duo-review?st=GaYVMf')).toBe('https://www.wsj.com/tech/duo-review');
   expect(cleanUrl('ftp://a.com/x')).toBeNull();
   expect(cleanUrl('not a url')).toBeNull();
+});
+
+it('leadName reads the gadget out of a review headline', () => {
+  expect(leadName('Meta Muse Charm review: Cute, but what is it for?')).toBe('Meta Muse Charm');
+  expect(leadName('Review: Meta Muse Charm')).toBe('Meta Muse Charm');
+  expect(leadName('Meta’s Muse Charm review')).toBe('Meta Muse Charm');
+  expect(leadName('Review: The Meta Muse Charm is cute')).toBe('Meta Muse Charm');
+  expect(leadName('Meta Muse Charm long-term review')).toBe('Meta Muse Charm');
+  expect(leadName('“Meta Muse Charm” review')).toBe('Meta Muse Charm');
+  expect(leadName('I tested the Meta Muse Charm: review')).toBeNull();
+  expect(leadName('Boox Palma 3 Review')).toBe('Boox Palma 3');
+  expect(leadName('I wore it for a month and this is my review')).toBeNull();
+  expect(leadName('Camera review')).toBeNull();
+});
+
+it('repeatedLeads names gadgets two or more outlets reviewed, merging a name with and without the brand', () => {
+  const leads = [
+    { title: 'Meta Muse Charm review: Cute but confused', url: 'https://www.stuff.tv/review/meta-muse-charm/' },
+    { title: 'Review: Meta Muse Charm', url: 'https://www.wired.com/review/meta-muse-charm/' },
+    { title: 'Muse Charm review: a tamagotchi for AI', url: 'https://www.engadget.com/muse-charm-review.html' },
+    { title: 'Boox Palma 3 review', url: 'https://www.engadget.com/boox-palma-3-review.html' },
+    { title: 'Boox Palma 3 review', url: 'https://www.engadget.com/boox-palma-3-review-2.html' },
+  ];
+  expect(repeatedLeads(leads)).toEqual([{ name: 'Meta Muse Charm', outlets: 3 }]);
+});
+
+it('repeatedLeads keeps sibling models apart and counts one outlet once', () => {
+  const leads = [
+    { title: 'Pixel 11 review', url: 'https://a.com/1' },
+    { title: 'Pixel 11 Pro review', url: 'https://b.com/2' },
+    { title: 'Pixel 11 Pro XL review', url: 'https://c.com/3' },
+    { title: 'Galaxy Watch 9 Classic review', url: 'https://uk.pcmag.com/4' },
+    { title: 'Samsung Galaxy Watch 9 Classic review', url: 'https://www.pcmag.com/5' },
+  ];
+  const byOutlet = (u: string) => new URL(u).hostname.replace(/^(www|uk)\./, '');
+  expect(repeatedLeads(leads, byOutlet)).toEqual([]);
 });

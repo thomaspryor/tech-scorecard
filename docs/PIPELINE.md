@@ -65,7 +65,8 @@ never sent to a paid service.
    product (or dated outside its launch window) is listed in `data/refresh-rejected.json` and not sent to the
    model again for 30 days. Every candidate page, from a feed or from search, is read by the script itself: rating, critic and date come from the page's JSON-LD, and the quote must
    appear word for word in the page text. Only outlets in `data/outlets.json` are accepted. It also looks
-   for launches from the last 45 days (the log lists every name the launch search gave and why any was skipped; "wearable" is
+   for launches from the last 45 days (the log lists every name the launch search gave and why any was skipped; gadgets that 2+ outlets reviewed in the feed
+   headlines are named to it outright, `repeatedLeads` in `scripts/lib/feeds.js`; "wearable" is
    described to it as covering glasses, headsets, rings, AI pins, pendants, charms and trackers) and adds one only when 6 or more reviews pass these checks
    (card text is written from the review texts only, with `autoAdded` set on the product).
    Before the model reads a page, `scripts/lib/page-guards.js` (ported from Broadway's `verifyFetchedUrl` and soft-404 checks, with the

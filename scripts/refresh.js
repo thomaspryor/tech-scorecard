@@ -34,7 +34,7 @@ const {
 } = require('./lib/launches');
 const { UA, curl, fetchPage, fetchPageAsync, pageText, containsQuote, jsonLd, hostOf } = require('./lib/page');
 const { urlKey } = require('./lib/launches');
-const { parseFeed, sortFeedItems, matchProduct } = require('./lib/feeds');
+const { parseFeed, sortFeedItems, matchProduct, repeatedLeads } = require('./lib/feeds');
 const { outletFor } = require('./lib/outlets');
 const { pageProblem } = require('./lib/page-guards');
 const discovery = require('./lib/discovery');
@@ -409,6 +409,11 @@ async function newLaunches(leads) {
     .slice(0, MAX_LEADS)
     .map((l) => `- ${l.title} (${hostOf(l.url)})`)
     .join('\n');
+  // Gadgets several outlets reviewed are named outright: on 2026-12-12 the search was handed the Meta Muse Charm's review
+  // headlines among 150 others and named three other products.
+  const repeated = repeatedLeads(leads.slice(0, MAX_LEADS), (u) => outletForUrl(u)?.id || null).slice(0, 10);
+  if (repeated.length)
+    console.log(`reviewed by several outlets: ${repeated.map((r) => `${r.name} (${r.outlets})`).join(', ')}`);
   // A category the backfill is still opening is not live yet; its products come in through the backfill, in order.
   const liveCategories = backfill.liveCategories(products, reviews, CATEGORIES);
   const text = await geminiTextRetry(
@@ -420,6 +425,10 @@ Categories allowed: ${[...liveCategories].join(', ')}.${
     }${
       headlines
         ? `\nLeads: these review headlines appeared this fortnight on outlets we follow. A gadget several of them review is a strong candidate; confirm its facts with search. Ignore games, films, books and other products outside the categories.\n${headlines}`
+        : ''
+    }${
+      repeated.length
+        ? `\nSeveral of these outlets reviewed each of the following. List every one that is a gadget in an allowed category and went on sale in the window, before any other candidate: ${repeated.map((r) => `${r.name} (${r.outlets} outlets)`).join('; ')}.`
         : ''
     }
 Reply with a JSON array only: [{"name":"","brand":"","category":"","releaseDate":"YYYY-MM-DD","launchPrice":<USD number>,"officialUrl":"https://..."}]. "name" is the model name reviewers use, without the brand (for example "iPad mini (A20 Pro)", not "iPad mini (8th gen)"). "officialUrl" is this product's own page on the brand's site, never the home page or a category page. Use only facts you saw in search results.`,
