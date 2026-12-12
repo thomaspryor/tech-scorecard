@@ -9,6 +9,12 @@ export function formatDate(iso: string): string {
   return `${MONTHS[m - 1]} ${d}, ${y}`;
 }
 
+/** "2026-10-21" -> "Oct '26", the short date on review rows (as on Broadway Scorecard). */
+export function formatShortDate(iso: string): string {
+  const [y, m] = iso.split('-').map(Number);
+  return `${MONTHS[m - 1]} \u2019${String(y).slice(2)}`;
+}
+
 /** "2026-10-21" -> "Oct 2026". */
 export function formatMonth(iso: string): string {
   const [y, m] = iso.split('-').map(Number);

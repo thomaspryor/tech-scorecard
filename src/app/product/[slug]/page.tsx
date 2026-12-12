@@ -5,7 +5,7 @@ import { getAllProducts, getProduct, indexableCategories } from '@/lib/data';
 import { getScoreTier, type ScoreTier } from '@/config/score-buckets';
 import type { ComputedProduct } from '@/lib/engine';
 import { TIER_WEIGHTS } from '@/config/scoring';
-import { formatDate, formatPrice, releaseLabel, CATEGORY_PLURAL } from '@/lib/format';
+import { formatPrice, releaseLabel, CATEGORY_PLURAL } from '@/lib/format';
 import {
   ProductImage,
   MiniProductCard,
@@ -19,6 +19,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { roundupsFor } from '@/lib/roundups';
 import { getMatchups } from '@/lib/compare';
 import { MatchupLinks } from '@/components/MatchupLinks';
+import { StickyScoreHeader } from '@/components/StickyScoreHeader';
 import { abs, breadcrumbLd, clip, fitTitle, socialMeta, titleCandidates } from '@/lib/seo';
 
 type Params = { slug: string };
@@ -83,6 +84,14 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
   return (
     <div className="mx-auto max-w-3xl px-4 pb-4 pt-6 sm:px-6">
       <JsonLd data={pageLd} />
+      <StickyScoreHeader
+        title={product.name}
+        score={product.criticScore}
+        backHref={categoryHasPage ? `/category/${product.category}/` : '/'}
+        backLabel={
+          categoryHasPage ? `Back to ${CATEGORY_PLURAL[product.category].toLowerCase()}` : 'Back to all products'
+        }
+      />
       <nav aria-label="Breadcrumb" className="mb-4 text-sm text-ink-faint">
         <Link href="/" className="hover:text-ink">
           Home
@@ -117,14 +126,12 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
               {price && <> · From {price}</>}
             </p>
             <p className="text-xs text-ink-faint sm:text-sm">{releaseLabel(product.releaseDate)}</p>
-            <div className="mt-4 hidden items-center gap-4 sm:flex">
-              <ScoreBadge score={product.criticScore} size="lg" />
+            <div className="mt-5 hidden sm:block">
               <ScoreSummary product={product} tier={tier} />
             </div>
           </div>
         </div>
-        <div className="mt-4 flex items-center gap-4 sm:hidden">
-          <ScoreBadge score={product.criticScore} size="lg" />
+        <div className="mt-5 sm:hidden">
           <ScoreSummary product={product} tier={tier} />
         </div>
 
@@ -132,9 +139,62 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           <ScoreBreakdownBar breakdown={product.breakdown} />
         </div>
 
-        <div className="mt-5">
+        <div className="mt-5 rounded-xl bg-surface-overlay p-4">
           <h2 className="section-label">Critics&apos; Take</h2>
-          <p className="mt-2 leading-relaxed text-ink">{product.criticsTake}</p>
+          <p className="mt-2 text-[15px] leading-relaxed text-ink">{product.criticsTake}</p>
+        </div>
+      </section>
+
+      {/* Critic Scorecard */}
+      <section id="critic-reviews" className="card mt-6 scroll-mt-32 p-4 sm:p-6" aria-labelledby="scorecard">
+        <div className="flex items-baseline justify-between">
+          <h2 id="scorecard" className="section-label">
+            Critic Scorecard
+          </h2>
+          <span className="text-xs text-ink-faint">{product.reviewCount} reviews</span>
+        </div>
+        <div className="mt-3">
+          <ScoreBreakdownBar breakdown={product.breakdown} />
+        </div>
+        <div className="sort-toggle js-sort relative mt-3">
+          <input
+            type="radio"
+            name={`sort-${product.slug}`}
+            id={`sort-score-${product.slug}`}
+            className="by-score"
+            defaultChecked
+          />
+          <input type="radio" name={`sort-${product.slug}`} id={`sort-date-${product.slug}`} className="by-date" />
+          <div className="sort-labels flex items-center gap-3 text-sm">
+            <span className="text-ink-faint">Sort:</span>
+            <label htmlFor={`sort-score-${product.slug}`} className="lbl-score">
+              By Score
+            </label>
+            <label htmlFor={`sort-date-${product.slug}`} className="lbl-date">
+              By Date
+            </label>
+          </div>
+          <div className="mt-1">
+            <ReviewList
+              reviews={product.reviews}
+              id={`reviews-${product.slug}`}
+              dateRadioId={`sort-date-${product.slug}`}
+            />
+          </div>
+        </div>
+        <div className="mt-3 border-t border-line pt-3 text-xs">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-faint">
+            <span>Weighted by outlet tier:</span>
+            {([1, 2, 3, 4] as const).map((t) => (
+              <span key={t} className="inline-flex items-center gap-1">
+                <OutletTierChip tier={t} />
+                {Math.round(TIER_WEIGHTS[t] * 100)}%
+              </span>
+            ))}
+          </div>
+          <Link href="/methodology/" className="mt-3 inline-block text-ink-faint hover:text-ink">
+            How this score works →
+          </Link>
         </div>
       </section>
 
@@ -165,56 +225,6 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* Critic Scorecard */}
-      <section className="card mt-6 p-4 sm:p-6" aria-labelledby="scorecard">
-        <div className="flex items-baseline justify-between">
-          <h2 id="scorecard" className="section-label">
-            Critic Scorecard
-          </h2>
-          <span className="text-xs text-ink-faint">{product.reviewCount} reviews</span>
-        </div>
-        <div className="sort-toggle js-sort relative mt-3">
-          <input
-            type="radio"
-            name={`sort-${product.slug}`}
-            id={`sort-score-${product.slug}`}
-            className="by-score"
-            defaultChecked
-          />
-          <input type="radio" name={`sort-${product.slug}`} id={`sort-date-${product.slug}`} className="by-date" />
-          <div className="sort-labels flex items-center gap-3 text-sm">
-            <span className="text-ink-faint">Sort:</span>
-            <label htmlFor={`sort-score-${product.slug}`} className="lbl-score">
-              By Score
-            </label>
-            <label htmlFor={`sort-date-${product.slug}`} className="lbl-date">
-              By Date
-            </label>
-          </div>
-          <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-faint">
-            <span>Weighted by outlet tier:</span>
-            {([1, 2, 3, 4] as const).map((t) => (
-              <span key={t} className="inline-flex items-center gap-1">
-                <OutletTierChip tier={t} />
-                {Math.round(TIER_WEIGHTS[t] * 100)}%
-              </span>
-            ))}
-          </div>
-          <div className="mt-1">
-            <ReviewList
-              reviews={product.reviews}
-              id={`reviews-${product.slug}`}
-              dateRadioId={`sort-date-${product.slug}`}
-            />
-          </div>
-        </div>
-        <div className="mt-3 border-t border-line pt-3 text-xs">
-          <Link href="/methodology/" className="text-ink-faint hover:text-ink">
-            How this score works →
-          </Link>
         </div>
       </section>
 
@@ -280,13 +290,23 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
   );
 }
 
+/** Broadway Scorecard's score block: label, tier name and review count on the left, score square on the right. */
 function ScoreSummary({ product, tier }: { product: ComputedProduct; tier: ScoreTier | null }) {
   return (
-    <div className="min-w-0">
-      <p className={`text-xl font-bold sm:text-2xl ${tier?.textClass ?? 'text-ink-faint'}`}>
-        {tier?.label ?? 'Not Yet Rated'}
-      </p>
-      <p className="text-sm text-ink-muted">Based on {product.reviewCount} Critic Reviews</p>
+    <div className="flex items-center justify-between gap-4">
+      <div className="min-w-0">
+        <p className="section-label">Critic Score</p>
+        <p className={`mt-1 text-2xl font-extrabold leading-tight sm:text-3xl ${tier?.textClass ?? 'text-ink-faint'}`}>
+          {tier?.label ?? 'Not Yet Rated'}
+        </p>
+        <p className="mt-1 text-sm text-ink-muted">
+          Based on{' '}
+          <a href="#critic-reviews" className="underline decoration-line-strong underline-offset-2 hover:text-ink">
+            {product.reviewCount} {product.reviewCount === 1 ? 'review' : 'reviews'}
+          </a>
+        </p>
+      </div>
+      <ScoreBadge score={product.criticScore} size="lg" />
     </div>
   );
 }

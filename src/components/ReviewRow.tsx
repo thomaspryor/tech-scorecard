@@ -1,33 +1,71 @@
 import type { ScoredReview } from '@/lib/engine';
-import { formatDate } from '@/lib/format';
-import { OutletMark, OutletTierChip, ScoreBadge } from './product-cards';
+import { formatDate, formatShortDate } from '@/lib/format';
+import { OutletTierChip, ScoreBadge } from './product-cards';
 import { ListSort } from './ListSort';
 
+/** Quotes longer than this start clamped to three lines with a "more" toggle. */
+const LONG_QUOTE = 150;
+
+/** One review, in Broadway Scorecard's compact row: score, outlet line, then "Critic: quote · rating · date". */
 export function ReviewRow({ review }: { review: ScoredReview }) {
+  const long = review.excerpt.length > LONG_QUOTE;
+  const toggleId = `more-${review.outletId}-${review.date}`;
   return (
     <article className="flex gap-3 py-4 sm:gap-4">
       <ScoreBadge score={review.score} size="review" />
       <div className="min-w-0 flex-1">
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <OutletMark name={review.outlet.name} />
-          <span className="font-bold">{review.outlet.name}</span>
-          <OutletTierChip tier={review.outlet.tier} />
-          {review.editorsChoice && (
-            <span
-              className="rounded-sm bg-amber-100 px-1.5 py-px text-[11px] font-semibold text-amber-800"
-              title="The outlet's own award badge, such as Editors' Choice, Best Buy or Recommended"
+        <div className="flex items-start gap-2">
+          <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1">
+            <span className="font-bold leading-snug">{review.outlet.name}</span>
+            <OutletTierChip tier={review.outlet.tier} />
+            {review.editorsChoice && (
+              <span
+                className="rounded-sm bg-amber-100 px-1.5 py-px text-[11px] font-semibold text-amber-800"
+                title="The outlet's own award badge, such as Editors' Choice, Best Buy or Recommended"
+              >
+                ★ Outlet award
+              </span>
+            )}
+          </div>
+          <a
+            href={review.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="-my-3 -mr-3 inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center text-brand-ink hover:text-ink"
+            aria-label={`Read full review from ${review.outlet.name}${review.critic ? ` by ${review.critic}` : ''} (opens in new tab)`}
+          >
+            <svg
+              className="h-4 w-4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              viewBox="0 0 24 24"
+              aria-hidden="true"
             >
-              ★ Outlet award
-            </span>
-          )}
-          <span className="ml-auto text-xs text-ink-faint">{formatDate(review.date)}</span>
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"
+              />
+            </svg>
+          </a>
         </div>
-        <p className="mt-2 leading-relaxed text-ink">&ldquo;{review.excerpt}&rdquo;</p>
-        {review.note && <p className="mt-1 text-xs italic text-ink-faint">{review.note}</p>}
-        <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-sm">
-          <span className="text-ink-faint">
-            {review.critic ? `By ${review.critic}` : 'Staff review'}
-            {' · '}
+        <div className="mt-1.5 flex flex-wrap items-center gap-x-3">
+          {long && (
+            <input
+              type="checkbox"
+              id={toggleId}
+              className="peer sr-only sm:hidden"
+              aria-label={`Show the full quote from ${review.outlet.name}`}
+            />
+          )}
+          <p
+            className={`w-full leading-relaxed text-ink ${long ? 'line-clamp-3 peer-checked:line-clamp-none sm:line-clamp-none' : ''}`}
+          >
+            {review.critic && <span className="font-semibold text-brand-ink">{review.critic.trim()}: </span>}
+            &ldquo;{review.excerpt}&rdquo;
+          </p>
+          <p className="mt-1 text-sm text-ink-faint">
             {review.rating ? (
               <span
                 className="font-medium text-ink-muted"
@@ -41,25 +79,31 @@ export function ReviewRow({ review }: { review: ScoredReview }) {
               </span>
             ) : (
               <span title="This outlet does not publish a score; we scored the review's verdict from its text.">
-                Unrated, scored from text
+                Scored from text
               </span>
             )}
-          </span>
-          <a
-            href={review.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center gap-1 text-xs font-bold uppercase tracking-wide text-brand-ink hover:underline"
-          >
-            Full review <span aria-hidden="true">↗</span>
-          </a>
+            {' · '}
+            <time dateTime={review.date} title={formatDate(review.date)} className="whitespace-nowrap">
+              {formatShortDate(review.date)}
+            </time>
+          </p>
+          {long && (
+            <label
+              htmlFor={toggleId}
+              aria-hidden="true"
+              className="-my-2 ml-auto inline-flex min-h-11 cursor-pointer items-center rounded-sm text-sm font-semibold text-brand-ink hover:underline peer-checked:hidden peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-ink sm:hidden"
+            >
+              more
+            </label>
+          )}
         </div>
+        {review.note && <p className="mt-1 text-xs italic text-ink-faint">{review.note}</p>}
       </div>
     </article>
   );
 }
 
-const VISIBLE = 6;
+const VISIBLE = 5;
 
 /**
  * The reviews, rendered once in score order (`reviews` arrives sorted by score). ListSort re-orders them
@@ -79,23 +123,25 @@ export function ReviewList({ reviews, id, dateRadioId }: { reviews: ScoredReview
       <ReviewRow review={r} />
     </div>
   );
-  const rest = reviews.slice(VISIBLE);
+  // Folding away a single review saves nothing, so a list one longer than VISIBLE shows in full.
+  const shown = reviews.length > VISIBLE + 1 ? VISIBLE : reviews.length;
+  const rest = reviews.slice(shown);
   return (
     <div>
-      <div id={`${id}-head`}>{reviews.slice(0, VISIBLE).map(row)}</div>
+      <div id={`${id}-head`}>{reviews.slice(0, shown).map(row)}</div>
       {rest.length > 0 && (
         <details className="more">
           <summary className="mt-2 cursor-pointer rounded-xl border border-line bg-surface-overlay py-3 text-center text-sm font-semibold text-brand-ink hover:border-line-strong">
             <span className="more-closed">Show {rest.length} more reviews ▾</span>
             <span className="more-open">Show fewer ▴</span>
           </summary>
-          <div id={`${id}-rest`}>{rest.map((r, i) => row(r, i + VISIBLE))}</div>
+          <div id={`${id}-rest`}>{rest.map((r, i) => row(r, i + shown))}</div>
         </details>
       )}
       <ListSort
         listId={`${id}-head`}
         dateRadioId={dateRadioId}
-        fold={rest.length ? { id: `${id}-rest`, visible: VISIBLE } : undefined}
+        fold={rest.length ? { id: `${id}-rest`, visible: shown } : undefined}
       />
     </div>
   );
