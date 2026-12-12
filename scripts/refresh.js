@@ -608,12 +608,22 @@ async function findPressPages(c) {
  * bots with a wall). A page that is gone, or a site that does not answer, is not. Its photo is then looked for again later
  * (fillMissingPhotos); a missing photo never blocks a product's reviews.
  * @param {string} url
+ * @param {string} [name] the product's name, without the brand
  */
-function brandPageThere(url) {
+function brandPageThere(url, name = '') {
   try {
     fetchPage(url);
     return true;
   } catch (e) {
+    // Meta's site answers every request without a browser with 400; a 400 at an address that names the product is kept.
+    const slug = name
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+    if (/^HTTP 400$/.test(errText(e)) && slug && url.toLowerCase().includes(slug)) {
+      console.log(`  official page answers 400 to the pipeline but names the product, kept: ${url}`);
+      return true;
+    }
     if (/page not readable \(HTTP (2\d\d|401|403|429)\b/.test(errText(e))) {
       console.log(`  official page answers but refuses every reader (${errText(e)}), kept: ${url}`);
       return true;
@@ -661,7 +671,7 @@ async function confirmFacts(c) {
   if (!pages.length) console.log(`  no official page on ${c.brand}'s site (search gave ${got?.officialUrl || 'none'})`);
   for (const officialUrl of new Set(pages)) {
     // Brand sites that refuse a plain request are read through the fetch services too.
-    if (brandPageThere(officialUrl)) return { releaseDate, launchPrice, officialUrl };
+    if (brandPageThere(officialUrl, c.name)) return { releaseDate, launchPrice, officialUrl };
   }
   console.log('  official page not readable, skipped');
   return null;
@@ -679,7 +689,7 @@ async function confirmFacts(c) {
  */
 async function buildNewProduct(c, id, leads, { minReviews, backfilled = false }) {
   shortfall = -1;
-  if (!brandPageThere(c.officialUrl)) {
+  if (!brandPageThere(c.officialUrl, c.name)) {
     console.log('  official page not readable, skipped');
     return null;
   }
