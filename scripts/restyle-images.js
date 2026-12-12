@@ -16,7 +16,8 @@ const path = require('path');
 const { DATA_DIR, loadData, writeData } = require('./lib/data-files');
 const { geminiImageEdit, geminiImagesText, parseJsonReply } = require('./lib/models');
 const {
-  IMAGES_DIR,
+  currentMainPhoto,
+  fingerprintPhotos,
   sourcePath,
   saveSourcePhoto,
   writeStudioImage,
@@ -119,8 +120,11 @@ async function main() {
     let hash = '';
     try {
       // Photos from before the originals were kept: the current file is the original (it was only resized and framed).
-      if (!fs.existsSync(sourcePath(p.slug)))
-        await saveSourcePhoto(p.slug, fs.readFileSync(path.join(IMAGES_DIR, p.slug, 'main.webp')));
+      if (!fs.existsSync(sourcePath(p.slug))) {
+        const current = currentMainPhoto(p.slug);
+        if (!current) throw new Error('no photo file found');
+        await saveSourcePhoto(p.slug, fs.readFileSync(current));
+      }
       const source = fs.readFileSync(sourcePath(p.slug));
       hash = sourceHash(p.slug);
       const r = await studioPhoto(p, source, {
@@ -183,6 +187,8 @@ async function main() {
     save(); // after every product, so a run cut off by its time limit loses nothing it paid for
   });
 
+  // New files get content-hashed names, so visitors see them at once (no cached old photo).
+  if (fingerprintPhotos(data.products)) writeData(DATA_DIR, { products: data.products });
   console.log(`studio: ${todo.length - errors.length} of ${todo.length} done`);
   // Single failures are retried quietly. Every product failing means the model or key is broken: report it.
   if (errors.length && errors.length === todo.length) {

@@ -9,7 +9,7 @@
 // then sets `image` on the product in data/products.json.
 const fs = require('fs');
 const { DATA_DIR, loadData, writeData } = require('./lib/data-files');
-const { writeProductImage } = require('./lib/product-image');
+const { writeProductImage, fingerprintPhotos } = require('./lib/product-image');
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36';
 
@@ -58,8 +58,9 @@ async function main() {
     credit: opts.credit,
     sourceUrl: opts.source,
   };
+  fingerprintPhotos(data.products);
   writeData(DATA_DIR, { products: data.products });
-  console.log(`${slug}: image added (${written.bytes} bytes)`);
+  console.log(`${slug}: image added (${written.bytes} bytes); the next refresh gives it the studio look`);
 }
 
 main().catch((e) => {

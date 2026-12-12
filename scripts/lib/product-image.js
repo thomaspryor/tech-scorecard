@@ -113,7 +113,59 @@ function removeProductImage(slug) {
   fs.rmSync(sourcePath(slug), { force: true });
 }
 
+/**
+ * Gives every product photo a file name with its content in it (main-<hash>.webp), so a changed photo is a new address
+ * and no browser or CDN can keep showing the old one. Writers always write main.webp and thumb.webp; this renames the
+ * newest pair, removes older pairs, and points `image.src` and `image.thumb` at the new names. Returns how many
+ * products changed. Run after anything that writes photos (scripts/fingerprint-photos.js).
+ * @param {{slug: string, image?: {src: string, thumb: string}}[]} products
+ * @param {string} [dir]
+ */
+function fingerprintPhotos(products, dir = IMAGES_DIR) {
+  let changed = 0;
+  for (const p of products) {
+    if (!p.image) continue;
+    const folder = path.join(dir, p.slug);
+    const main = path.join(folder, 'main.webp');
+    const thumb = path.join(folder, 'thumb.webp');
+    if (fs.existsSync(main) && fs.existsSync(thumb)) {
+      const hash = require('crypto')
+        .createHash('sha1')
+        .update(fs.readFileSync(main))
+        .update(fs.readFileSync(thumb))
+        .digest('hex')
+        .slice(0, 10);
+      for (const f of fs.readdirSync(folder))
+        if (/^(main|thumb)-[a-f0-9]+\.webp$/.test(f)) fs.rmSync(path.join(folder, f));
+      fs.renameSync(main, path.join(folder, `main-${hash}.webp`));
+      fs.renameSync(thumb, path.join(folder, `thumb-${hash}.webp`));
+    }
+    const files = fs.existsSync(folder) ? fs.readdirSync(folder) : [];
+    const m = files.find((f) => /^main-[a-f0-9]+\.webp$/.test(f));
+    const t = m && m.replace(/^main-/, 'thumb-');
+    if (!m || !t || !files.includes(t)) continue;
+    const src = `/images/products/${p.slug}/${m}`;
+    const thumbSrc = `/images/products/${p.slug}/${t}`;
+    if (p.image.src !== src || p.image.thumb !== thumbSrc) {
+      p.image.src = src;
+      p.image.thumb = thumbSrc;
+      changed++;
+    }
+  }
+  return changed;
+}
+
+/** The newest full-size photo file of a product, whatever its name. @param {string} slug */
+function currentMainPhoto(slug) {
+  const folder = path.join(IMAGES_DIR, slug);
+  if (fs.existsSync(path.join(folder, 'main.webp'))) return path.join(folder, 'main.webp');
+  const m = fs.existsSync(folder) && fs.readdirSync(folder).find((f) => /^main-[a-f0-9]+\.webp$/.test(f));
+  return m ? path.join(folder, m) : null;
+}
+
 module.exports = {
+  fingerprintPhotos,
+  currentMainPhoto,
   IMAGES_DIR,
   SOURCES_DIR,
   sourcePath,

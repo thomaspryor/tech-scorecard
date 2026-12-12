@@ -83,6 +83,8 @@ const LAUNCH_ASK =
   typeof args.launch === 'string' && args.launch.trim() ? args.launch.split('|').map((x) => x.trim()) : null;
 const only = args.only ? new Set(String(args.only).split(',')) : null;
 const BACKFILL_ONLY = !!args['backfill-only'];
+/** --photos-only: look for a photo for every product without one now, whatever their retry dates (Photo studio workflow). */
+const PHOTOS_ONLY = !!args['photos-only'];
 /** Outlet searches per product and per run (scripts/lib/discovery.js). The normal refresh runs first and leaves most of the run's
  * searches to the backfill, whose older products have no feed hits to start from. */
 const SERP_PER_PRODUCT = BACKFILL_ONLY ? 40 : 15;
@@ -526,9 +528,10 @@ const PHOTO_RETRIES_PER_RUN = 3;
  * image check. Writes the photo and sets `image` on the product; touches nothing else.
  * @param {import('./lib/backfill').State} bstate
  * @param {string[]} problems
+ * @param {{all?: boolean}} [opts] all: every product without a photo, now (no retry wait, no per-run cap)
  * @returns {Promise<import('./lib/backfill').State>}
  */
-async function fillMissingPhotos(bstate, problems) {
+async function fillMissingPhotos(bstate, problems, { all = false } = {}) {
   const tries = { ...(bstate.photoTries || {}) };
   /** Saves the retry dates at once, so a lookup that fails still waits its turn tomorrow. */
   const save = () => {
@@ -541,10 +544,10 @@ async function fillMissingPhotos(bstate, problems) {
         !p.image &&
         p.officialUrl &&
         // A product added earlier in this run was just looked at, and has not passed the quote check yet.
-        p.autoAdded !== TODAY &&
-        (tries[p.id] || '') <= backfill.addDays(TODAY, -PHOTO_RETRY_DAYS),
+        (all || p.autoAdded !== TODAY) &&
+        (all || (tries[p.id] || '') <= backfill.addDays(TODAY, -PHOTO_RETRY_DAYS)),
     )
-    .slice(0, PHOTO_RETRIES_PER_RUN);
+    .slice(0, all ? Infinity : PHOTO_RETRIES_PER_RUN);
   for (const p of due) {
     console.log(`photo: looking again for ${p.name}`);
     tries[p.id] = TODAY;
@@ -593,7 +596,7 @@ async function fillMissingPhotos(bstate, problems) {
  */
 async function findPressPages(c) {
   const text = await geminiTextRetry(
-    `Find the ${c.brand}'s own press release or newsroom page(s) about the ${c.name} (the brand's website only, not retailers or review sites). Return only URLs you actually saw in search results. Reply with a JSON array only: [{"url":"https://..."}]`,
+    `Find pages on ${c.brand}'s own websites that show the ${c.name} with official product photos: its press release, newsroom or media-kit page, and its product or store page (the brand's own sites only, including its newsroom site, never retailers or review sites). Return up to 5 URLs you actually saw in search results, best first. Reply with a JSON array only: [{"url":"https://..."}]`,
     { search: true, timeoutMs: GEMINI_TIMEOUT_MS },
   );
   /** @type {{url?: unknown}[]} */
@@ -717,14 +720,15 @@ async function buildNewProduct(c, id, leads, { minReviews, backfilled = false })
     shortfall = revs.length;
     return null;
   }
-  // Official photo: the product's own page first, then the brand's press pages (backfill only).
+  // Official photo: the product's own page first, then the brand's own press and store pages.
   const photo = await findLaunchPhoto(c, {
     fetchPage,
     download: downloadImage,
     judge: geminiImageText,
     parse: (t) => parseJsonReply(t),
-    // Only the backfill falls back to the brand's press pages: many brand pages offer no share image of the product.
-    pressPages: backfilled ? findPressPages : undefined,
+    // Many brand pages offer no share image of the product, so new launches look at the press pages too (since
+    // 2026-12-12; before, only the backfill did, and launches went live without a photo).
+    pressPages: findPressPages,
     log: (m) => console.log(m),
   });
   // No photo is no reason to hold the reviews back: the product goes live with a brand tile, and fillMissingPhotos keeps looking.
@@ -816,6 +820,16 @@ const errText = (e) => String(/** @type {Error} */ (e).message).slice(0, 160);
 
 async function main() {
   if (BACKFILL_ONLY) return mainBackfill();
+  if (PHOTOS_ONLY) {
+    const start = fs.existsSync(BACKFILL_FILE)
+      ? JSON.parse(fs.readFileSync(BACKFILL_FILE, 'utf8'))
+      : backfill.initialState(TODAY);
+    /** @type {string[]} */
+    const problems = [];
+    await fillMissingPhotos(start, problems, { all: true });
+    for (const m of problems) console.error(m);
+    return;
+  }
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   /** @type {string[]} */
