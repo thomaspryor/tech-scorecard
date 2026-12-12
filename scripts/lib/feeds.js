@@ -214,6 +214,79 @@ function sortFeedItems(items, products, knownOutlet, today) {
   return { byProduct, leads };
 }
 
+/**
+ * The gadget a review headline is about, from the words around "review": "Meta Muse Charm review: cute" and
+ * "Review: Meta Muse Charm" give "Meta Muse Charm". Null when the headline has no such shape.
+ * @param {string} title
+ */
+function leadName(title) {
+  const t = title
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/[\u201c\u201d"]/g, '')
+    .trim();
+  const m =
+    /^(?:review:\s*)?(?:the\s+)?(.+?)\s+review\b/i.exec(t) ||
+    /^review\s*[:|\u2013\u2014-]\s*(?:the\s+)?(.+?)(?:\s*[:|,\u2013\u2014]|\s+-\s+|\s+(?:is|are|was|has|makes|gets|feels|proves|can|could|will)\b|$)/i.exec(
+      t,
+    );
+  if (!m) return null;
+  const name = m[1]
+    .replace(/^(?:my|our|in-depth|full|long-term)\s+/i, '')
+    .replace(/\s+(?:long-term|in-depth|full|honest|video|final|quick|mini)$/i, '')
+    .replace(/'s\b/gi, '')
+    .replace(/[\s:;,.!?-]+$/, '')
+    .trim();
+  // Two to six words that start with a capital or a digit, no first-person words: a product name, not "I tested the X".
+  const n = name.split(/\s+/);
+  if (n.length < 2 || n.length > 6 || !/^[A-Z0-9]/.test(name) || /\b(i|we|my|our|here|why|how)\b/i.test(name))
+    return null;
+  return name;
+}
+
+/**
+ * Gadgets that two or more outlets reviewed in the leads, most outlets first. A name merges only with the same name
+ * with one more word in front, the brand ("Muse Charm" and "Meta Muse Charm"); a word after it makes another model.
+ * @param {{title: string, url: string}[]} leads
+ * @param {(url: string) => string | null} [outletKey] which outlet a URL belongs to (default: its host without www.)
+ * @returns {{name: string, outlets: number}[]}
+ */
+function repeatedLeads(leads, outletKey = (u) => new URL(u).hostname.replace(/^www\./, '')) {
+  /** @type {{name: string, key: string, outlets: Set<string>}[]} */
+  const groups = [];
+  /** True when `long` is `short` with one non-model word in front. @param {string} long @param {string} short */
+  const withBrand = (long, short) => {
+    if (!long.endsWith(short) || long === short) return false;
+    const extra = long
+      .slice(0, long.length - short.length)
+      .trim()
+      .split(' ');
+    return extra.length === 1 && !MODEL_WORD.test(extra[0]);
+  };
+  for (const l of leads) {
+    const name = leadName(l.title);
+    if (!name) continue;
+    let outlet = null;
+    try {
+      outlet = outletKey(l.url);
+    } catch {
+      /* not a URL */
+    }
+    if (!outlet) continue;
+    const key = words(name);
+    const g = groups.find((x) => x.key === key || withBrand(x.key, key) || withBrand(key, x.key));
+    if (!g) groups.push({ name, key, outlets: new Set([outlet]) });
+    else {
+      g.outlets.add(outlet);
+      // The name with the brand helps the search.
+      if (withBrand(key, g.key)) Object.assign(g, { name, key });
+    }
+  }
+  return groups
+    .filter((g) => g.outlets.size >= 2)
+    .sort((a, b) => b.outlets.size - a.outlets.size)
+    .map((g) => ({ name: g.name, outlets: g.outlets.size }));
+}
+
 module.exports = {
   FEED_GUESSES,
   FEED_MAX_AGE_DAYS,
@@ -225,4 +298,6 @@ module.exports = {
   matchProduct,
   mentionsSibling,
   sortFeedItems,
+  leadName,
+  repeatedLeads,
 };
