@@ -15,6 +15,9 @@ on:
       max_products:
         description: 'How many products to check for new reviews'
         default: '15'
+      launch:
+        description: 'Optional: a launch to look at by name, as Brand|Name|category (it still needs 6 verified reviews)'
+        default: ''
 
 concurrency:
   group: weekly-refresh
@@ -59,7 +62,9 @@ jobs:
           SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
           BRIGHTDATA_TOKEN: ${{ secrets.BRIGHTDATA_TOKEN }}
           BRIGHTDATA_ZONE: ${{ secrets.BRIGHTDATA_ZONE }}
-        run: bash scripts/refresh-pipeline.sh --max-products=${{ inputs.max_products || '15' }}
+          # Passed through the environment, never pasted into the script.
+          LAUNCH: ${{ inputs.launch }}
+        run: bash scripts/refresh-pipeline.sh --max-products=${{ inputs.max_products || '15' }} ${LAUNCH:+"--launch=$LAUNCH"}
       - name: Commit if anything changed
         run: |
           git config user.name "tech-scorecard-bot"

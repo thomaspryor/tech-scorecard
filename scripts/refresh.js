@@ -77,6 +77,10 @@ const args = Object.fromEntries(
 );
 const MAX_PRODUCTS = Number(args['max-products'] || 15);
 const MAX_NEW = Number(args['max-new'] ?? 2);
+/** A launch to look at by name, "Brand|Name|category" (workflow input "launch"): it gets the same fact search and every check
+ * a launch the search found gets, and is added only if it passes them all. */
+const LAUNCH_ASK =
+  typeof args.launch === 'string' && args.launch.trim() ? args.launch.split('|').map((x) => x.trim()) : null;
 const only = args.only ? new Set(String(args.only).split(',')) : null;
 const BACKFILL_ONLY = !!args['backfill-only'];
 /** Outlet searches per product and per run (scripts/lib/discovery.js). The normal refresh runs first and leaves most of the run's
@@ -436,6 +440,13 @@ Reply with a JSON array only: [{"name":"","brand":"","category":"","releaseDate"
   );
   /** @type {{name: string, brand: string, category: Category, releaseDate: string, launchPrice: number, officialUrl: string}[]} */
   const candidates = parseJsonReply(text, '[') || [];
+  if (LAUNCH_ASK) {
+    const [brand, name, category] = LAUNCH_ASK;
+    console.log(`launch asked for by name: ${brand} ${name} (${category})`);
+    const facts =
+      brand && name ? await confirmFacts({ brand, name, releaseDate: '', launchPrice: NaN, officialUrl: '' }) : null;
+    if (facts) candidates.unshift({ brand, name, category: /** @type {Category} */ (category), ...facts });
+  }
   /** Why a named candidate is not looked at, or '' when it is. @param {(typeof candidates)[number]} c */
   const unfit = (c) =>
     !liveCategories.has(c.category)
