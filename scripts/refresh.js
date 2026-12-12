@@ -9,7 +9,7 @@
 // wrong is listed in .cache/refresh/problems.txt and the workflow alerts on it after committing.
 //
 // With --backfill-only it instead fills catalogue gaps (scripts/lib/backfill.js has the rules): up to 3 older
-// well-reviewed products a day, found by search and built exactly like a new launch (at least 5 reviews from
+// well-reviewed products a day, found by search and built exactly like a new launch (at least 3 reviews from
 // known outlets, an official photo, a card). It runs after the normal refresh in refresh-pipeline.sh, adds its
 // products to the same .cache/refresh/touched.txt and added.txt, and so goes through the same quote check,
 // scoring, thin-product and build steps. A failed backfill is reported in problems.txt; it never fails the run.

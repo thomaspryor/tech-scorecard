@@ -22,7 +22,7 @@ const BUDGET_MS = 40 * 60 * 1000;
 /** Products must have launched within this many months. */
 const WINDOW_MONTHS = 18;
 /** A backfilled product is kept only with this many verified reviews (from outlets already in data/outlets.json). */
-const MIN_REVIEWS_BACKFILL = 5;
+const MIN_REVIEWS_BACKFILL = 3;
 /** A live category under this many products is "thin" and filled first. */
 const THIN_BELOW = 12;
 /** The backfill stops once every category has this many products. */

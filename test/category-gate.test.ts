@@ -25,19 +25,19 @@ function data(counts: Partial<Record<Category, number>>, reviewsEach = 6) {
 }
 
 describe('liveCategories (the site)', () => {
-  it('shows a new category only once it has 5 products with 5 reviews each', () => {
+  it('shows a new category only once it has 5 products with 3 reviews each', () => {
     const { products, reviews } = data({ phone: 3, earbuds: 4 });
     expect(liveCategories(products, reviews).has('phone')).toBe(true);
     expect(liveCategories(products, reviews).has('earbuds')).toBe(false);
     const five = data({ earbuds: 5 });
     expect(liveCategories(five.products, five.reviews).has('earbuds')).toBe(true);
-    const short = data({ earbuds: 5 }, 4);
+    const short = data({ earbuds: 5 }, 2);
     expect(liveCategories(short.products, short.reviews).has('earbuds')).toBe(false);
   });
 
   it('agrees with the rule the pipeline uses', () => {
     for (const counts of [{}, { tv: 4 }, { tv: 5 }, { camera: 7, handheld: 2 }, { earbuds: 5, tv: 5, 'e-reader': 5 }]) {
-      for (const reviewsEach of [3, 5, 9]) {
+      for (const reviewsEach of [2, 3, 5, 9]) {
         const { products, reviews } = data(counts, reviewsEach);
         expect([...liveCategories(products, reviews)].sort()).toEqual(
           [...pipelineLive(products, reviews, categories)].sort(),

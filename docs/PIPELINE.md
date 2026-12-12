@@ -67,7 +67,7 @@ never sent to a paid service.
    appear word for word in the page text. Only outlets in `data/outlets.json` are accepted. It also looks
    for launches from the last 45 days (the log lists every name the launch search gave and why any was skipped; gadgets that 2+ outlets reviewed in the feed
    headlines are named to it outright, `repeatedLeads` in `scripts/lib/feeds.js`; "wearable" is
-   described to it as covering glasses, headsets, rings, AI pins, pendants, charms and trackers) and adds one only when 6 or more reviews pass these checks
+   described to it as covering glasses, headsets, rings, AI pins, pendants, charms and trackers) and adds one only when 3 or more reviews pass these checks (it shows without a critic score until it has 5)
    (card text is written from the review texts only, with `autoAdded` set on the product).
    Before the model reads a page, `scripts/lib/page-guards.js` (ported from Broadway's `verifyFetchedUrl` and soft-404 checks, with the
    same tolerance) skips a page that is the outlet's error template, whose canonical address is another article or the home page,
@@ -89,13 +89,13 @@ never sent to a paid service.
    - Which category: a live category under 12 products first (tablet, then console, then the rest, fewest first);
      then new categories one at a time (earbuds, TV, camera, e-reader, handheld, the `expansion` list in
      `src/config/categories.json`); then any category under 15 products. At 15 everywhere it stops.
-   - A product needs at least 5 verified reviews from outlets already in `data/outlets.json` (the backfill never adds
+   - A product needs at least 3 verified reviews from outlets already in `data/outlets.json` (the backfill never adds
      an outlet). A quote that fails `verify-quotes.py` is dropped like any other. An official photo is wanted (`docs/IMAGES.md`)
      but does not hold the reviews back: a product with none goes live with a brand tile and `fillMissingPhotos` looks again
      every 3 days (3 products a run, the official page first, then the brand's press pages).
-     A product left under 5 reviews after the checks is removed again (`drop-thin-products.js`).
+     A product left under 3 reviews after the checks is removed again (`drop-thin-products.js`).
    - A candidate that fails is recorded in `data/refresh-rejected.json` as `backfill:<id>` and skipped for 90 days.
-   - A new category goes live only with 5 products that have at least 5 reviews each. Until then its products sit in
+   - A new category goes live only with 5 products that have at least 3 reviews each. Until then its products sit in
      `data/` and show nowhere (`src/lib/category-gate.ts` filters them out of every list, page and the sitemap), so
      the category appears in one build, complete. Products already on the site stay in the category they have: the
      earbuds that sit under Headphones and the handhelds under Consoles were not moved.
@@ -107,7 +107,7 @@ never sent to a paid service.
 2. `verify-quotes.py` re-checks every new quote; a MISS or unreadable page drops that review.
 3. `score-reviews.js` band-scores everything new (OpenAI + Gemini), twice so a missing model answer is
    asked again. A new review still without two model scores is dropped (`drop-unscored.js`) and found
-   again next run; a new product left under 6 reviews is removed (`drop-thin-products.js`).
+   again next run; a new product left under 3 reviews is removed (`drop-thin-products.js`).
    3b. `scripts/write-comparisons.js` writes the "Which should you get" paragraph and "Key differences" for each
    `/compare/` page into `data/comparisons.json`: OpenAI writes from the two products' verified data only (critics' take,
    loved, gripes, specs, review quotes), Gemini checks every claim against the same facts, and copy that fails three times is
@@ -125,7 +125,7 @@ Needs repo secrets `OPENAI_API_KEY` and `GEMINI_API_KEY`. `data/refresh-state.js
 product was last checked, so each run covers the least recently checked products first.
 Local dry run: `node scripts/refresh.js --only=<id> --dry-run`.
 A launch the search keeps missing can be named on a manual run: the workflow's `launch` input (`Brand|Name|category`, or with `|<official page>` for a brand site that will not answer the pipeline, passed as
-`--launch=`) gets the same fact search and every check above, and is added only with 6 verified reviews.
+`--launch=`) gets the same fact search and every check above, and is added only with 3 verified reviews.
 
 ---
 

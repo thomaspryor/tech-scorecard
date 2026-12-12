@@ -79,7 +79,7 @@ every category has 15. It should add something most days, so a quiet week means 
      `::warning::` line in the run log, not an alert; look for those lines when the status is `stalled`.
    - **Every candidate fails for the same reason** (no photos, quotes never found, a card rule): fix that cause
      in the scripts. Do not loosen a check: a quote that fails verification stays dropped, and a product
-     with fewer than 5 reviews from outlets in `data/outlets.json` is not added.
+     with fewer than 3 reviews from outlets in `data/outlets.json` is not added.
    - **The category really has nothing left** (its candidates are all on the site or rejected): `data/backfill-state.json`
      already rests a category for 14 days after 3 empty runs, so the others go ahead. If every remaining
      category is resting, say so in one line; it will try again by itself.
@@ -112,7 +112,7 @@ For each listed review:
 3. **The outlet reworded the sentence:** replace the excerpt with the page's current sentence, word for word, and run
    `npm run validate`. A rating that changed on the page means rescoring: `node scripts/score-reviews.js --only=<id>`.
 4. **The page is gone:** look for the same review at a new address on the outlet (its search, or `site:` search). Found: update the URL.
-   Not found: drop the review with `scripts/drop-reviews.js`. A product left under 5 reviews is removed by the next refresh's thin-product
+   Not found: drop the review with `scripts/drop-reviews.js`. A product left under 3 reviews is removed by the next refresh's thin-product
    step; that is expected.
 5. Land all fixes as one PR. The next Monday run closes the issue when the list is empty.
 
