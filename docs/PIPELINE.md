@@ -124,7 +124,7 @@ never sent to a paid service.
 Needs repo secrets `OPENAI_API_KEY` and `GEMINI_API_KEY`. `data/refresh-state.json` remembers when each
 product was last checked, so each run covers the least recently checked products first.
 Local dry run: `node scripts/refresh.js --only=<id> --dry-run`.
-A launch the search keeps missing can be named on a manual run: the workflow's `launch` input (`Brand|Name|category`, passed as
+A launch the search keeps missing can be named on a manual run: the workflow's `launch` input (`Brand|Name|category`, or with `|<official page>` for a brand site that will not answer the pipeline, passed as
 `--launch=`) gets the same fact search and every check above, and is added only with 6 verified reviews.
 
 ---

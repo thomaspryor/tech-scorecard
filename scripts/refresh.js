@@ -77,7 +77,7 @@ const args = Object.fromEntries(
 );
 const MAX_PRODUCTS = Number(args['max-products'] || 15);
 const MAX_NEW = Number(args['max-new'] ?? 2);
-/** A launch to look at by name, "Brand|Name|category" (workflow input "launch"): it gets the same fact search and every check
+/** A launch to look at by name, "Brand|Name|category" or "Brand|Name|category|official page" (workflow input "launch"): it gets the same fact search and every check
  * a launch the search found gets, and is added only if it passes them all. */
 const LAUNCH_ASK =
   typeof args.launch === 'string' && args.launch.trim() ? args.launch.split('|').map((x) => x.trim()) : null;
@@ -444,7 +444,9 @@ Reply with a JSON array only: [{"name":"","brand":"","category":"","releaseDate"
     const [brand, name, category] = LAUNCH_ASK;
     console.log(`launch asked for by name: ${brand} ${name} (${category})`);
     const facts =
-      brand && name ? await confirmFacts({ brand, name, releaseDate: '', launchPrice: NaN, officialUrl: '' }) : null;
+      brand && name
+        ? await confirmFacts({ brand, name, releaseDate: '', launchPrice: NaN, officialUrl: LAUNCH_ASK[3] || '' })
+        : null;
     if (facts) candidates.unshift({ brand, name, category: /** @type {Category} */ (category), ...facts });
   }
   /** Why a named candidate is not looked at, or '' when it is. @param {(typeof candidates)[number]} c */
@@ -613,9 +615,15 @@ function brandPageThere(url) {
     return true;
   } catch (e) {
     if (/page not readable \(HTTP (2\d\d|401|403|429)\b/.test(errText(e))) {
-      console.log(`  official page answers but refuses every reader (${errText(e)}), kept`);
+      console.log(`  official page answers but refuses every reader (${errText(e)}), kept: ${url}`);
       return true;
     }
+    // A page named in the "launch" input was checked by whoever named it; only a page that is gone rules it out.
+    if (LAUNCH_ASK?.[3] === url && !/HTTP (404|410)\b/.test(errText(e))) {
+      console.log(`  official page named in the launch input not readable here (${errText(e)}), kept: ${url}`);
+      return true;
+    }
+    console.log(`  official page ${url}: ${errText(e)}`);
     return false;
   }
 }
@@ -647,9 +655,10 @@ async function confirmFacts(c) {
     const label = siteOf(u).split('.')[0];
     return !!label && (brand.includes(label) || label.includes(brand));
   };
-  const pages = [got?.officialUrl, c.officialUrl].filter(
+  const pages = [c.officialUrl, got?.officialUrl].filter(
     (u) => typeof u === 'string' && /^https:\/\//.test(u) && onBrandSite(u),
   );
+  if (!pages.length) console.log(`  no official page on ${c.brand}'s site (search gave ${got?.officialUrl || 'none'})`);
   for (const officialUrl of new Set(pages)) {
     // Brand sites that refuse a plain request are read through the fetch services too.
     if (brandPageThere(officialUrl)) return { releaseDate, launchPrice, officialUrl };
