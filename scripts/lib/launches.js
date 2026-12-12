@@ -1,7 +1,7 @@
 // Rules for new launches found by the weekly refresh, kept free of I/O so they can be tested.
 
 /** A product the refresh adds is kept only with at least this many verified reviews. */
-const MIN_REVIEWS_NEW_PRODUCT = 6;
+const MIN_REVIEWS_NEW_PRODUCT = 3;
 /** Launches older than this are not "new"; the search prompt asks for the same window. */
 const LAUNCH_WINDOW_DAYS = 45;
 /**

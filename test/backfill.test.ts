@@ -74,16 +74,13 @@ describe('liveCategories', () => {
     expect(liveCategories(five.products, five.reviews, config).has('earbuds')).toBe(true);
   });
 
-  it('counts only products with at least 5 reviews', () => {
-    const thin = site(10, { earbuds: 5 }, 4);
+  it('counts only products with at least 3 reviews', () => {
+    const thin = site(10, { earbuds: 5 }, 2);
     expect(liveCategories(thin.products, thin.reviews, config).has('earbuds')).toBe(false);
     const s = site(10, { earbuds: 5 });
-    // Drop one review from one earbuds product: it falls to 4 reviews and the category goes dark again.
+    // Drop reviews from one earbuds product: it falls under 3 reviews and the category goes dark again.
     const i = s.reviews.findIndex((r) => r.productId === 'earbuds-0');
-    s.reviews.splice(i, 1);
-    s.reviews.splice(i, 1);
-    s.reviews.splice(i, 1);
-    s.reviews.splice(i, 1);
+    s.reviews.splice(i, 6); // 8 reviews down to 2
     expect(liveCategories(s.products, s.reviews, config).has('earbuds')).toBe(false);
   });
 });
