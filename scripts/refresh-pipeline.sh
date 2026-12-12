@@ -37,9 +37,12 @@ write_comparisons() {
   timeout 25m node scripts/write-comparisons.js || echo "Writing the comparison page copy failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
 }
 # Product photos: new ones, and any still on an older look, get the site's uniform studio look (docs/IMAGES.md). A few
-# a day; runs on quiet days too. Capped at 30 minutes; a failure is noted and never costs the rest of the run.
-timeout 30m node scripts/restyle-images.js --limit=15 --problems="$OUT/problems.txt" || echo "The product photo studio step failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
-[ -s "$OUT/touched.txt" ] || { echo "nothing new"; write_comparisons; npm run validate; exit 0; }
+# a day, on quiet days too, after the steps that may drop a new product again. Capped at 30 minutes; a failure is noted
+# and never costs the rest of the run.
+photo_studio() {
+  timeout 30m node scripts/restyle-images.js --limit=15 --problems="$OUT/problems.txt" || echo "The product photo studio step failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
+}
+[ -s "$OUT/touched.txt" ] || { echo "nothing new"; photo_studio; write_comparisons; npm run validate; exit 0; }
 IDS=$(cat "$OUT/touched.txt")
 
 # Quote check: a new review whose quote is missing (or whose page cannot be read) is dropped.
@@ -62,5 +65,6 @@ if [ -n "$IDS" ]; then
   node scripts/drop-unscored.js "$OUT/added.txt"
   node scripts/drop-thin-products.js
 fi
+photo_studio
 write_comparisons
 npm run build

@@ -50,10 +50,20 @@ function photoCandidates(html, pageUrl) {
   }
   // Then large images in the page itself (a press release's photos, a product page's gallery), in page order. Only
   // ones the page marks as wide, or does not size at all, so icons and thumbnails are skipped.
-  for (const tag of html.match(/<img\b[^>]*>/gi) || []) {
+  // Menus, headers and footers hold other products and badges, so they are skipped; and only images on the page's
+  // own site count (never a retailer's or a review site's).
+  const body = html.replace(/<(nav|header|footer)\b[\s\S]*?<\/\1>/gi, '');
+  const site = siteOf(pageUrl);
+  for (const tag of body.match(/<img\b[^>]*>/gi) || []) {
     const src = /\s(?:data-src|src)\s*=\s*["']([^"']+\.(?:jpe?g|png|webp)(?:\?[^"']*)?)["']/i.exec(tag)?.[1];
     const width = Number(/\swidth\s*=\s*["']?(\d+)/i.exec(tag)?.[1] || 0);
-    if (src && (!width || width >= MIN_SIZE)) found.push(src);
+    let host = '';
+    try {
+      host = siteOf(new URL(decodeEntities(src || '').replace(/^\/\//, 'https://'), pageUrl).toString());
+    } catch {
+      continue;
+    }
+    if (src && (!width || width >= MIN_SIZE) && host === site) found.push(src);
   }
   /** @type {string[]} */
   const out = [];

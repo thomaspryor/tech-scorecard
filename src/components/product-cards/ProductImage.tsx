@@ -36,7 +36,7 @@ export function ProductImage({
         className={`${className} flex flex-col items-center justify-center gap-[6%] bg-[#f3f3f5] p-2 text-center`}
       >
         <DeviceIcon kind={product.art?.kind} className="w-[42%] max-w-24 text-[#b9b9c2]" />
-        <span className="max-w-full truncate text-[10px] font-semibold uppercase tracking-[0.12em] text-[#8e8e98]">
+        <span className="max-w-full truncate text-xs font-semibold uppercase tracking-wide text-ink-faint">
           {product.brand}
         </span>
       </div>

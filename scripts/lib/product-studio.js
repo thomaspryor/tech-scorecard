@@ -43,7 +43,7 @@ Rules:
  */
 function judgePrompt(c) {
   return `Image 1 is an official photo of the ${c.brand} product "${c.name}". Image 2 is meant to show that same product, cut out onto a plain light background for a review site. Check strictly:
-- source_has_product: does image 1 actually show the product itself, so that a shopper could tell what it looks like? (false for a logo, a wordmark, abstract art, a screen graphic or a box, or when a logo or graphic covers most of the product)
+- source_has_product: does image 1 actually show the product itself, so that a shopper could tell what it looks like? (false for a logo, a wordmark, abstract art or a box, or when a logo or graphic covers most of the product)
 - same_product: is the product in image 2 the same product as in image 1, with the same shape, proportions, color, camera, button and port layout and markings? Lighting changes are fine; any redesigned, added, missing or distorted part is not.
 - clean: does image 2 show only the product (one unit, with any pieces that come with it) on a plain background, with no text overlays, hands, props or other products?
 - whole: is the product complete, nothing cut off?
@@ -68,6 +68,15 @@ async function withMargin(input) {
     .extend({ top: m, bottom: m, left: m, right: m, background: { r, g, b } })
     .png()
     .toBuffer();
+}
+
+/**
+ * The second check before a photo is removed: does the original, on its own, show the product?
+ * @param {{name: string, brand: string}} c
+ */
+function sourcePrompt(c) {
+  return `This image is from the official ${c.brand} website and is supposed to show the product "${c.name}". Does it show the product itself, so that a shopper could tell what it looks like? A product with a picture on its screen counts. A logo, a wordmark, abstract art, packaging, or a product almost entirely hidden behind a graphic does not.
+Reply JSON only: {"shows_product": true or false, "reason": "a few words"}`;
 }
 
 /** A JPEG copy for a model (white behind any transparency, at most `width` wide). @param {Buffer} input @param {number} [width] */
@@ -210,8 +219,16 @@ async function studioPhoto(c, source, io) {
       continue;
     }
     const v = io.parse(await io.judge(judgePrompt(c), [original, await toJpeg(framed, 1024)]));
-    if (v?.source_has_product === false)
-      return { ok: false, noProduct: true, reason: `the original shows no product (${v.reason || 'no reason'})` };
+    // Removing a photo needs a second, separate look at the original alone that agrees.
+    if (v?.source_has_product === false) {
+      const second = io.parse(await io.judge(sourcePrompt(c), [original]));
+      if (second?.shows_product === false)
+        return {
+          ok: false,
+          noProduct: true,
+          reason: `the original shows no product (${second.reason || v.reason || ''})`,
+        };
+    }
     if (v && ['same_product', 'clean', 'whole', 'realistic'].every((k) => v[k] === true))
       return { ok: true, image: framed, model };
     reason = `check failed: ${v?.reason || 'no answer'}`;

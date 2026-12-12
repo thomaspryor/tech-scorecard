@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import sharp from 'sharp';
 import { BACKGROUND, BOX, CANVAS, closestRatio, frameProduct, studioPhoto } from '../scripts/lib/product-studio';
-import { pickImageModel } from '../scripts/lib/models';
+import { pickImageModel, withRetry } from '../scripts/lib/models';
 import { studioCandidates } from '../scripts/restyle-images';
 
 /** A w x h image on `bg` with a dark rectangle at (x, y) of size rw x rh. */
@@ -83,15 +83,27 @@ describe('studioPhoto', () => {
     expect(r.ok).toBe(true);
   });
 
-  it('stops at once when the original shows no product', async () => {
+  it('stops at once when both checks say the original shows no product', async () => {
     let edits = 0;
     const r = await studioPhoto(c, await good(), {
       edit: async () => (edits++, { image: await good(), model: 'm' }),
-      judge: async () => JSON.stringify({ source_has_product: false, reason: 'a logo' }),
+      judge: async () => JSON.stringify({ source_has_product: false, shows_product: false, reason: 'a logo' }),
       parse,
     });
     expect(r).toMatchObject({ ok: false, noProduct: true });
     expect(edits).toBe(1);
+  });
+
+  it('keeps the photo when the second check sees the product', async () => {
+    const r = await studioPhoto(c, await good(), {
+      edit: async () => ({ image: await good(), model: 'm' }),
+      judge: async (_p, jpegs) =>
+        jpegs.length === 1
+          ? JSON.stringify({ shows_product: true })
+          : JSON.stringify({ source_has_product: false, reason: 'a screen' }),
+      parse,
+    });
+    expect(r).toMatchObject({ ok: false, noProduct: false });
   });
 
   it('tries again, then gives up, when the result differs from the original', async () => {
@@ -177,5 +189,24 @@ describe('studioCandidates', () => {
     expect(studioCandidates(products, state, { slugs: ['b', 'c'], redo: true, hash }).map((p) => p.slug)).toEqual([
       'b',
     ]);
+  });
+});
+
+describe('withRetry', () => {
+  it('retries rate limits and server errors, not other errors', async () => {
+    let n = 0;
+    const flaky = async () => {
+      if (n++ < 2) throw new Error('HTTP 503: overloaded');
+      return 'ok';
+    };
+    expect(await withRetry(flaky, [1, 1])).toBe('ok');
+    let m = 0;
+    await expect(
+      withRetry(async () => {
+        m++;
+        throw new Error('HTTP 400: bad request');
+      }, [1, 1]),
+    ).rejects.toThrow('400');
+    expect(m).toBe(1);
   });
 });

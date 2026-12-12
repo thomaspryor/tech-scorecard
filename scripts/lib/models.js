@@ -101,28 +101,50 @@ async function geminiImageText(prompt, jpeg) {
 }
 
 /**
+ * Runs `fn` again after a rate limit (429), a server error (5xx) or a timeout, waiting 20s, then 60s. Other errors,
+ * such as a refused request, are thrown at once.
+ * @template T
+ * @param {() => Promise<T>} fn
+ * @param {number[]} [waits] milliseconds before each retry
+ * @returns {Promise<T>}
+ */
+async function withRetry(fn, waits = [20_000, 60_000]) {
+  for (let i = 0; ; i++) {
+    try {
+      return await fn();
+    } catch (e) {
+      const msg = e instanceof Error ? `${e.name} ${e.message}` : String(e);
+      if (i >= waits.length || !/HTTP (429|5\d\d)|TimeoutError|aborted|fetch failed/.test(msg)) throw e;
+      await new Promise((r) => setTimeout(r, waits[i]));
+    }
+  }
+}
+
+/**
  * Gemini's JSON answer about several images (JPEGs, shown in order), e.g. an original photo and an edited copy.
  * @param {string} prompt
  * @param {Buffer[]} jpegs
  * @returns {Promise<string>}
  */
 async function geminiImagesText(prompt, jpegs) {
-  const out = await postJson(
-    `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`,
-    { 'x-goog-api-key': process.env.GEMINI_API_KEY ?? '' },
-    {
-      contents: [
-        {
-          role: 'user',
-          parts: [
-            ...jpegs.map((j) => ({ inline_data: { mime_type: 'image/jpeg', data: j.toString('base64') } })),
-            { text: prompt },
-          ],
-        },
-      ],
-      generationConfig: { temperature: 0, responseMimeType: 'application/json' },
-    },
-    180_000,
+  const out = await withRetry(() =>
+    postJson(
+      `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`,
+      { 'x-goog-api-key': process.env.GEMINI_API_KEY ?? '' },
+      {
+        contents: [
+          {
+            role: 'user',
+            parts: [
+              ...jpegs.map((j) => ({ inline_data: { mime_type: 'image/jpeg', data: j.toString('base64') } })),
+              { text: prompt },
+            ],
+          },
+        ],
+        generationConfig: { temperature: 0, responseMimeType: 'application/json' },
+      },
+      180_000,
+    ),
   );
   return (out.candidates?.[0]?.content?.parts || []).map((/** @type {{text?: string}} */ x) => x.text || '').join('');
 }
@@ -171,19 +193,25 @@ function geminiImageModel() {
  */
 async function geminiImageEdit(prompt, jpeg, { aspectRatio = '3:4' } = {}) {
   const model = await geminiImageModel();
-  const out = await postJson(
-    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
-    { 'x-goog-api-key': process.env.GEMINI_API_KEY ?? '' },
-    {
-      contents: [
-        {
-          role: 'user',
-          parts: [{ inline_data: { mime_type: 'image/jpeg', data: jpeg.toString('base64') } }, { text: prompt }],
+  const out = await withRetry(() =>
+    postJson(
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+      { 'x-goog-api-key': process.env.GEMINI_API_KEY ?? '' },
+      {
+        contents: [
+          {
+            role: 'user',
+            parts: [{ inline_data: { mime_type: 'image/jpeg', data: jpeg.toString('base64') } }, { text: prompt }],
+          },
+        ],
+        generationConfig: {
+          responseModalities: ['IMAGE'],
+          // Only the Pro image models take a size; the others reject the field.
+          imageConfig: /pro/.test(model) ? { aspectRatio, imageSize: '2K' } : { aspectRatio },
         },
-      ],
-      generationConfig: { responseModalities: ['IMAGE'], imageConfig: { aspectRatio, imageSize: '2K' } },
-    },
-    240_000,
+      },
+      240_000,
+    ),
   );
   const parts = out.candidates?.[0]?.content?.parts || [];
   // Thinking models can return draft images first ("thought" parts); the last real image is the answer.
@@ -226,5 +254,6 @@ module.exports = {
   geminiImageEdit,
   geminiImageModel,
   pickImageModel,
+  withRetry,
   parseJsonReply,
 };

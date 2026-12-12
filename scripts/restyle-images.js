@@ -7,8 +7,9 @@
 // refresh's problems.txt). Needs GEMINI_API_KEY.
 // Results are kept in data/photo-studio.json (per product: look version, outcome, reason, date). A photo the check
 // rejects keeps its current version (framed by code when its background is plain white) and is tried again after
-// RETRY_DAYS; a photo whose original shows no product at all (a logo, a banner) is removed, so the product shows the
-// no-photo tile and the daily photo search looks for a real one.
+// RETRY_DAYS (2 days after an error). A photo whose original shows no product at all (a logo, a banner; two separate
+// checks must agree) is removed, its original moved to assets/product-photos/rejected/, so the product shows the
+// no-photo tile and the daily photo search looks for a real one. Only every call failing is reported as a problem.
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
@@ -27,7 +28,7 @@ const STATE_FILE = path.join(DATA_DIR, 'photo-studio.json');
 const RETRY_DAYS = 14;
 const TODAY = new Date().toISOString().slice(0, 10);
 
-/** @typedef {{version: number, ok: boolean, how?: 'studio' | 'framed' | 'kept', reason?: string, date: string, model?: string, source?: string}} StudioEntry */
+/** @typedef {{version: number, ok: boolean, how?: 'studio' | 'framed' | 'kept', reason?: string, date: string, model?: string, source?: string, noProduct?: boolean, error?: boolean}} StudioEntry */
 
 /** Short fingerprint of a product's kept original, so a new photo is restyled at once. "" when there is none yet. @param {string} slug */
 function sourceHash(slug) {
@@ -64,7 +65,9 @@ function studioCandidates(products, state, { slugs, redo = false, today = TODAY,
     const stale = !s || s.version !== STUDIO_VERSION || (s.source || '') !== hash(p.slug);
     if (slugs) return slugs.includes(p.slug) && (redo || stale || !s.ok);
     if (redo || stale) return true;
-    return !s.ok && s.date <= addDays(today, -RETRY_DAYS);
+    // The same photo that was judged to show no product, found again by the photo search: drop it again at once.
+    if (s.noProduct) return true;
+    return !s.ok && s.date <= addDays(today, -(s.error ? 2 : RETRY_DAYS));
   });
 }
 
@@ -84,11 +87,23 @@ async function pool(items, n, fn) {
   );
 }
 
+/** Days before a product whose model call errored (an outage, a refused image) is tried again. */
+const ERROR_RETRY_DAYS = 2;
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   /** @type {Record<string, StudioEntry>} */
   const state = fs.existsSync(STATE_FILE) ? JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')) : {};
   const data = loadData();
+  // Products whose photo is gone (dropped again, or removed) take their entry with them, except a "no product"
+  // verdict, which is kept so the same junk photo found again is recognized at once.
+  const withPhoto = new Set(data.products.filter((p) => p.image).map((p) => p.slug));
+  for (const slug of Object.keys(state)) if (!withPhoto.has(slug) && !state[slug].noProduct) delete state[slug];
+  const save = () => {
+    const sorted = Object.fromEntries(Object.entries(state).sort(([a], [b]) => a.localeCompare(b)));
+    fs.writeFileSync(STATE_FILE, JSON.stringify(sorted, null, 2) + '\n');
+  };
+  save();
   const todo = studioCandidates(data.products, state, {
     slugs: args.slug ? args.slug.split(',') : undefined,
     redo: !!args.redo,
@@ -97,17 +112,17 @@ async function main() {
   if (!todo.length || args['dry-run']) return;
 
   /** @type {string[]} */
-  const problems = [];
-  /** @type {string[]} */
-  const dropped = [];
+  const errors = [];
   await pool(todo, Number(args.concurrency || 3), async (p) => {
-    // Photos from before the originals were kept: the current file is the original (it was only resized and framed).
-    if (!fs.existsSync(sourcePath(p.slug)))
-      await saveSourcePhoto(p.slug, fs.readFileSync(path.join(IMAGES_DIR, p.slug, 'main.webp')));
-    const source = fs.readFileSync(sourcePath(p.slug));
-    const hash = sourceHash(p.slug);
     const log = (/** @type {string} */ m) => console.log(`${p.slug}:${m}`);
+    /** @type {string} */
+    let hash = '';
     try {
+      // Photos from before the originals were kept: the current file is the original (it was only resized and framed).
+      if (!fs.existsSync(sourcePath(p.slug)))
+        await saveSourcePhoto(p.slug, fs.readFileSync(path.join(IMAGES_DIR, p.slug, 'main.webp')));
+      const source = fs.readFileSync(sourcePath(p.slug));
+      hash = sourceHash(p.slug);
       const r = await studioPhoto(p, source, {
         edit: (prompt, jpeg, aspectRatio) => geminiImageEdit(prompt, jpeg, { aspectRatio }),
         judge: geminiImagesText,
@@ -118,53 +133,62 @@ async function main() {
         await writeStudioImage(p.slug, r.image);
         state[p.slug] = { version: STUDIO_VERSION, ok: true, how: 'studio', date: TODAY, model: r.model, source: hash };
         console.log(`${p.slug}: studio photo written`);
-        return;
-      }
-      if (r.noProduct) {
-        dropped.push(p.slug);
+      } else if (r.noProduct) {
+        // The photo goes; its original is moved aside (not deleted) and the photo search looks for a real one.
+        const product = data.products.find((x) => x.slug === p.slug);
+        if (product) delete product.image;
+        writeData(DATA_DIR, { products: data.products });
+        fs.mkdirSync(path.join(SOURCES_DIR, 'rejected'), { recursive: true });
+        fs.renameSync(sourcePath(p.slug), path.join(SOURCES_DIR, 'rejected', `${p.slug}.webp`));
+        removeProductImage(p.slug);
         state[p.slug] = {
           version: STUDIO_VERSION,
           ok: false,
           how: 'kept',
+          noProduct: true,
           reason: r.reason,
           date: TODAY,
           source: hash,
         };
         console.log(`${p.slug}: ${r.reason}; photo removed so the search looks again`);
-        return;
+      } else {
+        // The model could not do it: a plain white-background original is at least framed like the others.
+        let how = /** @type {'framed' | 'kept'} */ ('kept');
+        try {
+          await writeStudioImage(p.slug, await frameProduct(source));
+          how = 'framed';
+        } catch {
+          // Not a plain background: the current file stays as it is.
+        }
+        state[p.slug] = { version: STUDIO_VERSION, ok: false, how, reason: r.reason, date: TODAY, source: hash };
+        console.log(
+          `${p.slug}: not restyled (${r.reason}); ${how === 'framed' ? 'original framed' : 'current photo kept'}`,
+        );
       }
-      // The model could not do it: a plain white-background original is at least framed like the others.
-      let how = /** @type {'framed' | 'kept'} */ ('kept');
-      try {
-        await writeStudioImage(p.slug, await frameProduct(source));
-        how = 'framed';
-      } catch {
-        // Not a plain background: the current file stays as it is.
-      }
-      state[p.slug] = { version: STUDIO_VERSION, ok: false, how, reason: r.reason, date: TODAY, source: hash };
-      console.log(
-        `${p.slug}: not restyled (${r.reason}); ${how === 'framed' ? 'original framed' : 'current photo kept'}`,
-      );
     } catch (e) {
-      // An API outage or a bad file: leave this product for the next run and say so.
-      problems.push(`The studio photo for ${p.name} failed: ${e instanceof Error ? e.message : e}`);
-      console.log(`${p.slug}: failed (${e instanceof Error ? e.message : e})`);
+      // An outage, a refused image or a bad file: recorded, tried again in ERROR_RETRY_DAYS, current photo kept.
+      const msg = e instanceof Error ? e.message : String(e);
+      errors.push(`The studio photo for ${p.name} failed: ${msg}`);
+      state[p.slug] = {
+        version: STUDIO_VERSION,
+        ok: false,
+        how: 'kept',
+        error: true,
+        reason: msg.slice(0, 200),
+        date: TODAY,
+        source: hash,
+      };
+      console.log(`${p.slug}: failed (${msg})`);
     }
+    save(); // after every product, so a run cut off by its time limit loses nothing it paid for
   });
 
-  if (dropped.length) {
-    for (const p of data.products) if (dropped.includes(p.slug)) delete p.image;
-    for (const slug of dropped) removeProductImage(slug);
-    writeData(DATA_DIR, { products: data.products });
-  }
-  const sorted = Object.fromEntries(Object.entries(state).sort(([a], [b]) => a.localeCompare(b)));
-  fs.writeFileSync(STATE_FILE, JSON.stringify(sorted, null, 2) + '\n');
-  if (args.problems && problems.length) fs.appendFileSync(args.problems, problems.join('\n') + '\n');
-  const done = todo.length - problems.length;
-  console.log(`studio: ${done} of ${todo.length} done`);
-  // Every product failing means the model or key is broken, not the photos: fail so the run's alert says so.
-  if (problems.length && problems.length === todo.length) {
-    for (const m of problems) console.error(m);
+  console.log(`studio: ${todo.length - errors.length} of ${todo.length} done`);
+  // Single failures are retried quietly. Every product failing means the model or key is broken: report it.
+  if (errors.length && errors.length === todo.length) {
+    if (args.problems)
+      fs.appendFileSync(args.problems, `Every product photo studio call failed, first: ${errors[0]}\n`);
+    for (const m of errors) console.error(m);
     process.exit(1);
   }
 }

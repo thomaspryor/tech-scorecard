@@ -23,6 +23,15 @@
     "model": "gemini-3-pro-image",
     "source": "aeda7e17c0b5"
   },
+  "apple-macbook-pro-14-inch-m6": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "noProduct": true,
+    "reason": "the original is the M6 logo over a sliver of the laptop (removed by hand after two failed checks)",
+    "date": "2026-12-12",
+    "source": "4974e47cfc23"
+  },
   "apple-vision-pro-m5": {
     "version": 1,
     "ok": true,

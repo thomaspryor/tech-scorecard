@@ -24,12 +24,13 @@ describe('photoCandidates', () => {
 
   it('adds large page images after the share images, skipping small ones and icons', () => {
     const html = `<meta property="og:image" content="https://a.example.com/share.jpg">
-<img src="/media/hero-front.jpg" width="1600"><img src="/media/tiny.png" width="64"><img data-src="https://cdn.example.com/side.webp?w=2000">
-<img src="/media/brand-logo.png"><img src="/media/diagram.svg">`;
+<nav><img src="/media/other-model.jpg"></nav>
+<img src="/media/hero-front.jpg" width="1600"><img src="/media/tiny.png" width="64"><img data-src="https://img.example.com/side.webp?w=2000">
+<img src="https://shop.retailer.com/x.jpg"><img src="/media/brand-logo.png"><img src="/media/diagram.svg">`;
     expect(photoCandidates(html, 'https://a.example.com/p/')).toEqual([
       'https://a.example.com/share.jpg',
       'https://a.example.com/media/hero-front.jpg',
-      'https://cdn.example.com/side.webp?w=2000',
+      'https://img.example.com/side.webp?w=2000',
     ]);
   });
 

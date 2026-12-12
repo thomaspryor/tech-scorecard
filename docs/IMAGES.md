@@ -78,16 +78,19 @@ plain cutouts, a logo instead of a product). Since then every photo gets one uni
    product (shape, color, camera, buttons, markings), not clean, cut off or not realistic. Three tries per photo.
 5. Outcomes are recorded in `data/photo-studio.json`. `how: "studio"` = retouched (the product page credit then reads
    "Image: Brand, retouched"). `framed` = the model's version was rejected, so the original (plain white background) was
-   only framed by code. `kept` = neither worked and the old file stays; retried after 14 days. If the checker says the
-   original shows no product at all (a logo or a banner), the photo is removed, and the daily photo search looks again.
+   only framed by code. `kept` = neither worked and the old file stays; retried after 14 days (2 days after an API
+   error). If two separate checks say the original shows no product at all (a logo or a banner), the photo is removed
+   (its original moved to `assets/product-photos/rejected/`, the entry marked `noProduct`) and the daily photo search
+   looks again. If the search finds the same image again, it is removed again at once.
 
 `scripts/restyle-images.js` runs it. The daily refresh restyles up to 15 photos a run: new photos, and every photo
 whenever `STUDIO_VERSION` is bumped. The "Photo studio" workflow does all of them at once. It runs on any pull request
 that changes `scripts/lib/product-studio.js` and commits the new photos to that pull request, or by hand
 (`workflow_dispatch`, optional slugs and redo).
 
-Brands whose terms forbid alteration would need their photos left at `framed`. Before the studio look (until
-2026-12-12) photos were only trimmed, padded or background-removed by hand.
+Every brand's photos are retouched; there is no per-brand opt-out yet. A brand whose terms forbid alteration (or that
+asks) would need one added to `scripts/restyle-images.js`, leaving its photos at `framed`. Before the studio look
+(until 2026-12-12) photos were only trimmed, padded or background-removed by hand.
 
 ## Source URLs per product
 
@@ -192,8 +195,9 @@ Same as `image.sourceUrl` in `data/products.json`.
 
 ## Daily refresh
 
-Since 2026-11-08 `refresh.js` adds a new launch only with a photo (`scripts/lib/launch-photo.js`): the share image or
-product image from the brand's own product page, which Gemini looks at and must confirm clearly shows that product (no
+Since 2026-11-08 `refresh.js` looks for a photo for each new launch (`scripts/lib/launch-photo.js`): the share image or
+product image from the brand's own product page (since 2026-12-12 also large images in the page body, outside menus
+and footers, on the brand's own site), which Gemini looks at and must confirm clearly shows that product (no
 logos, banners or other models). Dark backgrounds are padded, light ones trimmed. Without an accepted photo the launch
 is skipped that day and tried again later, and validation fails any auto-added product without one. Before this,
 photos for new launches were a manual step that was missed, so four launches went live as blank tiles. A person can

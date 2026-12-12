@@ -2,7 +2,8 @@ name: Photo studio
 
 # Gives product photos the site's uniform look (docs/IMAGES.md, scripts/restyle-images.js) in one go, instead of
 # the daily refresh's few a day. Runs on a pull request that changes the studio itself (so the new look is applied
-# and committed to that pull request, where it can be looked at before merging), or by hand.
+# and committed to that pull request, where it can be looked at before merging), or by hand. Its commit is pushed with
+# the workflow token, which starts no CI: push one more commit to the pull request afterwards so CI checks the photos.
 # Needs the GEMINI_API_KEY repository secret.
 on:
   pull_request:
@@ -19,8 +20,9 @@ on:
         type: boolean
         default: false
 
+# On main it queues behind the daily refresh (same group), since both commit data/ to main.
 concurrency:
-  group: photo-studio-${{ github.head_ref || github.ref }}
+  group: ${{ github.ref == 'refs/heads/main' && 'weekly-refresh' || format('photo-studio-{0}', github.head_ref || github.ref) }}
   cancel-in-progress: false
 
 permissions:
