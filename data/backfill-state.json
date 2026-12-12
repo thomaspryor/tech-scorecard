@@ -11,11 +11,11 @@
       "pausedUntil": "2026-12-14"
     },
     "foldable": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2026-12-26"
     },
     "watch": {
-      "misses": 0,
+      "misses": 1,
       "pausedUntil": null
     },
     "wearable": {
