@@ -24,7 +24,7 @@
     "version": 1,
     "ok": false,
     "how": "kept",
-    "reason": "check failed: Image 2 shows a laptop with a screen displaying the image from Image 1, rather than the product itself.",
+    "reason": "the product touches the edge of the image (cut off)",
     "date": "2026-12-12"
   },
   "apple-vision-pro-m5": {
@@ -316,10 +316,10 @@
   },
   "hisense-u7sg": {
     "version": 1,
-    "ok": false,
-    "how": "kept",
-    "reason": "the product touches the edge of the image (cut off)",
-    "date": "2026-12-12"
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
   },
   "hp-omnibook-ultra-14-2026": {
     "version": 1,
@@ -386,10 +386,10 @@
   },
   "iphone-18-pro": {
     "version": 1,
-    "ok": false,
-    "how": "kept",
-    "reason": "check failed: The camera bump design is completely different; Image 1 has a wide, pill-shaped module, while Image 2 has a square module.",
-    "date": "2026-12-12"
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
   },
   "iphone-air": {
     "version": 1,
