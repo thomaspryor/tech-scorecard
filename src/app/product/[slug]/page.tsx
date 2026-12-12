@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getAllProducts, getProduct, indexableCategories, isPhotoRetouched } from '@/lib/data';
+import { getAllProducts, getProduct, indexableCategories } from '@/lib/data';
 import { getScoreTier, type ScoreTier } from '@/config/score-buckets';
 import type { ComputedProduct } from '@/lib/engine';
-import { TIER_WEIGHTS, EARLY_SCORE_BELOW } from '@/config/scoring';
+import { TIER_WEIGHTS } from '@/config/scoring';
 import { formatDate, formatPrice, releaseLabel, CATEGORY_PLURAL } from '@/lib/format';
 import {
   ProductImage,
@@ -16,7 +16,6 @@ import {
 } from '@/components/product-cards';
 import { ReviewList } from '@/components/ReviewRow';
 import { JsonLd } from '@/components/JsonLd';
-import { consensusSentences } from '@/lib/consensus';
 import { roundupsFor } from '@/lib/roundups';
 import { getMatchups } from '@/lib/compare';
 import { MatchupLinks } from '@/components/MatchupLinks';
@@ -57,7 +56,6 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
     .sort((a, b) => Number(b.category === product.category) - Number(a.category === product.category))
     .slice(0, 4);
 
-  const consensus = consensusSentences(product);
   const lists = roundupsFor(product);
   const matchups = getMatchups()
     .filter((m) => m.a.id === product.id || m.b.id === product.id)
@@ -108,12 +106,6 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
             <div className="overflow-hidden rounded-xl border border-line">
               <ProductImage product={product} variant="hero" priority className="aspect-3/4 w-full" />
             </div>
-            {product.image && (
-              <p className="mt-1 text-center text-[11px] text-ink-faint">
-                Image: {product.image.credit}
-                {isPhotoRetouched(product.slug) ? ', retouched' : ''}
-              </p>
-            )}
           </div>
           <div className="min-w-0 flex-1">
             <ProductChips category={product.category} />
@@ -144,19 +136,6 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           <h2 className="section-label">Critics&apos; Take</h2>
           <p className="mt-2 leading-relaxed text-ink">{product.criticsTake}</p>
         </div>
-
-        {product.officialUrl && (
-          <div className="mt-5 flex flex-wrap gap-2">
-            <a
-              href={product.officialUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-[#1a1a1a] hover:bg-brand-hover"
-            >
-              From the manufacturer <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        )}
       </section>
 
       {/* Loved / gripes */}
@@ -188,15 +167,6 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           </ul>
         </div>
       </section>
-
-      {consensus.length > 0 && (
-        <section className="card mt-6 p-5" aria-labelledby="consensus">
-          <h2 id="consensus" className="section-label">
-            Where critics agree and disagree
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-ink">{consensus.join(' ')}</p>
-        </section>
-      )}
 
       {/* Critic Scorecard */}
       <section className="card mt-6 p-4 sm:p-6" aria-labelledby="scorecard">
@@ -317,20 +287,6 @@ function ScoreSummary({ product, tier }: { product: ComputedProduct; tier: Score
         {tier?.label ?? 'Not Yet Rated'}
       </p>
       <p className="text-sm text-ink-muted">Based on {product.reviewCount} Critic Reviews</p>
-      <p className="text-xs text-ink-faint">
-        {product.ratedCount} with a published score, {product.reviewCount - product.ratedCount} scored from text ·{' '}
-        <Link href="/methodology/" className="underline underline-offset-2 hover:text-ink">
-          How it works
-        </Link>
-      </p>
-      {product.latestReviewDate && (
-        <p className="text-xs text-ink-faint">Latest review {formatDate(product.latestReviewDate)}</p>
-      )}
-      {product.criticScore != null && product.reviewCount < EARLY_SCORE_BELOW && (
-        <p className="mt-1 text-xs font-semibold text-score-tepid">
-          Early score: only {product.reviewCount} reviews so far
-        </p>
-      )}
     </div>
   );
 }

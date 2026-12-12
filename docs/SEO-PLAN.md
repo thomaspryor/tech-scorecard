@@ -86,7 +86,7 @@ Status 2026-10-26 (from the SEO audit that day):
 - Status 2026-10-31 (plan finished except link building):
   - Step 5 was done, then removed on 2026-11-01: the owner did not approve a "Latest reviews" block on the home page. Do not add it back without asking.
   - Step 7 done: fonts are self-hosted; text colors already meet 4.5:1 (see `globals.css`); the shared share image gets a one-week cache header in `vercel.json`.
-  - Step 8 done, with a limit: each scored product page has "Where critics agree and disagree" (`src/lib/consensus.ts`), built only from the review scores, outlets, dates and awards. A "who should buy it" paragraph was left out on purpose: it cannot be derived from the data without guessing.
+  - Step 8 dropped (2026-12-12): the "Where critics agree and disagree" block only restated score ranges, and the owner had it removed. Do not bring it back.
   - Step 9 done: `/best/<topic>/` roundups from `src/lib/roundups.ts`. One page per brand with at least 4 scored products, plus launch-price ladders (tech under $200 to $1,000; phones, wearables, watches and headphones by price). Pages are generated from the data, so a new product can create or fill one. A price page is skipped when it would list nearly the whole parent list or add fewer than 3 products over the previous cap, to avoid near-duplicates. They are linked from `/best/`, category pages and product pages, and are in the sitemap.
   - Google Search Console and Bing Webmaster Tools are verified (Oct 24); Google began showing the site in results the same day.
   - Step 10 (earning first links) is not something code can do; it stays an ongoing job.
