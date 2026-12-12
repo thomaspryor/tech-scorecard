@@ -64,8 +64,8 @@ jobs:
         run: |
           git config user.name "tech-scorecard-bot"
           git config user.email "actions@users.noreply.github.com"
-          # New launches bring their photos; products dropped again take theirs away.
-          git add data public/images/products
+          # New launches bring their photos (and the originals the studio step works from); dropped products take theirs away.
+          git add data public/images/products assets/product-photos
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getAllProducts, getProduct, indexableCategories } from '@/lib/data';
+import { getAllProducts, getProduct, indexableCategories, isPhotoRetouched } from '@/lib/data';
 import { getScoreTier, type ScoreTier } from '@/config/score-buckets';
 import type { ComputedProduct } from '@/lib/engine';
 import { TIER_WEIGHTS, EARLY_SCORE_BELOW } from '@/config/scoring';
@@ -109,7 +109,10 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
               <ProductImage product={product} variant="hero" priority className="aspect-3/4 w-full" />
             </div>
             {product.image && (
-              <p className="mt-1 text-center text-[11px] text-ink-faint">Image: {product.image.credit}</p>
+              <p className="mt-1 text-center text-[11px] text-ink-faint">
+                Image: {product.image.credit}
+                {isPhotoRetouched(product.slug) ? ', retouched' : ''}
+              </p>
             )}
           </div>
           <div className="min-w-0 flex-1">

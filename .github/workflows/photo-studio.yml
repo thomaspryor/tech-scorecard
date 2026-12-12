@@ -1,0 +1,70 @@
+name: Photo studio
+
+# Gives product photos the site's uniform look (docs/IMAGES.md, scripts/restyle-images.js) in one go, instead of
+# the daily refresh's few a day. Runs on a pull request that changes the studio itself (so the new look is applied
+# and committed to that pull request, where it can be looked at before merging), or by hand.
+# Needs the GEMINI_API_KEY repository secret.
+on:
+  pull_request:
+    paths:
+      - scripts/lib/product-studio.js
+      - .github/workflows/photo-studio.yml
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Only these products (comma-separated slugs); empty for all that are due'
+        default: ''
+      redo:
+        description: 'Redo photos that already have the current look'
+        type: boolean
+        default: false
+
+concurrency:
+  group: photo-studio-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  studio:
+    # Secrets are not available to pull requests from forks, and their branches cannot be pushed to.
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Restyle photos
+        timeout-minutes: 140
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SLUGS: ${{ inputs.slugs }}
+          REDO: ${{ inputs.redo }}
+        run: |
+          ARGS=(--limit=500 --concurrency=4)
+          SLUGS="${SLUGS:-apple-macbook-pro-14-inch-m6,earfun-air-pro-4,flashback-one35-v2,galaxy-s26,google-pixel-tag,hisense-u7sg,insta360-x6,ipad-mini-8th-gen,iphone-18-pro,macbook-neo,macbook-pro-with-proled-xdr-display,oppo-find-x10-pro-max}" # TEMP sample run
+          [ -n "$SLUGS" ] && ARGS+=("--slug=$SLUGS")
+          [ "$REDO" = true ] && ARGS+=(--redo)
+          node scripts/restyle-images.js "${ARGS[@]}"
+          npm run validate
+      - name: Commit the new photos
+        env:
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+        run: |
+          git config user.name "tech-scorecard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data public/images/products assets/product-photos
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Photo studio: uniform product photos ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:$BRANCH"

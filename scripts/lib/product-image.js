@@ -8,6 +8,42 @@ const path = require('path');
 const sharp = (/** @type {any} */ input) => /** @type {any} */ (require('sharp'))(input);
 
 const IMAGES_DIR = path.join(__dirname, '..', '..', 'public', 'images', 'products');
+/** The original photo of each product (<slug>.webp), kept out of public/ so the studio look can be redone from it. */
+const SOURCES_DIR = path.join(__dirname, '..', '..', 'assets', 'product-photos');
+
+/** Path of a product's kept original photo. @param {string} slug */
+const sourcePath = (slug) => path.join(SOURCES_DIR, `${slug}.webp`);
+
+/**
+ * Keeps the original photo (at most 1600px, high quality WebP) for the studio step (scripts/lib/product-studio.js).
+ * @param {string} slug
+ * @param {Buffer} input
+ */
+async function saveSourcePhoto(slug, input) {
+  fs.mkdirSync(SOURCES_DIR, { recursive: true });
+  await sharp(input)
+    .resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })
+    .webp({ quality: 90 })
+    .toFile(sourcePath(slug));
+}
+
+/**
+ * Writes main.webp (800x1067) and thumb.webp (300x400) from a framed studio image (already 3:4).
+ * @param {string} slug
+ * @param {Buffer} framed
+ */
+async function writeStudioImage(slug, framed) {
+  const dir = path.join(IMAGES_DIR, slug);
+  fs.mkdirSync(dir, { recursive: true });
+  for (const [name, width] of /** @type {const} */ ([
+    ['main', 800],
+    ['thumb', 300],
+  ]))
+    await sharp(framed)
+      .resize({ width, height: Math.round((width * 4) / 3), fit: 'fill' })
+      .webp({ quality: 84 })
+      .toFile(path.join(dir, `${name}.webp`));
+}
 
 /** The photo's background color: the median of its top-left corner pixels. @param {Buffer} input */
 async function cornerColor(input) {
@@ -40,6 +76,8 @@ async function hasDarkBackground(input) {
 async function writeProductImage(slug, input, { trim = false, pad = false } = {}) {
   const dir = path.join(IMAGES_DIR, slug);
   fs.mkdirSync(dir, { recursive: true });
+  // The original is kept so the daily studio step (scripts/restyle-images.js) can give it the site's uniform look.
+  await saveSourcePhoto(slug, input);
   let source = input;
   if (trim) {
     // Crop empty margins, then leave 6% breathing room so the product never touches the tile edge.
@@ -72,6 +110,17 @@ async function writeProductImage(slug, input, { trim = false, pad = false } = {}
 function removeProductImage(slug) {
   if (!/^[a-z0-9-]+$/.test(slug)) return;
   fs.rmSync(path.join(IMAGES_DIR, slug), { recursive: true, force: true });
+  fs.rmSync(sourcePath(slug), { force: true });
 }
 
-module.exports = { IMAGES_DIR, cornerColor, hasDarkBackground, writeProductImage, removeProductImage };
+module.exports = {
+  IMAGES_DIR,
+  SOURCES_DIR,
+  sourcePath,
+  saveSourcePhoto,
+  cornerColor,
+  hasDarkBackground,
+  writeProductImage,
+  writeStudioImage,
+  removeProductImage,
+};
