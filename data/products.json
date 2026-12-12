@@ -9807,5 +9807,157 @@
       "credit": "Apple",
       "sourceUrl": "https://www.apple.com/apple-watch-se-3/"
     }
+  },
+  {
+    "id": "google-intelligent-eyewear",
+    "slug": "google-intelligent-eyewear",
+    "name": "Google Intelligent Eyewear",
+    "brand": "Google",
+    "category": "wearable",
+    "releaseDate": "2026-12-10",
+    "launchPrice": 449,
+    "officialUrl": "https://store.google.com/product/intelligent_eyewear",
+    "criticsTake": "Reviewers say Google Intelligent Eyewear gets the basics right with comfortable, normal-looking frames, helpful Gemini features, and solid audio. The main drawbacks are launch-stage software limits, restricted phone support, and battery or charging tradeoffs depending on how you use features like Gemini Live and the camera.",
+    "loved": [
+      "Comfortable for all-day wear",
+      "Helpful Gemini and Google Lens features",
+      "Solid sound and microphone quality",
+      "Quick, easy photo and video capture"
+    ],
+    "gripes": [
+      "Limited phone compatibility at launch",
+      "Only one pair can be paired at a time",
+      "Must charge through the case",
+      "Gemini can make mistakes",
+      "Battery drops faster with Gemini Live and camera use"
+    ],
+    "specs": [
+      {
+        "label": "Starting price",
+        "value": "Warby Parker from $395, Gentle Monster from $449"
+      },
+      {
+        "label": "Platform",
+        "value": "Android XR"
+      },
+      {
+        "label": "Phone compatibility",
+        "value": "Works with select Google Pixel phones, Samsung phones, and iPhones"
+      },
+      {
+        "label": "Camera",
+        "value": "12-megapixel camera"
+      },
+      {
+        "label": "Storage",
+        "value": "64GB"
+      },
+      {
+        "label": "Memory",
+        "value": "2GB RAM"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 9 hours on a single charge"
+      },
+      {
+        "label": "Case battery",
+        "value": "Included case stores about 7 full recharges"
+      },
+      {
+        "label": "Price",
+        "value": "From $449"
+      }
+    ],
+    "art": {
+      "kind": "glasses",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-12"
+  },
+  {
+    "id": "sonos-ace-ultra",
+    "slug": "sonos-ace-ultra",
+    "name": "Sonos Ace Ultra",
+    "brand": "Sonos",
+    "category": "headphones",
+    "releaseDate": "2026-09-29",
+    "launchPrice": 449,
+    "officialUrl": "https://www.sonos.com/en-us/shop/sonos-ace-ultra",
+    "criticsTake": "Reviewers generally say the Sonos Ace Ultra improve on the original with better sound, stronger active noise cancellation, and tighter Sonos ecosystem features. They are seen as a competitive premium option, though several reviews say the best extras depend on owning Sonos gear and that rivals from Sony and Bose remain strong alternatives.",
+    "loved": [
+      "Strong ANC performance",
+      "Comfortable fit with deeper ear cups",
+      "Balanced, dynamic sound",
+      "Wi-Fi headphone linking with Sonos speakers"
+    ],
+    "gripes": [
+      "Best features need Sonos speakers",
+      "Sound and ANC not class-leading for the price",
+      "Some early bugs with headphone linking",
+      "Carrying case is lacking",
+      "Heavier than many rivals at 322g"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $449"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 35 hours with ANC on"
+      },
+      {
+        "label": "Drivers",
+        "value": "Custom 40mm dynamic drivers"
+      },
+      {
+        "label": "Noise control",
+        "value": "Adaptive active noise cancellation with transparency mode"
+      },
+      {
+        "label": "Microphones",
+        "value": "10 microphones"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 6.0, Wi-Fi, 3.5mm wired, USB-C wired"
+      },
+      {
+        "label": "Codecs",
+        "value": "AAC, aptX Lossless, SBC"
+      },
+      {
+        "label": "Weight",
+        "value": "322g"
+      },
+      {
+        "label": "Colors",
+        "value": "Black, White, Agave, Sand"
+      }
+    ],
+    "art": {
+      "kind": "headphones",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-12",
+    "backfilled": "2026-12-12",
+    "image": {
+      "src": "/images/products/sonos-ace-ultra/main.webp",
+      "thumb": "/images/products/sonos-ace-ultra/thumb.webp",
+      "alt": "Sonos Ace Ultra, official Sonos photo",
+      "credit": "Sonos",
+      "sourceUrl": "https://www.sonos.com/en-us/shop/sonos-ace-ultra"
+    }
   }
 ]

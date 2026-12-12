@@ -855,6 +855,14 @@
     "model": "gemini-3-pro-image",
     "source": "9878bd3a1d86"
   },
+  "sonos-ace-ultra": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "e1e483951a40"
+  },
   "sony-bravia-9-ii": {
     "version": 1,
     "ok": true,

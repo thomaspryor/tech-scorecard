@@ -41905,5 +41905,362 @@
     },
     "scoreReason": "Excellent budget smartwatch with strong praise, only minor complaints about battery and missing health features.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "wired",
+    "critic": "Julian Chokkattu",
+    "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+    "date": "2026-12-10",
+    "rating": "7/10",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "Samsung and Google’s first smart glasses outshine the Ray-Ban Meta-with a few familiar caveats.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Very positive on comfort and Gemini usefulness, but privacy worries, bugs, battery drain, and accuracy issues temper it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "android-authority",
+    "critic": "C. Scott Brown",
+    "url": "https://www.androidauthority.com/google-intelligent-eyewear-review-3744660/",
+    "date": "2026-12-10",
+    "rating": "8/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "Even with its rough edges, Google’s Intelligent Eyewear is the closest any smart glasses have come to matching what I want this product category to be.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Impressive first-gen smart glasses, but limited compatibility and missing features mean most people should wait.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "toms-guide",
+    "critic": "Kate Kozuch",
+    "url": "https://www.tomsguide.com/computing/smart-glasses/google-intelligent-eyewear-review",
+    "date": "2026-12-10",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "Google’s Intelligent Eyewear pairs stylish frames with a conversational Gemini, convenient open-ear audio and solid battery life.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly liked design, audio and Gemini, but camera quality, comfort and missing locator limit recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "engadget",
+    "critic": "Sam Rutherford",
+    "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+    "date": "2026-12-10",
+    "rating": "8.4/10",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "So while there's still a lot of room for deeper integration, these glasses finally feel like the start of a revolution.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 84
+    },
+    "scoreReason": "Strong praise and excitement, with notable but expected first-gen limitations and some audio/software issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "techradar",
+    "critic": "Lance Ulanoff",
+    "url": "https://www.techradar.com/ai-platforms-assistants/gemini/samsung-intelligent-eyewear-review",
+    "date": "2026-12-10",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "All in all, though, I'd recommend these for the looks, surprising utility, and for mostly remaining unnoticeable.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Stylish, comfortable, and genuinely useful, but expensive with imperfect controls, camera, and occasional AI intrusions.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "9to5google",
+    "critic": "Abner Li",
+    "url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/",
+    "date": "2026-12-10",
+    "rating": null,
+    "score": 92,
+    "scoreSource": "text",
+    "excerpt": "Out of the gate, Android XR audio glasses provide an incredibly polished and useful experience that lets you step into the future now.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 95
+    },
+    "scoreReason": "Highly polished, useful, and game-changing overall, with minor camera, fit, and privacy drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "pcmag",
+    "critic": "Christian de Looper",
+    "url": "https://www.pcmag.com/reviews/sonos-ace-ultra",
+    "date": "2026-10-29",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "With meaningful upgrades across the board, the Sonos Ace Ultra stands toe-to-toe with the best headphones from Sony and Bose, and it’s an obvious pick for anyone already invested in Sonos.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong sound, ANC, battery, and Sonos integration, but not the best buy for most buyers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "techradar",
+    "critic": "Harry Padoan",
+    "url": "https://www.techradar.com/audio/wireless-headphones/sonos-ace-ultra-review",
+    "date": "2026-09-22",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "With a significant improvement in musicality, excellent Dolby Atmos performance, and a more fleshed-out feature set, the Sonos Ace Ultra feel like a landmark achievement for Sonos, which has finally entered the headphone game with confidence.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent all-rounder with standout movie performance, only minor design flaws and slightly outclassed sound by some rivals.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/sonos-ace-ultra-review-headphones-that-only-hardcore-sonos-fans-could-love-2000814154",
+    "date": "2026-09-22",
+    "rating": "3.5/5",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "The Sonos Ace Ultra are solid ANC wireless headphones that play nice with Sonos' home audio ecosystem, but aren't the best in this price range.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 72
+    },
+    "scoreReason": "Good but overpriced, buggy, and mostly for Sonos fans; others should look elsewhere.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "business-insider",
+    "critic": "Tyler Hayes",
+    "url": "https://www.businessinsider.com/guides/tech/sonos-ace-ultra-headphones-review",
+    "date": "2026-09-22",
+    "rating": null,
+    "score": 91,
+    "scoreSource": "text",
+    "excerpt": "The fit, sound, and ANC performance of the Sonos Ace Ultra all make these some of the most impressive headphones I've tried in 2026.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 90,
+      "gemini": 92
+    },
+    "scoreReason": "Excellent ANC, strong sound, comfort, and features; only minor case and upgrade-value complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "soundguys",
+    "critic": "Dave Carr",
+    "url": "https://www.soundguys.com/product/sonos-ace-ultra/",
+    "date": "2026-10-03",
+    "rating": "7.9/10",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "You still get excellent ANC and a premium build, but you’ll get the most for your $449 if you already have Sonos gear at home.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Strong ANC and build, but high price and ecosystem limits make recommendation more conditional.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "engadget",
+    "critic": "Billy Steele",
+    "url": "https://www.engadget.com/2264528/sonos-ace-ultra-headphones-review/",
+    "date": "2026-09-22",
+    "rating": "8.7/10",
+    "score": 87,
+    "scoreSource": "rating",
+    "excerpt": "Aside from the headphone linking, improvements to audio quality, ANC performance and battery life also make this a worthwhile update to the company's original headphone formula.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 87,
+      "gemini": 87
+    },
+    "scoreReason": "Strong praise for sound, ANC and Sonos integration, with minor app limits and occasional audio-skip concern.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "t3",
+    "critic": "Mike Lowe",
+    "url": "https://www.t3.com/tech/headphones/sonos-ace-ultra-review",
+    "date": "2026-09-22",
+    "rating": "5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "The astounding comfort, incredible battery life, quality sound and ANC are as good as – and often even better than – many key competitors.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding comfort, sound and ANC; only minor setup and ecosystem quirks temper strong enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "expert-reviews",
+    "critic": "Jonathan Bray",
+    "url": "https://www.expertreviews.co.uk/technology/headphones-audio/sonos-ace-ultra-review",
+    "date": "2026-09-22",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "In my view, if you value sound quality over noise cancelling and you're willing to stump up the extra £50, I'd say get the Sonos over the Sony WH-1000XM6.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Strong sound, comfort and design praise, but weaker features and not best-in-class ANC limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "what-hi-fi",
+    "critic": "Harry McKerrell",
+    "url": "https://www.whathifi.com/headphones/sonos-ace-ultra",
+    "date": "2026-09-22",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "While they're still not quite on the level of the class leaders, Sonos's sophomore wireless headphones are a marked improvement in sound quality, along with their comfortable design and healthy features set",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Clear improvements, strong features and comfort, but sound still trails best rivals and some performance weaknesses remain.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/sonos-ace-ultra-review/",
+    "date": "2026-10-16",
+    "rating": null,
+    "score": 69,
+    "scoreSource": "text",
+    "excerpt": "The Sonos Ace Ultra is an overall improvement over the original Sonos Ace, but is pretty pricy for what you're getting, making it not as strong of a value.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 65
+    },
+    "scoreReason": "Strong design, comfort, and solid overall performance, but pricey with disappointing sound and ANC versus competitors.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2026/sonos-ace-ultra/",
+    "date": "2026-09-22",
+    "rating": "4.3/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "Recommended, but they do need improvements.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound, comfort, and value, but app and ecosystem features still need clear improvement.",
+    "scoredFromFullText": true
   }
 ]
