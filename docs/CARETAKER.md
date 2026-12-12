@@ -56,6 +56,8 @@ phone` step: a new product's name or text is too wide for a 320px phone. The ref
 - Also look at the newest 3 products on https://www.thetechscorecard.com.
 - Products added without a photo (`npm run backfill:status` lists them) are retried by the refresh every 3 days. One that
   has waited more than 14 days gets a photo from you: `scripts/add-product-image.js`, following docs/IMAGES.md.
+  Before that, run the "Photo studio" workflow by hand: it searches again for every product without a photo, ignoring
+  the retry wait, and styles what it finds. Unreleased or concept products often have no press photo yet; leave the tile.
 - If a photo shows the wrong product, or is mostly logo or text, replace it with
   `scripts/add-product-image.js`, following docs/IMAGES.md (an official brand image, credited).
 - Photo studio (docs/IMAGES.md): products in `data/photo-studio.json` with `"how": "kept"` still show their old,
