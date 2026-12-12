@@ -3,8 +3,15 @@
     "version": 1,
     "ok": false,
     "how": "kept",
-    "reason": "check failed: The product in image 2 has a screen that is not present in image 1, and the screen is displaying the background graphic from image 1.",
+    "reason": "check failed: Image 2 shows a laptop with a screen displaying the image from Image 1, rather than the product itself.",
     "date": "2026-12-12"
+  },
+  "apple-watch-ultra-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
   },
   "earfun-air-pro-4": {
     "version": 1,
@@ -15,12 +22,19 @@
   },
   "flashback-one35-v2": {
     "version": 1,
-    "ok": false,
-    "how": "kept",
-    "reason": "the product touches the edge of the image (cut off)",
-    "date": "2026-12-12"
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
   },
   "galaxy-s26": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "galaxy-z-flip-8": {
     "version": 1,
     "ok": true,
     "how": "studio",
@@ -55,14 +69,28 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image"
   },
+  "iphone-17-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
   "iphone-18-pro": {
     "version": 1,
     "ok": false,
     "how": "kept",
-    "reason": "check failed: The camera bump in image 2 is square, while the camera bump in image 1 is a rounded rectangle.",
+    "reason": "check failed: The camera bump design is completely different; Image 1 has a wide, pill-shaped module, while Image 2 has a square module.",
     "date": "2026-12-12"
   },
   "macbook-neo": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "macbook-pro-14-m5": {
     "version": 1,
     "ok": true,
     "how": "studio",
@@ -76,7 +104,49 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image"
   },
+  "nothing-ear-3": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
   "oppo-find-x10-pro-max": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "pixel-10a": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "razer-blade-16-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "sony-bravia-9-ii": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "status-pro-x": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "tcl-qm8l": {
     "version": 1,
     "ok": true,
     "how": "studio",
