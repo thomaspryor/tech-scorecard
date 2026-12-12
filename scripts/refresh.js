@@ -602,6 +602,25 @@ async function findPressPages(c) {
 }
 
 /**
+ * Whether a brand's product page is there: read, or answered but refused to every reader we have (Meta's store answers
+ * bots with a wall). A page that is gone, or a site that does not answer, is not. Its photo is then looked for again later
+ * (fillMissingPhotos); a missing photo never blocks a product's reviews.
+ * @param {string} url
+ */
+function brandPageThere(url) {
+  try {
+    fetchPage(url);
+    return true;
+  } catch (e) {
+    if (/page not readable \(HTTP (2\d\d|401|403|429)\b/.test(errText(e))) {
+      console.log(`  official page answers but refuses every reader (${errText(e)}), kept`);
+      return true;
+    }
+    return false;
+  }
+}
+
+/**
  * The facts a backfill candidate must get right, from a search about that one product: when it went on sale, its US
  * launch price, and its own page on the brand's site. A list of eight products gets sloppy dates and guessed
  * links, and the review date check trusts the date. Null (with the reason printed) when it went on sale outside the
@@ -632,12 +651,8 @@ async function confirmFacts(c) {
     (u) => typeof u === 'string' && /^https:\/\//.test(u) && onBrandSite(u),
   );
   for (const officialUrl of new Set(pages)) {
-    try {
-      fetchPage(officialUrl); // brand sites that refuse a plain request are read through the fetch services too
-      return { releaseDate, launchPrice, officialUrl };
-    } catch {
-      /* try the other page */
-    }
+    // Brand sites that refuse a plain request are read through the fetch services too.
+    if (brandPageThere(officialUrl)) return { releaseDate, launchPrice, officialUrl };
   }
   console.log('  official page not readable, skipped');
   return null;
@@ -655,9 +670,7 @@ async function confirmFacts(c) {
  */
 async function buildNewProduct(c, id, leads, { minReviews, backfilled = false }) {
   shortfall = -1;
-  try {
-    fetchPage(c.officialUrl);
-  } catch {
+  if (!brandPageThere(c.officialUrl)) {
     console.log('  official page not readable, skipped');
     return null;
   }
