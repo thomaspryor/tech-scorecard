@@ -25,6 +25,7 @@ Nothing here waits on a person. The daily refresh adds reviews and launches (wit
 - Never publish unverified review scores or quotes. Every review links to the original (see `/methodology`).
 - Product photos follow docs/IMAGES.md (official press photos, credited). A missing photo never blocks a product's reviews; the refresh keeps looking.
 - Score tiers live in `src/config/score-buckets.ts`; Critical Gold starts at 90 (tiers 90/80/70/60, recalibrated 2026-10-26 from the score distribution).
+- No new visible elements on pages (lines, badges, blocks, buttons) unless the owner asked for them. Removed 2026-12-12 for this reason: sub-lines under the score (published/text counts, latest review date, "early score"), the "Where critics agree and disagree" block, and the gold "From the manufacturer" button and the "Image: <brand>, retouched" caption under photos. Gold buttons are only for links that earn affiliate revenue.
 - Share images: product pages have a generated card at `src/app/product/[slug]/opengraph-image.tsx`. Messaging apps cache previews per URL, so test with `?v=N` on the link.
 - SEO notes: docs/SEO-PLAN.md. Data changes run `npm run validate` first.
 
