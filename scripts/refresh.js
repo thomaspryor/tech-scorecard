@@ -85,6 +85,11 @@ const SERP_PER_PRODUCT = BACKFILL_ONLY ? 40 : 15;
 /** SERP_CAP is the run's total (default 300 searches, 9,000 credits); the refresh may use a third of it, the backfill the rest. */
 const SERP_CAP = Number(process.env.SERP_CAP || 300);
 const SERP_RUN_LIMIT = BACKFILL_ONLY ? SERP_CAP : Math.round(SERP_CAP / 3);
+/** Searches of the refresh's share kept back for new launches, which are searched last: on 2026-12-12 the product queue spent
+ * the whole share by its eighth product and the launch candidates (the Meta Muse Charm among the missed ones) got none. */
+const LAUNCH_SERP_RESERVE = BACKFILL_ONLY || args['no-launches'] || only ? 0 : Math.round(SERP_RUN_LIMIT * 0.3);
+/** The limit searches are checked against right now: the queue stops short of the launch reserve, the launches may use it. */
+let serpLimit = SERP_RUN_LIMIT - LAUNCH_SERP_RESERVE;
 /** With search results from this many outlets, Gemini is not asked as well (it is slow and often invents addresses). */
 const SERP_ENOUGH = 6;
 if (!process.env.SCRAPINGDOG_API_KEY)
@@ -212,7 +217,7 @@ async function searchReviewUrls(product, have, majorOnly) {
       skip: new Set([...have, ...done]),
       maxTier: majorOnly ? 2 : 4,
       maxQueries: SERP_PER_PRODUCT,
-      runLimit: SERP_RUN_LIMIT,
+      runLimit: serpLimit,
       // Most reviews in this category first, then most reviews overall, then tier.
       rank: (o) => -(inCategory.get(o.id) || 0) * 1000 - (outletReviewsTotal.get(o.id) || 0) + o.tier / 10,
       others: products,
@@ -222,7 +227,7 @@ async function searchReviewUrls(product, have, majorOnly) {
     found = res.urls;
     const hitOutlets = new Set(found.map((u) => outletForUrl(u)?.id));
     console.log(
-      `  outlet search: ${res.searchedIds.length} outlet(s) searched, ${found.length} page(s) from ${hitOutlets.size} outlet(s)${res.failed ? `, ${res.failed} search(es) failed` : ''}`,
+      `  outlet search: ${res.searchedIds.length} outlet(s) searched, ${found.length} page(s) from ${hitOutlets.size} outlet(s)${res.failed ? `, ${res.failed} search(es) failed` : ''}${res.capped ? ", the run's search budget is used up" : ''}`,
     );
     if (hitOutlets.size >= SERP_ENOUGH) return found;
   }
@@ -409,6 +414,10 @@ async function newLaunches(leads) {
   const text = await geminiTextRetry(
     `Today is ${TODAY}. Using search, list up to 6 consumer gadgets that went on sale in the US within the last ${LAUNCH_WINDOW_DAYS} days and already have several professional reviews from major tech outlets.
 Categories allowed: ${[...liveCategories].join(', ')}.${
+      liveCategories.has('wearable')
+        ? ' "wearable" also covers gadgets worn or carried on the body that fit no other category: smart glasses, headsets, smart rings, AI pins, pendants and charms, and trackers.'
+        : ''
+    }${
       headlines
         ? `\nLeads: these review headlines appeared this fortnight on outlets we follow. A gadget several of them review is a strong candidate; confirm its facts with search. Ignore games, films, books and other products outside the categories.\n${headlines}`
         : ''
@@ -418,16 +427,27 @@ Reply with a JSON array only: [{"name":"","brand":"","category":"","releaseDate"
   );
   /** @type {{name: string, brand: string, category: Category, releaseDate: string, launchPrice: number, officialUrl: string}[]} */
   const candidates = parseJsonReply(text, '[') || [];
-  const found = candidates.filter(
-    (c) =>
-      c.name &&
-      liveCategories.has(c.category) &&
-      /^\d{4}-\d{2}-\d{2}$/.test(c.releaseDate) &&
-      c.releaseDate <= TODAY &&
-      c.releaseDate >= daysBefore(TODAY, LAUNCH_WINDOW_DAYS) &&
-      Number.isFinite(c.launchPrice) &&
-      /^https:\/\//.test(c.officialUrl || ''),
-  );
+  /** Why a named candidate is not looked at, or '' when it is. @param {(typeof candidates)[number]} c */
+  const unfit = (c) =>
+    !liveCategories.has(c.category)
+      ? `category "${c.category}" is not live`
+      : !/^\d{4}-\d{2}-\d{2}$/.test(c.releaseDate) ||
+          c.releaseDate > TODAY ||
+          c.releaseDate < daysBefore(TODAY, LAUNCH_WINDOW_DAYS)
+        ? `on sale ${c.releaseDate || '?'}, outside the last ${LAUNCH_WINDOW_DAYS} days`
+        : !Number.isFinite(c.launchPrice)
+          ? 'no launch price'
+          : !/^https:\/\//.test(c.officialUrl || '')
+            ? 'no official page'
+            : '';
+  // Every name the search gave is logged, so a launch the site missed can be traced to this answer.
+  console.log(`launch search named: ${candidates.map((c) => c?.name || '?').join(', ') || 'nothing'}`);
+  const found = candidates.filter((c) => {
+    if (!c?.name) return false;
+    const why = unfit(c);
+    if (why) console.log(`launch candidate ${c.name}: ${why}, skipped`);
+    return !why;
+  });
   /** @type {Made[]} */
   const made = [];
   for (const raw of found) {
@@ -804,6 +824,7 @@ async function main() {
   }
   // 2. New launches.
   if (!args['no-launches'] && !only) {
+    serpLimit = SERP_RUN_LIMIT;
     try {
       for (const m of await newLaunches(feeds.leads)) {
         const f = path.join(OUT, `new-${m.product.id}.json`);
