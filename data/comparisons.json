@@ -44,9 +44,9 @@
     ]
   },
   "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
-    "hash": "e8810a7f28a9fef9",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing fresh. Critics rate the two about the same overall, but the Ultra 4 gets modest praise for longer battery life and new health tools, while most reviewers say Ultra 3 owners can skip it; CNET is a rare exception, and TechRadar also praised the refinement.",
+    "hash": "f34e6b6ae7b6db7b",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing new. Critics rate both at 88 overall, but more of the outlets that reviewed both scored the Ultra 4 higher, and reviewers like CNET say this year may be the exception to skipping a one-year upgrade. Ultra 3 owners can usually skip it, since most reviews call the changes modest.",
     "differences": [
       "Price: both start at $799",
       "Battery: Ultra 3 up to 42 hours; Ultra 4 up to 50 hours",
@@ -253,14 +253,14 @@
     ]
   },
   "galaxy-s26-ultra-vs-pixel-11-pro": {
-    "hash": "d1bed57cbe97a549",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin, with a higher overall score and wins at 20 of 22 shared outlets; CNET and Tom's Guide both scored it much higher. Pick Samsung for a bigger screen, S Pen, Privacy Display, and faster charging. Pick the Pixel 11 Pro for a smaller 6.3-inch phone with strong cameras and useful software.",
+    "hash": "b55a25747bc1cee4",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin overall, and CNET and Tom's Guide both rated it much higher. Pick Samsung for top performance, charging, cameras, Privacy Display, and the S Pen. Pick the Pixel 11 Pro if you want a smaller 6.3-inch phone with strong cameras and useful Google software.",
     "differences": [
-      "Price: S26 Ultra starts at $1,299.99; Pixel 11 Pro starts at $1,099",
-      "Size/weight: 6.9-inch, 214 g vs 6.3-inch, 204 g",
-      "Battery: 5,000mAh on S26 Ultra; 4,850 mAh on Pixel 11 Pro",
-      "Charging: 60W wired, 25W wireless vs 30W wired, 25W wireless"
+      "Price: Samsung $1,299.99 vs Google $1,099",
+      "Weight: Samsung 214 g vs Google 204 g",
+      "Battery: Samsung 5,000mAh vs Google 4,850 mAh",
+      "Display size: Samsung 6.9-inch vs Google 6.3-inch"
     ]
   },
   "galaxy-s26-vs-galaxy-a57": {
@@ -341,14 +341,14 @@
     ]
   },
   "galaxy-watch-9-vs-pixel-watch-5": {
-    "hash": "f3e963e57625e4ac",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Google Pixel Watch 5. Critics favor it overall, 84 to 75, and PCMag calls it the best smartwatch for Android users. Pick the Galaxy Watch 9 if you have a Samsung phone and want broad health tracking with no paywall. Pick the Pixel Watch 5 if you want a more polished Android watch with fast charging and about two days on the 45mm.",
+    "hash": "6c1dcfdb17f64b16",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Google Pixel Watch 5. Critics favor it overall, 83 to 75, and PCMag calls it the best smartwatch for Android users. Pick the Samsung Galaxy Watch 9 if you want a comfortable, fast Wear OS watch with broad health tracking, especially with a Samsung phone, while the Pixel Watch 5 suits buyers who want polished software, fast charging, accurate GPS, and detailed health coaching.",
     "differences": [
-      "Galaxy Watch 9 starts at $379.99; Pixel Watch 5 starts at $399",
-      "Galaxy Watch 9 has 40mm and 44mm sizes; Pixel Watch 5 has 41mm and 45mm",
-      "Galaxy Watch 9 charging is 10W wired; Pixel Watch 5 has fast charging",
-      "Some Galaxy Watch 9 health features need a Samsung phone; Pixel coaching best features need Premium"
+      "Price: Galaxy Watch 9 from $379.99; Pixel Watch 5 from $399",
+      "Battery rating: up to 30 hours; Pixel Watch 5 up to 30 or 40 hours",
+      "Sizes: Galaxy 40mm or 44mm; Pixel 41mm or 45mm",
+      "Storage and RAM: Galaxy 32GB/2GB; Pixel 64GB/3GB"
     ]
   },
   "galaxy-watch-ultra-2-vs-apple-watch-ultra-4": {
@@ -385,14 +385,14 @@
     ]
   },
   "galaxy-z-fold-8-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "60764d0d63766105",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 to 84, and 11 of 18 outlets that reviewed both scored it higher; The Verge and Engadget also praised its wider design for everyday use and media. Pick the Z Fold 8 if you want the lower price and lighter weight. Pick the Z Fold 8 Ultra if you want the bigger battery and a 3x telephoto camera.",
+    "hash": "24b95053e1bcd8d8",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Galaxy Z Fold 8 for most people. Critics favor it overall, and The Verge says it would be its pick from Samsung's new foldables. Choose the Z Fold 8 if you want the wider passport-style design for video and games, or the Z Fold 8 Ultra if you want a bigger battery, 3x telephoto camera, and a more refined thin-and-light design.",
     "differences": [
-      "Price: Z Fold 8 $1899.99; Z Fold 8 Ultra $2099.99",
-      "Weight: Z Fold 8 201 g; Z Fold 8 Ultra 215g",
-      "Battery: Z Fold 8 4,800mAh; Z Fold 8 Ultra 5,000mAh",
-      "Rear cameras: Z Fold 8 50MP + 50MP; Z Fold 8 Ultra 200MP + 50MP + 10MP 3x"
+      "Price: $1,899.99 vs $2099.99",
+      "Battery: 4,800mAh vs 5,000mAh",
+      "Weight: 201 g vs 215g",
+      "Rear cameras: 50MP+50MP vs 200MP+50MP+10MP 3x telephoto"
     ]
   },
   "insta360-luna-ultra-vs-insta360-x6": {
@@ -726,36 +726,36 @@
     ]
   },
   "pixel-11-vs-pixel-11-pro": {
-    "hash": "6a3d9cff122cb52c",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82 to 79, and CNN says it is the best Android phone for most people. Pick the Pixel 11 if you want the lower price and slightly bigger battery, or the Pixel 11 Pro if you want the more compact Pro model with strong cameras and a brilliantly bright screen, as PCMag says.",
+    "hash": "94b2e25971d55995",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82 to 79, and 14 of 20 outlets that reviewed both scored it higher. Pick the Pixel 11 if you want the lower price and a lighter phone; pick the Pixel 11 Pro if you want the higher-resolution display and more camera resolution, with strong camera praise from The Verge and Engadget.",
     "differences": [
       "Price: Pixel 11 from $899; Pixel 11 Pro from $1,099",
-      "Battery: 4,985 mAh vs 4,850 mAh",
-      "Weight: 197 g vs 204 g",
-      "Display: 2424 x 1080, up to 3,000 nits vs 1280 x 2856, up to 3,600 nits"
+      "Weight: Pixel 11 197 g; Pixel 11 Pro 204 g",
+      "Battery: Pixel 11 4,985 mAh; Pixel 11 Pro 4,850 mAh",
+      "Display: 2424 x 1080 on Pixel 11; 1280 x 2856 on Pixel 11 Pro"
     ]
   },
   "pixel-watch-4-vs-pixel-watch-5": {
-    "hash": "d25e5386afa135f7",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Google Pixel Watch 4 overall. Critics rate it higher, and most say the Pixel Watch 5 is a small update that costs $50 more. CNET and Android Central say Pixel Watch 4 owners can skip the move, though the 5 adds more accurate GPS and heart rate tracking.",
+    "hash": "dce8a0238b3bb978",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Google Pixel Watch 4. Critics rate it higher overall, and most outlets that reviewed both preferred it. If you own a Pixel Watch 4, skip the move unless you want the Pixel Watch 5's small tracking and health updates, since CNET and Android Central say the upgrade case is weak and it costs $50 more.",
     "differences": [
-      "Pixel Watch 4 starts at $349.99; Pixel Watch 5 starts at $399",
-      "Pixel Watch 4 has 2GB RAM/32GB storage; Pixel Watch 5 has 3GB/64GB",
-      "Pixel Watch 4 runs Wear OS 6; Pixel Watch 5 runs Wear OS 7",
-      "Pixel Watch 5 gets more accurate GPS and heart rate tracking"
+      "Launch price: Pixel Watch 4 $349.99; Pixel Watch 5 $399",
+      "Battery rating: both up to 30h 41mm or 40h 45mm",
+      "Storage and RAM: Watch 4 32GB/2GB; Watch 5 64GB/3GB",
+      "Weight 45mm: Watch 4 36.8 g; Watch 5 about 37 g"
     ]
   },
   "pixel-watch-5-vs-apple-watch-series-12": {
-    "hash": "d992bb1605f3560c",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It has the higher average score, 89 to 84, and 7 of 8 outlets that reviewed both scored it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the smartwatch critics call the best for Android, with praise for its display, GPS, and health coaching.",
+    "hash": "a9e13f57c99d3446",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It scores 89 to 83, and 7 of 8 outlets that reviewed both rated it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the watch critics call the best smartwatch for Android, with praised GPS, fast charging, and health coaching.",
     "differences": [
-      "Critic score: Pixel Watch 5 84/100; Apple Watch Series 12 89/100",
-      "Price: both start at $399",
-      "Battery: Pixel Watch 5 up to 30 or 40 hours; Series 12 about 24 hours",
-      "Sizes: Pixel Watch 5 41mm/45mm; Series 12 42mm/46mm"
+      "Critic score: Apple Watch Series 12 89, Pixel Watch 5 83",
+      "Starting price: both from $399",
+      "Battery: Apple about 24 hours; Pixel rated up to 30 or 40 hours",
+      "Sizes: Apple 42mm/46mm; Pixel 41mm/45mm"
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {
@@ -781,14 +781,14 @@
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {
-    "hash": "24733b017b1aa91f",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model overall. Critics rate it higher, 82 vs 79, but many say the move from the Ally X is small and the price jump is hard to justify; PCMag says there is little reason to upgrade, while GamesRadar+ calls it a strong upgrade.",
+    "hash": "e540859f3c5781e1",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model. Critics rate it higher overall, but reviews say the main changes are the OLED screen and a 0.4-inch larger display, while performance stays close to the Ally X. If you own the Ally X, PCMag and Tom's Guide say the high $1,299 price makes the move hard to justify.",
     "differences": [
       "Critic score: 79/100 vs 82/100",
       "Launch price: $999 vs From $1299",
       "Release date: 2025-10-16 vs 2026-10-15",
-      "Screen: 7-inch 1080p 120Hz IPS vs OLED, 0.4-inch larger"
+      "Screen: 7-inch display vs 0.4-inch larger OLED display"
     ]
   },
   "rog-xbox-ally-x-vs-lenovo-legion-go-2": {
@@ -836,14 +836,14 @@
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "eb5d0ce55f4f0842",
-    "written": "2026-12-11",
-    "whichToGet": "Critics rate these about the same overall, with a slight lean to the Galaxy Z Flip 7 since 5 of 9 shared-review outlets scored it higher. Get the Flip 7 if you want the lower price and a smaller foldable with a 4.1-inch cover screen. Get the Fold 8 Ultra if you want the larger 8-inch inner display and more battery, though Android Central says its $2,099.99 price makes it a harder buy.",
+    "hash": "0e81df72fde364ec",
+    "written": "2026-12-12",
+    "whichToGet": "Overall, critics rate them about the same, with a slight edge to the Galaxy Z Flip 7 in head-to-head reviews. Get the Flip 7 if you want the lower price and a smaller foldable with a 4.1-inch cover screen and improved battery life. Get the Fold 8 Ultra if you want the bigger 8-inch display, stronger performance, and a thin 215g design, though TechRadar and The Guardian also note its very high price.",
     "differences": [
-      "Price: Z Flip 7 $1099; Z Fold 8 Ultra $2099.99",
-      "Battery: 4,300mAh on Z Flip 7; 5,000mAh on Z Fold 8 Ultra",
-      "Main display: 6.9-inch on Z Flip 7; 8-inch on Z Fold 8 Ultra",
-      "Weight: Z Fold 8 Ultra is 215g; Z Flip 7 weight not listed"
+      "Price: Flip 7 $1099; Fold 8 Ultra $2099.99",
+      "Battery: 4,300mAh on Flip 7; 5,000mAh on Fold 8 Ultra",
+      "Main screen: 6.9-inch on Flip 7; 8-inch on Fold 8 Ultra",
+      "Peak brightness: 2,600 nits on Flip 7; 3,000 nits on Fold 8 Ultra"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-galaxy-z-fold-8": {
@@ -869,14 +869,14 @@
     ]
   },
   "samsung-galaxy-z-fold-7-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "a0946d90732dc395",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it overall, 89 to 84, and more outlets scored it higher, with PCMag and Tom's Guide calling it the best foldable you can buy. Pick the Z Fold 7 for the stronger critical consensus and lower price, or the Z Fold 8 Ultra for brighter 3,000-nit screens, a 5,000mAh battery, and a thin 215g design.",
+    "hash": "51f90f2d91029eaf",
+    "written": "2026-12-12",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it overall, 89 to 84, and 9 of 14 shared-review outlets scored it higher; PCMag and Tom's Guide were especially strong. Pick the Z Fold 7 if you want the better-reviewed buy with a thin, light design and improved cameras, or the Z Fold 8 Ultra if brighter 3,000-nit screens, a 5,000mAh battery, and easier opening matter more.",
     "differences": [
       "Price: Z Fold 7 from $1999.99; Z Fold 8 Ultra from $2099.99",
-      "Battery: Z Fold 7 lasted 13h 10m tested; Z Fold 8 Ultra has 5,000mAh",
-      "Weight: Z Fold 8 Ultra is 215g; Z Fold 7 is described as thin and light",
-      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 Ultra 200MP+50MP+10MP"
+      "Battery: Z Fold 7 tested 13h 10m; Z Fold 8 Ultra has 5,000mAh",
+      "Weight: Z Fold 8 Ultra is 215g; Z Fold 7 is praised as thinner and lighter",
+      "Camera: Z Fold 7 rear 200MP+12MP+10MP; Z Fold 8 Ultra 200MP+50MP+10MP"
     ]
   },
   "sony-linkbuds-clip-vs-sony-wf-1000xm6": {

@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-11",
+  "lastRun": "2026-12-12",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -11,7 +11,7 @@
       "pausedUntil": "2026-12-14"
     },
     "foldable": {
-      "misses": 0,
+      "misses": 1,
       "pausedUntil": null
     },
     "watch": {
@@ -39,7 +39,7 @@
       "pausedUntil": null
     },
     "handheld": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     }
   },

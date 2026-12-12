@@ -41233,5 +41233,110 @@
     },
     "scoreReason": "Excellent smartwatch with strong praise, only limited by high price and minor upgrade appeal.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "garmin-venu-4",
+    "outletId": "t3",
+    "critic": "Lee Bell",
+    "url": "https://www.t3.com/active/fitness-trackers/garmin-venu-4-review",
+    "date": "2026-05-01",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "Regardless, if you want a watch that tracks your training properly, looks good enough for most occasions, and doesn't need charging every other day, the Venu 4 is a very easy smartwatch to recommend.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for design, battery and fitness, but price and weaker smart features temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "garmin-venu-4",
+    "outletId": "tech-advisor",
+    "critic": "Thomas Deehan",
+    "url": "https://www.techadvisor.com/article/2959409/garmin-venu-4-review.html",
+    "date": "2025-12-27",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "After spending a few weeks with the watch, I have to say that I'm pleasantly surprised but there was a big hiccup that I did not anticipate.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Strong fitness and battery praise, but high price and freezing issues add notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "droid-life",
+    "critic": "Kellen",
+    "url": "https://www.droid-life.com/2026/08/28/pixel-11-pro-pixel-11-pro-xl-review/",
+    "date": "2026-08-28",
+    "rating": "8.5/10",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "The Pixel 11 Pro and Pixel 11 Pro XL deliver the best smartphone cameras and smooth, reliable performance, though higher starting prices and reduced base RAM make them a tough sell for current Pixel 10 Pro owners.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent cameras, battery, software, and reliability, but price and base RAM cuts add meaningful caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-watch-5",
+    "outletId": "digit",
+    "critic": "G. S. Vasan",
+    "url": "https://www.digit.in/reviews/wearable-devices/google-pixel-watch-5-review.html",
+    "date": "2026-09-23",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "Ultimately, the Pixel Watch 5 is as much about Google's health platform as it is about the watch itself.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Strong comfort, software and health features, but pricey with design quirks and some unreliable features.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-8-ultra",
+    "outletId": "digital-trends",
+    "critic": "Nadeem Sarwar",
+    "url": "https://www.digitaltrends.com/phones/samsung-galaxy-z-fold-8-ultra-review/",
+    "date": "2026-12-11",
+    "rating": "8/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "But with Samsung's own passport-style Z Fold 8, the Motorola Razr Fold, and Apple's first foldable all circling, it's no longer the automatic pick.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent hardware and battery, but pricey with notable camera, charging, software, and stylus drawbacks.",
+    "scoredFromFullText": true
   }
 ]
