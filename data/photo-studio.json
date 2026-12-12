@@ -1,1 +1,86 @@
-{}
+{
+  "apple-macbook-pro-14-inch-m6": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "reason": "check failed: The product in image 2 has a screen that is not present in image 1, and the screen is displaying the background graphic from image 1.",
+    "date": "2026-12-12"
+  },
+  "earfun-air-pro-4": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "flashback-one35-v2": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "reason": "the product touches the edge of the image (cut off)",
+    "date": "2026-12-12"
+  },
+  "galaxy-s26": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "google-pixel-tag": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "hisense-u7sg": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "reason": "the product touches the edge of the image (cut off)",
+    "date": "2026-12-12"
+  },
+  "insta360-x6": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "ipad-mini-8th-gen": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "iphone-18-pro": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "reason": "check failed: The camera bump in image 2 is square, while the camera bump in image 1 is a rounded rectangle.",
+    "date": "2026-12-12"
+  },
+  "macbook-neo": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "macbook-pro-with-proled-xdr-display": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  },
+  "oppo-find-x10-pro-max": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image"
+  }
+}
