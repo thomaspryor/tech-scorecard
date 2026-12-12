@@ -7957,7 +7957,14 @@
         "#e3e8f3"
       ]
     },
-    "autoAdded": "2026-11-19"
+    "autoAdded": "2026-11-19",
+    "image": {
+      "src": "/images/products/apple-macbook-pro-14-inch-m6/main.webp",
+      "thumb": "/images/products/apple-macbook-pro-14-inch-m6/thumb.webp",
+      "alt": "Apple MacBook Pro 14-Inch (M6), official Apple photo",
+      "credit": "Apple",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/"
+    }
   },
   {
     "id": "oneplus-buds-4",
@@ -9641,5 +9648,84 @@
     },
     "autoAdded": "2026-12-12",
     "backfilled": "2026-12-12"
+  },
+  {
+    "id": "suunto-race-2",
+    "slug": "suunto-race-2",
+    "name": "Suunto Race 2",
+    "brand": "Suunto",
+    "category": "watch",
+    "releaseDate": "2025-08-27",
+    "launchPrice": 499,
+    "officialUrl": "https://us.suunto.com/products/suunto-race-2-all-black",
+    "criticsTake": "Reviewers see the Suunto Race 2 as a strong multisport watch focused on training, navigation, and battery life. Across the reviews, its bright AMOLED screen, offline maps, solid GPS, and improved heart rate tracking stand out, while smartwatch extras and the higher price get the main criticism.",
+    "loved": [
+      "Bright AMOLED display",
+      "Long GPS battery life",
+      "Offline topo maps",
+      "Improved heart rate sensor"
+    ],
+    "gripes": [
+      "No offline music",
+      "No payments",
+      "Limited smartwatch features",
+      "Higher price than before"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $499"
+      },
+      {
+        "label": "Display",
+        "value": "1.5-inch LTPO AMOLED"
+      },
+      {
+        "label": "Lens",
+        "value": "Sapphire glass"
+      },
+      {
+        "label": "Bezel",
+        "value": "Stainless steel bezel"
+      },
+      {
+        "label": "Storage",
+        "value": "32 GB"
+      },
+      {
+        "label": "GPS battery life",
+        "value": "Up to 55 hours using all systems with dual-band"
+      },
+      {
+        "label": "Smartwatch battery life",
+        "value": "Up to 18 days"
+      },
+      {
+        "label": "Standby battery life",
+        "value": "Around 30 days"
+      },
+      {
+        "label": "Water resistance",
+        "value": "100 m"
+      }
+    ],
+    "art": {
+      "kind": "watch",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-12",
+    "backfilled": "2026-12-12",
+    "image": {
+      "src": "/images/products/suunto-race-2/main.webp",
+      "thumb": "/images/products/suunto-race-2/thumb.webp",
+      "alt": "Suunto Race 2, official Suunto photo",
+      "credit": "Suunto",
+      "sourceUrl": "https://us.suunto.com/products/suunto-race-2-all-black"
+    }
   }
 ]

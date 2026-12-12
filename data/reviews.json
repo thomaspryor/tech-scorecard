@@ -41611,5 +41611,110 @@
     },
     "scoreReason": "Strong praise for design, cover screen, performance, battery, and software; camera and heat are the main caveats.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "techradar",
+    "critic": "Lloyd Coombes",
+    "url": "https://www.techradar.com/health-fitness/suunto-race-2-review",
+    "date": "2025-10-21",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "While there will always be smartwatches that can do more, the Suunto Race 2 might just be the pick of the running watch world right now.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with standout accuracy and battery life, only minor complaints about price and missing smart features",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "toms-guide",
+    "critic": "Nick Harris-Fry",
+    "url": "https://www.tomsguide.com/wellness/smartwatches/suunto-race-2-review",
+    "date": "2025-08-27",
+    "rating": "3.5/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "The Suunto Race 2 improves in key areas to make it a worthy competitor to the Garmin Forerunner 970, though its price rise might mean the original Suunto Race is a better value alternative.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 74
+    },
+    "scoreReason": "Good display, battery and sports tracking, but accuracy issues and weak value bring major caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "the-5k-runner",
+    "critic": "tfk the5krunner",
+    "url": "https://the5krunner.com/2025/08/28/suunto-race-2-review/",
+    "date": "2025-08-28",
+    "rating": "84/100",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "If you are a triathlete, occasional adventurer, or runner of any sort, then Suunto Race 2 is a sound choice.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 82
+    },
+    "scoreReason": "Strong overall recommendation, but price rise and notable GPS and heart-rate issues temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "outdoorgearlab",
+    "critic": "Matthew Richardson",
+    "url": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/gps-watch/suunto-race-2",
+    "date": "2026-05-23",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Suunto Race 2 delivers one of the best combinations of display quality, battery life, and navigation features among the watches we tested.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for accuracy, screen, maps, and battery, with limited smartwatch features the main drawback.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "gadgets-and-wearables",
+    "critic": "Marko Maslakovic",
+    "url": "https://gadgetsandwearables.com/2025/11/01/suunto-race-2-review/",
+    "date": "2025-11-01",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "It’s a watch made for sports tracking, and it nails that without trying to do too much.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Highly polished sports watch with strong battery, display and tracking, but pricey with limited smart features.",
+    "scoredFromFullText": true
   }
 ]

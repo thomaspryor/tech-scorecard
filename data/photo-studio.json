@@ -25,12 +25,11 @@
   },
   "apple-macbook-pro-14-inch-m6": {
     "version": 1,
-    "ok": false,
-    "how": "kept",
-    "noProduct": true,
-    "reason": "the original is the M6 logo over a sliver of the laptop (removed by hand after two failed checks)",
+    "ok": true,
+    "how": "studio",
     "date": "2026-12-12",
-    "source": "4974e47cfc23"
+    "model": "gemini-3-pro-image",
+    "source": "fab9d6ed41f8"
   },
   "apple-vision-pro-m5": {
     "version": 1,
@@ -895,6 +894,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "f1bcb1e93659"
+  },
+  "suunto-race-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-12",
+    "model": "gemini-3-pro-image",
+    "source": "8c4a42f5a851"
   },
   "tcl-qm8k": {
     "version": 1,
