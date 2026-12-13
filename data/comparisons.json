@@ -22,25 +22,25 @@
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-11": {
-    "hash": "01e154b0ef36d3d1",
-    "written": "2026-12-12",
-    "whichToGet": "Critics are split overall. The Apple Watch SE 3 suits most shoppers who want to spend less, a point TechRadar and The Guardian make clearly. Get the Apple Watch Series 11 if you want the more refined pick with praised battery life, durability, and health updates.",
+    "hash": "9bb607abb338078e",
+    "written": "2026-12-13",
+    "whichToGet": "Get the Apple Watch SE 3 for most people. Critics rate them about the same overall, but the SE 3 is slightly ahead on aggregate and won 8 of 13 head-to-head review matchups; CNET and The Verge both favored it. Choose the SE 3 if you want the lower $249 entry price, or the Series 11 if you want the more premium pick with hypertension alerts and Sleep Score.",
     "differences": [
-      "Price: Apple Watch SE 3 from $249; Apple Watch Series 11 from $399",
-      "Battery: SE 3 46 hours tested; Series 11 up to 24 hours",
-      "Sizes: SE 3 40mm/44mm; Series 11 42mm/46mm",
-      "Weight: Series 11 is 30.3g (42mm) or 37.8g (46mm); SE 3 weight not listed"
+      "Price: From $249 on SE 3; from $399 on Series 11",
+      "Battery: 46 hours tested on SE 3; up to 24 hours on Series 11",
+      "Sizes: 40mm or 44mm on SE 3; 42mm or 46mm on Series 11",
+      "Chip: Apple S10 on SE 3; Apple S10 on Series 11"
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-12": {
-    "hash": "c38aeea0ecfe6d33",
-    "written": "2026-12-12",
-    "whichToGet": "Get the one that fits your budget and upgrade needs. Critics rate them about the same overall, though 4 of 7 outlets that reviewed both scored the Series 12 higher; Tom's Guide favored Series 12, while TechRadar called SE 3 the best Apple Watch for most people who want to spend less. SE 3 suits most buyers on a lower budget, and Series 12 suits shoppers who want the newer health sensing and are upgrading from a Series 9 or older.",
+    "hash": "707f883cf30a152e",
+    "written": "2026-12-13",
+    "whichToGet": "Get the Apple Watch SE 3 if you want to spend less or you are buying your first Apple Watch. Critics rate these two about the same overall, with the SE 3 at 90 and the Series 12 at 89, and CNET says the SE 3 is the one it would recommend for most people. Pick the Series 12 if you want the newer health sensing, Readiness score, and a bigger jump from a Series 9 or older, as TechRadar says.",
     "differences": [
-      "Price: SE 3 from $249; Series 12 from $399",
-      "Battery: SE 3 46 hours tested; Series 12 about 24 hours",
-      "Sizes: SE 3 40mm or 44mm; Series 12 42mm or 46mm",
-      "Chip: SE 3 S10; Series 12 S11-series"
+      "Price: From $249 vs from $399",
+      "Battery: 46 hours tested vs about 24 hours",
+      "Sizes: 40mm or 44mm vs 42mm or 46mm",
+      "Chip: S10 vs S11-series"
     ]
   },
   "apple-watch-series-11-vs-apple-watch-series-12": {
@@ -429,25 +429,25 @@
     ]
   },
   "ipad-air-m4-vs-ipad-mini-8th-gen": {
-    "hash": "1ff8ee80d85871b8",
-    "written": "2026-12-10",
-    "whichToGet": "Get the iPad Air M4 (11-inch) if you want the critics' overall pick. It scores higher overall, and Engadget calls it the best iPad for most people. Get the iPad mini (A20 Pro) if you want a smaller, lighter tablet for reading, media, notes, and portability, though reviewers like TechRadar also flag its higher $699 starting price.",
+    "hash": "7b8f9852b13e956b",
+    "written": "2026-12-13",
+    "whichToGet": "Get the iPad Air M4 (11-inch) if you want the one critics favor overall. Engadget called it the best iPad for most people, while PCMag said it is best for students and creators. Choose the iPad mini if you want the smaller, lighter tablet for reading, media, notes, and portability, though reviewers often warn about its higher $699 starting price.",
     "differences": [
-      "Overall critic score: 89/100 vs 83/100",
-      "Price: from $599 vs from $699",
-      "Weight: about 460 g vs 255g",
-      "Battery life: up to 10 hours vs praised by Tom's Guide"
+      "Price: iPad Air M4 starts at $599; iPad mini starts at $699",
+      "Weight: iPad Air M4 about 460 g; iPad mini 255g",
+      "Battery: iPad Air M4 up to 10 hours; iPad mini battery not stated",
+      "Display: 11-inch 2360x1640 LCD vs 8.5-inch OLED with HDR"
     ]
   },
   "ipad-pro-m5-vs-ipad-air-m4": {
-    "hash": "9d15cb747b298959",
-    "written": "2026-12-08",
-    "whichToGet": "Critics rate them almost the same, with a slight edge to the iPad Pro (M5) overall. Get the Pro if you want Apple’s best iPad and top display and performance, as The Verge and PCMag put it. Get the iPad Air M4 if you want the best fit for most people and stronger value at $599, as Engadget says.",
+    "hash": "dea74182c57b7349",
+    "written": "2026-12-13",
+    "whichToGet": "Critics rate them about the same overall, but the iPad Air M4 (11-inch) suits most people better, while the iPad Pro (M5) fits power users and creative pros. Engadget calls the Air the best iPad for most people, while PCMag says the Pro is the tablet to beat for creative professionals. Pick Air for better value, or Pro for the top screen and more power.",
     "differences": [
       "Price: iPad Pro (M5) from $999; iPad Air M4 (11-inch) from $599",
-      "Battery: Pro 8h 11m in PCMag test; Air rated up to 10 hours",
-      "Weight: Pro 13-inch Wi-Fi 1.28 lb; Air 11-inch about 460 g",
-      "Display: Pro 11/13-inch Tandem OLED 10-120Hz; Air 11-inch LCD 60Hz"
+      "Critic score: iPad Pro (M5) 90/100; iPad Air M4 (11-inch) 89/100",
+      "Battery: Pro all-day, PCMag 8h 11m; Air up to 10 hours",
+      "Weight: Pro 13-inch Wi-Fi 1.28 lb; Air 11-inch about 460 g"
     ]
   },
   "ipad-pro-m5-vs-ipad-mini-8th-gen": {

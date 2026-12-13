@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-12",
+  "lastRun": "2026-12-13",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -15,8 +15,8 @@
       "pausedUntil": "2026-12-26"
     },
     "watch": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2026-12-27"
     },
     "wearable": {
       "misses": 0,

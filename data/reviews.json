@@ -42262,5 +42262,258 @@
     },
     "scoreReason": "Excellent sound, comfort, and value, but app and ecosystem features still need clear improvement.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "google-intelligent-eyewear",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/google-intelligent-eyewear-review-gentle-monster-warby-parker-samsung-2000850370",
+    "date": "2026-12-10",
+    "rating": "3.5/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "Google and Samsung's smart glasses rival Meta in pictures, videos, and AI, but they don't break away in any one category.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 73
+    },
+    "scoreReason": "Good comfort and features, but AI, privacy, and some hardware limits bring notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "cnet",
+    "critic": "Mike Sorrentino",
+    "url": "https://www.cnet.com/tech/mobile/motorola-signature-27-review/",
+    "date": "2026-12-03",
+    "rating": "8/10",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "But even with RAMageddon-influenced price increases, it’s hard to justify a $1,600 phone when plenty of other capable 2026 flagship phones are available right now at much lower prices.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent performance and battery, but overpriced with unfinished features; most people should wait for a sale.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "iphone-in-canada",
+    "critic": null,
+    "url": "https://www.iphoneincanada.ca/2026/11/14/sonos-ace-ultra-review/",
+    "date": "2026-11-14",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "From my time with the Ace Ultra, I'd say Sonos has made some worthwhile improvements without changing what made the original headphones comfortable to wear.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for sound, ANC, comfort and battery, with price and limited linking appeal as caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "trail-and-kale",
+    "critic": "Alastair Dixon",
+    "url": "https://trailandkale.com/suunto-race-2-review/",
+    "date": "2025-11-25",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "The Suunto Race 2 feels like Suunto finally hitting the balance right between modern tech and serious endurance use.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for battery, screen, accuracy, and training focus, with only minor drawbacks and size caveat.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "dc-rainmaker",
+    "critic": "DC Rainmaker",
+    "url": "https://www.dcrainmaker.com/2025/08/suunto-race-2-in-depth-review-finally-accurate.html",
+    "date": "2025-08-27",
+    "rating": null,
+    "score": 61,
+    "scoreSource": "text",
+    "excerpt": "Nonetheless, this is still a great deal within the overall endurance sports watch space - especially with industry-leading dual-frequency battery performance.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 50
+    },
+    "scoreReason": "Generally favorable contender with good hardware and features, but notable GPS and optical heart rate concerns.",
+    "scoredFromFullText": true,
+    "modelsDisagree": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "wareable",
+    "critic": null,
+    "url": "https://www.wareable.com/sport/suunto-race-2-review",
+    "date": "2025-09-29",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "It’s a powerful and beautiful sports watch for those who prioritize battery and screen, but it’s not quite the complete package needed to dethrone the best all-rounders.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Excellent hardware, battery and GPS, but software and heart rate issues hold it back from greatness.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "appleinsider",
+    "critic": "Andrew O'Hara",
+    "url": "https://appleinsider.com/articles/25/09/29/apple-watch-se-3-review-boring-but-the-one-to-buy",
+    "date": "2025-09-29",
+    "rating": "4.5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "For now, the Apple Watch SE 3 is an easy buy for anyone with an older model or anyone entering the ecosystem.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 96
+    },
+    "scoreReason": "Strong recommendation for most buyers, with only minor feature and future-proofing caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "cnet",
+    "critic": "Vanessa Hand Orellana",
+    "url": "https://www.cnet.com/tech/mobile/i-tested-the-apple-watch-se-3-and-i-didnt-feel-any-fomo/",
+    "date": "2025-10-01",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Barring my health paranoia and chronic FOMO, the SE 3 is the Apple Watch I'd recommend for most people.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended as the best-value Apple Watch, with only limited health feature caveats for some buyers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "wareable",
+    "critic": null,
+    "url": "https://www.wareable.com/apple/apple-watch-se-3-review",
+    "date": "2025-11-14",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "Apple Watch SE 3 is an outstanding smartwatch—and continues the line's legacy as the best choice for most first-time smartwatch buyers with an iPhone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value and smooth smartwatch experience, with dated design and weak battery life as main drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "expert-reviews",
+    "critic": "Jonathan Bray",
+    "url": "https://www.expertreviews.co.uk/beauty-wellness/wearables/apple-watch-se-3-review",
+    "date": "2026-01-19",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "In fact, for most iPhone owners, I think the Watch SE 3 is the wearable you need to own.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended for iPhone users, with battery life as the main notable drawback.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "t3",
+    "critic": "Matt Kollat",
+    "url": "https://www.t3.com/tech/smartwatches/apple-watch-se-3-review",
+    "date": "2025-10-21",
+    "rating": null,
+    "score": 81,
+    "scoreSource": "text",
+    "excerpt": "If you want the core Apple Watch experience for the best price, and prefer something small, light and dependable, the SE 3 delivers excellent value.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent value with many upgrades, but thick bezels and daily charging limit its appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-air-m4",
+    "outletId": "the-guardian",
+    "critic": "Samuel Gibbs",
+    "url": "https://www.theguardian.com/technology/2026/mar/11/apple-ipad-air-m4-review-still-the-premium-tablet-to-beat",
+    "date": "2026-03-11",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "The iPad Air M4 is the best premium tablet for most Apple buyers.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Excellent performance and versatility, best premium tablet for most Apple buyers, but pricey with a few omissions.",
+    "scoredFromFullText": true
   }
 ]
