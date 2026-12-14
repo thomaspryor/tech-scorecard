@@ -1,14 +1,14 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-13",
+  "lastRun": "2026-12-14",
   "categories": {
     "tablet": {
-      "misses": 0,
-      "pausedUntil": "2026-12-14"
+      "misses": 1,
+      "pausedUntil": null
     },
     "console": {
-      "misses": 0,
-      "pausedUntil": "2026-12-14"
+      "misses": 1,
+      "pausedUntil": null
     },
     "foldable": {
       "misses": 0,
@@ -39,8 +39,8 @@
       "pausedUntil": "2026-12-26"
     },
     "handheld": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2026-12-28"
     },
     "headphones": {
       "misses": 0,

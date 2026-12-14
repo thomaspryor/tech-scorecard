@@ -42517,5 +42517,173 @@
     },
     "scoreReason": "Excellent performance and versatility, best premium tablet for most Apple buyers, but pricey with a few omissions.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "msi-claw-8-ex-ai-plus",
+    "outletId": "hothardware",
+    "critic": "Zak Killian",
+    "url": "https://hothardware.com/reviews/msi-claw-8-ex-ai-review",
+    "date": "2026-06-23",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Intel's Arc G3 Extreme propels the new MSI Claw 8 EX AI+ to performance heights heretofore unknown to PC gaming handhelds, but it commands a precious price premium.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent performance and strong praise, but the high price is a notable drawback.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "msi-claw-8-ex-ai-plus",
+    "outletId": "cnet",
+    "critic": "Lori Grunin",
+    "url": "https://www.cnet.com/tech/gaming/msi-claw-8-ex-ai-plus-windows-gaming-handheld-review/",
+    "date": "2026-06-23",
+    "rating": "8.1/10",
+    "score": 74,
+    "scoreSource": "rating",
+    "excerpt": "I like the color and overall design of the MSI Claw 8 AI Plus and it performs better than the rest of the field, but it still falls a little short.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 76,
+      "gemini": 72
+    },
+    "scoreReason": "Best performance and solid redesign, but extreme price, weak screen and Windows hassles seriously limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oura-ring-5",
+    "outletId": "the-guardian",
+    "critic": "Samuel Gibbs",
+    "url": "https://www.theguardian.com/technology/2026/jun/30/oura-ring-5-review-smart-ring-health-tracking",
+    "date": "2026-06-30",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "You pay a pretty penny for it – for the ring and the required subscription – but the Oura Ring 5 is one of the very best health-tracking wearables available in any form.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 80
+    },
+    "scoreReason": "Outstanding smart ring with best-in-class comfort and health insights, held back mainly by price and repairability.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oura-ring-5",
+    "outletId": "zdnet",
+    "critic": "Nina Raemont",
+    "url": "https://www.zdnet.com/article/oura-ring-5-review/",
+    "date": "2026-07-02",
+    "rating": "4/5",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "I'd recommend it to anyone looking for the best health or sleep tracker on the market, especially if they want a smart ring over a fitness band or watch.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strong recommendation for comfort and tracking, with only modest battery and upgrade caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oura-ring-5",
+    "outletId": "android-central",
+    "critic": "Derrek Lee",
+    "url": "https://www.androidcentral.com/wearables/oura-ring/oura-ring-5-review",
+    "date": "2026-07-04",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Oura Ring 5 is what other smart rings should strive to be: slim, light, and practically invisible while keeping your health and wellness in check.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for design, battery, and tracking, but workout accuracy and subscription are notable drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-air",
+    "outletId": "mashable",
+    "critic": "Mashable Video",
+    "url": "https://mashable.com/tech/fitbit-air-review-all-things-mobile",
+    "date": "2026-06-01",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "After two weeks of testing, I'm convinced Google's screenless health tracker has staying power.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Reviewer is clearly impressed and sees lasting appeal after testing, with no major criticism in the excerpt.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "rog-zephyrus-g14-2026",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/asus-rog-zephyrus-g14-2026-review/",
+    "date": "2026-07-24",
+    "rating": "5/5",
+    "score": 94,
+    "scoreSource": "rating",
+    "excerpt": "Unavoidable price rises aside, the 2026 Zephyrus G14 is a simply excellent small-scale gaming laptop.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent all-round praise, only major drawback is the steep price and older model value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-ultra-4",
+    "outletId": "gadgetguy",
+    "critic": "Alice Clarke",
+    "url": "https://www.gadgetguy.com.au/apple-watch-ultra-4-review/",
+    "date": "2026-12-14",
+    "rating": "9.4/10",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Whether you’re running ultra marathons, taking napping toddlers on really long walks, or just want more frequent monitoring of your heart, then this is the Apple Watch for you.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 94
+    },
+    "scoreReason": "Strongly recommended for its audience, with minor accuracy, charging, and privacy concerns.",
+    "scoredFromFullText": true
   }
 ]

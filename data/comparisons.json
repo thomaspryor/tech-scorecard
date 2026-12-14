@@ -66,14 +66,14 @@
     ]
   },
   "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
-    "hash": "f34e6b6ae7b6db7b",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing new. Critics rate both at 88 overall, but more of the outlets that reviewed both scored the Ultra 4 higher, and reviewers like CNET say this year may be the exception to skipping a one-year upgrade. Ultra 3 owners can usually skip it, since most reviews call the changes modest.",
+    "hash": "30a59c67072c4b75",
+    "written": "2026-12-14",
+    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing new. Critics rate both at 88 overall, but the Ultra 4 gets more support head to head, and reviewers point to up to 50 hours of battery plus new health tools like the Readiness score; TechRadar praised those gains. If you own the Ultra 3, most reviews say skip it because the design, display, and $799 price are unchanged.",
     "differences": [
-      "Price: both start at $799",
-      "Battery: Ultra 3 up to 42 hours; Ultra 4 up to 50 hours",
-      "Weight: Ultra 3 63.0/63.1 g; Ultra 4 about 63 g",
-      "Chip: Ultra 3 S10; Ultra 4 S11"
+      "Battery: up to 42 hours on Ultra 3 vs up to 50 hours on Ultra 4",
+      "Price: from $799 on both",
+      "Chip: S10 on Ultra 3 vs S11 on Ultra 4",
+      "Weight: 63.0 g or 63.1 g vs about 63 g"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
@@ -165,13 +165,13 @@
     ]
   },
   "fitbit-air-vs-fitbit-edge": {
-    "hash": "f6838d4ad9709a05",
-    "written": "2026-12-08",
-    "whichToGet": "Get the Google Fitbit Air. Critics favor it overall, 84 to 80, and Tom's Guide and PCMag were among outlets that scored it very highly. Choose Air for a light, screenless, low-cost tracker focused on sleep and health; choose Edge for a bigger screen, built-in GPS, and broader workout tools.",
+    "hash": "c2277cdd1d3c0f57",
+    "written": "2026-12-14",
+    "whichToGet": "Get the Google Fitbit Air if you want the critics' overall pick. It has the higher average score, and Tom's Guide praised its easy, comfortable design. Pick the Google Fitbit Edge if you want a screen and stronger workout features. Engadget praised its refined, easy-to-use feel.",
     "differences": [
-      "Price: Air $99.99; Edge from $179.99",
-      "Battery: both are rated up to 7 days",
-      "Display: Air has none; Edge has a 1.34-inch display",
+      "Price: Air $99.99; Edge From $179.99",
+      "Battery: both rated up to 7 days",
+      "Display: Air none; Edge 1.34-inch display",
       "GPS: Air uses phone GPS; Edge has built-in GPS"
     ]
   },
@@ -679,6 +679,17 @@
       "Battery: 5,000mAh on Razr Ultra; 4,800 mAh on Razr",
       "Weight: Razr Ultra 199 g; Razr 188 g",
       "Main display: 7-inch on Razr Ultra; 6.9-inch on Razr"
+    ]
+  },
+  "msi-claw-8-ex-ai-plus-vs-asus-rog-xbox-ally-x20": {
+    "hash": "ef91d3fb3c52d74d",
+    "written": "2026-12-14",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 for most people. Critics favor it overall, 82 vs 79, and all 7 outlets that reviewed both scored it higher; IGN liked its OLED screen and value. Pick the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can justify the much higher price, as Tom's Guide said.",
+    "differences": [
+      "Critic score: Asus 82/100, MSI 79/100",
+      "Price: Asus from $1299, MSI $1,799",
+      "Battery: MSI 80Wh; Asus battery praised by some reviews",
+      "Weight: MSI 785 g; Asus weight not listed here"
     ]
   },
   "nintendo-switch-2-vs-rog-xbox-ally": {
