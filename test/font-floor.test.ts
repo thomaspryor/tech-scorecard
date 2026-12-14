@@ -9,7 +9,7 @@ const EXEMPT = new Set(['src/components/Header.tsx', 'src/components/product-car
 function files(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {
     const p = join(dir, name);
-    return statSync(p).isDirectory() ? files(p) : /\.(tsx|css)$/.test(name) ? [p] : [];
+    return statSync(p).isDirectory() ? files(p) : /\.(tsx?|css)$/.test(name) ? [p] : [];
   });
 }
 
@@ -17,7 +17,9 @@ describe('font floor', () => {
   it('has no text under 12px outside the exempt marks', () => {
     const bad = files('src')
       .filter((f) => !EXEMPT.has(f))
-      .filter((f) => /text-\[(?:\d|1[01])(?:\.\d+)?px\]/.test(readFileSync(f, 'utf8')));
+      .filter((f) =>
+        /text-\[(?:(?:\d|1[01])(?:\.\d+)?px|0?\.(?:[0-6]\d*|7[0-4]\d*)rem)\]/.test(readFileSync(f, 'utf8')),
+      );
     expect(bad).toEqual([]);
   });
 });

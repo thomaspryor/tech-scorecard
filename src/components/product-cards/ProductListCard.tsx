@@ -40,7 +40,9 @@ export function ProductListCard({
         </div>
       </div>
       <div className="flex w-20 shrink-0 flex-col items-center gap-1 text-center sm:w-24">
-        {tier && <span className={`text-xs font-bold leading-tight ${tier.textClass}`}>{tier.label}</span>}
+        {tier && (
+          <span className={`whitespace-nowrap text-xs font-bold leading-tight ${tier.textClass}`}>{tier.label}</span>
+        )}
         <ScoreBadge score={product.criticScore} />
         <span className="text-xs text-ink-faint">{product.reviewCount} reviews</span>
       </div>
