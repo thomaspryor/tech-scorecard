@@ -136,19 +136,20 @@ Plain English, no em dashes. Never invent data or results.
 
 ## Port log
 
-Last reviewed through: 2026-12-07 (Broadwayscore main `6b0f6b89b`).
+Last reviewed through: 2026-12-14 (Broadwayscore main `7784c2ee6`).
 
-| Date       | Broadway change                                     | Tech Scorecard change                                                                      |
-| ---------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| 2026-10-22 | security headers on every response                  | `vercel.json`: enforced CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy |
-| 2026-10-22 | BRO-5968 pages over Googlebot's 2MB fetch limit     | `postbuild` page-size guard: warn above 1MB, fail above 1.8MB                              |
-| 2026-10-22 | BRO-4575, BRO-4949 header/footer overflow on phones | header fits one row from 320px; header links 44px tall                                     |
-| 2026-10-22 | BRO-5812 copy voice rules and guard                 | `test/copy-voice.test.ts` checks src/ strings and products.json copy                       |
-| 2026-10-22 | BRO-4881 tier chip meaning for every reader         | tier chip has a screen-reader label (title alone is mouse-only)                            |
-| 2026-11-16 | 44px touch targets (global link rule, 2026-11-04)   | review cards: "Full review" link is 44px tall (was 16px)                                   |
-| 2026-11-23 | BRO-5984 PostHog reverse proxy                      | analytics go through `/ingest` on this site; CSP no longer allows posthog.com (#49, #50)   |
-| 2026-11-30 | BRO-8387 cramped phone filter controls, 44px rule   | sort labels and category chips 44px tall (were 16-42px); `test/touch-targets.test.ts`      |
-| 2026-12-07 | BRO-8463 skip link (focusable `<main>`)             | "Skip to main content" link, first Tab stop, 44px; `test/skip-link.test.ts`                |
+| Date       | Broadway change                                     | Tech Scorecard change                                                                          |
+| ---------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| 2026-10-22 | security headers on every response                  | `vercel.json`: enforced CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy     |
+| 2026-10-22 | BRO-5968 pages over Googlebot's 2MB fetch limit     | `postbuild` page-size guard: warn above 1MB, fail above 1.8MB                                  |
+| 2026-10-22 | BRO-4575, BRO-4949 header/footer overflow on phones | header fits one row from 320px; header links 44px tall                                         |
+| 2026-10-22 | BRO-5812 copy voice rules and guard                 | `test/copy-voice.test.ts` checks src/ strings and products.json copy                           |
+| 2026-10-22 | BRO-4881 tier chip meaning for every reader         | tier chip has a screen-reader label (title alone is mouse-only)                                |
+| 2026-11-16 | 44px touch targets (global link rule, 2026-11-04)   | review cards: "Full review" link is 44px tall (was 16px)                                       |
+| 2026-11-23 | BRO-5984 PostHog reverse proxy                      | analytics go through `/ingest` on this site; CSP no longer allows posthog.com (#49, #50)       |
+| 2026-11-30 | BRO-8387 cramped phone filter controls, 44px rule   | sort labels and category chips 44px tall (were 16-42px); `test/touch-targets.test.ts`          |
+| 2026-12-07 | BRO-8463 skip link (focusable `<main>`)             | "Skip to main content" link, first Tab stop, 44px; `test/skip-link.test.ts`                    |
+| 2026-12-14 | BRO-7049 12px text floor, long-word clamp wrap      | card and chip text 12px (was 9-11px); `break-words` on clamps; `test/font-floor.test.ts` (#82) |
 
 ## Catch-up inventory (2026-09-22 to 2026-10-22)
 
@@ -272,3 +273,24 @@ About 11,500 commits on Broadway main, 1,628 by people or sessions; 28 of those 
 | BRO-6836, BRO-8660, BRO-8701, BRO-8351 show art fixes              | does not apply | Broadway's poster pipeline; this site's photos follow docs/IMAGES.md             |
 
 Counts: 9 candidates. 1 ported, 0 already done, 8 do not apply, 0 watch.
+
+## Review 2026-12-14 (Broadway commits 2026-12-07 to 2026-12-14)
+
+165 commits touched `src`, 18 by people or sessions outside data bots in site UI, plus config. No commit
+carried a `PORT-TECH:` line and no Linear card had the `port-tech` label.
+
+| Broadway change                                                                                                                                           | Verdict        | Why                                                                                    |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | -------------------------------------------------------------------------------------- |
+| BRO-7049 show-card text floor 12px (5649ca740, f8ba47c60)                                                                                                 | ported         | live check: tier label, review count, tier chip, award pill, category chip were 9-11px |
+| d0901e0ad / 25f8e4683 multi-line clamps wrap a too-long word                                                                                              | ported         | product card, mini card and review quote clamps had no `break-words`; guard added      |
+| BRO-9255 load gtag.js on first interaction                                                                                                                | does not apply | no Google Analytics here (PostHog only)                                                |
+| BRO-8705 remove Vercel Web Analytics (PostHog covers it)                                                                                                  | does not apply | tiny script, no measured cost; removing it loses a count source, so left as is         |
+| BRO-9240 stop shipping the show database to every page                                                                                                    | already done   | page-size guard: largest page 554kB, product data is not inlined                       |
+| BRO-9176 hamburger visible on 320px phones                                                                                                                | already done   | no hamburger; header fits one row at 320px (live check, no sideways scroll)            |
+| BRO-8963 / BRO-8971 replaceState rate limit                                                                                                               | does not apply | no history writes in src/                                                              |
+| BRO-9111 "1 review" singular                                                                                                                              | does not apply | a product needs 3 verified reviews to be listed (smallest count is 3)                  |
+| BRO-9289 AdSense slot, BRO-9170 Best of 2026, BRO-9116 app feeds, BRO-9115 Off-Off label, show-page redesign, sign-in, search, collections, footer signup | does not apply | Broadway features or markets this site lacks                                           |
+
+Counts: 9 candidates (the last row groups features). 2 ported, 2 already done, 5 do not apply, 0 watch.
+Open Broadway cards on the topic: BRO-9012 SEO audit (In Review) and BRO-8971 (In Review, replaceState,
+does not apply) are not shipped yet. Next run: check BRO-9012.
