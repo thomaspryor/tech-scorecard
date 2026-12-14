@@ -14,7 +14,7 @@ export function MiniProductCard({ product }: { product: ComputedProduct }) {
         </div>
       </div>
       {/* The name starts with the brand (validated), so no separate brand line. */}
-      <p className="mt-2 line-clamp-3 text-sm font-semibold leading-snug">{product.name}</p>
+      <p className="mt-2 line-clamp-3 break-words text-sm font-semibold leading-snug">{product.name}</p>
     </Link>
   );
 }

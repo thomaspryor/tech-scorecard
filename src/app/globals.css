@@ -178,7 +178,7 @@
   }
 
   .chip {
-    @apply inline-flex items-center px-2 py-0.5 rounded-pill text-[10px] font-bold tracking-wider uppercase border;
+    @apply inline-flex items-center px-2 py-0.5 rounded-pill text-xs font-bold tracking-wider uppercase border;
   }
 
   /* Sort toggles (product reviews, home list): pure CSS radios, so they work without JavaScript */

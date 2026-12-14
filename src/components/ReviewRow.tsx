@@ -20,7 +20,7 @@ export function ReviewRow({ review }: { review: ScoredReview }) {
             <OutletTierChip tier={review.outlet.tier} />
             {review.editorsChoice && (
               <span
-                className="rounded-sm bg-amber-100 px-1.5 py-px text-[11px] font-semibold text-amber-800"
+                className="rounded-sm bg-amber-100 px-1.5 py-px text-xs font-semibold text-amber-800"
                 title="The outlet's own award badge, such as Editors' Choice, Best Buy or Recommended"
               >
                 ★ Outlet award
@@ -60,7 +60,7 @@ export function ReviewRow({ review }: { review: ScoredReview }) {
             />
           )}
           <p
-            className={`w-full leading-relaxed text-ink ${long ? 'line-clamp-3 peer-checked:line-clamp-none sm:line-clamp-none' : ''}`}
+            className={`w-full break-words leading-relaxed text-ink ${long ? 'line-clamp-3 peer-checked:line-clamp-none sm:line-clamp-none' : ''}`}
           >
             {review.critic && <span className="font-semibold text-brand-ink">{review.critic.trim()}: </span>}
             &ldquo;{review.excerpt}&rdquo;

@@ -25,7 +25,7 @@ export function ProductListCard({
         <ProductImage product={product} />
       </div>
       <div className="min-w-0 flex-1">
-        <Heading className="text-base font-bold leading-snug sm:line-clamp-2 sm:text-xl sm:leading-7">
+        <Heading className="text-base font-bold leading-snug break-words sm:line-clamp-2 sm:text-xl sm:leading-7">
           {product.name}
         </Heading>
         {/* The name starts with the brand, so this line is just category, date and price. Phones get the
@@ -40,11 +40,9 @@ export function ProductListCard({
         </div>
       </div>
       <div className="flex w-20 shrink-0 flex-col items-center gap-1 text-center sm:w-24">
-        {tier && (
-          <span className={`text-[10px] font-bold uppercase tracking-wide ${tier.textClass}`}>{tier.label}</span>
-        )}
+        {tier && <span className={`text-xs font-bold leading-tight ${tier.textClass}`}>{tier.label}</span>}
         <ScoreBadge score={product.criticScore} />
-        <span className="text-[11px] text-ink-faint">{product.reviewCount} reviews</span>
+        <span className="text-xs text-ink-faint">{product.reviewCount} reviews</span>
       </div>
     </Link>
   );
