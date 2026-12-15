@@ -42685,5 +42685,341 @@
     },
     "scoreReason": "Strongly recommended for its audience, with minor accuracy, charging, and privacy concerns.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-ultra-2026",
+    "outletId": "notebookcheck",
+    "critic": "Florian Schmitt",
+    "url": "https://www.notebookcheck.net/Premium-foldable-barely-has-innovation-yet-still-impresses-Motorola-Razr-Ultra-2026-Razr-70-Ultra-smartphone-review.1353565.0.html",
+    "date": "2026-07-28",
+    "rating": "85/100",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Motorola’s flip phone offers only minor improvements over its predecessor: While there are noticeable changes in battery life, otherwise Motorola is essentially selling the same flip phone as last year.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Stylish, well-built foldable with solid improvements, but pricey and still compromised versus top phones.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-2026",
+    "outletId": "androidguys",
+    "critic": null,
+    "url": "https://androidguys.com/reviews/phone-reviews/motorola-razr-2026/",
+    "date": "2026-07-30",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "Even so, for buyers curious about foldables without spending four figures, the Razr remains one of the easiest recommendations in the category.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Easy to recommend flip phone despite higher price, midrange performance, and shorter software support.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-fold-2026",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/motorola-razr-fold-review/",
+    "date": "2026-06-25",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "To that end, I would recommend it for those who want to boost productivity, but it also works well for those who game on mobile after working hours.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent productivity-focused foldable with strong performance and cameras, despite weight, imbalance, and niche appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "razr-fold-2026",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/motorola-razr-fold-review/",
+    "date": "2026-06-29",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Motorola Razr Fold lasts ages and has two punchy displays, but it's not a performance champ and its cameras can't quite match the class best",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong battery, screens and software, but price, weaker cameras and middling performance temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-a57",
+    "outletId": "phonearena",
+    "critic": "Victor Hristov",
+    "url": "https://www.phonearena.com/reviews/samsung-galaxy-a57-review_id7938",
+    "date": "2026-05-19",
+    "rating": "6.2/10",
+    "score": 60,
+    "scoreSource": "rating",
+    "excerpt": "They are a bit high for what this phone is, so I'd recommend waiting for a good deal.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 57,
+      "gemini": 62
+    },
+    "scoreReason": "Strong design praise, but overall value and performance come with notable reservations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "picky-audio",
+    "critic": "James",
+    "url": "https://www.pickyaudio.com/reviews/huawei-freebuds-pro-5-review-ranking",
+    "date": "2026-04-08",
+    "rating": "91.2/100",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "The HUAWEI FreeBuds Pro 5 are one of the best-value buds you can get right now, and they hold first place in my customized ranking.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 98
+    },
+    "scoreReason": "Strong all-round praise, top ranking and value, with only minor control and upgrade caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "phonearena",
+    "critic": "Mariyan Slavov",
+    "url": "https://www.phonearena.com/reviews/huawei-freebuds-pro-5-review_id7898",
+    "date": "2026-03-04",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "The buds sound great; they are comfortable, and they last a decent chunk of time on a single charge.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 85
+    },
+    "scoreReason": "Great sound and comfort, with decent battery life; clearly positive but not glowing.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "notebookcheck",
+    "critic": "Daniel Schmidt",
+    "url": "https://www.notebookcheck.net/In-ear-earbuds-with-rich-sound-and-excellent-ANC-Huawei-FreeBuds-Pro-5-review.1253516.0.html",
+    "date": "2026-03-18",
+    "rating": null,
+    "score": 85,
+    "scoreSource": "text",
+    "excerpt": "With the FreeBuds Pro 5, Huawei solidifies its place in the premium segment of true wireless earbuds with a well-rounded package suitable for virtually any use case.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent sound, calls, comfort, ANC and battery, with codec limitations and slightly sub-top noise cancelling.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "huawei-freebuds-pro-5",
+    "outletId": "android-central",
+    "critic": "Harish Jonnalagadda",
+    "url": "https://www.androidcentral.com/accessories/audio/huaweis-freebuds-pro-5-convinced-me-to-ditch-my-bose-qc-ultra-gen-2",
+    "date": "2026-04-09",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "The result is that the FreeBuds Pro 5 sound phenomenal, and they hold their own against the best in this category — there's no doubt about that.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent sound, fit, and ANC, with average battery life and codec limitations as main drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "headphone-1-pro",
+    "outletId": "gsmarena",
+    "critic": "Michail",
+    "url": "https://www.gsmarena.com/nothing_headphone_1_pro_review-news-75801.php",
+    "date": "2026-12-14",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "If you want Nothing’s best noise cancellation and top-tier comfort and don’t mind tweaking the sound profile, then the Headphone (1) Pro is a solid pick.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Strong comfort and ANC, but flawed stock sound and weaker value limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "notebookcheck",
+    "critic": "Daniel Schmidt",
+    "url": "https://www.notebookcheck.net/185-Hz-8-400-mAh-and-liquid-cooling-RedMagic-12-Pro-review.1474287.0.html",
+    "date": "2026-12-14",
+    "rating": "84/100",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "As an all-round high-end smartphone, however, it offers less value for money given its shortcomings in camera performance, connectivity and software update support.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 75
+    },
+    "scoreReason": "Excellent for gamers, but benchmark concerns, weak cameras, connectivity gaps, and short software support limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "pcmag",
+    "critic": "Florence Ion",
+    "url": "https://www.pcmag.com/reviews/redmagic-12-pro",
+    "date": "2026-12-11",
+    "rating": "3.5/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "The RedMagic 12 Pro pairs an overclocked processor with gamer-first features that make it a serious esports machine, though its camera doesn't keep pace.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 79,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent gaming power, but weak cameras, noisy cooling, software issues, and carrier limitations hurt broad appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "techradar",
+    "critic": "Jon Mundy",
+    "url": "https://www.techradar.com/phones/redmagic-12-pro-review",
+    "date": "2026-11-03",
+    "rating": "3.5/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "The RedMagic 12 Pro is the most capable gaming phone on the market, but as an all-round proposition, it might just be worse than its predecessors.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 80,
+      "gemini": 71
+    },
+    "scoreReason": "Outstanding gaming performance and battery, but high price, weak cameras, and short software support hurt appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "rokid-ai-glasses-style",
+    "outletId": "toms-guide",
+    "critic": "Sanuj Bhatia",
+    "url": "https://www.tomsguide.com/computing/smart-glasses/rokid-ai-glasses-style-review",
+    "date": "2026-02-22",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "There are still a few drawbacks you cannot ignore, but at a price roughly $80 lower than the cheapest Meta Ray-Ban option, these are a surprisingly strong alternative.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong value and battery life, but charging, build quality, and missing features limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "rokid-ai-glasses-style",
+    "outletId": "techradar",
+    "critic": "Hamish Hector",
+    "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/ive-spent-a-month-with-the-rokid-ai-glasses-style-theyre-excellent-smart-glasses-let-down-by-an-ugly-design",
+    "date": "2026-04-04",
+    "rating": "3/5",
+    "score": 55,
+    "scoreSource": "rating",
+    "excerpt": "While they do boast solid ChatGPT-powered AI tools, the lackluster design doesn't help these specs and I'm left wanting more from these Ray-Ban rivals.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 54,
+      "gemini": 55
+    },
+    "scoreReason": "Useful AI and comfort, but cheap design, extra costs, weak audio, and privacy concerns make it hard to recommend.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "rokid-ai-glasses-style",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/rokid-ai-glasses-style-review-surprisingly-tough-competition-for-metas-ray-ban-2000716034",
+    "date": "2026-01-31",
+    "rating": "3.5/5",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "The AI Glasses Style have solid AI feature, look decent, and offer a viable alternative to Meta's Ray-Bans.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 79,
+      "gemini": 80
+    },
+    "scoreReason": "Strong features and battery, but comfort, misleading weight, calling issues, and charging caveats limit enthusiasm.",
+    "scoredFromFullText": true
   }
 ]

@@ -176,14 +176,14 @@
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
-    "hash": "658ec6624a7af4dd",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Samsung Galaxy A57 if you want the critics' pick overall. It scores higher overall, and SamMobile called it Samsung's best mid-range phone yet. Get the Galaxy A37 5G if lower price matters more, or if you just want the basics and long support for less.",
+    "hash": "f7ad35f4800d724d",
+    "written": "2026-12-15",
+    "whichToGet": "Get the Samsung Galaxy A57 if you want the one critics favor overall. Reviewers like its polished, slim design and good screen, with SamMobile especially positive. Pick the Samsung Galaxy A37 5G if lower price matters most, or if you just want the essentials at $449, as CNET puts it.",
     "differences": [
-      "Critic score: A57 78/100 vs A37 5G 74/100",
-      "Price: A37 5G starts at $449; A57 starts at $549",
-      "Chip: A37 5G uses Exynos 1480; A57 uses Exynos 1680",
-      "Cameras: A37 5G has 8MP ultra wide; A57 has 12MP ultra wide"
+      "Price: Galaxy A37 5G starts at $449; Galaxy A57 starts at $549",
+      "Chip: Galaxy A37 5G uses Exynos 1480; Galaxy A57 uses Exynos 1680",
+      "Ultra-wide camera: 8MP on Galaxy A37 5G; 12MP on Galaxy A57",
+      "Weight: Galaxy A57 is 179 g; Galaxy A37 5G weight not provided"
     ]
   },
   "galaxy-a37-vs-galaxy-s26-fe": {
@@ -198,13 +198,13 @@
     ]
   },
   "galaxy-a57-vs-galaxy-s26-fe": {
-    "hash": "6db1d91480f0accd",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Samsung Galaxy A57. Critics favor it overall, 78 vs 70, and Trusted Reviews praised its basics while saying the S26 FE is hard to recommend. Pick the A57 if you want a lower launch price and a lighter phone. Pick the S26 FE if seven years of updates, wireless charging, or a telephoto camera matter more.",
+    "hash": "d41515701ac9d38e",
+    "written": "2026-12-15",
+    "whichToGet": "Get the Galaxy A57 overall. Critics favor it by score and in more head-to-head reviews, while outlets like Trusted Reviews praised its polished basics and TechRadar liked the S26 FE for a big screen and long battery life. Pick the A57 for a lower-price mid-range Samsung. Pick the S26 FE if you want Samsung's 7-year updates and wireless charging.",
     "differences": [
       "Price: A57 from $549; S26 FE from $699",
-      "Weight: A57 179 g; S26 FE 193g",
       "Battery: A57 5,000 mAh; S26 FE 4,900mAh",
+      "Weight: A57 179 g; S26 FE 193g",
       "Updates: A57 6 years; S26 FE 7 years"
     ]
   },
@@ -671,14 +671,14 @@
     ]
   },
   "motorola-razr-ultra-2026-vs-razr-2026": {
-    "hash": "43f320ccefbf9b08",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 75, and 6 of 7 outlets that reviewed both scored it higher, including CNET and Android Authority. Pick it if you want the lower-priced flip phone with a useful cover screen and strong battery life; choose the Razr Ultra if you want the more premium option with stronger performance and a larger 5,000mAh battery.",
+    "hash": "36e36763fab10ec0",
+    "written": "2026-12-15",
+    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 76, and 7 of 9 outlets that reviewed both picked it higher, including CNET and Android Authority. Choose it if you want the lower-priced flip phone with a useful cover screen and solid battery life; choose the Motorola Razr Ultra (2026) if you want stronger performance, a larger 5,000mAh battery, and critics' praised 4-inch cover screen.",
     "differences": [
       "Price: Razr Ultra $1,499.99; Razr $799.99",
-      "Battery: 5,000mAh on Razr Ultra; 4,800 mAh on Razr",
-      "Weight: Razr Ultra 199 g; Razr 188 g",
-      "Main display: 7-inch on Razr Ultra; 6.9-inch on Razr"
+      "Battery: 5,000mAh vs 4,800 mAh",
+      "Weight: 7.02 oz (about 199 g) vs 188 g",
+      "Cover display: 4-inch vs 3.6-inch"
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-asus-rog-xbox-ally-x20": {
@@ -803,14 +803,14 @@
     ]
   },
   "razr-fold-2026-vs-iphone-duo": {
-    "hash": "31d6d21072c9659d",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Motorola Razr Fold (2026) if you want the critics' overall pick. Trusted Reviews praised its displays, battery life, and camera setup, while many Apple iPhone Duo reviews praised the build and crease-hiding display, but The Verge said to wait because many apps are not optimized yet. Choose Motorola for battery life, zoom camera, and pen support. Choose Apple for the polished titanium build and matte inner display.",
+    "hash": "b79a543e0031083d",
+    "written": "2026-12-15",
+    "whichToGet": "Overall, critics favor the Motorola Razr Fold (2026). Pick it if you want the higher-rated option with praised battery life, big displays, and a 3x telephoto; Tom's Guide and 9to5Google were especially positive. Choose the Apple iPhone Duo if its polished build, crease-hiding display, and easy split-screen multitasking matter more, but several outlets said many apps are not optimized yet.",
     "differences": [
-      "Price: Motorola Razr Fold $1899; Apple iPhone Duo starts at $1,999",
-      "Weight: 243 g vs 254 g",
-      "Inner display: 8.1-inch vs 7.6-inch",
-      "Battery: 6,000mAh vs up to 24 hours typical use"
+      "Price: Motorola $1899; Apple from $1,999 (256GB) to $3,199 (2TB)",
+      "Weight: Motorola 243 g; Apple 254 g",
+      "Inner display: Motorola 8.1-inch; Apple 7.6-inch",
+      "Battery: Motorola 6,000mAh; Apple up to 24 hours typical use"
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {

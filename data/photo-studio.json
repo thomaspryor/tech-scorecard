@@ -343,6 +343,14 @@
     "model": "gemini-3-pro-image",
     "source": "009f9509a3dc"
   },
+  "google-intelligent-eyewear": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "reason": "the product touches the edge of the image (cut off)",
+    "date": "2026-12-15",
+    "source": "1d64209d561d"
+  },
   "google-pixel-tag": {
     "version": 1,
     "ok": true,
@@ -799,6 +807,14 @@
     "model": "gemini-3-pro-image",
     "source": "3168183f35ce"
   },
+  "redmagic-12-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-15",
+    "model": "gemini-3-pro-image",
+    "source": "8f2dc8df3d3d"
+  },
   "ricoh-gr-iv": {
     "version": 1,
     "ok": true,
@@ -830,6 +846,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "f8844403be87"
+  },
+  "rokid-ai-glasses-style": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: Image 2 shows two units of the product, one of which is partially faded out.",
+    "date": "2026-12-15",
+    "source": "e31993b108cd"
   },
   "samsung-galaxy-tab-s11-ultra": {
     "version": 1,

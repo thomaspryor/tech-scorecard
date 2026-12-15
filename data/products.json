@@ -9906,7 +9906,14 @@
         "#e3e8f3"
       ]
     },
-    "autoAdded": "2026-12-12"
+    "autoAdded": "2026-12-12",
+    "image": {
+      "src": "/images/products/google-intelligent-eyewear/main-d0a61d7785.webp",
+      "thumb": "/images/products/google-intelligent-eyewear/thumb-d0a61d7785.webp",
+      "alt": "Google Intelligent Eyewear, official Google photo",
+      "credit": "Google",
+      "sourceUrl": "https://store.google.com/magazine/warby_parker_wren?hl=en-US"
+    }
   },
   {
     "id": "sonos-ace-ultra",
@@ -9986,6 +9993,165 @@
       "alt": "Sonos Ace Ultra, official Sonos photo",
       "credit": "Sonos",
       "sourceUrl": "https://www.sonos.com/en-us/shop/sonos-ace-ultra"
+    }
+  },
+  {
+    "id": "redmagic-12-pro",
+    "slug": "redmagic-12-pro",
+    "name": "RedMagic 12 Pro",
+    "brand": "RedMagic",
+    "category": "phone",
+    "releaseDate": "2026-11-18",
+    "launchPrice": 949,
+    "officialUrl": "https://global.redmagic.gg/pages/redmagic-12-pro",
+    "criticsTake": "Reviews agree the RedMagic 12 Pro is aimed at gamers, with very high performance, a 185Hz OLED display, gaming tools, and a large battery. The main drawbacks are weaker cameras, limited connectivity features and band support, and short software update support. Notebookcheck also raised concerns about suspected benchmark optimisation.",
+    "loved": [
+      "Very high gaming performance",
+      "185Hz OLED display",
+      "8,400mAh battery",
+      "Shoulder triggers and gaming tools"
+    ],
+    "gripes": [
+      "Cameras fall short for the price",
+      "Limited mobile band coverage",
+      "No eSIM or audio jack",
+      "Only two Android updates",
+      "Low-frequency PWM flickering"
+    ],
+    "specs": [
+      {
+        "label": "Chipset",
+        "value": "Snapdragon 8 Elite Extreme Gen 6"
+      },
+      {
+        "label": "Display",
+        "value": "6.85-inch OLED, 2688 x 1216, up to 185Hz"
+      },
+      {
+        "label": "Battery",
+        "value": "8,400mAh"
+      },
+      {
+        "label": "Cooling",
+        "value": "Dual liquid cooling with built-in fan"
+      },
+      {
+        "label": "Memory and storage",
+        "value": "Up to 16GB RAM and up to 1TB storage"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7, tested at over 4.3Gbit/s"
+      },
+      {
+        "label": "USB",
+        "value": "USB 3.1 Gen 2 USB-C with wired video output"
+      },
+      {
+        "label": "Gaming controls",
+        "value": "Shoulder trigger buttons with 520Hz touch sampling rate"
+      },
+      {
+        "label": "Price",
+        "value": "From $949"
+      }
+    ],
+    "art": {
+      "kind": "phone",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-15",
+    "image": {
+      "src": "/images/products/redmagic-12-pro/main-045b7c23ab.webp",
+      "thumb": "/images/products/redmagic-12-pro/thumb-045b7c23ab.webp",
+      "alt": "RedMagic 12 Pro, official RedMagic photo",
+      "credit": "RedMagic",
+      "sourceUrl": "https://global.redmagic.gg/pages/redmagic-12-pro"
+    }
+  },
+  {
+    "id": "rokid-ai-glasses-style",
+    "slug": "rokid-ai-glasses-style",
+    "name": "Rokid AI Glasses Style",
+    "brand": "Rokid",
+    "category": "wearable",
+    "releaseDate": "2026-01-19",
+    "launchPrice": 299,
+    "officialUrl": "https://global.rokid.com/products/rokid-ai-glasses-style",
+    "criticsTake": "Reviews say the Rokid AI Glasses Style are one of the closest alternatives to Meta Ray-Ban smart glasses so far. Critics liked the photo, video, audio, controls, and AI features, but raised concerns about comfort, design, and some bugs.",
+    "loved": [
+      "Solid photo, video, and audio",
+      "AI and voice assistant beat Meta in some ways",
+      "Tap and swipe controls work well",
+      "Loads of lens options"
+    ],
+    "gripes": [
+      "Less comfortable than Ray-Ban Meta",
+      "Bridge can cause nose fatigue",
+      "Cheap-feeling shiny plastic",
+      "Some Bluetooth and calling bugs",
+      "No charging case"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $299"
+      },
+      {
+        "label": "Weight",
+        "value": "38.5g without lenses, about 45g with lenses"
+      },
+      {
+        "label": "Controls",
+        "value": "Tap and swipe controls on the glasses arm"
+      },
+      {
+        "label": "Playback controls",
+        "value": "One tap play or pause, two taps skip, three taps go back"
+      },
+      {
+        "label": "Voice assistant",
+        "value": "Tap and hold to launch the voice assistant"
+      },
+      {
+        "label": "Volume control",
+        "value": "Swipe forward or backward to adjust volume"
+      },
+      {
+        "label": "Lens options",
+        "value": "Prescription, progressive, polarized, transition, blue light-blocking, and regular tinted lenses"
+      },
+      {
+        "label": "Design",
+        "value": "Display-less smart glasses with a wider frame than Ray-Ban Meta"
+      },
+      {
+        "label": "Materials",
+        "value": "Shiny plastic frame that feels a bit cheap"
+      }
+    ],
+    "art": {
+      "kind": "glasses",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-15",
+    "backfilled": "2026-12-15",
+    "image": {
+      "src": "/images/products/rokid-ai-glasses-style/main-712366e2de.webp",
+      "thumb": "/images/products/rokid-ai-glasses-style/thumb-712366e2de.webp",
+      "alt": "Rokid AI Glasses Style, official Rokid photo",
+      "credit": "Rokid",
+      "sourceUrl": "https://global.rokid.com/products/rokid-ai-glasses-style"
     }
   }
 ]

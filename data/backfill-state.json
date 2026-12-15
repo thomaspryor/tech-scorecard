@@ -1,13 +1,13 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-14",
+  "lastRun": "2026-12-15",
   "categories": {
     "tablet": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "console": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "foldable": {
@@ -61,6 +61,6 @@
     "acer-predator-atlas-8": "2026-12-06",
     "hasselblad-x2d-ii-100c": "2026-12-12",
     "motorola-razr-2026": "2026-12-12",
-    "google-intelligent-eyewear": "2026-12-12"
+    "google-intelligent-eyewear": "2026-12-15"
   }
 }
