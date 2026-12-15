@@ -20,6 +20,32 @@ const PER_OUTLET = 2;
 /** After this many failed searches in a row the search is treated as down for the rest of the process. */
 const MAX_FAILURES = 3;
 let failures = 0;
+/**
+ * How early a review may be dated before the product goes on sale. buildReview in scripts/refresh.js rejects a page dated earlier
+ * (it reads the page's own date), so a search result Google dates earlier is dropped before it costs a page fetch.
+ */
+const LAUNCH_GRACE_DAYS = 21;
+/** Search results dropped in this process because Google dated them before launch (printed with the run's skip counts). */
+let datedBeforeLaunch = 0;
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+
+/**
+ * A Google result's date as YYYY-MM-DD, or '' when it is missing or not a calendar date ("3 days ago" is left alone).
+ * "Feb 18, 2026" and "18 Feb 2026" -> "2026-02-18".
+ * @param {unknown} s
+ */
+function serpDate(s) {
+  if (typeof s !== 'string') return '';
+  const t = s.trim();
+  const mdy = t.match(/^([a-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)$/i); // Feb 18, 2026
+  const dmy = t.match(/^(\d{1,2})\s+([a-z]{3})[a-z]*\.?,?\s+(20\d\d)$/i); // 18 Feb 2026
+  const m = mdy || (dmy && [dmy[0], dmy[2], dmy[1], dmy[3]]);
+  if (!m) return '';
+  const month = MONTHS.indexOf(m[1].toLowerCase());
+  const day = Number(m[2]);
+  if (month < 0 || day < 1 || day > 31) return '';
+  return `${m[3]}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
 
 /** True when a search can be tried: a key is set and the search has not failed repeatedly. */
 const available = () => !!process.env.SCRAPINGDOG_API_KEY && failures < MAX_FAILURES;
@@ -49,13 +75,13 @@ const cacheFile = (query) => path.join(dir(), 'serp', `${crypto.createHash('md5'
 const isGoogleWrapper = (u) => /^https?:\/\/(www\.)?google\.[a-z.]+\/(url|goto)\b/i.test(u);
 
 /**
- * Google results for a query: [{link, title}], or null when the search could not be made (no key, cap spent, or an error).
+ * Google results for a query: [{link, title, date}] (date as YYYY-MM-DD, '' when Google gave none), or null when the search could not be made (no key, cap spent, or an error).
  * The search service sometimes ignores the site: operator and answers with other sites (YouTube, Facebook). Such an answer is
  * returned but not cached, so asking again can get a real one.
  * @param {string} query
  * @param {number} limit searches allowed in this run (see takeSerpRequest)
  * @param {(link: string) => boolean} [onSite] true for a result on the site searched; an answer with none is not cached
- * @returns {Promise<{link: string, title: string}[] | null>}
+ * @returns {Promise<{link: string, title: string, date?: string}[] | null>}
  */
 async function serpSearch(query, limit, onSite = () => true) {
   try {
@@ -73,11 +99,15 @@ async function serpSearch(query, limit, onSite = () => true) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const body = await res.json();
     if (body?.success === false) throw new Error('search refused');
-    /** @type {{link?: unknown, title?: unknown}[]} */
+    /** @type {{link?: unknown, title?: unknown, date?: unknown}[]} */
     const organic = Array.isArray(body?.organic_results) ? body.organic_results : [];
     const found = organic
       .filter((r) => typeof r.link === 'string' && !isGoogleWrapper(String(r.link)))
-      .map((r) => ({ link: String(r.link), title: typeof r.title === 'string' ? r.title : '' }));
+      .map((r) => ({
+        link: String(r.link),
+        title: typeof r.title === 'string' ? r.title : '',
+        date: serpDate(r.date),
+      }));
     failures = 0;
     if (found.some((r) => onSite(r.link))) {
       fs.mkdirSync(path.dirname(cacheFile(query)), { recursive: true });
@@ -110,9 +140,11 @@ function isListingUrl(u) {
 /**
  * The results worth reading for one product on one outlet, best first. A result whose title (or address) names a sibling of the
  * product ("Pixel 10a" for the Pixel 10) is dropped before it costs a page fetch; one that names the product and says "review"
- * ranks first. A title that names no product at all is kept, below those, for the page checks to judge.
- * @param {{link: string, title: string}[]} results
- * @param {{id: string, name: string, brand: string}} product
+ * ranks first. A title that names no product at all is kept, below those, for the page checks to judge. A result Google dates
+ * more than LAUNCH_GRACE_DAYS before the product's releaseDate (a review of an earlier model, or the announcement) is dropped too:
+ * buildReview would reject the page on its date anyway. A result without a date is kept.
+ * @param {{link: string, title: string, date?: string}[]} results
+ * @param {{id: string, name: string, brand: string, releaseDate?: string}} product
  * @param {{id: string}} outlet the outlet searched
  * @param {{id: string, domain: string, altDomains?: string[]}[]} outlets
  * @param {{id: string, name: string, brand: string}[]} [others] other products on the site: a result about one of them is dropped
@@ -130,7 +162,15 @@ function pickResults(results, product, outlet, outlets, others = [], { requireNa
       ? [{ id: `${product.id}~base`, name: words.slice(0, -1).join(' '), brand: product.brand }]
       : [];
   const seen = new Set();
+  // A release date that does not parse ("2026-13-01") turns the date check off rather than throwing.
+  const launch = /^\d{4}-\d{2}-\d{2}$/.test(product.releaseDate || '') ? Date.parse(product.releaseDate || '') : NaN;
+  const earliest = Number.isNaN(launch) ? '' : new Date(launch - LAUNCH_GRACE_DAYS * 864e5).toISOString().slice(0, 10);
   return results
+    .filter((r) => {
+      const early = !!(earliest && r.date && r.date < earliest && outletFor(r.link, outlets)?.id === outlet.id);
+      if (early) datedBeforeLaunch++;
+      return !early;
+    })
     .map((r) => {
       const slug = (() => {
         try {
@@ -159,7 +199,7 @@ function pickResults(results, product, outlet, outlets, others = [], { requireNa
  * Review URLs for a product, searching outlets in `rank` order (the caller puts the ones that review this kind of product most
  * often first) until `maxQueries` searches have been made for it. One outlet takes 1 to 3 searches (see below); answers from the
  * cache are free and not counted.
- * @param {{id: string, name: string, brand: string}} product
+ * @param {{id: string, name: string, brand: string, releaseDate?: string}} product
  * @param {{id: string, name: string, tier: number, domain: string, altDomains?: string[]}[]} outlets every known outlet
  * @param {object} o
  * @param {Set<string>} o.skip outlet ids that already have a review of the product
@@ -218,4 +258,15 @@ async function findByOutletSearch(
   return { urls, searchedIds, failed, capped };
 }
 
-module.exports = { findByOutletSearch, pickResults, searchName, serpSearch, isListingUrl, isGoogleWrapper, available };
+module.exports = {
+  findByOutletSearch,
+  pickResults,
+  searchName,
+  serpSearch,
+  serpDate,
+  isListingUrl,
+  isGoogleWrapper,
+  available,
+  LAUNCH_GRACE_DAYS,
+  datedBeforeLaunchCount: () => datedBeforeLaunch,
+};

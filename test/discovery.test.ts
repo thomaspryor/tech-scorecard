@@ -2,7 +2,15 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { findByOutletSearch, isGoogleWrapper, isListingUrl, pickResults, searchName } from '../scripts/lib/discovery';
+import {
+  datedBeforeLaunchCount,
+  findByOutletSearch,
+  isGoogleWrapper,
+  isListingUrl,
+  pickResults,
+  searchName,
+  serpDate,
+} from '../scripts/lib/discovery';
 import { readUsage } from '../scripts/lib/fetch-ladder';
 
 const outlets = [
@@ -26,7 +34,7 @@ afterEach(() => {
 });
 
 /** A search that answers each site: query with the given results. */
-function google(bySite: Record<string, { link: string; title: string }[]>) {
+function google(bySite: Record<string, { link: string; title: string; date?: string }[]>) {
   const queries: string[] = [];
   vi.stubGlobal(
     'fetch',
@@ -45,6 +53,18 @@ describe('searchName', () => {
     expect(searchName('Apple MacBook Air (M5, 2026)')).toBe('Apple MacBook Air M5');
     expect(searchName('Samsung Galaxy S26+')).toBe('Samsung Galaxy S26 Plus');
     expect(searchName('Valve Steam Frame (256GB)')).toBe('Valve Steam Frame');
+  });
+});
+
+describe('serpDate', () => {
+  it('reads the calendar dates Google gives and ignores anything else', () => {
+    expect(serpDate('Feb 18, 2026')).toBe('2026-02-18');
+    expect(serpDate('Sept 3, 2025')).toBe('2025-09-03');
+    expect(serpDate('18 Feb 2026')).toBe('2026-02-18');
+    expect(serpDate('3 days ago')).toBe('');
+    expect(serpDate('')).toBe('');
+    expect(serpDate(undefined)).toBe('');
+    expect(serpDate('Foo 18, 2026')).toBe('');
   });
 });
 
@@ -107,6 +127,42 @@ describe('pickResults', () => {
     expect(pickResults(results, pixel10, outlets[0], outlets, [], { requireNamed: true })).toEqual([
       'https://www.theverge.com/reviews/3/google-pixel-10-review',
     ]);
+  });
+
+  it('drops a result Google dates more than 21 days before launch, and keeps undated and later ones', () => {
+    const p = { ...pixel10, releaseDate: '2026-08-28' };
+    const results = [
+      {
+        link: 'https://www.theverge.com/reviews/1/google-pixel-9-review',
+        title: 'Google Pixel 10 review',
+        date: '2025-08-20',
+      },
+      {
+        link: 'https://www.theverge.com/news/2/pixel-10-announced',
+        title: 'Google Pixel 10 announced',
+        date: '2026-08-06',
+      },
+      {
+        link: 'https://www.theverge.com/reviews/3/google-pixel-10-review',
+        title: 'Google Pixel 10 review',
+        date: '2026-08-07',
+      },
+      {
+        link: 'https://www.theverge.com/reviews/4/pixel-10-long-term',
+        title: 'Google Pixel 10 review, later',
+        date: '',
+      },
+    ];
+    const before = datedBeforeLaunchCount();
+    expect(pickResults(results, p, outlets[0], outlets)).toEqual([
+      'https://www.theverge.com/reviews/3/google-pixel-10-review',
+      'https://www.theverge.com/reviews/4/pixel-10-long-term',
+    ]);
+    expect(datedBeforeLaunchCount() - before).toBe(2);
+    // Without a release date nothing is dropped on its date.
+    expect(pickResults(results.slice(0, 2), pixel10, outlets[0], outlets)).toHaveLength(2);
+    expect(pickResults(results.slice(0, 1), { ...p, releaseDate: '2026-13-01' }, outlets[0], outlets)).toHaveLength(1);
+    expect(pickResults(results.slice(0, 1), pixel10, outlets[0], outlets)).toEqual([results[0].link]);
   });
 
   it('drops Google redirect links it cannot follow', () => {
@@ -194,6 +250,25 @@ describe('findByOutletSearch', () => {
     } finally {
       delete process.env.SERP_TIME_CAP_S;
     }
+  });
+
+  it('keeps the date Google gives, so an old page found by the search is never fetched', async () => {
+    google({
+      'theverge.com': [
+        {
+          link: 'https://www.theverge.com/reviews/1/google-pixel-10-review',
+          title: 'Google Pixel 10 review',
+          date: 'Aug 1, 2025',
+        },
+        {
+          link: 'https://www.theverge.com/reviews/3/google-pixel-10-full-review',
+          title: 'Google Pixel 10 review',
+          date: 'Aug 20, 2026',
+        },
+      ],
+    });
+    const res = await findByOutletSearch({ ...pixel10, releaseDate: '2026-08-28' }, [outlets[0]], opts);
+    expect(res.urls).toEqual(['https://www.theverge.com/reviews/3/google-pixel-10-full-review']);
   });
 
   it('stops after repeated failures, so the caller falls back to Gemini', async () => {

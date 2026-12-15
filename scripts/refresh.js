@@ -286,7 +286,7 @@ async function buildReview(product, url) {
   if (problem) return { skip: problem };
   const ld = jsonLd(html);
   if (ld.ambiguous) return { skip: 'several ratings on the page (a roundup, or another product\u2019s review)' };
-  if (!ld.date || ld.date > TODAY || ld.date < daysBefore(product.releaseDate, 21))
+  if (!ld.date || ld.date > TODAY || ld.date < daysBefore(product.releaseDate, discovery.LAUNCH_GRACE_DAYS))
     return { skip: `date ${ld.date || 'missing'} outside launch..today` };
   const answer = parseJsonReply(
     await geminiText(
@@ -924,6 +924,8 @@ async function main() {
 function writeOut(problems, appendProblems = false) {
   if (skipCounts.size)
     console.log(`candidate pages skipped, by reason: ${[...skipCounts].map(([k, n]) => `${k} ${n}`).join(', ')}`);
+  if (discovery.datedBeforeLaunchCount())
+    console.log(`search results not fetched, Google dated them before launch: ${discovery.datedBeforeLaunchCount()}`);
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n');
   fs.writeFileSync(
     REJECTED_FILE,
