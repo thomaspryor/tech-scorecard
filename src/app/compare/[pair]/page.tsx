@@ -5,9 +5,11 @@ import { getScoreTier } from '@/config/score-buckets';
 import type { ScoredProduct } from '@/lib/data';
 import { formatDate, formatPrice } from '@/lib/format';
 import {
+  compareTitleCandidates,
   getMatchup,
   getMatchups,
   matchupCopy,
+  shortName,
   MIN_SPEC_ROWS,
   specRows,
   tally,
@@ -52,13 +54,7 @@ function priceLine(m: Matchup): string | null {
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const m = getMatchup((await params).pair);
   if (!m) return {};
-  const titles = [
-    `${m.a.name} vs ${m.b.name}: critic scores compared`,
-    `${shortName(m.a)} vs ${shortName(m.b)}: critic scores compared`,
-    `${shortName(m.a)} vs ${shortName(m.b)}: critic scores`,
-    `${m.a.name} vs ${m.b.name}`,
-    `${shortName(m.a)} vs ${shortName(m.b)}`,
-  ];
+  const titles = compareTitleCandidates(m);
   // The answer leads the snippet: the score verdict, then the first line of "Which should you get" when there is one.
   const answer = matchupCopy(m.slug)?.whichToGet.split(/(?<=\.)\s/)[0];
   const description = clip(
@@ -279,14 +275,6 @@ export default async function ComparePage({ params }: { params: Promise<Params> 
  * Column headers have little room: drop the brand when the name starts with it, unless what is left would not stand
  * alone ("15" for the OnePlus 15, "Watch Series 12" for the Apple Watch, "360" for the Beats 360).
  */
-function shortName(p: ScoredProduct): string {
-  if (!p.name.startsWith(`${p.brand} `)) return p.name;
-  const rest = p.name.slice(p.brand.length + 1);
-  if (/^\d/.test(rest) || rest.length < 5 || /^(watch|buds|pad|phone|tv|headphones?|earbuds)\b/i.test(rest))
-    return p.name;
-  return rest;
-}
-
 function ProductSide({ product }: { product: ScoredProduct }) {
   const tier = getScoreTier(product.criticScore);
   const price = formatPrice(product.launchPrice);

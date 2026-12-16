@@ -100,3 +100,35 @@ export function specRows(m: Pick<Matchup, 'a' | 'b'>): { label: string; a: strin
     .filter((s) => b.has(specKey(s.label)))
     .map((s) => ({ label: s.label, a: s.value, b: b.get(specKey(s.label))! }));
 }
+
+/** "Apple MacBook Pro 14-inch (M5)" -> "MacBook Pro 14-inch (M5)": the brand goes when the rest still reads as a product name. */
+export function shortName(p: ScoredProduct): string {
+  if (!p.name.startsWith(`${p.brand} `)) return p.name;
+  const rest = p.name.slice(p.brand.length + 1);
+  if (/^\d/.test(rest) || rest.length < 5 || /^(watch|buds|pad|phone|tv|headphones?|earbuds)\b/i.test(rest))
+    return p.name;
+  return rest;
+}
+
+/** shortName without any bracketed detail ("Zenbook A16 (Snapdragon X2 Elite Extreme)" -> "Zenbook A16"). */
+function compactName(p: ScoredProduct): string {
+  return shortName(p)
+    .replace(/\s*\([^)]*\)/g, '')
+    .trim();
+}
+
+/** Page titles for a matchup, longest first, for fitTitle. */
+export function compareTitleCandidates(m: Matchup): string[] {
+  const titles = [
+    `${m.a.name} vs ${m.b.name}: critic scores compared`,
+    `${shortName(m.a)} vs ${shortName(m.b)}: critic scores compared`,
+    `${shortName(m.a)} vs ${shortName(m.b)}: critic scores`,
+    `${m.a.name} vs ${m.b.name}`,
+    `${shortName(m.a)} vs ${shortName(m.b)}`,
+  ];
+  // Last resort for long model names, unless dropping the brackets would make the two names the same.
+  const [ca, cb] = [compactName(m.a), compactName(m.b)];
+  if (ca !== cb)
+    titles.push(`${ca} vs ${cb}: critic scores compared`, `${ca} vs ${cb}: critic scores`, `${ca} vs ${cb}`);
+  return titles;
+}
