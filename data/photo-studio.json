@@ -185,10 +185,10 @@
   },
   "galaxy-a37": {
     "version": 1,
-    "ok": false,
-    "how": "framed",
-    "reason": "check failed: The product in image 2 is cut off at the bottom.",
-    "date": "2026-12-12",
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-16",
+    "model": "gemini-3-pro-image",
     "source": "b08358bcc6dc"
   },
   "galaxy-a57": {
@@ -348,7 +348,7 @@
     "ok": false,
     "how": "kept",
     "reason": "the product touches the edge of the image (cut off)",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "1d64209d561d"
   },
   "google-pixel-tag": {
@@ -443,8 +443,8 @@
     "version": 1,
     "ok": false,
     "how": "framed",
-    "reason": "check failed: The text on the screen in image 2 is garbled and unreadable, indicating it is AI-generated.",
-    "date": "2026-12-12",
+    "reason": "check failed: The text on the screen in the second image is garbled gibberish, indicating it is AI-generated.",
+    "date": "2026-12-16",
     "source": "8c3388d2c71b"
   },
   "iphone-17": {
@@ -643,8 +643,8 @@
     "version": 1,
     "ok": false,
     "how": "framed",
-    "reason": "check failed: The text on the back of the phone in image 2 is garbled and unreadable, unlike the clear text in image 1.",
-    "date": "2026-12-12",
+    "reason": "check failed: The text on the back of the phone in image 2 is garbled.",
+    "date": "2026-12-16",
     "source": "f6674e678d5e"
   },
   "oakley-meta-vanguard": {
@@ -673,18 +673,18 @@
   },
   "oneplus-buds-4": {
     "version": 1,
-    "ok": false,
-    "how": "framed",
-    "reason": "check failed: Image 2 has a graphic overlay of sound waves.",
-    "date": "2026-12-12",
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-16",
+    "model": "gemini-3-pro-image",
     "source": "c25793e2b6f1"
   },
   "oneplus-pad-go-2": {
     "version": 1,
-    "ok": false,
-    "how": "framed",
-    "reason": "check failed: The purple tablet is missing in the second image.",
-    "date": "2026-12-12",
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-16",
+    "model": "gemini-3-pro-image",
     "source": "812382479c6e"
   },
   "oppo-find-x10-pro-max": {
@@ -851,8 +851,8 @@
     "version": 1,
     "ok": false,
     "how": "framed",
-    "reason": "check failed: Image 2 shows two units of the product, one of which is partially faded out.",
-    "date": "2026-12-15",
+    "reason": "check failed: Image 2 has a weird artifact floating above the glasses.",
+    "date": "2026-12-16",
     "source": "e31993b108cd"
   },
   "samsung-galaxy-tab-s11-ultra": {
