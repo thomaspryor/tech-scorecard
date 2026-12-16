@@ -43021,5 +43021,131 @@
     },
     "scoreReason": "Strong features and battery, but comfort, misleading weight, calling issues, and charging caveats limit enthusiasm.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "phonearena",
+    "critic": "Rad Slavov",
+    "url": "https://www.phonearena.com/reviews/redmagic-12-pro-review-the-new-king-of-gaming-phones_id8083",
+    "date": "2026-11-08",
+    "rating": "7.7/10",
+    "score": 87,
+    "scoreSource": "rating",
+    "excerpt": "The RedMagic 12 Pro is a solid refinement over its predecessor, and the best gaming phone you can buy right now.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 90
+    },
+    "scoreReason": "Strongly recommended for gaming, but refinement and niche appeal keep it below the top of band",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "zdnet",
+    "critic": "Jack Wallen",
+    "url": "https://www.zdnet.com/tech/the-redmagic-12-pro-is-an-elite-phone-with-one-glaring-issue/",
+    "date": "2026-11-03",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "Either way, the RedMagic 12 Pro is a phone that belongs at the top of the heap among flagships, even above every Pixel phone ever released.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 95
+    },
+    "scoreReason": "Exceptional speed and gaming performance, premium feel, with only minor complaints about cheesy preinstalled games.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "pocket-tactics",
+    "critic": "Connor Christie",
+    "url": "https://www.pockettactics.com/redmagic-12-pro-review",
+    "date": "2026-11-06",
+    "rating": "8/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "As far as gaming phones go, they don't come much better than the REDMAGIC 12 Pro.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent gaming performance, display, and battery, but camera, software support, and higher price hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "ign",
+    "critic": "Tania M. Moreno",
+    "url": "https://latam.ign.com/redmagic-12-pro/115735/redmagic-12-pro-review",
+    "date": "2026-12-11",
+    "rating": null,
+    "score": 91,
+    "scoreSource": "text",
+    "excerpt": "El Redmagic 12 Pro se consolida como la propuesta más completa y equilibrada para el jugador móvil que no acepta compromisos en potencia, control térmico ni duración de batería.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 87,
+      "gemini": 95
+    },
+    "scoreReason": "Seen as the most complete, balanced option for demanding mobile gamers with excellent power and battery.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "bgr",
+    "critic": "Connor Jewiss",
+    "url": "https://www.bgr.com/2347409/macbook-pro-proled-xdr-display-review/",
+    "date": "2026-12-15",
+    "rating": null,
+    "score": 95,
+    "scoreSource": "text",
+    "excerpt": "But if you're looking for the best of the best, the MacBook Pro with PROLED XDR Display is the king of the hill.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Calls it Apple’s best MacBook Pro yet and strongly recommends it despite price and minor touchscreen drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-x6",
+    "outletId": "hardwarezone",
+    "critic": "Aaron Yip",
+    "url": "https://www.hardwarezone.com.sg/lifestyle/video/insta360-x6-360-action-camera-review",
+    "date": "2026-08-31",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "Being able to shoot first and worry about framing later proved genuinely useful, although the X6’s steep price makes it difficult to recommend to everyone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Innovative and genuinely useful, but expensive, app issues, lens fragility, and niche appeal limit recommendation.",
+    "scoredFromFullText": true
   }
 ]

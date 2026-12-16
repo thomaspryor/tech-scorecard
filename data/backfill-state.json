@@ -1,10 +1,10 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-15",
+  "lastRun": "2026-12-16",
   "categories": {
     "tablet": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2026-12-30"
     },
     "console": {
       "misses": 2,

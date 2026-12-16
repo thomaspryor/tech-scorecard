@@ -11,14 +11,14 @@
     ]
   },
   "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "c1ae44f8b1bbd411",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Apple MacBook Pro with PROLED XDR Display if you want the one critics favor overall. PCMag and TechRadar praised its display and creator appeal. Pick the MacBook Pro 14-Inch (M6) if you want a lower starting price and a good fit for most tasks, with reviewers praising its long battery life, display, ports, and endurance.",
+    "hash": "594e8f474deb8d91",
+    "written": "2026-12-16",
+    "whichToGet": "Get the Apple MacBook Pro with PROLED XDR Display. Critics favor it overall, 91 vs 85, and PCMag says it is the mobile Mac workstation to beat for creators. Pick the MacBook Pro 14-Inch (M6) if you want the Pro design, ports, and very long battery life at a lower starting price.",
     "differences": [
       "Critic score: 85/100 vs 91/100",
-      "Starting price: $1999 vs $2899",
-      "Weight: 3.4 lb vs 14-inch from 3.0 lb",
-      "Display: 14.2-inch 3024x1964 vs 14.2-inch 3,024 x 1,986"
+      "Price: From $1999 vs From $2899",
+      "Weight: 3.4 pounds vs 14-inch from 3.0 lb",
+      "Ports: Thunderbolt 4 x3 vs Thunderbolt 5 x3"
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-11": {
@@ -286,14 +286,14 @@
     ]
   },
   "galaxy-s26-vs-galaxy-a57": {
-    "hash": "cd43a187e535ea25",
-    "written": "2026-12-05",
-    "whichToGet": "Get the Galaxy S26 if you want the smaller, lighter phone and flagship-level speed. Get the Galaxy A57 if you want to spend less and prefer a larger screen and battery. Critics rate them about the same overall, though SamMobile was very positive on the A57 and Engadget said the S26 is a solid phone but too iterative.",
+    "hash": "918eff54d65ae29c",
+    "written": "2026-12-16",
+    "whichToGet": "Overall, critics rate them about the same, though more outlets scored the Galaxy S26 higher. Get the S26 if you want the lighter, smaller phone with faster performance, which SamMobile calls the one to get for a compact Samsung flagship. Get the A57 if you want to spend less and want a polished mid-range option, which SamMobile calls Samsung’s best mid-range phone yet.",
     "differences": [
       "Price: S26 from $899.99; A57 from $549",
       "Weight: S26 167 g; A57 179 g",
       "Battery: S26 4,300mAh; A57 5,000 mAh",
-      "Screen size: S26 6.3-inch; A57 6.7-inch"
+      "Display: S26 6.3-inch; A57 6.7-inch"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-fe": {
@@ -418,14 +418,14 @@
     ]
   },
   "insta360-luna-ultra-vs-insta360-x6": {
-    "hash": "bcfd1e09eea70118",
-    "written": "2026-12-06",
-    "whichToGet": "Critics rate them about the same overall, though 5 of 8 outlets that reviewed both scored the Luna Ultra higher. Get the Luna Ultra if you want a versatile gimbal camera for vlogging and solo shooting, with strong praise from PCMag and Tom's Guide. Get the X6 if you want a consumer 360 camera with top image quality and low-light results.",
+    "hash": "2975702c90774ecf",
+    "written": "2026-12-16",
+    "whichToGet": "Get either on overall critical score. They are tied at 91, though 5 of 8 shared outlets scored the Luna Ultra higher and 3 favored the X6. Choose Luna Ultra if you want a versatile vlogging and creator camera with a detachable display, as PCMag and Tom's Guide praised. Choose X6 if you want top-tier 360 image quality and low-light performance.",
     "differences": [
       "Price: Luna Ultra $769.99; X6 $699.99",
-      "8K video: Luna Ultra 30fps; X6 50fps",
-      "Storage: both have 47GB internal, expandable via microSD",
-      "Screen: Luna Ultra 2-inch; X6 2.3-inch"
+      "Release: Luna Ultra 2026-06-10; X6 2026-08-12",
+      "8K video: Luna Ultra 8K/30fps; X6 8K/50 fps",
+      "Storage: both 47GB internal, expandable via microSD"
     ]
   },
   "ipad-air-m4-vs-ipad-mini-8th-gen": {
@@ -792,14 +792,14 @@
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {
-    "hash": "0372944421625a74",
-    "written": "2026-12-12",
-    "whichToGet": "Critics rate them about the same overall, with Motorola slightly ahead on score and more head-to-head wins. Pick the Razr Fold if you want battery life, larger displays, and a 3x telephoto camera, points praised by Trusted Reviews. Pick the Z Fold 8 if you want a lighter foldable with a wider shape for video and games, as Engadget liked.",
+    "hash": "799f3566d799ca64",
+    "written": "2026-12-16",
+    "whichToGet": "Overall, critics rate them about the same, with Motorola at 88 and Samsung at 87. Pick the Motorola Razr Fold (2026) for battery life, charging, bigger displays, and a 3x telephoto, with outlets like 9to5Google praising it highly. Pick the Samsung Galaxy Z Fold 8 for a lighter build and its wider design for video and games, a point CNET praised.",
     "differences": [
-      "Price: Razr Fold $1899; Galaxy Z Fold 8 $1,899.99",
-      "Battery: Razr Fold 6,000mAh; Galaxy Z Fold 8 4,800mAh",
-      "Weight: Razr Fold 243 g; Galaxy Z Fold 8 201 g",
-      "Inner display: Razr Fold 8.1-inch; Galaxy Z Fold 8 7.6-inch"
+      "Price: Motorola $1899; Samsung $1,899.99",
+      "Weight: Motorola 243 g; Samsung 201 g",
+      "Battery: Motorola 6,000mAh; Samsung 4,800mAh",
+      "Inner display: Motorola 8.1-inch; Samsung 7.6-inch"
     ]
   },
   "razr-fold-2026-vs-iphone-duo": {
