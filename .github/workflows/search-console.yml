@@ -1,0 +1,42 @@
+name: Search Console
+
+# Every Monday, saves the last 28 days of Google Search Console data (clicks, impressions, top queries and pages) to
+# data/search-console.json for the daily caretaker (docs/CARETAKER.md). No stored key: the job signs in to Google with
+# its own short-lived GitHub identity (docs/SEARCH-CONSOLE.md). Until the two values below are filled in it does nothing.
+on:
+  schedule:
+    - cron: '27 7 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: search-console
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  id-token: write
+
+env:
+  GSC_WIF_PROVIDER: ''
+  GSC_SERVICE_ACCOUNT: ''
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - name: Pull Search Console data
+        run: node scripts/search-console.js
+      - name: Commit it
+        run: |
+          git config user.name "tech-scorecard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/search-console.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git commit -m "Search Console data ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push origin HEAD:main

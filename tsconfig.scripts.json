@@ -8,6 +8,7 @@
     "scripts/import-product.js",
     "scripts/validate-data.js",
     "scripts/check-page-size.js",
+    "scripts/search-console.js",
     "scripts/check-prefetch.js",
     "scripts/check-phone-width.js",
     "scripts/drop-reviews.js",

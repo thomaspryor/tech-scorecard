@@ -29,6 +29,11 @@ squash-merge it yourself, confirm the production deploy is READY on Vercel).
 phone` step: a new product's name or text is too wide for a 320px phone. The refresh deploys before CI
   runs, so the page is already live. Fix the layout (not the data), land it, and confirm the step is green.
 
+- **Search Console** (`search-console.yml`, Mondays): a failed run is usually lost Google access; docs/SEARCH-CONSOLE.md
+  says what each error means. On Mondays, compare `data/search-console.json` totals with the week before: a drop of more
+  than half in impressions, or pages vanishing from `pages`, is worth one line in your report (check for a noindex,
+  canonical or sitemap regression first).
+
 ## 2. Pull requests nobody is merging
 
 - **Dependabot PRs**: `dependabot-merge.yml` merges these once CI passes. If one is red, find out why.
