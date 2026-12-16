@@ -66,14 +66,14 @@
     ]
   },
   "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
-    "hash": "30a59c67072c4b75",
-    "written": "2026-12-14",
-    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing new. Critics rate both at 88 overall, but the Ultra 4 gets more support head to head, and reviewers point to up to 50 hours of battery plus new health tools like the Readiness score; TechRadar praised those gains. If you own the Ultra 3, most reviews say skip it because the design, display, and $799 price are unchanged.",
+    "hash": "b14a481af18318bf",
+    "written": "2026-12-16",
+    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing fresh. It keeps the same $799 price, raises battery life to up to 50 hours, and adds the new Health Sensing System and Readiness score. If you own the Ultra 3, most critics say skip it because the design and display are unchanged, though CNET and AppleInsider were more positive on upgrading.",
     "differences": [
-      "Battery: up to 42 hours on Ultra 3 vs up to 50 hours on Ultra 4",
-      "Price: from $799 on both",
-      "Chip: S10 on Ultra 3 vs S11 on Ultra 4",
-      "Weight: 63.0 g or 63.1 g vs about 63 g"
+      "Battery: Ultra 3 up to 42 hours; Ultra 4 up to 50 hours",
+      "Price: both start at $799",
+      "Weight: Ultra 3 63.0/63.1 g; Ultra 4 about 63 g",
+      "Chip: Ultra 3 S10; Ultra 4 S11"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
@@ -374,13 +374,13 @@
     ]
   },
   "galaxy-watch-ultra-2-vs-apple-watch-ultra-4": {
-    "hash": "8c5a49463b1a0f93",
-    "written": "2026-12-11",
-    "whichToGet": "Critics rate them about the same overall. Apple got more wins in shared reviews, with higher scores from CNET and Tom's Guide. Get the Samsung if you want a lower price, up to 60 hours with always-on display, and a 5,000 nit screen. Get the Apple if you want its new health system and Readiness score.",
+    "hash": "8f974bfdc15475ac",
+    "written": "2026-12-16",
+    "whichToGet": "Overall, critics rate them about the same, though 6 of 8 outlets that reviewed both scored the Apple higher. Get the Samsung if you want the lower $699.99 price and Samsung-focused features, while TechRadar calls it the best native watch for that ecosystem. Get the Apple if its health tools fit you better, with Tom's Guide calling it the best Apple Watch Ultra yet.",
     "differences": [
       "Price: Samsung $699.99; Apple from $799",
-      "Battery: Samsung up to 60 hours AOD; Apple up to 50 hours normal use",
-      "Display brightness: Samsung up to 5,000 nits; Apple up to 3,000 nits",
+      "Battery: Samsung up to 60 hours AOD; Apple up to 50 hours",
+      "Display brightness: Samsung 5,000 nits; Apple 3,000 nits",
       "Case size: Samsung 47 mm; Apple 49 mm"
     ]
   },
@@ -701,6 +701,17 @@
       "Weight: Switch 2 0.88 lb handheld; ROG Xbox Ally 1.48 lb",
       "Screen: 7.9-inch 1080p on Switch 2; 7-inch 1080p on ROG Xbox Ally",
       "Battery: Switch 2 approx. 2 to 6.5 hours; ROG Xbox Ally 60Wh"
+    ]
+  },
+  "nothing-ear-3-vs-huawei-freebuds-pro-5": {
+    "hash": "d71b0661bfb75ab6",
+    "written": "2026-12-16",
+    "whichToGet": "Get the Huawei FreeBuds Pro 5. Critics favor it overall, 88 vs 73, and TechRadar praised its value and performance. Pick the Nothing Ear (3) if you care most about its design, sound, and EQ controls, but pick Huawei if you want the stronger all-around choice with comfort, sound, and ANC.",
+    "differences": [
+      "Price: Nothing Ear (3) $179; Huawei FreeBuds Pro 5 $199",
+      "Battery with ANC: 5.5 hours vs 9 hours and 8 minutes",
+      "Total battery with case: 22 hours vs up to 38 hours",
+      "Bluetooth: 5.4 vs 6.0"
     ]
   },
   "oneplus-15-vs-oneplus-15r": {

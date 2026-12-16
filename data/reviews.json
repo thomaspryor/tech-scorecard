@@ -43147,5 +43147,47 @@
     },
     "scoreReason": "Innovative and genuinely useful, but expensive, app issues, lens fragility, and niche appeal limit recommendation.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2308600/redmagic-12-pro-review/",
+    "date": "2026-11-05",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "The RedMagic 12 Pro doesn't flip the concept of a gaming phone on its head, but it's still a very good gaming phone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Very good for gaming with strong battery and performance, but cameras and software compromises hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-ultra-4",
+    "outletId": "forbes",
+    "critic": "Dave Johnson",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-watch-ultra-4-review/",
+    "date": "2026-11-07",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "The Apple Watch Ultra 4 is not a revolutionary upgrade, but it’s a fantastic refinement to what was already an excellent smartwatch.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent smartwatch with better battery and health tracking, though upgrades are iterative and some promised features remain unproven.",
+    "scoredFromFullText": true
   }
 ]
