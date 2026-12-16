@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { fitTitle, titleCandidates } from '@/lib/seo';
 import { bestYear, bestYearFrom, getAllProducts, BEST_YEAR_MIN_REVIEWS } from '@/lib/data';
 import { CATEGORY_PLURAL } from '@/lib/format';
+import { compareTitleCandidates, getMatchups } from '@/lib/compare';
 import { MAX_TITLE_LENGTH, TITLE_SUFFIX } from '@/config/seo';
 
 /** The <title> Next renders for a fitTitle result. */
@@ -41,6 +42,15 @@ describe('fitTitle', () => {
     for (const t of titles) {
       expect(t.length, t).toBeLessThanOrEqual(MAX_TITLE_LENGTH);
       expect(t, t).toContain('critic score');
+    }
+  });
+});
+
+describe('compare titles', () => {
+  it('fits every comparison page title', () => {
+    for (const m of getMatchups()) {
+      const t = rendered(fitTitle(compareTitleCandidates(m)));
+      expect(t.length, t).toBeLessThanOrEqual(MAX_TITLE_LENGTH);
     }
   });
 });
