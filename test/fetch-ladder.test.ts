@@ -80,6 +80,16 @@ describe('fetchLadder', () => {
     expect(hosts).toEqual(['archive.org', 'web.archive.org']);
   });
 
+  it('never pays for a site no paid service can read: only the free archive is tried', async () => {
+    process.env.SCRAPINGDOG_API_KEY = 'k';
+    const hosts = network({ 'api.scrapingdog.com': ARTICLE, 'archive.org': JSON.stringify({}) });
+    await expect(fetchLadder('https://www.trustedreviews.com/reviews/x')).rejects.toThrow(
+      /no paid service can read this site/,
+    );
+    expect(hosts).not.toContain('api.scrapingdog.com');
+    expect(usageSummary()).toMatch(/^fetch services this run: 0 paid request/);
+  });
+
   it('sums up a run in one line: paid requests, pages read per service, pages nobody could read', async () => {
     process.env.SCRAPINGDOG_API_KEY = 'k';
     process.env.SCRAPINGBEE_API_KEY = 'k';

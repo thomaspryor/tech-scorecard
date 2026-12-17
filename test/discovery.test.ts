@@ -271,6 +271,19 @@ describe('findByOutletSearch', () => {
     expect(res.urls).toEqual(['https://www.theverge.com/reviews/3/google-pixel-10-full-review']);
   });
 
+  it('does not search an outlet no service can read', async () => {
+    const queries = google({});
+    await findByOutletSearch(
+      pixel10,
+      [...outlets, { id: 'trusted-reviews', name: 'Trusted Reviews', tier: 2, domain: 'trustedreviews.com' }],
+      {
+        ...opts,
+        skip: new Set(['the-verge', 'cnet', 'gsmarena']),
+      },
+    );
+    expect(queries).toEqual([]);
+  });
+
   it('stops after repeated failures, so the caller falls back to Gemini', async () => {
     vi.stubGlobal(
       'fetch',

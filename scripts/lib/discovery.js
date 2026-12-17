@@ -10,7 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { dir, takeSerpRequest, recordSerpTime, readUsage, serpBudgetLeft } = require('./fetch-ladder');
+const { dir, takeSerpRequest, recordSerpTime, readUsage, serpBudgetLeft, unreadableHost } = require('./fetch-ladder');
 const { MODEL_WORD, matchProduct, mentionsSibling } = require('./feeds');
 const { outletFor } = require('./outlets');
 
@@ -216,7 +216,10 @@ async function findByOutletSearch(
   { skip, maxTier, maxQueries, runLimit, rank = (o) => o.tier, others = [] },
 ) {
   const phrase = searchName(product.name);
-  const todo = outlets.filter((o) => !skip.has(o.id) && o.tier <= maxTier).sort((a, b) => rank(a) - rank(b));
+  // An outlet no service can read is not searched: its pages would only be skipped as blocked.
+  const todo = outlets
+    .filter((o) => !skip.has(o.id) && o.tier <= maxTier && !unreadableHost(`https://${o.domain}/`))
+    .sort((a, b) => rank(a) - rank(b));
   const startedAt = readUsage().serp;
   const spent = () => readUsage().serp - startedAt;
   /** @type {string[]} */
