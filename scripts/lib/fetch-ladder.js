@@ -223,6 +223,26 @@ const TIERS = {
 const ORDER = ['scrapingdog', 'brightdata', 'scrapingbee', 'archive'];
 
 /**
+ * Hosts no paid service can read (checked by hand, with the date): asking them costs credits and time for nothing, so only the
+ * free archive is tried, and the outlet search does not search them (scripts/lib/discovery.js). Remove a host when a service can
+ * read it again. A real browser that solves the site's bot challenge is not an option: that is getting around the site's wishes.
+ * - trustedreviews.com (2026-12-17): ScrapingDog HTTP 400 in every mode (plain, render, premium, stealth), Bright Data an empty
+ *   page, ScrapingBee 403; 74 of the 88 "page blocked" skips in the 15 daily runs before.
+ */
+const UNREADABLE_HOSTS = ['trustedreviews.com'];
+
+/** True when no paid service can read pages on this URL's host. @param {string} url */
+function unreadableHost(url) {
+  let host = '';
+  try {
+    host = new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return false;
+  }
+  return UNREADABLE_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
+}
+
+/**
  * The page's HTML through the first service that returns a real page. A page already read (or already failed) in this
  * run comes from the cache, so it is never paid for twice.
  * @param {string} url
@@ -249,7 +269,10 @@ async function fetchLadder(url, { log = () => {}, tiers = ORDER } = {}) {
   const why = [];
   let gone = false;
   try {
+    const skipPaid = unreadableHost(url);
+    if (skipPaid) why.push('no paid service can read this site');
     for (const name of tiers) {
+      if (skipPaid && TIERS[name]?.paid) continue;
       const tier = TIERS[name];
       if (!tier || !tier.key()) continue;
       // A paid service that says the page does not exist is right: asking the others would only cost more.
@@ -296,6 +319,8 @@ module.exports = {
   recordSerpTime,
   readUsage,
   usageSummary,
+  unreadableHost,
+  UNREADABLE_HOSTS,
   dir,
   TIERS,
   ORDER,
