@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { isRenamedDuplicate, knownProduct, sharedReviewUrls, siteBrand, siteName } from '../scripts/lib/launches';
+import {
+  isRenamedDuplicate,
+  knownProduct,
+  placeholderUrl,
+  sharedReviewUrls,
+  siteBrand,
+  siteName,
+} from '../scripts/lib/launches';
 import { thinProducts } from '../scripts/drop-thin-products';
 import { unscored } from '../scripts/drop-unscored';
 import { product, review } from './fixtures';
@@ -114,5 +121,17 @@ describe('siteBrand and siteName', () => {
     expect(siteName('Samsung Galaxy S26', 'Samsung')).toBe('Samsung Galaxy S26');
     expect(siteName('ASUS ProArt P16', 'Asus')).toBe('Asus ProArt P16');
     expect(siteName('OnePlus 15', 'OnePlus')).toBe('OnePlus 15');
+  });
+});
+
+describe('placeholderUrl', () => {
+  it('spots stand-in addresses a search wrote instead of a link', () => {
+    expect(placeholderUrl('https://www.amazon.com/dp/B0XXXXXX')).toBe(true);
+    expect(placeholderUrl('https://www.amazon.com/dp/B0D1234567')).toBe(true);
+  });
+  it('leaves real product pages alone', () => {
+    expect(placeholderUrl('https://www.amazon.com/dp/B0CFPJYX7P')).toBe(false);
+    expect(placeholderUrl('https://www.eufy.com/products/solocam-e50')).toBe(false);
+    expect(placeholderUrl('https://www.apple.com/iphone-17-pro/')).toBe(false);
   });
 });

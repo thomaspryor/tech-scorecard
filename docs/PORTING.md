@@ -2,7 +2,7 @@
 
 Tech Scorecard is built on Broadway Scorecard's layout and scoring method
 (repo `thomaspryor/Broadwayscore`, live at https://broadwayscorecard.com). Broadway gets
-general web improvements almost every day: performance, SEO, accessibility, security,
+improvements almost every day: performance, SEO, accessibility, security, the review pipeline,
 shared UI fixes. This doc says which of those carry over here, how to decide, how to port
 one, and holds the weekly routine that keeps the two sites in step without anyone having to
 remember.
@@ -11,17 +11,29 @@ remember.
 
 Port a Broadway change when it fixes or improves something this site also has:
 
-| Area          | Usually carries over                                                                                                                                                                                         | Usually does not                                                                                 |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
-| Performance   | page weight and payload budgets, font loading, render-blocking resources, LCP hints, content-visibility, hydration cost                                                                                      | Supabase, PostHog, Sentry, ISR/revalidation, poster image pipelines (this site has none of them) |
-| SEO           | title/description/canonical rules, Open Graph and Twitter cards, sitemap and robots rules, noindex for thin or error pages, JSON-LD that follows Google's policies, internal-link hygiene, crawl-size limits | show/venue/cast/critic page rules, Broadway-specific schema types (TheaterEvent, FAQ for shows)  |
-| Accessibility | focus rings, 44px touch targets, layout at 320-414px, contrast, screen-reader labels, input font size (iOS zoom), reduced motion                                                                             | fixes inside features this site lacks (accounts, My Shows, fantasy, lists)                       |
-| Security      | response headers (CSP, frame, referrer, permissions), dependency upgrades, link rel rules                                                                                                                    | auth, email links, API routes, Supabase grants (this site is a static export with no server)     |
-| Shared UI     | score badge, list and mini cards, tier chip, score breakdown bar, header/footer behaviour, copy voice rules                                                                                                  | show-specific widgets (box office, recoupment, tours, audience buzz)                             |
-| Framework     | Next.js / React / Tailwind upgrades and the fixes they needed                                                                                                                                                | `vercel-deploy.yml`, deploy gates, cron workflows, Linear tooling, Claude hooks                  |
+| Area          | Usually carries over                                                                                                                                                                                                                                                                                                           | Usually does not                                                                                                                     |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Performance   | page weight and payload budgets, font loading, render-blocking resources, LCP hints, content-visibility, hydration cost                                                                                                                                                                                                        | Supabase, PostHog, Sentry, ISR/revalidation, poster image pipelines (this site has none of them)                                     |
+| SEO           | title/description/canonical rules, Open Graph and Twitter cards, sitemap and robots rules, noindex for thin or error pages, JSON-LD that follows Google's policies, internal-link hygiene, crawl-size limits                                                                                                                   | show/venue/cast/critic page rules, Broadway-specific schema types (TheaterEvent, FAQ for shows)                                      |
+| Accessibility | focus rings, 44px touch targets, layout at 320-414px, contrast, screen-reader labels, input font size (iOS zoom), reduced motion                                                                                                                                                                                               | fixes inside features this site lacks (accounts, My Shows, fantasy, lists)                                                           |
+| Security      | response headers (CSP, frame, referrer, permissions), dependency upgrades, link rel rules                                                                                                                                                                                                                                      | auth, email links, API routes, Supabase grants (this site is a static export with no server)                                         |
+| Shared UI     | score badge, list and mini cards, tier chip, score breakdown bar, header/footer behaviour, copy voice rules                                                                                                                                                                                                                    | show-specific widgets (box office, recoupment, tours, audience buzz)                                                                 |
+| Framework     | Next.js / React / Tailwind upgrades and the fixes they needed                                                                                                                                                                                                                                                                  | `vercel-deploy.yml`, deploy gates, cron workflows, Linear tooling, Claude hooks                                                      |
+| Back end      | review discovery (search, feeds, sitemaps), fetch tiers, paywall and block handling, caps and spend limits, text extraction, quote and date checks, wrong-page and soft-404 guards, duplicate checks, scoring and adjudication, validation, re-checks of published reviews, health and key checks, alerts, missed-run recovery | theater-only data (shows, grosses, cast, venues, tours, ticketing), Broadway's data files, the fantasy league, the iOS app, Supabase |
 
-Never port scoring-data changes or Broadway's data pipeline; this site has its own
-(docs/PIPELINE.md). Never port anything that needs a server: `next.config.js` here is
+Back-end changes carry over too (decided 2026-12-15). This site has its own pipeline
+(docs/PIPELINE.md), so for a Broadway pipeline change:
+
+- Port the idea, not Broadway's code. Find the matching step in docs/PIPELINE.md and the
+  scripts here, and port it only when it fixes a failure this pipeline also has, or adds a
+  guard, saving or check it lacks. Judge that from recent `weekly-refresh.yml` run logs.
+- Never loosen quote verification, the review minimums or any validation rule.
+- Dry-run it in a throwaway copy of the repo and show the effect before landing it.
+- Anything bigger than about an hour, or needing an owner decision, a new paid service or a
+  new secret, becomes a Linear card instead.
+- Never copy Broadway's data files or scores.
+
+Never port anything that needs a server: `next.config.js` here is
 `output: 'export'`, so response headers live in `vercel.json` and there is no middleware.
 
 ## How to decide, item by item
@@ -78,60 +90,30 @@ Recommended schedule: Mondays 06:47 Europe/Berlin (`CRON_TZ=Europe/Berlin 47 6 *
 run in a fresh session. The prompt is self-contained:
 
 ```text
-Weekly Tech Scorecard porting run. Goal: carry last week's general web improvements from
-Broadway Scorecard (repo thomaspryor/Broadwayscore, broadwayscorecard.com) to Tech Scorecard
-(repo thomaspryor/tech-scorecard, www.thetechscorecard.com), verify them live, and report.
-Plain English, no em dashes. Never invent data or results.
+Weekly Tech Scorecard porting run. Goal: carry last week's improvements from Broadway Scorecard (repo thomaspryor/Broadwayscore, broadwayscorecard.com) to Tech Scorecard (repo thomaspryor/tech-scorecard, www.thetechscorecard.com), front end AND back end: site code, the review pipeline (finding, fetching, verifying and scoring reviews), automation, health checks and cost controls. Verify live and report. Plain English, no em dashes. Never invent data or results.
 
-1. Setup. Attach thomaspryor/tech-scorecard with push access and clone it to
-   /home/user/tech-scorecard (shallow is fine). Read README.md, CLAUDE.md, docs/PORTING.md (this routine,
-   the carry-over rules and the port log) and docs/PIPELINE.md. Do not clone Broadwayscore
-   (it is several GB); read it through the GitHub API with gh. Attach it read-only if gh
-   refuses. File a Linear card in team "Broadway Scorecard" titled
-   "Tech Scorecard weekly port <today's date>" and keep it updated. Use the Linear tools if you
-   have them, otherwise curl https://api.linear.app/graphql with $LINEAR_API_KEY. If neither works,
-   put the report in the docs/PORTING.md port log instead and say so.
+1. Setup. Attach thomaspryor/tech-scorecard with push access and clone it to /home/user/tech-scorecard (shallow is fine). Read README.md, CLAUDE.md, docs/PORTING.md (this routine, the carry-over rules and the port log), docs/PIPELINE.md and docs/CARETAKER.md. Do not clone Broadwayscore (it is several GB); read it through the GitHub API with gh api (REST only). Attach it read-only if gh refuses. File a Linear card in team "Broadway Scorecard" titled "Tech Scorecard weekly port <today's date>" and keep it updated. Use the Linear tools if you have them, otherwise curl https://api.linear.app/graphql with $LINEAR_API_KEY. If neither works, put the report in the docs/PORTING.md port log instead and say so.
 
 2. Find candidates since the "Last reviewed through" date in the port log (default: 8 days ago).
-   a. Flagged: gh api "repos/thomaspryor/Broadwayscore/commits?sha=main&since=<date>&per_page=100&page=N"
-      (page by hand: --paginate is refused by the proxy), keep commits whose message has a
-      "PORT-TECH:" line; Linear issues with label "port-tech" completed since <date>.
-   b. Unflagged: the same API with &path=src, &path=next.config.js, &path=tailwind.config.ts
-      (this repo is on Tailwind 4: its theme tokens live in the `@theme` block of
-      src/app/globals.css), &path=public, &path=vercel.json; skip data-only and pipeline commits. Read the message and
-      file list of any commit about performance, SEO, structured data, Open Graph, sitemap,
-      robots, canonical, accessibility, focus, touch targets, mobile widths, security headers,
-      fonts, images, framework upgrades, or the shared card/badge/chip components.
-      Also Linear Done cards since <date> whose title mentions SEO, performance, Lighthouse,
-      accessibility, a11y, mobile, header, footer, Open Graph, schema or security.
-   c. Open Broadway cards on the same topics (In Progress or Todo) are not ported yet; list
-      them as "watch" so next week's run checks them again.
+   a. Flagged: gh api "repos/thomaspryor/Broadwayscore/commits?sha=main&since=<date>&per_page=100&page=N" (page by hand: --paginate is refused by the proxy), keep commits whose message has a "PORT-TECH:" line; Linear issues with label "port-tech" completed since <date>.
+   b. Front end: the same API with &path=src, &path=next.config.js, &path=tailwind.config.ts (this repo is on Tailwind 4: its theme tokens live in the `@theme` block of src/app/globals.css), &path=public, &path=vercel.json. Read the message and file list of any commit about performance, SEO, structured data, Open Graph, sitemap, robots, canonical, accessibility, focus, touch targets, mobile widths, security headers, fonts, images, framework upgrades, or the shared card/badge/chip components.
+   c. Back end: the same API with &path=scripts/lib, &path=scripts, &path=.github/workflows. Read any commit about finding review URLs (search, feeds, outlet pollers, sitemaps), fetching pages (scraper tiers, paywalls, blocked sites, render, archive, caps, breakers, spend), text extraction, quote and date verification, wrong-page or soft-404 guards, duplicate and contamination checks, LLM scoring and adjudication, data validation, re-verification of published reviews, health and key checks, alerting, missed-run recovery, CI, or caretaker/autofix routines. Skip data-only commits and anything that only makes sense for theater (shows, grosses, cast, lotteries, opening nights, West End, venues, tours, ticketing, newsletters, the fantasy league, the iOS app, accounts/Supabase). Skip .claude/ skills and commands: sync-claude-skills.yml copies those daily.
+   d. Also Linear Done cards since <date> whose title mentions SEO, performance, Lighthouse, accessibility, mobile, header, footer, Open Graph, schema, security, scraper, fetch, verify, quote, score, adjudicate, health, alert, cost or caretaker.
+   e. Open Broadway cards on the same topics (In Progress or Todo) are not ported yet; list them as "watch" so next week's run checks them again.
 
-3. Decide each candidate with docs/PORTING.md "How to decide": applies, does not apply (one-line
-   reason), or already done. Check this site live, not only the code.
+3. Decide each candidate: applies, does not apply (one-line reason), or already done. Front-end items: docs/PORTING.md "How to decide", checking this site live. Back-end items: find the equivalent step in docs/PIPELINE.md and the tech-scorecard scripts; it applies when it fixes a failure mode or adds a guard, saving or check this pipeline also has or lacks, judged against the recent weekly-refresh.yml run logs (skip-reason counts, backfill lines). Port the idea, not Broadway's code; Broadway is much larger. Never loosen quote verification, the review minimums or any validation rule.
 
-4. Before porting, check that no other session is changing the same files: git log -10 on
-   tech-scorecard main, and any open Linear cards titled "Tech Scorecard". If someone else
-   owns the area, leave it and say so.
+4. Before porting, check that no other session is changing the same files: git log -10 on tech-scorecard main, open tech-scorecard PRs (gh api repos/thomaspryor/tech-scorecard/pulls), and any open Linear cards titled "Tech Scorecard". If someone else owns the area, leave it and say so.
 
-5. Port each applicable item per docs/PORTING.md "How to port one": small commit, npm run check
-   and npm run build before every push, git pull --rebase origin main right before each push.
-   Land it the way tech-scorecard CLAUDE.md says (branch, PR, merge it yourself once CI is green,
-   confirm the Vercel production deploy is READY). One item that needs an owner decision or more
-   than about an hour: file a Linear card with the finding and leave it.
+5. Port each applicable item that takes about an hour or less: small commit, npm run check and npm run build before every push, git pull --rebase origin main right before each push. Land it the way tech-scorecard CLAUDE.md says (branch, PR, merge it yourself once CI is green, confirm the production deploy). Pipeline changes also need a read-only dry run in a throwaway copy of the repo showing the effect. Anything bigger, or needing an owner decision, a new paid service or a new secret: file a Linear card with the finding, the expected benefit and a size estimate, and leave it.
 
-6. Verify live after Vercel deploys (about a minute): curl the changed pages; Playwright at 320,
-   390 and 1280px (Chromium under /opt/pw-browsers) with no
-   horizontal scroll and no console errors (CSP violations show up there); Lighthouse mobile on
-   / and one product page before and after any performance item.
+6. Verify live after deploys: curl the changed pages; Playwright at 320, 390 and 1280px (Chromium under /opt/pw-browsers) with no horizontal scroll and no console errors; Lighthouse mobile on / and one product page before and after any performance item. For pipeline items, say which log line in the next daily refresh will show the effect.
 
-7. Update docs/PORTING.md: set "Last reviewed through" to the newest Broadway commit date you
-   reviewed (and its short sha), and add one port-log row per ported item. Land it the same way.
+7. Update docs/PORTING.md: set "Last reviewed through" to the newest Broadway commit date you reviewed (and its short sha), and add one port-log row per ported item. Land it the same way.
 
-8. Report on the Linear card, then mark it Done: counts (candidates, applies, does not apply,
-   already done, watch), each port with its tech-scorecard commit and live URL, Lighthouse
-   before/after numbers, anything left for the owner. If nothing applied this week, say so in
-   one line and close the card.
+8. Report on the Linear card, then mark it Done: counts (candidates, applies, does not apply, already done, watch), each port with its tech-scorecard commit, anything filed as a bigger card, anything left for the owner. If nothing applied this week, say so in one line and close the card.
+
+This is a scheduled run with no human watching. Never call send_later, create_trigger or any scheduling tool, and never create sessions. End with one plain-English line on what changed for the owner, then SAFE TO ARCHIVE or ACTION NEEDED FROM YOU: <one sentence>.
 ```
 
 ## Port log

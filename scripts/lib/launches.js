@@ -101,7 +101,17 @@ function siteName(name, brand) {
   return `${b} ${n}`;
 }
 
+/**
+ * Whether a product page address is a stand-in a search wrote instead of a real link: Amazon "dp/B0XXXXXX" or
+ * "dp/B0D1234567" (seen 2026-12-14 to 12-17). Such an address is never fetched; the page is searched for instead.
+ * @param {string} u
+ */
+function placeholderUrl(u) {
+  return /X{4,}|x{4,}|1234567|0000000|example\.com/.test(u || '');
+}
+
 module.exports = {
+  placeholderUrl,
   MIN_REVIEWS_NEW_PRODUCT,
   LAUNCH_WINDOW_DAYS,
   isRenamedDuplicate,
