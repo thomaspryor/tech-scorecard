@@ -33,7 +33,7 @@ const {
   siteName,
 } = require('./lib/launches');
 const { UA, curl, fetchPage, fetchPageAsync, pageText, containsQuote, jsonLd, hostOf } = require('./lib/page');
-const { urlKey } = require('./lib/launches');
+const { urlKey, placeholderUrl } = require('./lib/launches');
 const { parseFeed, sortFeedItems, matchProduct, repeatedLeads } = require('./lib/feeds');
 const { outletFor } = require('./lib/outlets');
 const { pageProblem } = require('./lib/page-guards');
@@ -642,6 +642,42 @@ function brandPageThere(url, name = '') {
 }
 
 /**
+ * Whether an address is on the brand's own site ("eufy" for eufy.com, "Anker eufy" too).
+ * @param {string} u
+ * @param {string} brandName
+ */
+function onBrandSite(u, brandName) {
+  const label = siteOf(u).split('.')[0];
+  const words = brandName
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean);
+  const brand = words.join('');
+  return !!label && (brand.includes(label) || label.includes(brand) || words.includes(label));
+}
+
+/**
+ * A new launch's own page on its brand's site, from a search about that one product. The launch list names a page for
+ * each of six products at once and guesses some: from 2026-12-12 to 12-17, eufy solocam-e50 (404) and Amazon
+ * dp/B0XXXXXX were tried run after run and the products skipped. Null when the search names no page on the brand's site.
+ * @param {{name: string, brand: string}} c
+ * @returns {Promise<string | null>}
+ */
+async function searchOfficialPage(c) {
+  try {
+    const text = await geminiTextRetry(
+      `Using search: what is the ${c.brand} ${c.name}'s own product page on ${c.brand}'s website (not the home page, a category page, a press release or a retailer)? Give only an address you saw in search results. Reply JSON only: {"officialUrl":"https://..."}`,
+      { search: true, timeoutMs: GEMINI_TIMEOUT_MS },
+    );
+    const u = resolveRedirect(parseJsonReply(text)?.officialUrl);
+    return typeof u === 'string' && /^https:\/\//.test(u) && !placeholderUrl(u) && onBrandSite(u, c.brand) ? u : null;
+  } catch (e) {
+    console.log(`  official page search failed: ${errText(e)}`);
+    return null;
+  }
+}
+
+/**
  * The facts a backfill candidate must get right, from a search about that one product: when it went on sale, its US
  * launch price, and its own page on the brand's site. A list of eight products gets sloppy dates and guessed
  * links, and the review date check trusts the date. Null (with the reason printed) when it went on sale outside the
@@ -663,13 +699,8 @@ async function confirmFacts(c) {
     return null;
   }
   // The page this search named for this one product beats the list's guess; either must be on the brand's own site.
-  const brand = c.brand.toLowerCase().replace(/[^a-z0-9]/g, '');
-  const onBrandSite = (/** @type {string} */ u) => {
-    const label = siteOf(u).split('.')[0];
-    return !!label && (brand.includes(label) || label.includes(brand));
-  };
   const pages = [c.officialUrl, got?.officialUrl].filter(
-    (u) => typeof u === 'string' && /^https:\/\//.test(u) && onBrandSite(u),
+    (u) => typeof u === 'string' && /^https:\/\//.test(u) && onBrandSite(u, c.brand),
   );
   if (!pages.length) console.log(`  no official page on ${c.brand}'s site (search gave ${got?.officialUrl || 'none'})`);
   for (const officialUrl of new Set(pages)) {
@@ -692,9 +723,18 @@ async function confirmFacts(c) {
  */
 async function buildNewProduct(c, id, leads, { minReviews, backfilled = false }) {
   shortfall = -1;
-  if (!brandPageThere(c.officialUrl, c.name)) {
-    console.log('  official page not readable, skipped');
-    return null;
+  const guessed = placeholderUrl(c.officialUrl);
+  if (guessed) console.log(`  official page ${c.officialUrl} is a placeholder, not fetched`);
+  if (guessed || !brandPageThere(c.officialUrl, c.name)) {
+    // A backfill candidate's page already came from a search about it alone (confirmFacts); a launch's came from a list.
+    const found = backfilled ? null : await searchOfficialPage(c);
+    if (found && found !== c.officialUrl && brandPageThere(found, c.name)) {
+      console.log(`  official page found by search: ${found}`);
+      c = { ...c, officialUrl: found };
+    } else {
+      console.log('  official page not readable, skipped');
+      return null;
+    }
   }
   const probe = { ...c, id };
   const fromFeeds = leads.filter((l) => matchProduct(l.title, [probe])).map((l) => l.url);
