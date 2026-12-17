@@ -8,6 +8,8 @@ cd "$(dirname "$0")/.."
 OUT=.cache/refresh
 # Pages the fetch services read earlier in a run are cached for that run (scripts/lib/fetch-ladder.js); start each run clean.
 rm -rf .cache/fetch-ladder
+# Whatever happens, the run log ends with one line on the fetch services and searches this run used.
+trap 'node scripts/fetch-page.js --summary || true' EXIT
 
 # --backfill-only runs just the backfill and the checks after it (to try it by hand): bash scripts/refresh-pipeline.sh
 # --backfill-only --category=tablet --max-backfill=1. Otherwise the normal refresh runs first, then the backfill.

@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { fetchLadder, looksBlocked } from '../scripts/lib/fetch-ladder';
+import { fetchLadder, looksBlocked, usageSummary } from '../scripts/lib/fetch-ladder';
 
 const ARTICLE = `<html><body><article>${'The tablet has a big bright screen and lasts all day. '.repeat(60)}</article></body></html>`;
 const KEYS = ['SCRAPINGDOG_API_KEY', 'SCRAPINGBEE_API_KEY', 'BRIGHTDATA_TOKEN', 'BRIGHTDATA_ZONE', 'PAID_FETCH_CAP'];
@@ -78,6 +78,16 @@ describe('fetchLadder', () => {
     const got = await fetchLadder('https://outlet.example/review');
     expect(got.source).toBe('archive');
     expect(hosts).toEqual(['archive.org', 'web.archive.org']);
+  });
+
+  it('sums up a run in one line: paid requests, pages read per service, pages nobody could read', async () => {
+    process.env.SCRAPINGDOG_API_KEY = 'k';
+    process.env.SCRAPINGBEE_API_KEY = 'k';
+    network({ 'api.scrapingdog.com': 403, 'app.scrapingbee.com': ARTICLE, 'archive.org': JSON.stringify({}) });
+    await fetchLadder('https://outlet.example/a');
+    expect(usageSummary()).toMatch(
+      /^fetch services this run: 2 paid request\(s\) \(cap 250\); 1 page\(s\) read \(scrapingbee 1\), 0 no service could read; 0 search\(es\)/,
+    );
   });
 
   it('stops paying after the cap and says why when nothing can read the page', async () => {
