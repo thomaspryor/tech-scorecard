@@ -43189,5 +43189,68 @@
     },
     "scoreReason": "Excellent smartwatch with better battery and health tracking, though upgrades are iterative and some promised features remain unproven.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "toms-guide",
+    "critic": "John Velasco",
+    "url": "https://www.tomsguide.com/phones/motorola-phones/motorola-signature-27-review",
+    "date": "2026-12-17",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "It’s a promising comeback that proves Moto can build a serious flagship again, even if it isn’t quite ready to steal the crown from its biggest rivals just yet.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent display, performance, and battery, but high price and limited standout features temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-5",
+    "outletId": "appleinsider",
+    "critic": "Andrew O'Hara",
+    "url": "https://appleinsider.com/articles/26/09/15/airpods-5-with-wireless-charging-case-review-somehow-both-better-cheaper",
+    "date": "2026-09-15",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "I'm not sure that the AirPods 5 are worth upgrading from the AirPods 4, but if you have an older pair or are in the market, AirPods 5 are a great set of earbuds.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for value, ANC, and comfort, with only minor upgrade and feature caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "lowyat",
+    "critic": "John Law",
+    "url": "https://www.lowyat.net/2026/411830/sonos-ace-ultra-review/",
+    "date": "2026-12-17",
+    "rating": "8.5/10",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "The Sonos Ace Ultra refines an already premium pair of headphones with subtler styling, fuller bass-leaning sound and 35 hours of battery.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Very good sound, comfort, and design, but modest upgrades and ecosystem limits temper the recommendation.",
+    "scoredFromFullText": true
   }
 ]
