@@ -120,6 +120,36 @@ function serpBudgetLeft(limit) {
   return usage.serp < limit && usage.serpMs < Number(process.env.SERP_TIME_CAP_S || DEFAULT_SERP_TIME_CAP_S) * 1000;
 }
 
+/**
+ * One line on what this run used: paid page requests, pages read per service, pages no service could read, searches,
+ * and time. The daily refresh prints it at the end (refresh-pipeline.sh), so a run log shows cost and success without the
+ * per-page lines, which fetch-page.js writes to a stream the callers discard.
+ */
+function usageSummary() {
+  const usage = readUsage();
+  /** @type {Record<string, number>} */
+  const read = {};
+  let failed = 0;
+  try {
+    for (const line of fs.readFileSync(usageFile(), 'utf8').split('\n')) {
+      if (line.startsWith('ok ')) read[line.slice(3)] = (read[line.slice(3)] || 0) + 1;
+      else if (line === 'fail') failed++;
+    }
+  } catch {
+    /* no log: nothing was used */
+  }
+  const cap = Number(process.env.PAID_FETCH_CAP || DEFAULT_CAP);
+  const tiers = Object.entries(read)
+    .map(([t, n]) => `${t} ${n}`)
+    .join(', ');
+  const total = Object.values(read).reduce((a, b) => a + b, 0);
+  return (
+    `fetch services this run: ${usage.count} paid request(s) (cap ${cap}); ` +
+    `${total} page(s) read${tiers ? ` (${tiers})` : ''}, ${failed} no service could read; ` +
+    `${usage.serp} search(es); ${Math.round(usage.ms / 1000)} s reading, ${Math.round(usage.serpMs / 1000)} s searching`
+  );
+}
+
 /** Records time spent searching, against SERP_TIME_CAP_S. @param {number} ms */
 const recordSerpTime = (ms) => record(`u${Math.round(ms)}`);
 
@@ -237,6 +267,7 @@ async function fetchLadder(url, { log = () => {}, tiers = ORDER } = {}) {
         fs.mkdirSync(path.dirname(cacheFile(url, 'html')), { recursive: true });
         fs.writeFileSync(cacheFile(url, 'html'), content);
         log(`  read through ${name}`);
+        record(`ok ${name}`);
         return { content, source: name };
       } catch (e) {
         why.push(String(/** @type {Error} */ (e).message));
@@ -245,6 +276,7 @@ async function fetchLadder(url, { log = () => {}, tiers = ORDER } = {}) {
       }
     }
     const message = `no service could read the page (${why.join('; ') || 'no service configured'})`;
+    record('fail');
     // Remember the failure for the rest of the run, unless it was only a spent cap (a later page might not hit it).
     if (why.length && !why.some((w) => /paid cap reached/.test(w))) {
       fs.mkdirSync(path.dirname(cacheFile(url, 'fail')), { recursive: true });
@@ -263,6 +295,7 @@ module.exports = {
   serpBudgetLeft,
   recordSerpTime,
   readUsage,
+  usageSummary,
   dir,
   TIERS,
   ORDER,
