@@ -855,6 +855,14 @@
     "date": "2026-12-16",
     "source": "e31993b108cd"
   },
+  "samsung-galaxy-buds-on": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-18",
+    "model": "gemini-3-pro-image",
+    "source": "2a124bec61a5"
+  },
   "samsung-galaxy-tab-s11-ultra": {
     "version": 1,
     "ok": true,

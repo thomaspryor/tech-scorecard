@@ -10153,5 +10153,88 @@
       "credit": "Rokid",
       "sourceUrl": "https://global.rokid.com/products/rokid-ai-glasses-style"
     }
+  },
+  {
+    "id": "samsung-galaxy-buds-on",
+    "slug": "samsung-galaxy-buds-on",
+    "name": "Samsung Galaxy Buds On",
+    "brand": "Samsung",
+    "category": "earbuds",
+    "releaseDate": "2026-11-06",
+    "launchPrice": 229,
+    "officialUrl": "https://www.samsung.com/us/audio-sound/galaxy-buds-on/",
+    "criticsTake": "Reviewers say the Galaxy Buds On are among the better clip-on open earbuds, with sound that stands out for this style along with a comfortable fit and easy day-to-day use. The main drawbacks mentioned are the $229 price, limited isolation, and touch controls that can be finicky or limited.",
+    "loved": [
+      "Good sound for open earbuds",
+      "Comfortable, secure fit",
+      "Easy-to-use small case",
+      "Long battery life"
+    ],
+    "gripes": [
+      "High price",
+      "Very little isolation",
+      "Overly sensitive touchpads",
+      "No swipe gestures",
+      "Only one color at launch"
+    ],
+    "specs": [
+      {
+        "label": "Design",
+        "value": "Clip-style open earbuds with a cuff-and-bulb design"
+      },
+      {
+        "label": "Water and dust resistance",
+        "value": "IP54"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 9.5 hours from the earbuds"
+      },
+      {
+        "label": "Total battery with case",
+        "value": "Up to 38 hours"
+      },
+      {
+        "label": "Charging case",
+        "value": "Small case with semi-transparent smoked lid and wireless charging"
+      },
+      {
+        "label": "Controls",
+        "value": "Tap controls, voice controls, and head gestures"
+      },
+      {
+        "label": "Wear detection",
+        "value": "Wear-detection sensors pause music when removed and resume when put back on"
+      },
+      {
+        "label": "Microphones",
+        "value": "Three microphones"
+      },
+      {
+        "label": "Color",
+        "value": "Black only at launch"
+      },
+      {
+        "label": "Price",
+        "value": "From $229"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-18",
+    "image": {
+      "src": "/images/products/samsung-galaxy-buds-on/main-fdb79215fb.webp",
+      "thumb": "/images/products/samsung-galaxy-buds-on/thumb-fdb79215fb.webp",
+      "alt": "Samsung Galaxy Buds On, official Samsung photo",
+      "credit": "Samsung",
+      "sourceUrl": "https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on"
+    }
   }
 ]

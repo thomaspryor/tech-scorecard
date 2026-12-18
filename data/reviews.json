@@ -43252,5 +43252,152 @@
     },
     "scoreReason": "Very good sound, comfort, and design, but modest upgrades and ecosystem limits temper the recommendation.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "wired",
+    "critic": "Simon Hill",
+    "url": "https://www.wired.com/review/nubia-redmagic-12-pro/",
+    "date": "2026-11-18",
+    "rating": "6/10",
+    "score": 55,
+    "scoreSource": "rating",
+    "excerpt": "Nubia’s latest gaming phone offers a slick, big-screen experience and long battery life, but there are caveats.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 54,
+      "gemini": 55
+    },
+    "scoreReason": "Excellent gaming performance, but high price, weak cameras, mediocre software, and short support make it niche.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "toms-hardware",
+    "critic": "Charles Jefferies",
+    "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+    "date": "2026-12-18",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Acer Predator Atlas 8 is a great high-end handheld for anyone with the money to spend.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong performance and comfort, but high price, average screen, and clunky Windows limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2138110/iphone-17e-review/",
+    "date": "2026-04-02",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "It's an excellent phone for the money.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent value and strong recommendation, despite dated 60Hz display, average battery, and slower charging.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-book6-pro",
+    "outletId": "zdnet",
+    "critic": "Cesar Cadenas",
+    "url": "https://www.zdnet.com/article/samsung-galaxy-book6-pro-review/",
+    "date": "2026-03-12",
+    "rating": "4/5",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "The Galaxy Book 6 Pro is a highly capable laptop, with solid performance at a reasonable price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 85
+    },
+    "scoreReason": "Strongly recommended for balance, screen, battery, and value, with minor keyboard and sunlight drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-buds-on",
+    "outletId": "9to5google",
+    "critic": "Ben Schoon",
+    "url": "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/",
+    "date": "2026-12-16",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Overall, Galaxy Buds On are a win in my book, and an unexpected one at that.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong enthusiasm for sound and fit, with only minor control and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-buds-on",
+    "outletId": "soundguys",
+    "critic": "Christian Thomas",
+    "url": "https://www.soundguys.com/after-a-week-with-the-samsung-galaxy-buds-on-im-a-believer-166550/",
+    "date": "2026-11-24",
+    "rating": "7.4/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Samsung Galaxy Buds On are open earbuds that are far more mature than some of their competitors, offering unique ease-of-use features that will eventually be emulated elsewhere.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for comfort and design, but value and non-Samsung limitations bring notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-buds-on",
+    "outletId": "cnet",
+    "critic": "David Carnoy",
+    "url": "https://www.cnet.com/tech/mobile/galaxy-buds-on-review-finally-some-first-rate-open-earbuds-from-samsung/",
+    "date": "2026-11-19",
+    "rating": "8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "While not exactly the spiritual successor to Samsung's Galaxy Buds Live, the Buds On are the company's best open earbuds to date.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong open-ear option with good features and comfort, but overpriced and with sound quality limitations.",
+    "scoredFromFullText": true
   }
 ]

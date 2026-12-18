@@ -462,14 +462,14 @@
     ]
   },
   "iphone-17-pro-vs-iphone-17e": {
-    "hash": "48e9b185fe841fcc",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17 Pro if you want the one critics favor overall. It scores 90 vs 81, and 14 of 17 outlets rated it higher; CNET and Wired praised its battery life and versatile cameras. Get the Apple iPhone 17e if lower cost matters most and you want a lighter phone with strong performance and battery life.",
+    "hash": "b64384d5514f7f4a",
+    "written": "2026-12-18",
+    "whichToGet": "Get the iPhone 17 Pro if you want the one critics favor overall. It has the higher score, 90 to 81, and 15 of 18 outlets scored it higher; The Verge praised its battery and cameras. Get the iPhone 17e if you want a lower price and a lighter phone for everyday use, with CNET praising its value.",
     "differences": [
-      "Price: iPhone 17 Pro from $1,099; iPhone 17e from $599",
-      "Battery: up to 33 hours video playback vs up to 26 hours",
+      "Price: iPhone 17 Pro from $1099; iPhone 17e from $599",
+      "Battery: up to 33 hours video vs up to 26 hours video",
       "Weight: 206 g vs 169 g",
-      "Display: 6.3-inch up to 120Hz vs 6.1-inch 60Hz"
+      "Display: 6.3-inch 120Hz vs 6.1-inch 60Hz"
     ]
   },
   "iphone-17-pro-vs-iphone-18-pro": {
@@ -517,14 +517,14 @@
     ]
   },
   "iphone-17-vs-iphone-17e": {
-    "hash": "0a615ee5fa685bd4",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin, and The Verge and PCMag both say it is the better buy if you can spend more. Choose the iPhone 17 for the model most people should buy, or the iPhone 17e if you want a cheaper, lighter iPhone with strong speed and battery life.",
+    "hash": "575400d072b0e310",
+    "written": "2026-12-18",
+    "whichToGet": "Get the iPhone 17. Critics favor it by a wide margin, 92 to 81 overall, and The Verge and PCMag both say it is the better buy if you can spend more. Choose the iPhone 17 for the phone most people should buy, or the iPhone 17e for a lower starting price, strong speed, and a compact, light body.",
     "differences": [
-      "Price: iPhone 17 starts at $799; iPhone 17e starts at $599",
-      "Battery: up to 30 hours video vs up to 26 hours video",
-      "Weight: 177 g vs 169 g",
-      "Display: 6.3-inch up to 120Hz vs 6.1-inch 60Hz"
+      "Price: iPhone 17 $799; iPhone 17e from $599",
+      "Weight: iPhone 17 177 g; iPhone 17e 169 g",
+      "Battery: iPhone 17 up to 30 hrs video; iPhone 17e up to 26 hrs",
+      "Display: iPhone 17 6.3-inch 120Hz; iPhone 17e 6.1-inch 60Hz"
     ]
   },
   "iphone-17-vs-iphone-18-pro": {
@@ -550,13 +550,13 @@
     ]
   },
   "iphone-air-vs-iphone-17e": {
-    "hash": "849613ca5f962475",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17e. Critics favor it overall, 81 to 78, and 12 of 19 shared-review outlets scored it higher; CNET and 9to5Mac also call out its value. Pick the iPhone Air if thinness and light weight matter most, or the iPhone 17e if you want the lower price, strong battery life, and a basic iPhone buy.",
+    "hash": "6b690d82da3ccd1e",
+    "written": "2026-12-18",
+    "whichToGet": "Critics favor the iPhone 17e overall. Get it if you want the lower $599 price and strong value; CNET praised the savings, and Tom's Guide said it suits people upgrading from an older phone on a budget. Pick the iPhone Air if thinness matters most, since reviewers say its slim, light design is its main draw.",
     "differences": [
       "Price: iPhone Air from $999; iPhone 17e from $599",
       "Weight: iPhone Air 165 g; iPhone 17e 169 g",
-      "Battery: iPhone Air up to 27 hrs video; iPhone 17e up to 26 hrs",
+      "Battery: iPhone Air up to 27 hours video; iPhone 17e up to 26 hours",
       "Display: iPhone Air 6.5-inch; iPhone 17e 6.1-inch"
     ]
   },
@@ -660,14 +660,14 @@
     ]
   },
   "macbook-pro-16-m5-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "d890f4fd4899097e",
-    "written": "2026-12-08",
-    "whichToGet": "Critics rate these about the same overall, so pick by fit. Get the 16-inch M5 Pro or M5 Max if you want the lower starting price and long battery life; Tom's Guide praised its performance, battery, display, and ports. Get the PROLED XDR model if the display and lighter chassis matter most; PCMag called it the most improved MacBook Pro in years.",
+    "hash": "ba982135a2de0a74",
+    "written": "2026-12-18",
+    "whichToGet": "They are about equally favored overall, with a slight edge to the MacBook Pro with PROLED XDR Display on score, 91 to 90. Get the 16-inch M5 Pro or M5 Max if you want a 16.2-inch model with long battery life and strong performance; Tom's Guide called it \"a beast of a laptop.\" Pick the PROLED model for its lighter design and standout tandem OLED screen, as PCMag says it is the new mobile Mac workstation to beat.",
     "differences": [
       "Price: from $2,699 vs from $2899",
       "Weight: 4.7 lb vs 16-inch from 4.0 lb",
-      "Battery: up to 24 hours video streaming vs battery gains praised",
-      "Display: 16.2-inch Liquid Retina XDR vs 16.3-inch tandem OLED"
+      "Display: 16.2-inch Liquid Retina XDR vs 16.3-inch tandem OLED",
+      "Battery: up to 24 hours video streaming vs battery gains praised by critics"
     ]
   },
   "motorola-razr-ultra-2026-vs-razr-2026": {
@@ -679,6 +679,17 @@
       "Battery: 5,000mAh vs 4,800 mAh",
       "Weight: 7.02 oz (about 199 g) vs 188 g",
       "Cover display: 4-inch vs 3.6-inch"
+    ]
+  },
+  "msi-claw-8-ex-ai-plus-vs-acer-predator-atlas-8": {
+    "hash": "dddd0848336b6d99",
+    "written": "2026-12-18",
+    "whichToGet": "Get the Acer Predator Atlas 8 for most people. Critics favor it overall, 84 vs 79, and outlets like Tom's Guide and PC Gamer praise its stronger price-to-performance. Pick the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can justify the $1,799 price; it suits enthusiasts more than most shoppers.",
+    "differences": [
+      "Critic score: Acer 84/100, MSI 79/100",
+      "Price: Acer from $1300; MSI $1,799",
+      "Battery: both 80Wh",
+      "Weight: MSI 785 g; Acer is described as still heavy"
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-asus-rog-xbox-ally-x20": {
