@@ -345,11 +345,11 @@
   },
   "google-intelligent-eyewear": {
     "version": 1,
-    "ok": false,
-    "how": "kept",
-    "reason": "the product touches the edge of the image (cut off)",
-    "date": "2026-12-16",
-    "source": "1d64209d561d"
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-19",
+    "model": "gemini-3-pro-image",
+    "source": "3bf0e329922e"
   },
   "google-pixel-tag": {
     "version": 1,

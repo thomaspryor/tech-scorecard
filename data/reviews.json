@@ -43399,5 +43399,173 @@
     },
     "scoreReason": "Strong open-ear option with good features and comfort, but overpriced and with sound quality limitations.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "techradar",
+    "critic": "Matt Hanson",
+    "url": "https://www.techradar.com/computing/gaming-pcs/acer-predator-atlas-8",
+    "date": "2026-12-19",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The price tag is, sadly, very high, which will rule it out for many people, but it’s cheaper than the MSI Claw 8 EX AI+, while offering similar performance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 81,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent handheld performance and features, but very high price and Windows 11 frustrations limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "bgr",
+    "critic": "Adam Doud",
+    "url": "https://www.bgr.com/2300354/oppo-find-x10-pro-max-review/",
+    "date": "2026-10-28",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "Overall, this is a wonderful phone from our friends at Oppo — I enjoy it quite a bit.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Excellent phone with standout battery and cameras, held back by night imaging, high price, and limited availability.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/oppo-find-x10-pro-max-review",
+    "date": "2026-10-26",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "If you can get one, it’s worth the money.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Extremely positive overall, with price, weight, bloatware, and US availability as notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "hardwarezone",
+    "critic": " Liu Hongzuo",
+    "url": "https://www.hardwarezone.com.sg/mobile/smartphones/oppo-find-x10-pro-max-review-display-cameras-software-performance-battery-life-price",
+    "date": "2026-11-07",
+    "rating": null,
+    "score": 93,
+    "scoreSource": "text",
+    "excerpt": "The sum of its parts and the care it has received are why we gave the OPPO Find X10 Pro Max an Editor’s Choice award.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 91,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent cameras, battery, display, and value; only minor AI and ultrawide caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "t3",
+    "critic": "Mike Lowe",
+    "url": "https://www.t3.com/tech/phones/oppo-find-x10-pro-max-review",
+    "date": "2026-10-21",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "If you're seeking a new Android flagship that's best-of-the-best when it comes to cameras, the Oppo Find X10 Pro Max is an astonishing option.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent cameras, battery and performance, but very high price and some display and low-light drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/oppo-find-x10-pro-max-review/",
+    "date": "2026-10-21",
+    "rating": "5/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "The Oppo Find X10 Pro Max is also mighty powerful and lasts ages per charge, though the cost is prohibitive.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent cameras, battery and overall polish, but very high price and limited appeal temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "digit",
+    "critic": "Siddharth Malhotra",
+    "url": "https://www.digit.in/reviews/mobile-phones/oppo-find-x10-pro-max-review-an-ambitious-camera-phone-with-plenty-more-to-offer.html",
+    "date": "2026-11-06",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "Even if photography is just one of your priorities, the rest of the package has plenty to offer, making the Find X10 Pro Max a compelling choice.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 92
+    },
+    "scoreReason": "Excellent cameras, display, performance and battery; high price and a few minor drawbacks temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/nothing-headphone-a-review/",
+    "date": "2026-03-05",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "It keeps most of the Headphone (1) experience, from the distinctive looks to the ergonomic controls, but does so for half the price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Strong value, design, controls and battery, with notable but acceptable sound and ANC compromises.",
+    "scoredFromFullText": true
   }
 ]
