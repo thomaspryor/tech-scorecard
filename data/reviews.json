@@ -43567,5 +43567,110 @@
     },
     "scoreReason": "Strong value, design, controls and battery, with notable but acceptable sound and ANC compromises.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "hasselblad-x2d-ii-100c",
+    "outletId": "amateur-photographer",
+    "critic": "Damien Demolder",
+    "url": "https://amateurphotographer.com/review/hasselblad-x2d-ii-100c-review/",
+    "date": "2025-11-17",
+    "rating": "4/5",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "Well, this isn’t the X3D, so isn’t a completely new camera, but we do have some pretty significant upgrades to make the Hasselblad X2D ll a notably better buy than the original X2D.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 82
+    },
+    "scoreReason": "Outstanding image quality and improved handling, but autofocus, speed, EVF and battery issues temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-luna-ultra",
+    "outletId": "gaming-trend",
+    "critic": "Ron Burke",
+    "url": "https://gamingtrend.com/all/insta360-luna-ultra-review/",
+    "date": "2026-08-26",
+    "rating": null,
+    "score": 95,
+    "scoreSource": "text",
+    "excerpt": "Hands-down, The Insta360 Luna Ultra is amazing.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Overwhelming praise with minor wishlist issues; calls it the best portable handheld camera and only one recommended.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-luna-ultra",
+    "outletId": "notebookcheck",
+    "critic": "Abhinav Fating",
+    "url": "https://www.notebookcheck.net/Insta360-Luna-Ultra-review-Stellar-pocket-camera-with-a-few-caveats.1339428.0.html",
+    "date": "2026-07-11",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "Even so, those shortcomings are overshadowed by the Luna Ultra’s fantastic features and excellent video quality.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Excellent video quality and features outweigh autofocus, durability, and remote battery drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-luna-ultra",
+    "outletId": "digital-camera-world",
+    "critic": "Adam Juniper",
+    "url": "https://www.digitalcameraworld.com/cameras/action-cameras/insta360-luna-ultra-review",
+    "date": "2026-08-25",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Ultimately, any high-end content creator – especially one looking for portability and flexibility – will find the Luna Ultra a near-peerless device.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent performance and innovation, with minor OS quirks, battery concerns, and a high price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-luna-ultra",
+    "outletId": "slashgear",
+    "critic": "Andy Zahn",
+    "url": "https://www.slashgear.com/2201631/insta360-luna-ultra-review-creator-camera-price-release/",
+    "date": "2026-06-25",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "All things considered, the Luna Ultra is a competent, compact, and versatile camera.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 76
+    },
+    "scoreReason": "Powerful, versatile camera with excellent image quality, but autofocus issues and missing features hold it back.",
+    "scoredFromFullText": true
   }
 ]
