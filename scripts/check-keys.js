@@ -51,12 +51,6 @@ const CHECKS = [
     call: () => get(`https://api.scrapingdog.com/account?api_key=${process.env.SCRAPINGDOG_API_KEY}`),
   },
   {
-    name: 'ScrapingBee',
-    kind: 'fallback',
-    env: ['SCRAPINGBEE_API_KEY'],
-    call: () => get(`https://app.scrapingbee.com/api/v1/usage?api_key=${process.env.SCRAPINGBEE_API_KEY}`),
-  },
-  {
     name: 'Bright Data',
     kind: 'fallback',
     env: ['BRIGHTDATA_TOKEN', 'BRIGHTDATA_ZONE'],

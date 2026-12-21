@@ -3,8 +3,9 @@
 // per-service breakers. Each service is used only when its key is in the environment, so a missing key just skips that step:
 //   1. ScrapingDog  (SCRAPINGDOG_API_KEY)               plain request, about 1 credit
 //   2. Bright Data  (BRIGHTDATA_TOKEN, BRIGHTDATA_ZONE) Web Unlocker
-//   3. ScrapingBee  (SCRAPINGBEE_API_KEY)               plain request
-//   4. Internet Archive: the newest saved copy of the page (free, no key)
+//   3. Internet Archive: the newest saved copy of the page (free, no key)
+// ScrapingBee is not used, even when SCRAPINGBEE_API_KEY is set: the plan was cancelled (Broadway Scorecard BRO-8330/BRO-9399,
+// 2026-12), and cloud sessions still hold the key, so a step that only checked for the key kept spending on it there.
 // The caller has already tried a plain request. Everything read this way goes through the same checks as any page:
 // the quote must appear word for word in the text, and the rating, critic and date come from the page's own JSON-LD.
 //
@@ -195,15 +196,6 @@ const TIERS = {
         body: JSON.stringify({ zone: process.env.BRIGHTDATA_ZONE, url, format: 'raw' }),
       }),
   },
-  scrapingbee: {
-    paid: true,
-    key: () => !!process.env.SCRAPINGBEE_API_KEY,
-    get: (url) =>
-      request(
-        'ScrapingBee',
-        `https://app.scrapingbee.com/api/v1/?api_key=${process.env.SCRAPINGBEE_API_KEY}&url=${encodeURIComponent(url)}&render_js=false`,
-      ),
-  },
   archive: {
     paid: false,
     key: () => true,
@@ -220,7 +212,7 @@ const TIERS = {
   },
 };
 
-const ORDER = ['scrapingdog', 'brightdata', 'scrapingbee', 'archive'];
+const ORDER = ['scrapingdog', 'brightdata', 'archive'];
 
 /**
  * Hosts no paid service can read (checked by hand, with the date): asking them costs credits and time for nothing, so only the

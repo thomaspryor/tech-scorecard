@@ -52,12 +52,21 @@ describe('looksBlocked', () => {
 
 describe('fetchLadder', () => {
   it('uses only the services that have a key, in order, and stops at the first real page', async () => {
-    process.env.SCRAPINGBEE_API_KEY = 'k';
+    process.env.BRIGHTDATA_TOKEN = 't';
+    process.env.BRIGHTDATA_ZONE = 'z';
     process.env.SCRAPINGDOG_API_KEY = 'k';
-    const hosts = network({ 'api.scrapingdog.com': 403, 'app.scrapingbee.com': ARTICLE });
+    const hosts = network({ 'api.scrapingdog.com': 403, 'api.brightdata.com': ARTICLE });
     const got = await fetchLadder('https://outlet.example/review');
-    expect(got.source).toBe('scrapingbee');
-    expect(hosts).toEqual(['api.scrapingdog.com', 'app.scrapingbee.com']);
+    expect(got.source).toBe('brightdata');
+    expect(hosts).toEqual(['api.scrapingdog.com', 'api.brightdata.com']);
+  });
+
+  it('never calls ScrapingBee, even with its key set (plan cancelled; cloud sessions still hold the key)', async () => {
+    process.env.SCRAPINGBEE_API_KEY = 'k';
+    const hosts = network({ 'app.scrapingbee.com': ARTICLE, 'archive.org': JSON.stringify({}) });
+    await expect(fetchLadder('https://outlet.example/review')).rejects.toThrow(/no service could read/);
+    expect(hosts).not.toContain('app.scrapingbee.com');
+    expect(usageSummary()).toMatch(/^fetch services this run: 0 paid request/);
   });
 
   it('skips a service whose page is a block page', async () => {
@@ -92,11 +101,12 @@ describe('fetchLadder', () => {
 
   it('sums up a run in one line: paid requests, pages read per service, pages nobody could read', async () => {
     process.env.SCRAPINGDOG_API_KEY = 'k';
-    process.env.SCRAPINGBEE_API_KEY = 'k';
-    network({ 'api.scrapingdog.com': 403, 'app.scrapingbee.com': ARTICLE, 'archive.org': JSON.stringify({}) });
+    process.env.BRIGHTDATA_TOKEN = 't';
+    process.env.BRIGHTDATA_ZONE = 'z';
+    network({ 'api.scrapingdog.com': 403, 'api.brightdata.com': ARTICLE, 'archive.org': JSON.stringify({}) });
     await fetchLadder('https://outlet.example/a');
     expect(usageSummary()).toMatch(
-      /^fetch services this run: 2 paid request\(s\) \(cap 250\); 1 page\(s\) read \(scrapingbee 1\), 0 no service could read; 0 search\(es\)/,
+      /^fetch services this run: 2 paid request\(s\) \(cap 250\); 1 page\(s\) read \(brightdata 1\), 0 no service could read; 0 search\(es\)/,
     );
   });
 
@@ -115,7 +125,8 @@ describe('fetchLadder', () => {
 
   it('stops asking paid services once one says the page does not exist, but still tries the free archive', async () => {
     process.env.SCRAPINGDOG_API_KEY = 'k';
-    process.env.SCRAPINGBEE_API_KEY = 'k';
+    process.env.BRIGHTDATA_TOKEN = 't';
+    process.env.BRIGHTDATA_ZONE = 'z';
     const hosts = network({ 'api.scrapingdog.com': 404, 'archive.org': JSON.stringify({}) });
     await expect(fetchLadder('https://outlet.example/gone')).rejects.toThrow(/HTTP 404/);
     expect(hosts).toEqual(['api.scrapingdog.com', 'archive.org']);

@@ -12,11 +12,11 @@ describe('keyFindings', () => {
   });
 
   it('does not call a key rejected when a proxy in between answered 403', () => {
-    expect(keyFindings({ name: 'ScrapingBee', kind: 'fallback', status: 403 })).toEqual([
-      { level: 'note', text: 'ScrapingBee: could not be checked (HTTP 403).' },
+    expect(keyFindings({ name: 'Bright Data', kind: 'fallback', status: 403 })).toEqual([
+      { level: 'note', text: 'Bright Data: could not be checked (HTTP 403).' },
     ]);
     expect(
-      keyFindings({ name: 'ScrapingBee', kind: 'fallback', status: 403, body: { message: 'Invalid api key' } })[0]
+      keyFindings({ name: 'Bright Data', kind: 'fallback', status: 403, body: { message: 'Invalid token' } })[0]
         .level,
     ).toBe('action');
   });
@@ -35,24 +35,21 @@ describe('keyFindings', () => {
     expect(dog(960)[0].text).toBe(dog(950)[0].text);
     expect(dog(950)[0].detail).toMatch(/50 of 1000 left/);
     expect(dog(1000)[0].text).toMatch(/out of credits/);
-    const bee = keyFindings({
-      name: 'ScrapingBee',
+    // The same numbers on a fallback service are only a note.
+    const fallback = keyFindings({
+      name: 'ScrapingDog',
       kind: 'fallback',
       status: 200,
-      body: { max_api_credit: 250000, used_api_credit: 249000, renewal_subscription_date: '2026-12-05T19:40:36' },
+      body: { requestLimit: 250000, requestUsed: 249000 },
     });
-    expect(bee).toEqual([
-      {
-        level: 'note',
-        text: 'ScrapingBee: under 10% of its credits left.',
-        detail: '1000 of 250000 left (0%). It renews 2026-12-05.',
-      },
+    expect(fallback).toEqual([
+      { level: 'note', text: 'ScrapingDog: under 10% of its credits left.', detail: '1000 of 250000 left (0%).' },
     ]);
   });
 
   it('treats a quota error as owner action only for a service the site depends on', () => {
     expect(keyFindings({ name: 'OpenAI', kind: 'required', status: 429 })[0].level).toBe('action');
-    expect(keyFindings({ name: 'ScrapingBee', kind: 'fallback', status: 429 })[0].level).toBe('note');
+    expect(keyFindings({ name: 'Bright Data', kind: 'fallback', status: 429 })[0].level).toBe('note');
   });
 });
 
@@ -79,11 +76,11 @@ describe('issueBody', () => {
   it('lists action findings as "- " lines and notes apart', () => {
     const body = issueBody('Intro', [
       { level: 'action', text: 'OpenAI: rejected.' },
-      { level: 'note', text: 'ScrapingBee: low.' },
+      { level: 'note', text: 'Bright Data: low.' },
     ]);
     expect(body).toContain('- OpenAI: rejected.');
-    expect(body).not.toContain('- ScrapingBee');
-    expect(body).toContain('  ScrapingBee: low.');
+    expect(body).not.toContain('- Bright Data');
+    expect(body).toContain('  Bright Data: low.');
     const withDetail = issueBody('Intro', [{ level: 'action', text: 'X: low.', detail: '5 of 100 left.' }]);
     expect(withDetail.split('\n').filter((l) => l.startsWith('- '))).toEqual(['- X: low.']);
     expect(withDetail).toContain('  5 of 100 left.');

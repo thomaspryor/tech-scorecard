@@ -59,7 +59,6 @@ jobs:
           # Outlets that refuse a plain request are read through these (scripts/lib/fetch-ladder.js, the same services
           # Broadway Scorecard uses). Optional: a step with no key is skipped, and the Internet Archive needs none.
           SCRAPINGDOG_API_KEY: ${{ secrets.SCRAPINGDOG_API_KEY }}
-          SCRAPINGBEE_API_KEY: ${{ secrets.SCRAPINGBEE_API_KEY }}
           BRIGHTDATA_TOKEN: ${{ secrets.BRIGHTDATA_TOKEN }}
           BRIGHTDATA_ZONE: ${{ secrets.BRIGHTDATA_ZONE }}
           # Passed through the environment, never pasted into the script.

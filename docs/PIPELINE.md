@@ -30,11 +30,11 @@ Lessons from the first 30 products (2026-10-22):
 
 Every script reads review pages through `fetchPage()` (`scripts/lib/page.js`). A plain request goes first; when the outlet
 answers 403/429, a bot wall or an empty shell, the page is read through `scripts/lib/fetch-ladder.js` (run as
-`scripts/fetch-page.js`, which `verify-quotes.py` also calls): ScrapingDog, then Bright Data, then ScrapingBee, then the
+`scripts/fetch-page.js`, which `verify-quotes.py` also calls): ScrapingDog, then Bright Data, then the
 Internet Archive's newest saved copy. These are the services Broadway Scorecard uses (`scripts/lib/scraper.js` there, much
 larger: it also has cookie logins for paywalls and Browserbase, which are not ported). A service with no key in the environment
 is skipped. Keys (repository secrets, the same names Broadway uses): `SCRAPINGDOG_API_KEY`, `BRIGHTDATA_TOKEN` +
-`BRIGHTDATA_ZONE`, `SCRAPINGBEE_API_KEY`; the Internet Archive needs none. At most `PAID_FETCH_CAP` (250) paid requests a run.
+`BRIGHTDATA_ZONE`; the Internet Archive needs none. ScrapingBee is never used, even where its key is set (Broadway cancelled the plan in December 2026). At most `PAID_FETCH_CAP` (250) paid requests a run.
 A page read this way is checked like any other: the quote must be on it word for word. A page that does not exist (404) is
 never sent to a paid service.
 
