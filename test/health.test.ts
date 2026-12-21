@@ -16,8 +16,7 @@ describe('keyFindings', () => {
       { level: 'note', text: 'Bright Data: could not be checked (HTTP 403).' },
     ]);
     expect(
-      keyFindings({ name: 'Bright Data', kind: 'fallback', status: 403, body: { message: 'Invalid token' } })[0]
-        .level,
+      keyFindings({ name: 'Bright Data', kind: 'fallback', status: 403, body: { message: 'Invalid token' } })[0].level,
     ).toBe('action');
   });
 
