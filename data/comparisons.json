@@ -22,14 +22,14 @@
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-11": {
-    "hash": "9bb607abb338078e",
-    "written": "2026-12-13",
-    "whichToGet": "Get the Apple Watch SE 3 for most people. Critics rate them about the same overall, but the SE 3 is slightly ahead on aggregate and won 8 of 13 head-to-head review matchups; CNET and The Verge both favored it. Choose the SE 3 if you want the lower $249 entry price, or the Series 11 if you want the more premium pick with hypertension alerts and Sleep Score.",
+    "hash": "3b9ecc56f2ab2493",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Apple Watch SE 3 for most people. Critics rate these two about the same overall, but the SE 3 edges it, and more outlets scored it higher, with CNET and The Verge calling it the pick for most buyers. Choose the Series 11 if you want the more refined option with praised battery gains and health additions, while the SE 3 suits budget-minded, first-time, and starting-out buyers better.",
     "differences": [
-      "Price: From $249 on SE 3; from $399 on Series 11",
-      "Battery: 46 hours tested on SE 3; up to 24 hours on Series 11",
-      "Sizes: 40mm or 44mm on SE 3; 42mm or 46mm on Series 11",
-      "Chip: Apple S10 on SE 3; Apple S10 on Series 11"
+      "Price: SE 3 from $249; Series 11 from $399",
+      "Battery: SE 3 46 hours tested; Series 11 up to 24 hours",
+      "Sizes: SE 3 40mm or 44mm; Series 11 42mm or 46mm",
+      "Weight: Series 11 30.3g (42mm), 37.8g (46mm); SE 3 weight not listed"
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-12": {
@@ -44,14 +44,14 @@
     ]
   },
   "apple-watch-series-11-vs-apple-watch-series-12": {
-    "hash": "69a8941544eb38bd",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Apple Watch Series 12 if you are choosing new, but Series 11 owners can skip it. Critics rate them the same overall, yet 9 of 14 outlets that reviewed both scored Series 12 higher. Tom's Guide praised the faster chip and heart rate upgrades, while reviewers say the 24-hour battery and design are largely unchanged.",
+    "hash": "4db02ecab49338ab",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Apple Watch Series 12 if you are buying new, but Series 11 owners can mostly skip it. Critics rate them the same overall, though 9 of 14 outlets scored Series 12 higher; Tom's Guide praised its faster S11-series chip and improved heart rate monitoring, while reviewers say the design and 24-hour battery rating are unchanged. If you have a Series 11, the move is small.",
     "differences": [
-      "Critic score: 89 vs 89",
-      "Launch price: $399 vs $399",
-      "Battery life: up to/about 24 hours on both",
-      "46mm GPS price: Series 11 $429; Series 12 $449"
+      "Key differences: both start at $399 and are rated for about 24 hours",
+      "Series 11 chip: Apple S10; Series 12 chip: S11-series",
+      "Series 11 46mm GPS: $429; Series 12 46mm GPS: $449",
+      "Series 11 released 2025-09-19; Series 12 released 2026-09-18"
     ]
   },
   "apple-watch-series-11-vs-pixel-watch-4": {
@@ -88,14 +88,14 @@
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-galaxy-buds-4-pro": {
-    "hash": "6fc24129eb95bd22",
-    "written": "2026-12-08",
-    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall. TechRadar and PCMag praised Bose for class-leading noise cancellation, while Samsung Galaxy Buds4 Pro suits Samsung users who want detailed, balanced sound, strong ANC, and Galaxy-focused features.",
+    "hash": "64e79b52c503ecdc",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Bose QuietComfort Ultra Earbuds (2nd Gen) if you want the pair critics favor overall. TechRadar and PCMag praise Bose for class-leading noise cancellation, while Samsung fits better for Galaxy users who want detailed, balanced sound and Galaxy-focused features.",
     "differences": [
       "Critic score: Bose 91/100, Samsung 86/100",
-      "Price: Bose $299, Samsung $249",
-      "Battery with ANC: Bose up to 6 hours, Samsung up to 6 hours",
-      "Water resistance: Bose IPX4, Samsung IP57"
+      "Price: Bose $299; Samsung $249",
+      "Battery with ANC: Bose up to 6 hours; Samsung up to 6 hours",
+      "Water resistance: Bose IPX4; Samsung IP57"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-sony-wf-1000xm6": {
@@ -143,14 +143,14 @@
     ]
   },
   "dell-xps-16-2026-vs-thinkpad-x1-carbon-gen14": {
-    "hash": "f2f3b63556cec5ee",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Lenovo ThinkPad X1 Carbon Gen 14. Critics favor it overall, 91 to 84, and most shared outlets scored it higher, with PCMag and Tom's Hardware especially positive. Pick the Lenovo for a light business ultraportable with a praised keyboard and repairability, or the Dell if you want a larger 16-inch machine with strong battery life and an OLED option.",
+    "hash": "02fb6ab261d6b88d",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Lenovo ThinkPad X1 Carbon Gen 14 if you want the critics' overall pick. It has the higher average score, 91 to 84, and 6 of 8 outlets that reviewed both favored it; PCMag did. Choose the Dell XPS 16 if you want a larger 16-inch laptop with strong battery life and display praise, while reviewers like Tom's Guide still scored it very highly.",
     "differences": [
       "Critic score: Lenovo 91/100, Dell 84/100",
-      "Starting price: Dell $1,749.99; Lenovo $2,139",
+      "Price: Dell from $1,749.99; Lenovo from $2,139",
       "Weight: Lenovo 2.15 lb; Dell 3.65 lb OLED or 3.85 lb LCD",
-      "Size and battery: Dell 16-inch, 70Whr; Lenovo 14-inch, 58 Wh"
+      "Battery: Dell 70Whr; Lenovo 58 Wh"
     ]
   },
   "dell-xps-16-2026-vs-zenbook-a16-x2": {
@@ -176,25 +176,25 @@
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
-    "hash": "f7ad35f4800d724d",
-    "written": "2026-12-15",
-    "whichToGet": "Get the Samsung Galaxy A57 if you want the one critics favor overall. Reviewers like its polished, slim design and good screen, with SamMobile especially positive. Pick the Samsung Galaxy A37 5G if lower price matters most, or if you just want the essentials at $449, as CNET puts it.",
+    "hash": "5c0d715184edac69",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Samsung Galaxy A57 if you want the one critics favor overall. It has the higher average score, 77 to 74, and SamMobile called it an easy recommendation. Pick the Samsung Galaxy A37 5G if lower price matters more, or if you just want a solid, dependable mid-range phone.",
     "differences": [
-      "Price: Galaxy A37 5G starts at $449; Galaxy A57 starts at $549",
-      "Chip: Galaxy A37 5G uses Exynos 1480; Galaxy A57 uses Exynos 1680",
-      "Ultra-wide camera: 8MP on Galaxy A37 5G; 12MP on Galaxy A57",
-      "Weight: Galaxy A57 is 179 g; Galaxy A37 5G weight not provided"
+      "Critic score: A37 74/100, A57 77/100",
+      "Price: A37 $449, A57 from $549",
+      "Chip: A37 Exynos 1480, A57 Exynos 1680",
+      "Ultra-wide camera: A37 8MP, A57 12MP"
     ]
   },
   "galaxy-a37-vs-galaxy-s26-fe": {
-    "hash": "fadf298b062aae16",
-    "written": "2026-12-11",
-    "whichToGet": "Critics favor the Samsung Galaxy A37 5G overall. It suits shoppers who want the lower $449 starting price, strong battery life, and a dependable mid-range phone. Pick the Samsung Galaxy S26 FE if you want the faster Exynos 2500 and seven years of updates, but value concerns came up often at outlets like Tech Advisor and Engadget.",
+    "hash": "9820042140f9e7e7",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Samsung Galaxy A37 5G if you want the critics' overall pick. It has the higher average score, and 5 of 7 outlets that reviewed both scored it higher, including Engadget and PCMag. Choose the A37 5G for lower-cost basics and battery life, or the Galaxy S26 FE for a big-screen Samsung with seven years of updates and a solid main camera.",
     "differences": [
-      "Price: A37 5G starts at $449; S26 FE starts at $699",
-      "Battery: A37 5G 5,000mAh; S26 FE 4,900mAh",
-      "Chip: A37 5G Exynos 1480; S26 FE Exynos 2500",
-      "Updates: A37 5G six years; S26 FE seven years"
+      "Price: Galaxy A37 5G starts at $449; Galaxy S26 FE starts at $699",
+      "Battery: 5,000mAh on A37 5G; 4,900mAh on S26 FE",
+      "Weight: S26 FE is 193g; no weight listed here for A37 5G",
+      "Updates: A37 5G has six years; S26 FE has 7 years"
     ]
   },
   "galaxy-a57-vs-galaxy-s26-fe": {
@@ -209,14 +209,14 @@
     ]
   },
   "galaxy-buds-4-vs-galaxy-buds-4-pro": {
-    "hash": "dbdb4b4bc12c9eb9",
-    "written": "2026-12-05",
-    "whichToGet": "Get the Samsung Galaxy Buds4 Pro. Critics favor it overall by a wide margin, and TechRadar and Expert Reviews both rated it much higher. Pick the Buds4 Pro if you want stronger ANC, more detailed sound, and a comfortable fit for most people. Pick the Buds4 if you want the open fit, warm bass-heavy sound, and the lower $179 price.",
+    "hash": "866805e2b923a35c",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Samsung Galaxy Buds4 Pro. Critics favor it overall, 86 vs 72, and 6 of 7 outlets that reviewed both scored it higher; TechRadar and Expert Reviews were much stronger on it. Choose Buds4 if you want the open fit and lower $179 price with warm, bass-heavy sound. Choose Buds4 Pro if you want stronger ANC, more detailed sound, and a comfortable fit for most people.",
     "differences": [
-      "Critic score: Buds4 72/100, Buds4 Pro 86/100",
-      "Price: $179 vs $249",
-      "Battery with ANC: 5 hours vs up to 6 hours",
-      "Water resistance: IP54 vs IP57"
+      "Price: Buds4 $179; Buds4 Pro $249",
+      "Battery with ANC: Buds4 5 hours; Buds4 Pro up to 6 hours",
+      "Case battery: Buds4 30 hours total; Buds4 Pro 26 hours total",
+      "Critic score: Buds4 72/100; Buds4 Pro 86/100"
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-fe": {
@@ -418,14 +418,14 @@
     ]
   },
   "insta360-luna-ultra-vs-insta360-x6": {
-    "hash": "2975702c90774ecf",
-    "written": "2026-12-16",
-    "whichToGet": "Get either on overall critical score. They are tied at 91, though 5 of 8 shared outlets scored the Luna Ultra higher and 3 favored the X6. Choose Luna Ultra if you want a versatile vlogging and creator camera with a detachable display, as PCMag and Tom's Guide praised. Choose X6 if you want top-tier 360 image quality and low-light performance.",
+    "hash": "ab518a51bd2d44fa",
+    "written": "2026-12-21",
+    "whichToGet": "Critics rate them about the same overall, with a slight edge to the Insta360 X6 on score, while more of the outlets that reviewed both scored the Luna Ultra higher. Get the Luna Ultra if you want a versatile gimbal camera with strong video quality, 8K capture, and a detachable display for remote framing and control, as PCMag and Tom's Guide praised. Get the X6 if you want top-tier consumer 360 image quality, improved low-light performance, and a smaller body, as TechRadar noted.",
     "differences": [
-      "Price: Luna Ultra $769.99; X6 $699.99",
-      "Release: Luna Ultra 2026-06-10; X6 2026-08-12",
-      "8K video: Luna Ultra 8K/30fps; X6 8K/50 fps",
-      "Storage: both 47GB internal, expandable via microSD"
+      "Critic score: Luna Ultra 90/100; X6 91/100",
+      "Price: Luna Ultra from $769.99; X6 from $699.99",
+      "8K video: Luna Ultra up to 8K/30fps; X6 up to 8K at 50 fps",
+      "Storage: both have 47GB internal storage, expandable via microSD"
     ]
   },
   "ipad-air-m4-vs-ipad-mini-8th-gen": {
@@ -638,11 +638,11 @@
     ]
   },
   "macbook-pro-14-m5-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "99575bcd31717fd1",
-    "written": "2026-12-08",
-    "whichToGet": "Get the MacBook Pro 14-inch (M5) if you want the lower-priced pick with praised GPU, SSD, and battery life. Get the MacBook Pro with PROLED XDR Display if you want the standout screen and a lighter chassis, especially for creative work, as PCMag says. Critics rate them about the same overall, with the split review count nearly even.",
+    "hash": "d61b77d1ff924fed",
+    "written": "2026-12-21",
+    "whichToGet": "Get the MacBook Pro 14-inch (M5) for most shoppers. Critics rate these two close overall, but in head-to-head reviews the M5 was scored higher by more outlets, and The Verge called it a strong pick for upgraders on older laptops. Pick the PROLED XDR model if you want the new tandem OLED screen and slimmer, lighter design, as PCMag especially recommends it for creators.",
     "differences": [
-      "Price: From $1,599 vs From $2899",
+      "Price: from $1,599 vs from $2899",
       "Weight: 3.4 lb vs 14-inch from 3.0 lb",
       "Battery: up to 24 hours video streaming vs battery gains praised",
       "Wireless: Wi-Fi 6E, Bluetooth 5.3 vs Wi‑Fi 7, Bluetooth 6"
@@ -671,14 +671,14 @@
     ]
   },
   "motorola-razr-ultra-2026-vs-razr-2026": {
-    "hash": "36e36763fab10ec0",
-    "written": "2026-12-15",
-    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 76, and 7 of 9 outlets that reviewed both picked it higher, including CNET and Android Authority. Choose it if you want the lower-priced flip phone with a useful cover screen and solid battery life; choose the Motorola Razr Ultra (2026) if you want stronger performance, a larger 5,000mAh battery, and critics' praised 4-inch cover screen.",
+    "hash": "3e773fad12dcd624",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 76, and 7 of 9 outlets that reviewed both scored it higher, with Android Authority and CNET among them. Pick the Razr if you want the lower-priced flip phone with good design, cover screen, and battery life; pick the Razr Ultra if you want the more premium option with stronger performance and a larger battery.",
     "differences": [
       "Price: Razr Ultra $1,499.99; Razr $799.99",
-      "Battery: 5,000mAh vs 4,800 mAh",
-      "Weight: 7.02 oz (about 199 g) vs 188 g",
-      "Cover display: 4-inch vs 3.6-inch"
+      "Battery: 5,000mAh on Razr Ultra; 4,800mAh on Razr",
+      "Weight: Razr Ultra 199 g; Razr 188 g",
+      "Main display: 7-inch on Razr Ultra; 6.9-inch on Razr"
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-acer-predator-atlas-8": {
@@ -946,14 +946,14 @@
     ]
   },
   "sony-wf-1000xm6-vs-galaxy-buds-4-pro": {
-    "hash": "62bc5bccce8bb944",
-    "written": "2026-12-05",
-    "whichToGet": "Get the Sony WF-1000XM6 if you want the critics' overall pick. It has the higher average score, 90 to 86, and 9 of 13 outlets that reviewed both scored it higher, including CNET and What Hi-Fi?. Pick the Samsung Galaxy Buds4 Pro if you want the lower $249 price and are a Samsung user who will benefit from its Galaxy-focused features.",
+    "hash": "e6df3a5cc283c9ce",
+    "written": "2026-12-21",
+    "whichToGet": "Get the Sony WF-1000XM6 overall. Critics rate it higher, 90 vs 86, and 9 of 13 outlets that reviewed both scored Sony higher; CNET and What Hi-Fi? were especially strong on its all-round performance. Pick the Samsung Galaxy Buds4 Pro if you want the lower $249 price and a comfortable fit with rich Galaxy-phone features.",
     "differences": [
       "Critic score: Sony 90/100, Samsung 86/100",
       "Price: Sony $329.99; Samsung $249",
       "Battery with ANC: Sony up to 8 hours; Samsung up to 6 hours",
-      "Battery with case: Sony about 24 hours; Samsung 26 hours"
+      "Total with case: Sony about 24 hours; Samsung 26 hours"
     ]
   },
   "sony-wh-1000xm6-vs-bose-qc-ultra-headphones-2": {
