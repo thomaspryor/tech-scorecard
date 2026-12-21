@@ -18,10 +18,14 @@ const CONCURRENCY = 8;
 const MAX_LISTED = 40;
 /** A multi-page review (GSMArena splits into up to 9 pages, verdict last) is read this many pages past the first. */
 const MAX_EXTRA_PAGES = 8;
+/** Pauses before asking again after a 429. */
+const RETRY_429_MS = [3000, 8000];
+/** Past a review's last page GSMArena answers 200 with a page shell of about 2,000 characters (real pages have 5,000 or more). */
+const SHELL_LENGTH = 2500;
 const limit = Number((process.argv.find((a) => a.startsWith('--limit=')) || '').split('=')[1] || Infinity);
 
-/** A plain request: status and body, never throws. @param {string} url @returns {Promise<{status: number, html: string}>} */
-const plain = (url) =>
+/** One plain request: status and body, never throws. @param {string} url @returns {Promise<{status: number, html: string}>} */
+const request = (url) =>
   new Promise((resolve) =>
     execFile(
       'curl',
@@ -35,24 +39,51 @@ const plain = (url) =>
     ),
   );
 
+/** A plain request, tried again after a pause when the site says there were too many (GSMArena, 429). @param {string} url */
+async function patient(url) {
+  let res = await request(url);
+  for (const wait of RETRY_429_MS) {
+    if (res.status !== 429) break;
+    await new Promise((done) => setTimeout(done, wait));
+    res = await request(url);
+  }
+  return res;
+}
+
+/** The GSMArena request in progress: it refuses several at once, so its pages are read one at a time. @type {Promise<unknown>} */
+let gsmarena = Promise.resolve();
+/** @param {string} url @returns {ReturnType<typeof patient>} */
+function plain(url) {
+  if (!/gsmarena\.com/.test(url)) return patient(url);
+  const mine = gsmarena.then(() => patient(url));
+  gsmarena = mine;
+  return mine;
+}
+
 /** @param {{url: string, excerpt: string}} r */
 async function check(r) {
   const first = await plain(r.url);
   const blocked = looksBlocked(first.html);
   let text = pageText(first.html);
   let quoteFound = containsQuote(text, r.excerpt);
+  let incomplete = false;
   // Reviews split over several pages (GSMArena): the quote may be on a later one.
   for (const extra of quoteFound || blocked ? [] : reviewPages(r.url).slice(1, 1 + MAX_EXTRA_PAGES)) {
     const next = await plain(extra);
-    if (next.status !== 200) break;
+    if (next.status === 404 || next.status === 410) break;
+    if (next.status !== 200 || looksBlocked(next.html)) {
+      incomplete = true;
+      continue;
+    }
     const t = pageText(next.html);
+    if (t.length < SHELL_LENGTH) break;
     text += ` ${t}`;
     if (containsQuote(t, r.excerpt)) {
       quoteFound = true;
       break;
     }
   }
-  return storedVerdict({ status: first.status, blocked, textLength: text.length, quoteFound });
+  return storedVerdict({ status: first.status, blocked, textLength: text.length, quoteFound, incomplete });
 }
 
 async function main() {

@@ -1108,7 +1108,8 @@ async function findBackfill(problems) {
           known: products
             .filter((p) => p.category === category || p.art.kind === ART_KIND[category])
             .map((p) => p.name),
-          rejected: backfill.rejectedIds(rejected).slice(-30),
+          // All of them: the file is sorted by name, so a cut-off list hid every LG TV and they were offered again each run.
+          rejected: backfill.rejectedIds(rejected),
         }),
         { search: true, timeoutMs: GEMINI_TIMEOUT_MS },
       );
@@ -1121,9 +1122,17 @@ async function findBackfill(problems) {
     let added = 0;
     let examined = 0;
     let stopped = false;
+    let capped = false;
     for (const raw of found) {
-      if (made.length >= maxAdd || attempts >= backfill.MAX_ATTEMPTS || checked >= backfill.MAX_CHECKED || !inBudget())
+      if (
+        made.length >= maxAdd ||
+        attempts >= backfill.MAX_ATTEMPTS ||
+        checked >= backfill.MAX_CHECKED ||
+        !inBudget()
+      ) {
+        capped = true;
         break;
+      }
       const { c, id, dup } = siteCandidate(raw, now().products);
       if (dup) {
         console.log(`backfill candidate ${c.name}: already on the site as ${dup.id}`);
@@ -1164,8 +1173,9 @@ async function findBackfill(problems) {
       if (!forced && still?.category !== category) break;
     }
     if (stopped) break;
-    // A category the caps cut off before any candidate was looked at says nothing about it.
-    if (examined > 0 || found.length === 0) bstate = backfill.noteCategory(bstate, category, added, TODAY);
+    // A category the caps cut off before any candidate was looked at says nothing about it. One whose candidates are
+    // all on the site or rejected before is an empty run: uncounted, it would never rest and would hold up the others.
+    if (examined > 0 || !capped) bstate = backfill.noteCategory(bstate, category, added, TODAY);
   }
   console.log(`backfill: ${made.length} product(s) added, ${attempts} built, ${checked} checked`);
   return { made, state: bstate };
