@@ -81,6 +81,22 @@ function sourceCopyViolations(file, root = process.cwd()) {
   return hits;
 }
 
+// A rating on the 5, 10 or 100 scale ("9/10", "4.5 / 5", "7 out of 10"). Card copy never quotes one (ported from Broadway
+// Scorecard BRO-9472): the card is model-written and nothing checks a number in it against the stored reviews, so "Scores run
+// from 6/10 to 4.5/5" was wrong as soon as a lower review arrived, and an "iFixit 9/10" had no review behind it at all. The
+// published ratings are on the review cards, each linked to its source. "5G", "1/2-inch" and "24/7" do not match.
+const RATING_NUMBER = /\b\d+(?:\.\d+)?\s*\/\s*(?:5|10|100)\b|\b\d+(?:\.\d+)?\s+out of\s+(?:5|10|100)\b/i;
+
+/**
+ * Why a piece of product card copy breaks the rules: the voice rules plus no quoted ratings. Null when it is fine.
+ * @param {string} text
+ * @returns {string | null}
+ */
+function cardCopyProblem(text) {
+  const m = text.match(RATING_NUMBER);
+  return copyProblem(text) ?? (m ? `quotes a rating ("${m[0]}"); describe the verdict in words` : null);
+}
+
 /**
  * "productId.field: problem: text" for the written copy in products.json (criticsTake, loved, gripes).
  * @param {Pick<import('../../src/lib/data-types').Product, 'id' | 'criticsTake' | 'loved' | 'gripes'>[]} products
@@ -94,8 +110,8 @@ function productCopyViolations(products) {
       ...(Array.isArray(p.loved) ? p.loved : []).map((s, i) => [`loved[${i}]`, s]),
       ...(Array.isArray(p.gripes) ? p.gripes : []).map((s, i) => [`gripes[${i}]`, s]),
     ]
-      .filter(([, text]) => typeof text === 'string' && copyProblem(text))
-      .map(([field, text]) => `${p.id}.${field}: ${copyProblem(text)}: ${text.slice(0, 90)}`),
+      .filter(([, text]) => typeof text === 'string' && cardCopyProblem(text))
+      .map(([field, text]) => `${p.id}.${field}: ${cardCopyProblem(text)}: ${text.slice(0, 90)}`),
   );
 }
 
@@ -107,4 +123,4 @@ function listTsFiles(dir) {
     .map((f) => path.join(dir, f));
 }
 
-module.exports = { copyProblem, sourceCopyViolations, productCopyViolations, listTsFiles };
+module.exports = { copyProblem, cardCopyProblem, sourceCopyViolations, productCopyViolations, listTsFiles };
