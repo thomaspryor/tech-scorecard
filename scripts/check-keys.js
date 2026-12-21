@@ -99,7 +99,7 @@ async function main() {
   fs.writeFileSync(
     path.join(OUT, 'keys.md'),
     issueBody(
-      `The weekly key check on ${new Date().toISOString().slice(0, 10)} found something only the owner can fix.`,
+      `The weekly key check on ${new Date().toISOString().slice(0, 10)} found something that needs attention.`,
       findings,
     ),
   );
