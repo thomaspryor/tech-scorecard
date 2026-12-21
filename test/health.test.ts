@@ -84,6 +84,8 @@ describe('storedVerdict', () => {
     expect(storedVerdict({ ...base, status: 403, quoteFound: false })).toBe('unknown');
     expect(storedVerdict({ ...base, blocked: true, quoteFound: false })).toBe('unknown');
     expect(storedVerdict({ ...base, textLength: 1200, quoteFound: false })).toBe('unknown');
+    expect(storedVerdict({ ...base, quoteFound: false, incomplete: true })).toBe('unknown');
+    expect(storedVerdict({ ...base, incomplete: true })).toBe('ok');
     expect(storedVerdict({ ...base, status: 0 })).toBe('unknown');
   });
 });

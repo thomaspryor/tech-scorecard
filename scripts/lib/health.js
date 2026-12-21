@@ -103,13 +103,15 @@ function creditsOf(name, body) {
 /**
  * What re-reading a stored review found. Only a page that is plainly gone (404/410) or a full page that no longer carries the
  * quote is a finding; a page that refuses a plain request is not (the daily pipeline reads those through the paid services).
- * @param {{status: number, blocked: boolean, textLength: number, quoteFound: boolean}} r
+ * @param {{status: number, blocked: boolean, textLength: number, quoteFound: boolean, incomplete?: boolean}} r
  * @returns {'gone' | 'quote-missing' | 'unknown' | 'ok'}
  */
-function storedVerdict({ status, blocked, textLength, quoteFound }) {
+function storedVerdict({ status, blocked, textLength, quoteFound, incomplete = false }) {
   if (status === 404 || status === 410) return 'gone';
   if (status < 200 || status >= 300 || blocked) return 'unknown';
   if (quoteFound) return 'ok';
+  // A later page of a multi-page review refused the request: the quote may be on it.
+  if (incomplete) return 'unknown';
   // A short page is a teaser or a script shell, not proof the quote went away.
   return textLength >= 3000 ? 'quote-missing' : 'unknown';
 }
