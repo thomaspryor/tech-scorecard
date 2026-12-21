@@ -30,11 +30,11 @@ Lessons from the first 30 products (2026-10-22):
 
 Every script reads review pages through `fetchPage()` (`scripts/lib/page.js`). A plain request goes first; when the outlet
 answers 403/429, a bot wall or an empty shell, the page is read through `scripts/lib/fetch-ladder.js` (run as
-`scripts/fetch-page.js`, which `verify-quotes.py` also calls): ScrapingDog, then Bright Data, then ScrapingBee, then the
+`scripts/fetch-page.js`, which `verify-quotes.py` also calls): ScrapingDog, then Bright Data, then the
 Internet Archive's newest saved copy. These are the services Broadway Scorecard uses (`scripts/lib/scraper.js` there, much
 larger: it also has cookie logins for paywalls and Browserbase, which are not ported). A service with no key in the environment
 is skipped. Keys (repository secrets, the same names Broadway uses): `SCRAPINGDOG_API_KEY`, `BRIGHTDATA_TOKEN` +
-`BRIGHTDATA_ZONE`, `SCRAPINGBEE_API_KEY`; the Internet Archive needs none. At most `PAID_FETCH_CAP` (250) paid requests a run.
+`BRIGHTDATA_ZONE`; the Internet Archive needs none. ScrapingBee is never used, even where its key is set (Broadway cancelled the plan in December 2026). At most `PAID_FETCH_CAP` (250) paid requests a run.
 A page read this way is checked like any other: the quote must be on it word for word. A page that does not exist (404) is
 never sent to a paid service.
 
@@ -64,7 +64,9 @@ never sent to a paid service.
    writing anything: on 2026-11-21 it found the stored review on 71-81% of 48 major-outlet checks across 8 categories (three runs; Google's answers vary), with no page of another product kept. A page already on the site is skipped; a page judged not a review of the
    product (or dated outside its launch window) is listed in `data/refresh-rejected.json` and not sent to the
    model again for 30 days. Every candidate page, from a feed or from search, is read by the script itself: rating, critic and date come from the page's JSON-LD, and the quote must
-   appear word for word in the page text. Only outlets in `data/outlets.json` are accepted. It also looks
+   appear word for word in the page text. A quote the page carries on past (a comma, or a lowercase word, right after it) is completed through
+   the page's own words to the end of the sentence if that stays within 45 words, and skipped as "excerpt stops mid-sentence" if not
+   (`wholeSentence` in `scripts/lib/page.js`, ported idea from Broadway BRO-9684). Only outlets in `data/outlets.json` are accepted. It also looks
    for launches from the last 45 days (the log lists every name the launch search gave and why any was skipped; gadgets that 2+ outlets reviewed in the feed
    headlines are named to it outright, `repeatedLeads` in `scripts/lib/feeds.js`; "wearable" is
    described to it as covering glasses, headsets, rings, AI pins, pendants, charms and trackers) and adds one only when 3 or more reviews pass these checks (it shows without a critic score until it has 5)
@@ -149,7 +151,7 @@ Each review object (exact keys):
 ## Product object (exact keys)
 
 {"id","slug" (same as id),"name","brand","category": one of "phone", "foldable", "tablet", "laptop", "headphones", "watch", "console", "wearable", "earbuds", "tv", "camera", "e-reader", "handheld","releaseDate":"YYYY-MM-DD" (US on-sale date),"launchPrice": number (USD base model),"officialUrl": manufacturer product page you opened,
-"criticsTake": 2-3 plain sentences summarizing the critical consensus (no em dashes, no "not X but Y", no hype words),
+"criticsTake": 2-3 plain sentences summarizing the critical consensus (no em dashes, no "not X but Y", no hype words, no quoted ratings such as "8/10"),
 "loved": 3-4 short strings, "gripes": 3-5 short strings (things several reviewers said),
 "specs": [{"label","value"}] 7-9 items: the 7-9 specs a buyer of this category cares about (e.g. laptop: Display, Chip, Memory, Storage, Battery life, Weight, Ports, Price),
 "art": {"kind": same as category ("ereader" for "e-reader"; use "foldable" for book folds, "flip" for clamshells, "earbuds" for in-ear audio, "glasses" for smart glasses, "headset" for VR/AR headsets), "body": "<hex of a real launch color>", "accent": "<hex screen color>", "backdrop": ["<very light hex>", "<light hex>"]}}

@@ -699,7 +699,7 @@
     "releaseDate": "2025-10-22",
     "launchPrice": 3499,
     "officialUrl": "https://www.apple.com/apple-vision-pro/",
-    "criticsTake": "Critics see the M5 refresh as a better version of the same headset. The faster chip, sharper rendering and the bundled Dual Knit Band make it steadier and more comfortable to wear, but the price, the weight and the thin app library keep it a niche product. Scores range from 6/10 at The Verge to 4.5/5 at TechRadar, and Engadget calls it better suited to developers than consumers.",
+    "criticsTake": "Critics see the M5 refresh as a better version of the same headset. The faster chip, sharper rendering and the bundled Dual Knit Band make it steadier and more comfortable to wear, but the price, the weight and the thin app library keep it a niche product. Engadget calls it better suited to developers than consumers.",
     "loved": [
       "Dual Knit Band balances the weight and is more comfortable",
       "M5 chip keeps performance steady with many windows open",
@@ -777,7 +777,7 @@
     "releaseDate": "2025-09-19",
     "launchPrice": 399,
     "officialUrl": "https://www.apple.com/apple-watch-series-11/",
-    "criticsTake": "Critics call the Series 11 a refinement of an already excellent smartwatch. Longer battery life (up to 24 hours), a tougher Ion-X screen, 5G and hypertension alerts earn praise, and Wired and CNET both score it 9/10. Several reviewers, including Macworld, T3 and Digital Trends, say Series 10 owners can skip it and that the cheaper SE 3 suits many buyers.",
+    "criticsTake": "Critics call the Series 11 a refinement of an already excellent smartwatch. Longer battery life (up to 24 hours), a tougher Ion-X screen, 5G and hypertension alerts earn praise. Several reviewers, including Macworld, T3 and Digital Trends, say Series 10 owners can skip it and that the cheaper SE 3 suits many buyers.",
     "loved": [
       "Battery life now rated up to 24 hours",
       "Tougher Ion-X glass, twice as scratch resistant",
@@ -2180,7 +2180,7 @@
     "releaseDate": "2025-09-30",
     "launchPrice": 799,
     "officialUrl": "https://www.meta.com/ai-glasses/meta-ray-ban-display/",
-    "criticsTake": "Critics agree the Neural Band wristband and the bright, readable in-lens display are the standout parts, and several call these the most advanced smart glasses available. Reviewers also found the frames heavy and chunky, the app selection thin and tied to Meta's ecosystem, and battery life short. Scores run from 5/10 at The Verge to 7/10 at CNET, and most reviewers advise the cheaper display-free Ray-Ban Meta unless you want to be an early adopter.",
+    "criticsTake": "Critics agree the Neural Band wristband and the bright, readable in-lens display are the standout parts, and several call these the most advanced smart glasses available. Reviewers also found the frames heavy and chunky, the app selection thin and tied to Meta's ecosystem, and battery life short. Most reviewers advise the cheaper display-free Ray-Ban Meta unless you want to be an early adopter.",
     "loved": [
       "Neural Band gestures are accurate and easy to learn",
       "Bright, sharp full-color display in the right lens",
@@ -3883,7 +3883,7 @@
     "releaseDate": "2026-09-17",
     "launchPrice": 1059,
     "officialUrl": "https://store.steampowered.com/hardware/steamframe",
-    "criticsTake": "Critics praise the Steam Frame for its light, comfortable build and for wireless PC streaming through the included 6GHz dongle, and several call it the best PC VR headset available. The price, one to two hours of battery life, monochrome passthrough and unfinished standalone software hold it back. Scores run from 5/10 at The Verge to 4/5 at Tom's Hardware and Club386, and many reviewers point to the much cheaper Quest 3.",
+    "criticsTake": "Critics praise the Steam Frame for its light, comfortable build and for wireless PC streaming through the included 6GHz dongle, and several call it the best PC VR headset available. The price, one to two hours of battery life, monochrome passthrough and unfinished standalone software hold it back. Many reviewers point to the much cheaper Quest 3.",
     "loved": [
       "Light and comfortable at about 440 g",
       "Reliable wireless PC streaming with the bundled dongle",
@@ -4035,7 +4035,7 @@
     "releaseDate": "2026-08-28",
     "launchPrice": 1099.99,
     "officialUrl": "https://www.garmin.com/en-US/p/1962767/",
-    "criticsTake": "Critics call the Fenix 9 Pro Garmin's best outdoor watch, praising the all-titanium case, brighter AMOLED screen, accurate GPS and faster maps. Most treat it as an incremental update over the Fenix 8 Pro and advise owners of that model to skip it. Scores run from 7.7/10 at RunMorph to 5/5 at TechRadar, with price and GPS battery life as the common complaints.",
+    "criticsTake": "Critics call the Fenix 9 Pro Garmin's best outdoor watch, praising the all-titanium case, brighter AMOLED screen, accurate GPS and faster maps. Most treat it as an incremental update over the Fenix 8 Pro and advise owners of that model to skip it. Price and GPS battery life are the common complaints.",
     "loved": [
       "All-titanium case with sapphire lens",
       "Brighter AMOLED display, up to 3,000 nits",
@@ -5034,7 +5034,7 @@
     "releaseDate": "2026-03-24",
     "launchPrice": 2139,
     "officialUrl": "https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-14-inch-intel/len101t0159",
-    "criticsTake": "Reviewers call the Gen 14 one of the best business ultraportables. The redesigned Space Frame chassis weighs about 2.15 pounds, the keyboard is praised, and the OLED option is a highlight, with repairability that earned a 9/10 iFixit score. The main complaints are the price, soldered RAM and modest integrated graphics.",
+    "criticsTake": "Reviewers call the Gen 14 one of the best business ultraportables. The redesigned Space Frame chassis weighs about 2.15 pounds, the keyboard is praised, and the OLED option is a highlight. The main complaints are the price, soldered RAM and modest integrated graphics.",
     "loved": [
       "Ultralight 2.15 lb Space Frame chassis",
       "Best-in-class keyboard and trackpad",
@@ -5190,7 +5190,7 @@
     "releaseDate": "2026-07-24",
     "launchPrice": 199.99,
     "officialUrl": "https://www.garmin.com/en-US/newsroom/press-release/wearables-health/meet-cirqa-smart-band-the-screen-free-health-and-fitness-tracker-from-garmin/",
-    "criticsTake": "Critics like the Cirqa as a comfortable screenless tracker with long battery life and Garmin's reliable health data, and it needs no subscription. Reviewers rate it best for people already in the Garmin ecosystem. Scores run from 7.4/10 at Engadget to 4.5/5 at TechRadar, with price and paywalled coaching as the common complaints.",
+    "criticsTake": "Critics like the Cirqa as a comfortable screenless tracker with long battery life and Garmin's reliable health data, and it needs no subscription. Reviewers rate it best for people already in the Garmin ecosystem. Price and paywalled coaching are the common complaints.",
     "loved": [
       "Battery life of about a week or more",
       "Comfortable, discreet screenless design",

@@ -9,7 +9,6 @@ const dirs: string[] = [];
 const env = {
   ...process.env,
   SCRAPINGDOG_API_KEY: '',
-  SCRAPINGBEE_API_KEY: '',
   BRIGHTDATA_TOKEN: '',
   BRIGHTDATA_ZONE: '',
   NO_FETCH_LADDER: '1',

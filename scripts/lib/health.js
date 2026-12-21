@@ -14,7 +14,7 @@ const LOW_SHARE = 0.1;
 
 /**
  * What a key check's answer means. `kind` says what the service is for: `required` (OpenAI and Gemini score every review; ScrapingDog
- * runs the outlet search and is the first page reader) or `fallback` (Bright Data and ScrapingBee only read pages the others could not).
+ * runs the outlet search and is the first page reader) or `fallback` (Bright Data only reads pages the others could not).
  * @param {object} o
  * @param {string} o.name
  * @param {'required' | 'fallback'} o.kind
@@ -44,18 +44,17 @@ function keyFindings({ name, kind, status, body }) {
   if (credits) {
     const left = credits.max - credits.used;
     const share = credits.max > 0 ? left / credits.max : 1;
-    const renews = credits.renews ? ` It renews ${credits.renews}.` : '';
     if (left <= 0)
       out.push({
         level: kind === 'required' ? 'action' : 'note',
         text: `${name}: out of credits.`,
-        detail: `${credits.used} of ${credits.max} used.${renews}`,
+        detail: `${credits.used} of ${credits.max} used.`,
       });
     else if (share < LOW_SHARE)
       out.push({
         level: kind === 'required' ? 'action' : 'note',
         text: `${name}: under ${Math.round(LOW_SHARE * 100)}% of its credits left.`,
-        detail: `${left} of ${credits.max} left (${Math.round(share * 100)}%).${renews}`,
+        detail: `${left} of ${credits.max} left (${Math.round(share * 100)}%).`,
       });
   }
   if (name === 'Bright Data' && (body?.plan?.disable || body?.disable))
@@ -64,22 +63,40 @@ function keyFindings({ name, kind, status, body }) {
 }
 
 /**
+ * Whether the model the pipeline calls is still offered, read from the model list the key check already fetches (ported idea from
+ * Broadway Scorecard's provider retirement audit, BRO-9426). A retired model makes every scoring call fail, and the refresh then
+ * drops each new review as unscored, which reads like a quiet day rather than an outage. A list that cannot be read, or that
+ * has more pages than were fetched, proves nothing and gives no finding.
+ * @param {'OpenAI' | 'Gemini'} name
+ * @param {any} body the parsed model list
+ * @param {string} model
+ * @returns {Finding[]}
+ */
+function modelFindings(name, body, model) {
+  /** @type {string[] | null} */
+  let ids = null;
+  if (name === 'OpenAI' && Array.isArray(body?.data)) ids = body.data.map((/** @type {{id?: string}} */ m) => m?.id);
+  if (name === 'Gemini' && Array.isArray(body?.models) && !body.nextPageToken)
+    ids = body.models.map((/** @type {{name?: string}} */ m) => String(m?.name || '').replace(/^models\//, ''));
+  if (!ids || !ids.length || ids.includes(model)) return [];
+  return [
+    {
+      level: 'action',
+      text: `${name}: the model the pipeline uses (${model}) is no longer offered. A session picks its current replacement in scripts/lib/models.js.`,
+    },
+  ];
+}
+
+/**
  * Credits used and available, for the services that report them.
  * @param {string} name
  * @param {any} body
- * @returns {{used: number, max: number, renews?: string} | null}
+ * @returns {{used: number, max: number} | null}
  */
 function creditsOf(name, body) {
   if (!body) return null;
   if (name === 'ScrapingDog' && Number.isFinite(body.requestLimit) && Number.isFinite(body.requestUsed))
     return { used: body.requestUsed, max: body.requestLimit };
-  if (name === 'ScrapingBee' && Number.isFinite(body.max_api_credit) && Number.isFinite(body.used_api_credit))
-    return {
-      used: body.used_api_credit,
-      max: body.max_api_credit,
-      renews:
-        typeof body.renewal_subscription_date === 'string' ? body.renewal_subscription_date.slice(0, 10) : undefined,
-    };
   return null;
 }
 
@@ -119,4 +136,4 @@ function issueBody(intro, findings) {
   ].join('\n');
 }
 
-module.exports = { keyFindings, creditsOf, storedVerdict, issueBody, LOW_SHARE };
+module.exports = { keyFindings, modelFindings, creditsOf, storedVerdict, issueBody, LOW_SHARE };

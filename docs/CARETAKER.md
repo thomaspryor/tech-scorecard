@@ -95,13 +95,16 @@ every category has 15. It should add something most days, so a quiet week means 
 ## 6. A key or account that needs attention
 
 `health.yml` ("Health checks") runs `scripts/check-keys.js` every Monday and keeps one issue labelled `keys-need-attention` open while
-something needs the owner. It lists only what the owner alone can fix: a rejected key, or OpenAI, Gemini or ScrapingDog over quota or
-under 10% of its credits. A fallback page reader (ScrapingBee, Bright Data) running low is a note in the run log, never an issue: the
+something needs the owner. It lists a rejected key, OpenAI, Gemini or ScrapingDog over quota or under 10% of its credits (the owner's to fix), and a
+scoring model the provider no longer offers (yours to fix, step 1). A fallback page reader (Bright Data) running low is a note in the run log, never an issue: the
 others read the page.
 
 1. Re-run the check (`workflow_dispatch` on `health.yml`) if the issue is more than a day old; a passing run closes the issue itself.
+   A model that is "no longer offered" is yours to fix, not the owner's: set the provider's current equivalent in
+   `scripts/lib/models.js`, run `node scripts/score-reviews.js --dry-run --only=<a recent product id>` to see both models answer,
+   land it, then re-run the check.
 2. A key that is "not set in the repository secrets" means the workflow never received it: the owner adds it under the
-   repository's Actions secrets (same names as Broadway Scorecard's: `SCRAPINGDOG_API_KEY`, `SCRAPINGBEE_API_KEY`,
+   repository's Actions secrets (same names as Broadway Scorecard's: `SCRAPINGDOG_API_KEY`,
    `BRIGHTDATA_TOKEN`, `BRIGHTDATA_ZONE`). Without ScrapingDog the refresh falls back to Gemini for every URL.
 3. If it still fails, end with `ACTION NEEDED FROM YOU:` and one sentence naming the service and what to do (for example "ScrapingDog
    has 4% of its monthly credits left; renew or upgrade the plan before it runs out on <date>").

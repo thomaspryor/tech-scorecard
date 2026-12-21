@@ -118,20 +118,24 @@ This is a scheduled run with no human watching. Never call send_later, create_tr
 
 ## Port log
 
-Last reviewed through: 2026-12-14 (Broadwayscore main `7784c2ee6`).
+Last reviewed through: 2026-12-21 (Broadwayscore main `739cf0f81`).
 
-| Date       | Broadway change                                     | Tech Scorecard change                                                                          |
-| ---------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| 2026-10-22 | security headers on every response                  | `vercel.json`: enforced CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy     |
-| 2026-10-22 | BRO-5968 pages over Googlebot's 2MB fetch limit     | `postbuild` page-size guard: warn above 1MB, fail above 1.8MB                                  |
-| 2026-10-22 | BRO-4575, BRO-4949 header/footer overflow on phones | header fits one row from 320px; header links 44px tall                                         |
-| 2026-10-22 | BRO-5812 copy voice rules and guard                 | `test/copy-voice.test.ts` checks src/ strings and products.json copy                           |
-| 2026-10-22 | BRO-4881 tier chip meaning for every reader         | tier chip has a screen-reader label (title alone is mouse-only)                                |
-| 2026-11-16 | 44px touch targets (global link rule, 2026-11-04)   | review cards: "Full review" link is 44px tall (was 16px)                                       |
-| 2026-11-23 | BRO-5984 PostHog reverse proxy                      | analytics go through `/ingest` on this site; CSP no longer allows posthog.com (#49, #50)       |
-| 2026-11-30 | BRO-8387 cramped phone filter controls, 44px rule   | sort labels and category chips 44px tall (were 16-42px); `test/touch-targets.test.ts`          |
-| 2026-12-07 | BRO-8463 skip link (focusable `<main>`)             | "Skip to main content" link, first Tab stop, 44px; `test/skip-link.test.ts`                    |
-| 2026-12-14 | BRO-7049 12px text floor, long-word clamp wrap      | card and chip text 12px (was 9-11px); `break-words` on clamps; `test/font-floor.test.ts` (#82) |
+| Date       | Broadway change                                     | Tech Scorecard change                                                                                |
+| ---------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 2026-10-22 | security headers on every response                  | `vercel.json`: enforced CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy           |
+| 2026-10-22 | BRO-5968 pages over Googlebot's 2MB fetch limit     | `postbuild` page-size guard: warn above 1MB, fail above 1.8MB                                        |
+| 2026-10-22 | BRO-4575, BRO-4949 header/footer overflow on phones | header fits one row from 320px; header links 44px tall                                               |
+| 2026-10-22 | BRO-5812 copy voice rules and guard                 | `test/copy-voice.test.ts` checks src/ strings and products.json copy                                 |
+| 2026-10-22 | BRO-4881 tier chip meaning for every reader         | tier chip has a screen-reader label (title alone is mouse-only)                                      |
+| 2026-11-16 | 44px touch targets (global link rule, 2026-11-04)   | review cards: "Full review" link is 44px tall (was 16px)                                             |
+| 2026-11-23 | BRO-5984 PostHog reverse proxy                      | analytics go through `/ingest` on this site; CSP no longer allows posthog.com (#49, #50)             |
+| 2026-11-30 | BRO-8387 cramped phone filter controls, 44px rule   | sort labels and category chips 44px tall (were 16-42px); `test/touch-targets.test.ts`                |
+| 2026-12-07 | BRO-8463 skip link (focusable `<main>`)             | "Skip to main content" link, first Tab stop, 44px; `test/skip-link.test.ts`                          |
+| 2026-12-14 | BRO-7049 12px text floor, long-word clamp wrap      | card and chip text 12px (was 9-11px); `break-words` on clamps; `test/font-floor.test.ts` (#82)       |
+| 2026-12-21 | BRO-9399 ScrapingBee off, fail-closed               | fetch ladder never calls ScrapingBee even with the key set; key check and workflow env removed (#95) |
+| 2026-12-21 | BRO-9472 Critics' Take: no raw scores               | `cardCopyProblem()`: product cards may not quote a rating; 7 cards fixed (#95)                       |
+| 2026-12-21 | BRO-9426 provider retirement audit (idea)           | weekly key check flags a scoring model the provider no longer offers (#95)                           |
+| 2026-12-21 | BRO-9684 quotes cut off mid-sentence                | `wholeSentence()` completes a quote from the page or skips it; 4 stored quotes completed (#95)       |
 
 ## Catch-up inventory (2026-09-22 to 2026-10-22)
 
@@ -276,3 +280,34 @@ carried a `PORT-TECH:` line and no Linear card had the `port-tech` label.
 Counts: 9 candidates (the last row groups features). 2 ported, 2 already done, 5 do not apply, 0 watch.
 Open Broadway cards on the topic: BRO-9012 SEO audit (In Review) and BRO-8971 (In Review, replaceState,
 does not apply) are not shipped yet. Next run: check BRO-9012.
+
+## Review 2026-12-21 (Broadway commits 2026-12-14 to 2026-12-21)
+
+First run covering the back end too. About 2,100 commits touched `src`, `public`, `vercel.json`, `scripts` or
+`.github/workflows`; 150 site-code and 1,103 script/workflow commits were by people or sessions, screened by subject, with
+the likely ones read in full. No commit carried a `PORT-TECH:` line and no Linear card had the `port-tech` label.
+
+| Broadway change                                                                                                                                     | Verdict        | Why                                                                                                           |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------- |
+| BRO-9399 / BRO-8330 ScrapingBee permanently off                                                                                                     | ported         | plan cancelled Dec 24; repo secret empty, but cloud sessions hold the key and the ladder used it whenever set |
+| BRO-9472 Critics' Take quotes no numbers                                                                                                            | ported         | 7 cards quoted ratings nothing checks; one range already wrong, one iFixit score with no review               |
+| BRO-9426 Gemini retirement audit                                                                                                                    | ported (idea)  | this site had no check that `gpt-5.4` / `gemini-3.1-pro-preview` are still offered                            |
+| BRO-9684 pull quotes cut off mid-sentence                                                                                                           | ported         | dry run over 56 live stored pages: 4 quotes stopped mid-sentence, 0 false hits                                |
+| BRO-9684 setup sentences (point in the next sentence)                                                                                               | does not apply | came from newsletter Rave/Pan picks; the refresh asks for the verdict sentence                                |
+| BRO-9418 / BRO-9435 quote-aware tag stripping                                                                                                       | does not apply | measured on 33 live review pages: differences only in footer data attributes, no article text or quote        |
+| BRO-9639 script/CSS residue in review text                                                                                                          | already done   | `pageText()` and `articleParagraphs()` drop script, style and noscript                                        |
+| BRO-9244 / BRO-9500 / BRO-9328 Internet Archive block, run breaker                                                                                  | does not apply | one archive lookup per unreadable page, 0-2 a run, no shared rate limiter to starve                           |
+| BRO-9129 park repeat scoring refusals                                                                                                               | does not apply | last 4 daily runs dropped no review as unscored                                                               |
+| BRO-9400 / BRO-9550 / BRO-9286 settle disputes by model vote                                                                                        | already done   | the daily caretaker adjudicates `modelsDisagree`; no human queue                                              |
+| BRO-8950 Bright Data short-page retry                                                                                                               | does not apply | no Bright Data key in this repo's secrets                                                                     |
+| BRO-8957 untracked ScrapingDog spend                                                                                                                | already done   | every run prints paid requests and searches (`usageSummary`)                                                  |
+| BRO-9416 cron field checks, health for every scheduled task                                                                                         | does not apply | GitHub rejects bad cron; `health.yml` restarts a missed refresh                                               |
+| BRO-9695 retired SearchAction, noindex guard                                                                                                        | already done   | no SearchAction markup here (live check)                                                                      |
+| BRO-9012 SEO audit: meta description and title length                                                                                               | already done   | 40 live pages: titles at most 65 characters, descriptions 50-160                                              |
+| BRO-9300 / BRO-9350 share image EXIF rotation, transparent art                                                                                      | does not apply | 260 product photos: none rotated by EXIF, none transparent                                                    |
+| BRO-9645 sitemap lists a page only with rows                                                                                                        | already done   | category gate keeps empty categories out of the sitemap                                                       |
+| BRO-9601 promo click counted twice                                                                                                                  | does not apply | no click events captured in `src/`                                                                            |
+| BRO-9577 search critics, BRO-9578 app promotion, BRO-9645 New This Week, BRO-9366 pop-up test, Best of 2026, money, TodayTix, poller, Mail+ cookies | does not apply | Broadway features or sources this site lacks                                                                  |
+
+Counts: 19 candidates (the last row groups features). 4 ported, 6 already done, 9 do not apply, 2 watch.
+Watch next run: BRO-8968 (scraper workflow failures, In Review) and BRO-9426 (Gemini deprecations page parser, Todo).

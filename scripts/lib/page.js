@@ -213,6 +213,36 @@ const containsQuote = (text, excerpt) =>
   normQuote(text).includes(normQuote(decodeEntities(excerpt)).replace(/[.!?…]+$/, ''));
 
 /**
+ * The excerpt as a whole sentence (ported idea from Broadway Scorecard BRO-9684, quotes cut off mid-sentence). A model sometimes
+ * stops a quote where the reviewer's sentence goes on ("...makes it less appealing" before "despite being one of the most
+ * powerful foldable phones around."). When the page continues the sentence right after the excerpt (a comma, or a space and a
+ * lowercase word), the excerpt is extended through the page's own words to the sentence's end; null when that would pass
+ * `maxWords` (45, the validator's excerpt limit). The extension is copied from `text`, so the result still appears word for word on the page. An excerpt that ends
+ * in punctuation, is followed by a new sentence or block (a byline, a capitalised heading), or is not found exactly is returned
+ * unchanged.
+ * @param {string} text pageText() output
+ * @param {string} excerpt
+ * @param {number} [maxWords]
+ * @returns {string | null}
+ */
+function wholeSentence(text, excerpt, maxWords = 45) {
+  const quote = excerpt.trim();
+  if (/[.!?…"'”’)\]:;]$/.test(quote)) return quote;
+  const at = text.indexOf(quote);
+  if (at < 0) return quote;
+  const rest = text.slice(at + quote.length);
+  if (!/^(?:,|\s[a-z])/.test(rest)) return quote;
+  // The sentence ends at . ! ? or … (with any closing quote mark) before a capital, a digit or the end, and never on an
+  // abbreviation such as "vs." or "e.g.".
+  const end = /(?<!\b(?:vs|e\.g|i\.e|etc|approx|Mr|Mrs|Ms|Dr|St|No))[.!?…]["'”’)]?(?=\s+["'“‘(]?[A-Z0-9$]|\s*$)/.exec(
+    rest,
+  );
+  if (!end || end.index > 400) return null;
+  const whole = quote + rest.slice(0, end.index + end[0].length);
+  return whole.split(/\s+/).length <= maxWords ? whole : null;
+}
+
+/**
  * A page's published date as YYYY-MM-DD. ISO dates are cut to the day; a written date such as GSMArena's
  * "17 July 2026" is read as UTC. Anything else is returned as it came, so the date check rejects it.
  * @param {string} s
@@ -289,6 +319,7 @@ module.exports = {
   reviewPages,
   normQuote,
   containsQuote,
+  wholeSentence,
   jsonLd,
   isoDate,
   hostOf,

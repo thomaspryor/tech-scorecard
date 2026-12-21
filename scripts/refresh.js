@@ -32,7 +32,17 @@ const {
   siteBrand,
   siteName,
 } = require('./lib/launches');
-const { UA, curl, fetchPage, fetchPageAsync, pageText, containsQuote, jsonLd, hostOf } = require('./lib/page');
+const {
+  UA,
+  curl,
+  fetchPage,
+  fetchPageAsync,
+  pageText,
+  containsQuote,
+  wholeSentence,
+  jsonLd,
+  hostOf,
+} = require('./lib/page');
 const { urlKey, placeholderUrl } = require('./lib/launches');
 const { parseFeed, sortFeedItems, matchProduct, repeatedLeads } = require('./lib/feeds');
 const { outletFor } = require('./lib/outlets');
@@ -301,10 +311,12 @@ ${text.slice(0, 30000)}`,
     ),
   );
   if (!answer || !answer.fullReview) return { skip: NOT_A_REVIEW };
-  const excerpt = String(answer.excerpt || '').trim();
-  const words = excerpt.split(/\s+/).length;
-  if (!excerpt || words > 40 || words < 5) return { skip: 'no usable excerpt' };
-  if (!containsQuote(text, excerpt)) return { skip: 'excerpt not found word for word' };
+  const picked = String(answer.excerpt || '').trim();
+  const words = picked.split(/\s+/).length;
+  if (!picked || words > 40 || words < 5) return { skip: 'no usable excerpt' };
+  if (!containsQuote(text, picked)) return { skip: 'excerpt not found word for word' };
+  const excerpt = wholeSentence(text, picked);
+  if (!excerpt) return { skip: 'excerpt stops mid-sentence' };
   return {
     review: {
       productId: product.id,
@@ -826,7 +838,7 @@ async function writeCard(c, texts) {
   let fix = '';
   for (let attempt = 0; attempt < 2; attempt++) {
     const copy = parseJsonReply(
-      await openaiText(`Write the summary card for ${c.name} (${c.brand}) using ONLY facts stated in the review texts below. Never add a spec, price or claim that is not in the texts. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".${fix}
+      await openaiText(`Write the summary card for ${c.name} (${c.brand}) using ONLY facts stated in the review texts below. Never add a spec, price or claim that is not in the texts. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just". Never quote a rating or score (no "8/10", "4.5/5", "90/100"); describe verdicts in words.${fix}
 Return JSON: {"criticsTake": "2-3 plain sentences on the critical consensus", "loved": [3-4 short strings], "gripes": [3-5 short strings], "specs": [{"label":"","value":""} 7-9 items a buyer of this category cares about, each stated in the texts, plus {"label":"Price","value":"From $${c.launchPrice}"}]}
 
 ${texts}`),
