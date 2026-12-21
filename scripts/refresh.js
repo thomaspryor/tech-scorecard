@@ -32,7 +32,17 @@ const {
   siteBrand,
   siteName,
 } = require('./lib/launches');
-const { UA, curl, fetchPage, fetchPageAsync, pageText, containsQuote, jsonLd, hostOf } = require('./lib/page');
+const {
+  UA,
+  curl,
+  fetchPage,
+  fetchPageAsync,
+  pageText,
+  containsQuote,
+  wholeSentence,
+  jsonLd,
+  hostOf,
+} = require('./lib/page');
 const { urlKey, placeholderUrl } = require('./lib/launches');
 const { parseFeed, sortFeedItems, matchProduct, repeatedLeads } = require('./lib/feeds');
 const { outletFor } = require('./lib/outlets');
@@ -301,10 +311,12 @@ ${text.slice(0, 30000)}`,
     ),
   );
   if (!answer || !answer.fullReview) return { skip: NOT_A_REVIEW };
-  const excerpt = String(answer.excerpt || '').trim();
-  const words = excerpt.split(/\s+/).length;
-  if (!excerpt || words > 40 || words < 5) return { skip: 'no usable excerpt' };
-  if (!containsQuote(text, excerpt)) return { skip: 'excerpt not found word for word' };
+  const picked = String(answer.excerpt || '').trim();
+  const words = picked.split(/\s+/).length;
+  if (!picked || words > 40 || words < 5) return { skip: 'no usable excerpt' };
+  if (!containsQuote(text, picked)) return { skip: 'excerpt not found word for word' };
+  const excerpt = wholeSentence(text, picked);
+  if (!excerpt) return { skip: 'excerpt stops mid-sentence' };
   return {
     review: {
       productId: product.id,

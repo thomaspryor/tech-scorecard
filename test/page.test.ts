@@ -9,6 +9,7 @@ import {
   normQuote,
   pageText,
   reviewPages,
+  wholeSentence,
 } from '../scripts/lib/page';
 import { parseJsonReply } from '../scripts/lib/models';
 
@@ -60,6 +61,37 @@ describe('quote matching', () => {
       true,
     );
     expect(containsQuote('Ultra 3 - *BUY* if you want it.', 'SKIP if you want it.')).toBe(false);
+  });
+});
+
+describe('wholeSentence', () => {
+  // Tom's Guide, Motorola Razr Ultra 2026: the stored quote stopped before "despite...".
+  const verdict =
+    "Tom's Guide Verdict The Motorola Razr 2026 is a solidly constructed flip phone with a lot of style, but minimum hardware upgrades paired with a steeper $200 year-over-year price hike makes it less appealing despite being one of the most powerful foldable phones around. $1,299.99 at Best Buy";
+  const cut =
+    'The Motorola Razr 2026 is a solidly constructed flip phone with a lot of style, but minimum hardware upgrades paired with a steeper $200 year-over-year price hike makes it less appealing';
+
+  it('completes a quote the page carries on with, using the page’s own words', () => {
+    const whole = wholeSentence(verdict, cut);
+    expect(whole).toBe(`${cut} despite being one of the most powerful foldable phones around.`);
+    expect(containsQuote(verdict, whole as string)).toBe(true);
+  });
+
+  it('gives up when the whole sentence would be too long', () => {
+    expect(wholeSentence(verdict, cut, 35)).toBeNull();
+  });
+
+  it('leaves complete sentences, verdict lines before a byline or heading, and unmatched quotes alone', () => {
+    expect(wholeSentence('A great phone. More text.', 'A great phone.')).toBe('A great phone.');
+    const byline = 'This is one seriously good PC Written by Ann Example published on 14 May';
+    expect(wholeSentence(byline, 'This is one seriously good PC')).toBe('This is one seriously good PC');
+    expect(wholeSentence('Other text entirely.', 'A quote not on the page')).toBe('A quote not on the page');
+  });
+
+  it('continues after a comma too', () => {
+    expect(wholeSentence('It is fast, and it lasts two days. Next.', 'It is fast')).toBe(
+      'It is fast, and it lasts two days.',
+    );
   });
 });
 

@@ -64,7 +64,9 @@ never sent to a paid service.
    writing anything: on 2026-11-21 it found the stored review on 71-81% of 48 major-outlet checks across 8 categories (three runs; Google's answers vary), with no page of another product kept. A page already on the site is skipped; a page judged not a review of the
    product (or dated outside its launch window) is listed in `data/refresh-rejected.json` and not sent to the
    model again for 30 days. Every candidate page, from a feed or from search, is read by the script itself: rating, critic and date come from the page's JSON-LD, and the quote must
-   appear word for word in the page text. Only outlets in `data/outlets.json` are accepted. It also looks
+   appear word for word in the page text. A quote the page carries on past (a comma, or a lowercase word, right after it) is completed through
+   the page's own words to the end of the sentence if that stays within 45 words, and skipped as "excerpt stops mid-sentence" if not
+   (`wholeSentence` in `scripts/lib/page.js`, ported idea from Broadway BRO-9684). Only outlets in `data/outlets.json` are accepted. It also looks
    for launches from the last 45 days (the log lists every name the launch search gave and why any was skipped; gadgets that 2+ outlets reviewed in the feed
    headlines are named to it outright, `repeatedLeads` in `scripts/lib/feeds.js`; "wearable" is
    described to it as covering glasses, headsets, rings, AI pins, pendants, charms and trackers) and adds one only when 3 or more reviews pass these checks (it shows without a critic score until it has 5)
