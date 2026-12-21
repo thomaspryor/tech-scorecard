@@ -43672,5 +43672,89 @@
     },
     "scoreReason": "Powerful, versatile camera with excellent image quality, but autofocus issues and missing features hold it back.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-mini-8th-gen",
+    "outletId": "mashable",
+    "critic": "Timothy Beck Werth",
+    "url": "https://sea.mashable.com/tablets/56601/i-reviewed-the-new-ipad-mini-its-the-best-apple-tablet-with-a-price-to-match",
+    "date": "2026-11-03",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "If price were no object, the iPad Mini would be an easy recommendation.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Loved the design, display, and performance, but high price severely limits recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-macbook-pro-14-inch-m6",
+    "outletId": "geek-culture",
+    "critic": "HSALS",
+    "url": "https://geekculture.co/apple-macbook-pro-14-m6-review/",
+    "date": "2026-11-05",
+    "rating": "8.8/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "The 14-inch MacBook Pro M6 isn’t here to reinvent the wheel, giving users a standard workhorse that delivers on exceptional 2nm efficiency, pro-grade performance, and industry leading battery life in a solid form factor.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly recommended for M1/M2 upgraders, with main caveats around AI memory limits and limited reason to upgrade yearly.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-3a",
+    "outletId": "9to5google",
+    "critic": "Ben Schoon",
+    "url": "https://9to5google.com/2026/08/07/nothing-ear-3a-review/",
+    "date": "2026-08-07",
+    "rating": "5/5",
+    "score": 100,
+    "scoreSource": "rating",
+    "excerpt": "Nothing Ear (3a) are quite possibly the best earbuds.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 99,
+      "gemini": 100
+    },
+    "scoreReason": "Overwhelming praise, called the best earbuds outright, with only minor feature complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "gopro-mission-1-pro",
+    "outletId": "techradar",
+    "critic": "Hamish Hector",
+    "url": "https://www.techradar.com/cameras/gopros/gopro-mission-1-pro-review",
+    "date": "2026-07-17",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Those capabilities notwithstanding, I fell in love with it as an easy-to-use point-and-shoot video camera that feels perfect for taking on any excursion you want to capture — I just wish it was cheaper.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent video quality and rugged usability, with notable price and still-photo drawbacks.",
+    "scoredFromFullText": true
   }
 ]
