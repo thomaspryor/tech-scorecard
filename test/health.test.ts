@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { issueBody, keyFindings, storedVerdict } from '../scripts/lib/health';
+import { issueBody, keyFindings, modelFindings, storedVerdict } from '../scripts/lib/health';
 
 describe('keyFindings', () => {
   it('reports a rejected key as something only the owner can fix', () => {
@@ -49,6 +49,26 @@ describe('keyFindings', () => {
   it('treats a quota error as owner action only for a service the site depends on', () => {
     expect(keyFindings({ name: 'OpenAI', kind: 'required', status: 429 })[0].level).toBe('action');
     expect(keyFindings({ name: 'Bright Data', kind: 'fallback', status: 429 })[0].level).toBe('note');
+  });
+});
+
+describe('modelFindings', () => {
+  it('asks for a new model only when the list plainly lacks it', () => {
+    const openai = { data: [{ id: 'gpt-5.4' }, { id: 'gpt-5.5' }] };
+    expect(modelFindings('OpenAI', openai, 'gpt-5.4')).toEqual([]);
+    expect(modelFindings('OpenAI', openai, 'gpt-5.2')[0]).toMatchObject({ level: 'action' });
+    expect(modelFindings('OpenAI', openai, 'gpt-5.2')[0].text).toContain('(gpt-5.2) is no longer offered');
+    const gemini = { models: [{ name: 'models/gemini-3.1-pro-preview' }] };
+    expect(modelFindings('Gemini', gemini, 'gemini-3.1-pro-preview')).toEqual([]);
+    expect(modelFindings('Gemini', gemini, 'gemini-2.5-pro')[0].level).toBe('action');
+  });
+
+  it('proves nothing from a list it could not read in full', () => {
+    expect(modelFindings('OpenAI', undefined, 'gpt-5.4')).toEqual([]);
+    expect(modelFindings('OpenAI', { data: [] }, 'gpt-5.4')).toEqual([]);
+    expect(
+      modelFindings('Gemini', { models: [{ name: 'models/x' }], nextPageToken: 'p2' }, 'gemini-3.1-pro-preview'),
+    ).toEqual([]);
   });
 });
 

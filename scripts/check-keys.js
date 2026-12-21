@@ -5,7 +5,8 @@
 // Ported from Broadway Scorecard's scripts/check-secrets-health.js (same endpoints and the same reading of a rejected key).
 const fs = require('fs');
 const path = require('path');
-const { keyFindings, issueBody } = require('./lib/health');
+const { keyFindings, modelFindings, issueBody } = require('./lib/health');
+const { OPENAI_MODEL, GEMINI_MODEL } = require('./lib/models');
 
 const OUT = path.join(__dirname, '..', '.cache', 'health');
 
@@ -30,19 +31,23 @@ async function get(url, headers = {}) {
   }
 }
 
-/** @type {{name: string, kind: 'required' | 'fallback', env: string[], call: () => Promise<{status: number, body: any}>}[]} */
+/** @type {{name: string, kind: 'required' | 'fallback', env: string[], model?: string, call: () => Promise<{status: number, body: any}>}[]} */
 const CHECKS = [
   {
     name: 'OpenAI',
     kind: 'required',
     env: ['OPENAI_API_KEY'],
+    model: OPENAI_MODEL,
     call: () => get('https://api.openai.com/v1/models', { Authorization: `Bearer ${process.env.OPENAI_API_KEY}` }),
   },
   {
     name: 'Gemini',
     kind: 'required',
     env: ['GEMINI_API_KEY'],
-    call: () => get(`https://generativelanguage.googleapis.com/v1beta/models?key=${process.env.GEMINI_API_KEY}`),
+    model: GEMINI_MODEL,
+    // pageSize: the default page of 50 can leave the model on a later page.
+    call: () =>
+      get(`https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000&key=${process.env.GEMINI_API_KEY}`),
   },
   {
     name: 'ScrapingDog',
@@ -81,7 +86,10 @@ async function main() {
       findings.push(finding);
       continue;
     }
-    const found = keyFindings({ name: c.name, kind: c.kind, ...(await c.call()) });
+    const answer = await c.call();
+    const found = keyFindings({ name: c.name, kind: c.kind, ...answer });
+    if (!found.length && answer.status === 200 && c.model && (c.name === 'OpenAI' || c.name === 'Gemini'))
+      found.push(...modelFindings(c.name, answer.body, c.model));
     console.log(
       `${c.name}: ${found.length ? found.map((f) => `[${f.level}] ${f.text}${f.detail ? ` ${f.detail}` : ''}`).join(' ') : 'ok'}`,
     );

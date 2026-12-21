@@ -63,6 +63,31 @@ function keyFindings({ name, kind, status, body }) {
 }
 
 /**
+ * Whether the model the pipeline calls is still offered, read from the model list the key check already fetches (ported idea from
+ * Broadway Scorecard's provider retirement audit, BRO-9426). A retired model makes every scoring call fail, and the refresh then
+ * drops each new review as unscored, which reads like a quiet day rather than an outage. A list that cannot be read, or that
+ * has more pages than were fetched, proves nothing and gives no finding.
+ * @param {'OpenAI' | 'Gemini'} name
+ * @param {any} body the parsed model list
+ * @param {string} model
+ * @returns {Finding[]}
+ */
+function modelFindings(name, body, model) {
+  /** @type {string[] | null} */
+  let ids = null;
+  if (name === 'OpenAI' && Array.isArray(body?.data)) ids = body.data.map((/** @type {{id?: string}} */ m) => m?.id);
+  if (name === 'Gemini' && Array.isArray(body?.models) && !body.nextPageToken)
+    ids = body.models.map((/** @type {{name?: string}} */ m) => String(m?.name || '').replace(/^models\//, ''));
+  if (!ids || !ids.length || ids.includes(model)) return [];
+  return [
+    {
+      level: 'action',
+      text: `${name}: the model the pipeline uses (${model}) is no longer offered. A session picks its current replacement in scripts/lib/models.js.`,
+    },
+  ];
+}
+
+/**
  * Credits used and available, for the services that report them.
  * @param {string} name
  * @param {any} body
@@ -111,4 +136,4 @@ function issueBody(intro, findings) {
   ].join('\n');
 }
 
-module.exports = { keyFindings, creditsOf, storedVerdict, issueBody, LOW_SHARE };
+module.exports = { keyFindings, modelFindings, creditsOf, storedVerdict, issueBody, LOW_SHARE };
