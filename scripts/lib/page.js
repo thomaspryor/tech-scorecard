@@ -232,9 +232,13 @@ function wholeSentence(text, excerpt, maxWords = 45) {
   if (at < 0) return quote;
   const rest = text.slice(at + quote.length);
   if (!/^(?:,|\s[a-z])/.test(rest)) return quote;
-  const end = rest.search(/[.!?…](?=["'”’)]?(?:\s|$))/);
-  if (end < 0 || end > 400) return null;
-  const whole = quote + rest.slice(0, end + 1);
+  // The sentence ends at . ! ? or … (with any closing quote mark) before a capital, a digit or the end, and never on an
+  // abbreviation such as "vs." or "e.g.".
+  const end = /(?<!\b(?:vs|e\.g|i\.e|etc|approx|Mr|Mrs|Ms|Dr|St|No))[.!?…]["'”’)]?(?=\s+["'“‘(]?[A-Z0-9$]|\s*$)/.exec(
+    rest,
+  );
+  if (!end || end.index > 400) return null;
+  const whole = quote + rest.slice(0, end.index + end[0].length);
   return whole.split(/\s+/).length <= maxWords ? whole : null;
 }
 

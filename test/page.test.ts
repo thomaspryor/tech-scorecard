@@ -88,6 +88,15 @@ describe('wholeSentence', () => {
     expect(wholeSentence('Other text entirely.', 'A quote not on the page')).toBe('A quote not on the page');
   });
 
+  it('does not end on an abbreviation, and keeps a closing quote mark', () => {
+    expect(wholeSentence('It is better vs. the Pixel 10 in daylight. Next.', 'It is better')).toBe(
+      'It is better vs. the Pixel 10 in daylight.',
+    );
+    expect(wholeSentence('He said it is "fast but not great." Next', 'He said it is "fast but not')).toBe(
+      'He said it is "fast but not great."',
+    );
+  });
+
   it('continues after a comma too', () => {
     expect(wholeSentence('It is fast, and it lasts two days. Next.', 'It is fast')).toBe(
       'It is fast, and it lasts two days.',

@@ -85,7 +85,10 @@ function sourceCopyViolations(file, root = process.cwd()) {
 // Scorecard BRO-9472): the card is model-written and nothing checks a number in it against the stored reviews, so "Scores run
 // from 6/10 to 4.5/5" was wrong as soon as a lower review arrived, and an "iFixit 9/10" had no review behind it at all. The
 // published ratings are on the review cards, each linked to its source. "5G", "1/2-inch" and "24/7" do not match.
-const RATING_NUMBER = /\b\d+(?:\.\d+)?\s*\/\s*(?:5|10|100)\b|\b\d+(?:\.\d+)?\s+out of\s+(?:5|10|100)\b/i;
+// Not a date (10/10/2026), a shutter speed (1/100 sec), a network speed (10/100 Mbps) or a band list (2/5 GHz), and "out of 10"
+// only when nothing follows ("7 out of 10 critics" is a count).
+const RATING_NUMBER =
+  /(?<![\d/.])\d+(?:\.\d+)?\s*\/\s*(?:5|10|100)\b(?!\s*(?:\/|-?inch|in\b|th\b|s\b|ms\b|sec|[kmg]bps|[kmg]?hz|bands?\b))|\b\d+(?:\.\d+)?\s+out of\s+(?:5|10|100)\b(?=\s*(?:[.,;:)]|$))/i;
 
 /**
  * Why a piece of product card copy breaks the rules: the voice rules plus no quoted ratings. Null when it is fine.

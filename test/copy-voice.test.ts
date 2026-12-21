@@ -34,6 +34,7 @@ describe('copyProblem', () => {
 describe('cardCopyProblem', () => {
   it.each([
     'Wired and CNET both score it 9/10.',
+    "Scores run from 6/10 at The Verge to 4/5 at Tom's Hardware.",
     'Scores run from 7.4/10 to 4.5 / 5.',
     'It earned 7 out of 10.',
     'A 90/100.',
@@ -42,7 +43,16 @@ describe('cardCopyProblem', () => {
   });
 
   it('passes specs and plain verdicts, and still applies the voice rules', () => {
-    for (const ok of ['5G and a 1/2-inch sensor', 'Support 24/7, 120Hz, 80% in 30 minutes', 'Seven years of updates'])
+    for (const ok of [
+      '5G and a 1/2-inch sensor',
+      'Support 24/7, 120Hz, 80% in 30 minutes',
+      'Seven years of updates',
+      'Released 10/10/2026',
+      'Shutter up to 1/100 sec',
+      '10/100 Mbps Ethernet',
+      'Wi-Fi on 2/5 GHz',
+      '7 out of 10 critics recommend it',
+    ])
       expect(cardCopyProblem(ok)).toBeNull();
     expect(cardCopyProblem('Bad — copy')).toBe('em dash');
   });
