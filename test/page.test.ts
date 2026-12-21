@@ -77,8 +77,15 @@ describe('wholeSentence', () => {
     expect(containsQuote(verdict, whole as string)).toBe(true);
   });
 
-  it('gives up when the whole sentence would be too long', () => {
-    expect(wholeSentence(verdict, cut, 35)).toBeNull();
+  it('keeps the quote as picked when the sentence cannot be completed', () => {
+    expect(wholeSentence(verdict, cut, 35)).toBe(cut);
+    expect(wholeSentence('It is fast, and cheap Buy now', 'It is fast')).toBe('It is fast');
+  });
+
+  it('ends a sentence on "No."', () => {
+    expect(wholeSentence('It suits anyone who would answer No. Next', 'It suits anyone')).toBe(
+      'It suits anyone who would answer No.',
+    );
   });
 
   it('leaves complete sentences, verdict lines before a byline or heading, and unmatched quotes alone', () => {

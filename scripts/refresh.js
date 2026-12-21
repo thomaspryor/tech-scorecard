@@ -316,7 +316,6 @@ ${text.slice(0, 30000)}`,
   if (!picked || words > 40 || words < 5) return { skip: 'no usable excerpt' };
   if (!containsQuote(text, picked)) return { skip: 'excerpt not found word for word' };
   const excerpt = wholeSentence(text, picked);
-  if (!excerpt) return { skip: 'excerpt stops mid-sentence' };
   return {
     review: {
       productId: product.id,
