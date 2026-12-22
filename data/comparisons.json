@@ -55,14 +55,14 @@
     ]
   },
   "apple-watch-series-11-vs-pixel-watch-4": {
-    "hash": "15882adc2d9276fd",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Google Pixel Watch 4 overall. It has the slightly higher average score, 90 to 89, though the split is close, and CNET favors Google while Engadget favors Apple. Choose Apple Watch Series 11 if you use an iPhone and want its refined battery and health updates; choose Pixel Watch 4 if you use Android and want the top Wear OS pick with strong battery and charging.",
+    "hash": "f84f0f604125ceaa",
+    "written": "2026-12-22",
+    "whichToGet": "Critics rate these about the same overall. Pick the Apple Watch Series 11 if you want the model reviewers praised for battery gains and new health tools like hypertension alerts, though Macworld says many buyers should also look at the cheaper SE 3. Pick the Google Pixel Watch 4 if you want the watch critics like TechRadar call the best Wear OS experience and best fit for Android phones.",
     "differences": [
       "Price: Apple Watch Series 11 from $399; Pixel Watch 4 from $349.99",
       "Battery: Apple up to 24 hours; Pixel up to 30 hours or 40 hours",
-      "Sizes: Apple 42mm and 46mm; Pixel 41mm and 45mm",
-      "Weight: Apple 30.3g/37.8g; Pixel 31 g/36.8 g"
+      "Sizes: Apple 42mm, 46mm; Pixel 41mm, 45mm",
+      "Weight: Apple 30.3g or 37.8g; Pixel 31 g or 36.8 g"
     ]
   },
   "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
@@ -187,24 +187,24 @@
     ]
   },
   "galaxy-a37-vs-galaxy-s26-fe": {
-    "hash": "9820042140f9e7e7",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Samsung Galaxy A37 5G if you want the critics' overall pick. It has the higher average score, and 5 of 7 outlets that reviewed both scored it higher, including Engadget and PCMag. Choose the A37 5G for lower-cost basics and battery life, or the Galaxy S26 FE for a big-screen Samsung with seven years of updates and a solid main camera.",
+    "hash": "33d9cd3d237a9e50",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Samsung Galaxy A37 5G for most people. Critics favor it overall, 74 to 70, and 5 of 7 shared-review outlets scored it higher; PCMag praised its battery life, while Notebookcheck called it a solid mid-range phone. Pick the Galaxy S26 FE if you want a 6.7-inch Samsung phone with seven years of updates and wireless charging.",
     "differences": [
-      "Price: Galaxy A37 5G starts at $449; Galaxy S26 FE starts at $699",
-      "Battery: 5,000mAh on A37 5G; 4,900mAh on S26 FE",
-      "Weight: S26 FE is 193g; no weight listed here for A37 5G",
-      "Updates: A37 5G has six years; S26 FE has 7 years"
+      "Price: A37 5G starts at $449; S26 FE starts at $699",
+      "Battery: A37 5G 5,000mAh; S26 FE 4,900mAh",
+      "Updates: A37 5G gets 6 years; S26 FE gets 7 years",
+      "Weight: S26 FE is 193g; A37 5G weight not listed"
     ]
   },
   "galaxy-a57-vs-galaxy-s26-fe": {
-    "hash": "d41515701ac9d38e",
-    "written": "2026-12-15",
-    "whichToGet": "Get the Galaxy A57 overall. Critics favor it by score and in more head-to-head reviews, while outlets like Trusted Reviews praised its polished basics and TechRadar liked the S26 FE for a big screen and long battery life. Pick the A57 for a lower-price mid-range Samsung. Pick the S26 FE if you want Samsung's 7-year updates and wireless charging.",
+    "hash": "7961d64b39d4b68d",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Galaxy A57. Critics favor it overall, 77 vs 70, and outlets like Trusted Reviews and SamMobile scored it higher. Pick the A57 if you want the lower $549 price and a slim, light mid-range phone with a polished everyday experience. Pick the S26 FE if you want seven years of updates, wireless charging, and a telephoto camera.",
     "differences": [
-      "Price: A57 from $549; S26 FE from $699",
-      "Battery: A57 5,000 mAh; S26 FE 4,900mAh",
+      "Price: A57 from $549; S26 FE starts at $699",
       "Weight: A57 179 g; S26 FE 193g",
+      "Battery: A57 5,000 mAh; S26 FE 4,900mAh",
       "Updates: A57 6 years; S26 FE 7 years"
     ]
   },
@@ -220,14 +220,14 @@
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-fe": {
-    "hash": "0609121959fe8eb6",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Samsung Galaxy S26+ if you want the one critics favor overall. It has the higher average score, and 8 of 11 outlets that reviewed both scored it higher, with Notebookcheck and Tech Advisor among them. Pick the Galaxy S26 FE if you want a lower starting price and a big-screen Samsung phone that reviewers say is competent and well rounded.",
+    "hash": "a2c8d352cf37839c",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Samsung Galaxy S26+ if you want the one critics favor overall. It scored higher overall, and outlets like TechRadar praised its bright display and fast performance. Pick the Galaxy S26 FE if you want a lower entry price and a big-screen Samsung phone with solid basics, though Tech Advisor said its value is a concern.",
     "differences": [
       "Price: S26+ from $1,099; S26 FE starts at $699",
       "Weight: S26+ 190 g; S26 FE 193g",
-      "Battery: both 4,900 mAh",
-      "RAM: S26+ 12GB; S26 FE 8GB"
+      "Battery: both 4,900mAh and 45W wired charging",
+      "RAM/storage: S26+ 12GB, 256GB base; S26 FE 8GB, 128GB base"
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-ultra": {
@@ -242,14 +242,14 @@
     ]
   },
   "galaxy-s26-ultra-vs-galaxy-s26-fe": {
-    "hash": "151b91f3dfd203e1",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Galaxy S26 Ultra. Critics favor it by a wide margin overall, 89 vs 70, and all 15 outlets that reviewed both scored the Ultra higher. Pick the Ultra if you want Samsung’s higher-rated flagship with top performance and the Privacy Display praised by CNET; pick the S26 FE if you want a lower entry price and a big-screen Samsung phone, though Tech Advisor says its value is a concern.",
+    "hash": "6a9e908e46c568ec",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin, 89 vs 70 overall, and all 15 outlets that reviewed both scored the Ultra higher. Pick the Ultra if you want the more highly rated all-around phone with features like Privacy Display and an S Pen; pick the S26 FE if you want a lower starting price and a big-screen Samsung phone, but Tech Advisor says its value is a problem.",
     "differences": [
-      "Price: Ultra from $1,299.99; S26 FE from $699",
-      "Battery: 5,000mAh on Ultra; 4,900mAh on S26 FE",
-      "Weight: Ultra 214 g; S26 FE 193g",
-      "Display: Ultra 6.9-inch QHD+; S26 FE 6.7-inch FHD+"
+      "Price: $1,299.99 vs $699",
+      "Battery: 5,000mAh vs 4,900mAh",
+      "Weight: 214 g vs 193g",
+      "Display size: 6.9-inch vs 6.7-inch"
     ]
   },
   "galaxy-s26-ultra-vs-iphone-18-pro": {
@@ -297,14 +297,14 @@
     ]
   },
   "galaxy-s26-vs-galaxy-s26-fe": {
-    "hash": "6c7293c0047d51d3",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Galaxy S26. Critics favor it overall, 77 to 70, and 10 of 14 outlets scored it higher, though Engadget and Digital Trends say its value is hurt by the higher price, dated cameras, and 25W charging. Pick the S26 for a lighter compact phone. Pick the S26 FE for a bigger screen and lower starting price.",
+    "hash": "735d71763ec56a25",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Samsung Galaxy S26. Critics favor it overall, 77 to 70, and 10 of 14 outlets scored it higher; SamMobile liked it for buyers who want a compact Samsung flagship, while TechRadar said the S26 FE suits people who want a big display and long battery life for less. Pick the S26 for the lighter compact phone, or the S26 FE for a larger screen at a lower launch price.",
     "differences": [
-      "Price: $899.99 for S26 vs $699 for S26 FE",
-      "Size and weight: 6.3-inch, 167 g vs 6.7-inch, 193g",
-      "Battery: 4,300mAh on S26 vs 4,900mAh on S26 FE",
-      "Charging: 25W wired on S26 vs 45W wired on S26 FE"
+      "Price: S26 from $899.99; S26 FE from $699",
+      "Screen size: 6.3-inch S26 vs 6.7-inch S26 FE",
+      "Battery: 4,300mAh S26 vs 4,900mAh S26 FE",
+      "Weight: 167 g S26 vs 193g S26 FE"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-plus": {
@@ -385,14 +385,14 @@
     ]
   },
   "galaxy-z-fold-8-vs-iphone-duo": {
-    "hash": "709ced7173d4e22e",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It has the higher average score, 87 to 82, and Engadget praised its redesign and value. Choose the Apple iPhone Duo if build and battery matter most to you, since Tom's Guide praised its foldable design and PCMag called its battery life class-leading.",
+    "hash": "bf7a342f8b391655",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the one critics favor overall. Reviewers like The Verge and CNET praised its wider design, easy shut-screen use, and strong media experience. Choose the iPhone Duo if you want the more polished build and crease-hiding display, and can accept its higher weight, $1,999 starting price, and app wait-and-see notes from Wired.",
     "differences": [
-      "Price: Z Fold 8 from $1,899.99; iPhone Duo from $1,999",
+      "Price: Z Fold 8 starts at $1,899.99; iPhone Duo starts at $1,999",
       "Weight: Z Fold 8 201 g; iPhone Duo 254 g",
-      "Inner display: both 7.6-inch, AMOLED/OLED, up to 120Hz",
-      "Battery: Z Fold 8 4,800mAh; iPhone Duo up to 24 hours typical use"
+      "Battery: Z Fold 8 4,800mAh; iPhone Duo up to 24 hours typical use",
+      "Thickness folded: Z Fold 8 9.7 mm; iPhone Duo 11.3 mm"
     ]
   },
   "galaxy-z-fold-8-vs-pixel-11-pro-fold": {
@@ -440,113 +440,113 @@
     ]
   },
   "ipad-pro-m5-vs-ipad-air-m4": {
-    "hash": "dea74182c57b7349",
-    "written": "2026-12-13",
-    "whichToGet": "Critics rate them about the same overall, but the iPad Air M4 (11-inch) suits most people better, while the iPad Pro (M5) fits power users and creative pros. Engadget calls the Air the best iPad for most people, while PCMag says the Pro is the tablet to beat for creative professionals. Pick Air for better value, or Pro for the top screen and more power.",
+    "hash": "7a26faa7b5dc17cb",
+    "written": "2026-12-22",
+    "whichToGet": "Critics rate them about the same overall, but the iPad Air M4 (11-inch) suits most people better, while the iPad Pro (M5) fits buyers who want Apple’s top tablet and can pay more. Engadget calls the Air the best iPad for most people, while The Verge says the Pro is the best iPad if you want the best one.",
     "differences": [
       "Price: iPad Pro (M5) from $999; iPad Air M4 (11-inch) from $599",
-      "Critic score: iPad Pro (M5) 90/100; iPad Air M4 (11-inch) 89/100",
-      "Battery: Pro all-day, PCMag 8h 11m; Air up to 10 hours",
-      "Weight: Pro 13-inch Wi-Fi 1.28 lb; Air 11-inch about 460 g"
+      "Critic score: iPad Pro (M5) 91/100; iPad Air M4 (11-inch) 89/100",
+      "Battery: Pro all-day, PCMag 8h 11m; Air rated up to 10 hours",
+      "Weight: Air about 460 g; Pro 13-inch Wi-Fi model 1.28 lb"
     ]
   },
   "ipad-pro-m5-vs-ipad-mini-8th-gen": {
-    "hash": "6f00880f69fcd228",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Apple iPad Pro (M5) if you want the critics’ favorite overall. It has the higher score, 90 to 83, and 7 of 10 shared-review outlets scored it higher, with The Verge calling it the best iPad. Pick the iPad mini (A20 Pro) if you want a smaller, lighter tablet for reading, media, notes, and portability, with TechRadar praising its OLED screen and compact feel.",
+    "hash": "76dad4e4c5f83ea3",
+    "written": "2026-12-22",
+    "whichToGet": "Get the iPad Pro (M5) if you want the one critics favor overall. It has the higher score, 91 to 83, and 8 of 11 shared outlets scored it higher. The Verge called it the best iPad, while Trusted Reviews praised the iPad mini for buyers who want a thin, light small tablet with an 8.5-inch OLED screen.",
     "differences": [
       "Price: iPad Pro (M5) from $999; iPad mini (A20 Pro) from $699",
-      "Weight: iPad Pro (M5) 1.28 lb; iPad mini (A20 Pro) 255g",
-      "Thickness: iPad Pro (M5) 5.1 mm; iPad mini (A20 Pro) 5.4mm",
-      "Display: iPad Pro (M5) 13-inch or 11-inch; iPad mini (A20 Pro) 8.5-inch"
+      "Weight: iPad Pro 13-inch Wi-Fi 1.28 lb; iPad mini 255g",
+      "Thickness: iPad Pro 5.1 mm; iPad mini 5.4mm",
+      "Display/refresh: iPad Pro 11/13-inch 10-120Hz; iPad mini 8.5-inch 60Hz"
     ]
   },
   "iphone-17-pro-vs-iphone-17e": {
-    "hash": "b64384d5514f7f4a",
-    "written": "2026-12-18",
-    "whichToGet": "Get the iPhone 17 Pro if you want the one critics favor overall. It has the higher score, 90 to 81, and 15 of 18 outlets scored it higher; The Verge praised its battery and cameras. Get the iPhone 17e if you want a lower price and a lighter phone for everyday use, with CNET praising its value.",
+    "hash": "d66307baa103d208",
+    "written": "2026-12-22",
+    "whichToGet": "The iPhone 17 Pro is the critics’ pick overall. Choose it if you want the higher-rated option with stronger camera praise and longer battery life. Choose the iPhone 17e if price matters most and you want a lighter, cheaper iPhone with strong value, as CNET and 9to5Mac note.",
     "differences": [
-      "Price: iPhone 17 Pro from $1099; iPhone 17e from $599",
-      "Battery: up to 33 hours video vs up to 26 hours video",
+      "Price: iPhone 17 Pro $1,099; iPhone 17e from $599",
+      "Battery: up to 33 hrs video vs up to 26 hrs video",
       "Weight: 206 g vs 169 g",
       "Display: 6.3-inch 120Hz vs 6.1-inch 60Hz"
     ]
   },
   "iphone-17-pro-vs-iphone-18-pro": {
-    "hash": "e841bd4a81c57728",
-    "written": "2026-12-07",
-    "whichToGet": "Keep the iPhone 17 Pro if you already have it. Critics rate both phones the same overall, and more outlets scored the 17 Pro higher. Pick the iPhone 18 Pro if you want longer battery life, faster charging, and the new variable-aperture camera, but Mashable says 17 Pro owners should not rush to upgrade.",
+    "hash": "c16370550f551a1a",
+    "written": "2026-12-22",
+    "whichToGet": "Keep the iPhone 17 Pro unless you want the iPhone 18 Pro’s longer battery life, faster charging, and variable-aperture main camera. Critics rate them about the same overall, and most say the 18 Pro is an iterative upgrade that 17 Pro owners can skip, including The Verge and Mashable.",
     "differences": [
-      "Price: $1,099 vs $1,199",
-      "Battery: up to 33 hours video vs up to 36 hours",
+      "Price: iPhone 17 Pro from $1099; iPhone 18 Pro from $1,199",
+      "Battery: up to 33 hrs video vs up to 36 hrs video",
       "Weight: 206 g vs 211 g",
-      "Charging: 50% in 20 mins vs about 15 mins"
+      "Charging: 50% in 20 min with 40W adapter vs about 15 min"
     ]
   },
   "iphone-17-pro-vs-iphone-air": {
-    "hash": "7779a290d3e03e21",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17 Pro. Critics favor it overall, with a 90 score versus 78 for the iPhone Air, and all 20 outlets that reviewed both scored the 17 Pro higher. Pick the 17 Pro for battery life and more camera flexibility, as The Verge notes, or the iPhone Air if thinness and low weight matter most.",
+    "hash": "5f2587fd8e8573b7",
+    "written": "2026-12-22",
+    "whichToGet": "Get the iPhone 17 Pro. Critics favor it overall, 90 to 78, and all 20 outlets that reviewed both scored it higher. Pick it for battery life, camera range, and top-end performance; pick the iPhone Air if thinness and low weight matter most, as MacRumors said, or if you put a premium on style and sleekness, as Engadget said.",
     "differences": [
-      "Price: iPhone 17 Pro starts at $1,099; iPhone Air starts at $999",
+      "Price: iPhone 17 Pro 256GB $1,099; iPhone Air 256GB $999",
       "Weight: iPhone 17 Pro 206 g; iPhone Air 165 g",
-      "Battery: iPhone 17 Pro up to 33 hours video; iPhone Air up to 27 hours",
-      "Display size: iPhone 17 Pro 6.3-inch; iPhone Air 6.5-inch"
+      "Battery: up to 33 hrs video vs up to 27 hrs video",
+      "Rear cameras: 3 x 48MP incl. 4x telephoto vs single 48MP main"
     ]
   },
   "iphone-17-vs-galaxy-s26": {
-    "hash": "d3d1a2232f313fed",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin, 92 to 77 overall, and CNET and Engadget both call it a strong pick for most people. Choose the iPhone 17 for broad value and long battery life. Choose the Galaxy S26 if you want a light 167 g compact Android phone.",
+    "hash": "a4d0f59cd4c36ed1",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin overall, and CNET calls it a solid all-around pick for most people. Pick the iPhone 17 if you want the model many reviewers say most people should buy, or the Galaxy S26 if you want a compact Android phone with a light 167 g body, fast performance, and a bright 6.3-inch screen.",
     "differences": [
-      "Price: iPhone 17 $799; Galaxy S26 from $899.99",
+      "Critic score: iPhone 17 92/100; Galaxy S26 77/100",
+      "Price: iPhone 17 starts at $799; Galaxy S26 starts at $899.99",
       "Weight: iPhone 17 177 g; Galaxy S26 167 g",
-      "Battery: iPhone 17 up to 30 hours video; Galaxy S26 4,300mAh",
-      "Rear cameras: iPhone 48MP main + 48MP ultra wide; Galaxy 50MP + 12MP + 10MP 3x"
+      "Battery: iPhone 17 up to 30 hours video; Galaxy S26 4,300mAh"
     ]
   },
   "iphone-17-vs-iphone-17-pro": {
-    "hash": "da68fe0075a3bc0c",
-    "written": "2026-12-07",
-    "whichToGet": "Get the iPhone 17. Critics rate these two about the same overall, but more outlets that reviewed both scored the iPhone 17 higher, and The Verge and PCMag say it is the better buy for most people. Pick the iPhone 17 if you want the model critics most often recommend for most buyers, or the iPhone 17 Pro if camera zoom, top battery life, and cooler sustained performance matter more.",
+    "hash": "de492fea443293d3",
+    "written": "2026-12-22",
+    "whichToGet": "Get the iPhone 17 for most people. Critics rate them about the same overall, but the iPhone 17 scores higher here and more outlets preferred it head-to-head, while The Verge and PCMag say it is the better buy for most people. Pick the iPhone 17 Pro if you want the triple 48MP cameras with 4x telephoto and the longest battery life.",
     "differences": [
       "Price: iPhone 17 $799; iPhone 17 Pro $1,099",
-      "Weight: iPhone 17 177 g; iPhone 17 Pro 206 g",
-      "Battery: up to 30 hrs video; Pro up to 33 hrs video",
-      "Rear cameras: 2 on iPhone 17; 3 on iPhone 17 Pro"
+      "Battery: up to 30 hours video vs up to 33 hours",
+      "Weight: 177 g vs 206 g",
+      "Rear cameras: 48MP main + 48MP ultra wide vs triple 48MP with 4x telephoto"
     ]
   },
   "iphone-17-vs-iphone-17e": {
-    "hash": "575400d072b0e310",
-    "written": "2026-12-18",
-    "whichToGet": "Get the iPhone 17. Critics favor it by a wide margin, 92 to 81 overall, and The Verge and PCMag both say it is the better buy if you can spend more. Choose the iPhone 17 for the phone most people should buy, or the iPhone 17e for a lower starting price, strong speed, and a compact, light body.",
+    "hash": "9f13e45c91c3b4f6",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin, and The Verge and PCMag both say it is the better buy for most people. Pick the iPhone 17 if you want the model reviewers most recommend, or the iPhone 17e if keeping the price to $599 matters most and you want a lighter phone with strong performance and battery life.",
     "differences": [
-      "Price: iPhone 17 $799; iPhone 17e from $599",
+      "Price: iPhone 17 from $799; iPhone 17e from $599",
       "Weight: iPhone 17 177 g; iPhone 17e 169 g",
       "Battery: iPhone 17 up to 30 hrs video; iPhone 17e up to 26 hrs",
       "Display: iPhone 17 6.3-inch 120Hz; iPhone 17e 6.1-inch 60Hz"
     ]
   },
   "iphone-17-vs-iphone-18-pro": {
-    "hash": "4db38651dc36a7cb",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17 for most people. Critics rate these two about the same overall, but more outlets favored the iPhone 17, and CNET and PCMag both call it the better pick for most buyers. Choose the iPhone 18 Pro if you want the pro camera setup, manual controls, longer battery life, and A20 Pro performance.",
+    "hash": "e9e880cc29abddd2",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Apple iPhone 17 for most people. Critics rate these two about the same overall, but more outlets that reviewed both scored the iPhone 17 higher, and CNET and Engadget both favored it. Choose the iPhone 17 for value and everyday use, or the iPhone 18 Pro if you want longer battery life, top performance, and manual camera controls.",
     "differences": [
-      "Price: $799 vs from $1,199",
+      "Price: iPhone 17 $799; iPhone 18 Pro from $1,199",
+      "Battery: up to 30 hrs video vs up to 36 hrs video",
       "Weight: 177 g vs 211 g",
-      "Battery: up to 30 hours vs up to 36 hours video playback",
-      "Cameras: 48MP main + 48MP ultra wide vs 48MP main + 48MP ultra wide + 48MP 4x telephoto"
+      "Rear cameras: 48MP main + 48MP ultra wide vs 3x 48MP with 4x telephoto"
     ]
   },
   "iphone-17-vs-iphone-air": {
-    "hash": "9c3efc112d1cd3ad",
-    "written": "2026-12-07",
-    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin overall, and Wired and PCMag both say it is the iPhone most people should buy. Pick the iPhone Air if thinness and low weight matter most, but most reviews say it is a niche choice.",
+    "hash": "fd346da1b05c4626",
+    "written": "2026-12-22",
+    "whichToGet": "Get the iPhone 17. Critics favored it overall, 92 to 78, and PCMag called it the best iPhone for most people. Pick the iPhone 17 if you want the better-value all-rounder. Pick the iPhone Air if thinness and low weight matter most, as The Verge says its tradeoffs center on battery life and camera versatility.",
     "differences": [
       "Price: iPhone 17 starts at $799; iPhone Air starts at $999",
-      "Weight: iPhone 17 177 g; iPhone Air 165 g",
-      "Battery: iPhone 17 up to 30 hours video; iPhone Air up to 27 hours",
-      "Display size: iPhone 17 6.3-inch; iPhone Air 6.5-inch"
+      "Weight: iPhone 17 is 177 g; iPhone Air is 165 g",
+      "Battery: up to 30 hours video on iPhone 17; up to 27 hours on iPhone Air",
+      "Display size: iPhone 17 is 6.3-inch; iPhone Air is 6.5-inch"
     ]
   },
   "iphone-air-vs-iphone-17e": {
@@ -759,12 +759,12 @@
     ]
   },
   "pixel-11-pro-fold-vs-iphone-duo": {
-    "hash": "51b4032b37b60df7",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Apple iPhone Duo if you want the critics' favorite overall. It scores higher, 82 to 76, and 10 of 12 shared-review outlets preferred it; PCMag praised its hardware, performance, and battery life. Get the Google Pixel 11 Pro Fold if you want the lower starting price or a foldable that feels more like a regular phone when closed, as The Guardian put it.",
+    "hash": "63f51031a02c1bc0",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Apple iPhone Duo. Critics favor it overall, 81 to 76, and outlets like PCMag and Tom's Guide praised its hardware, battery life, and foldable design. Pick the Pixel 11 Pro Fold if you want a lighter foldable with clean software and Gemini features, or the Duo if you want the higher-rated option and can accept more weight and a higher starting price.",
     "differences": [
-      "Price: Pixel 11 Pro Fold from $1,899; iPhone Duo from $1,999",
-      "Weight: Pixel 11 Pro Fold 239 g; iPhone Duo 254 g",
+      "Price: Pixel 11 Pro Fold $1,899; iPhone Duo $1,999",
+      "Weight: Pixel 239 g; iPhone Duo 254 g",
       "Battery: Pixel 4,806 mAh; iPhone Duo up to 24 hours typical use",
       "Inner display: Pixel 8-inch OLED; iPhone Duo 7.6-inch OLED"
     ]
@@ -825,14 +825,14 @@
     ]
   },
   "razr-fold-2026-vs-iphone-duo": {
-    "hash": "b79a543e0031083d",
-    "written": "2026-12-15",
-    "whichToGet": "Overall, critics favor the Motorola Razr Fold (2026). Pick it if you want the higher-rated option with praised battery life, big displays, and a 3x telephoto; Tom's Guide and 9to5Google were especially positive. Choose the Apple iPhone Duo if its polished build, crease-hiding display, and easy split-screen multitasking matter more, but several outlets said many apps are not optimized yet.",
+    "hash": "ea764b8a893e1204",
+    "written": "2026-12-22",
+    "whichToGet": "Get the Motorola Razr Fold (2026) if you want the higher-rated pick overall. Trusted Reviews praised its displays, battery life, and camera setup. Pick the iPhone Duo if you want the foldable critics call best-built, though The Verge says many apps still need work.",
     "differences": [
-      "Price: Motorola $1899; Apple from $1,999 (256GB) to $3,199 (2TB)",
-      "Weight: Motorola 243 g; Apple 254 g",
-      "Inner display: Motorola 8.1-inch; Apple 7.6-inch",
-      "Battery: Motorola 6,000mAh; Apple up to 24 hours typical use"
+      "Critic score: Razr Fold 88/100, iPhone Duo 81/100",
+      "Price: Razr Fold $1899; iPhone Duo from $1,999",
+      "Weight: Razr Fold 243 g; iPhone Duo 254 g",
+      "Inner display: Razr Fold 8.1-inch; iPhone Duo 7.6-inch"
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {

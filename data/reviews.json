@@ -43756,5 +43756,215 @@
     },
     "scoreReason": "Excellent video quality and rugged usability, with notable price and still-photo drawbacks.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "the-gadgeteer",
+    "critic": "Allie Nguyen",
+    "url": "https://the-gadgeteer.com/2026/11/11/googles-first-tracker-fits-in-a-wallet-and-rings-the-phone-you-lost-too/",
+    "date": "2026-11-11",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "A steel tag from Google itself, wallet-thin and priced in line with the pack, makes that wait look worth it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 90,
+      "gemini": 90
+    },
+    "scoreReason": "Highly enthusiastic about design, setup, network performance, and value, with only ecosystem limitation noted.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-signature-27",
+    "outletId": "expert-reviews",
+    "critic": "Ben Johnston",
+    "url": "https://www.expertreviews.co.uk/technology/phones/motorola-signature-27-review",
+    "date": "2026-12-22",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "This is a bold, confident new voice in the flagship market, and it sets an extremely high bar for the incoming crop of 2027 phones.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 88
+    },
+    "scoreReason": "Outstanding flagship with superb performance, battery and display, held back mainly by very high price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17",
+    "outletId": "digit",
+    "critic": "Mustafa Khan",
+    "url": "https://www.digit.in/reviews/mobile-phones/iphone-17-review-the-most-sensible-iphone-in-2025.html",
+    "date": "2025-09-22",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "But if you want the smartest, most sensible iPhone in 2025, the iPhone 17 is the one to buy.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strongly recommended as the smartest iPhone, with minor complaints about brightness, gaming, AI, and pricing.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17-pro",
+    "outletId": "business-insider",
+    "critic": "Lillian Brown",
+    "url": "https://www.businessinsider.com/guides/tech/iphone-17-pro-review",
+    "date": "2026-03-09",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "The iPhone 17 Pro is another solid addition to Apple's lineup, featuring impressive performance and stellar camera upgrades.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for battery and cameras, with AI and design shortcomings and limited upgrade appeal for 16 Pro owners.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "t3",
+    "critic": "Matt Kollat",
+    "url": "https://www.t3.com/tech/gopro-action-cameras/dji-osmo-action-6-review",
+    "date": "2025-11-18",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "DJI has built a camera that’s not just incrementally better than the Action 5 Pro, but meaningfully more capable, versatile and fun to use.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly enthusiastic, calling it outstanding and among the best, with only minor feature caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "dji-osmo-action-6",
+    "outletId": "slashgear",
+    "critic": "Andy Zahn",
+    "url": "https://www.slashgear.com/2040571/dji-osmo-action-6-review-camera-testing/",
+    "date": "2025-12-01",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "The DJI Osmo Action 6 is in many ways exactly what I was hoping to see in the next generation of action cameras.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 89,
+      "gemini": 90
+    },
+    "scoreReason": "Major step forward with excellent image quality and features, held back only by minor gripes.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-pro-m5",
+    "outletId": "appleinsider",
+    "critic": "William Gallagher",
+    "url": "https://appleinsider.com/articles/25/11/07/m5-13-inch-ipad-pro-review----minute-improvements-but-so-what",
+    "date": "2025-11-07",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The new M5 13-inch iPad Pro is not revolutionary and it's barely even evolutionary, but it's still exceptional - and it's still the greatest iPad ever.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise overall; only notable drawbacks are battery life, price, and no upgrade for M4 owners.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-duo",
+    "outletId": "lowyat",
+    "critic": "Heirul Kamel",
+    "url": "https://www.lowyat.net/2026/412035/apple-iphone-duo-review/",
+    "date": "2026-12-22",
+    "rating": "7.5/10",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "For now, the iPhone Duo is an interesting first attempt that shows plenty of promise, but it is also a reminder that being first does not necessarily mean being the best.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 71
+    },
+    "scoreReason": "Strong performance and battery, but reviewer says most buyers should skip and wait for successor.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-fe",
+    "outletId": "hardwarezone",
+    "critic": "Cheryl Tan",
+    "url": "https://www.hardwarezone.com.sg/mobile/smartphones/samsung-galaxy-s26-fe-review-display-camera-battery-life-performance-price",
+    "date": "2026-12-22",
+    "rating": null,
+    "score": 70,
+    "scoreSource": "text",
+    "excerpt": "There’s better value than before, but it isn’t necessarily the best bang for your buck if you value features beyond Galaxy AI.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 68
+    },
+    "scoreReason": "Good all-round Samsung experience with better battery, but value and hardware compromises limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "tcl-qm8l",
+    "outletId": "techaeris",
+    "critic": "Alex Hernandez",
+    "url": "https://techaeris.com/2026/12/22/tcl-qm8l-review-75-inch/",
+    "date": "2026-12-22",
+    "rating": "9.7/10",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "For a bright family room, daytime sports and a house with three consoles, the 75″ TCL QM8L delivers most of the flagship experience at a price that is much easier to defend.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 99,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent value with standout brightness and gaming; only minor dark-room and reflection drawbacks.",
+    "scoredFromFullText": true
   }
 ]
