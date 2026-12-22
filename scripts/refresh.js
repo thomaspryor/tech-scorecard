@@ -77,6 +77,8 @@ const MAX_LEADS = 150;
 const LAUNCH_SHARE = 2 / 3;
 /** Gemini answers (search grounding above all) can take minutes. */
 const GEMINI_TIMEOUT_MS = 600_000;
+/** The backfill's fact search about one product answers in under a minute; one that hangs is asked again sooner. */
+const FACTS_TIMEOUT_MS = 120_000;
 
 /** @type {Record<string, string | true>} */
 const args = Object.fromEntries(
@@ -694,12 +696,13 @@ async function searchOfficialPage(c) {
  * links, and the review date check trusts the date. Null (with the reason printed) when it went on sale outside the
  * backfill's window or no brand page can be read. A fact the search does not give keeps the candidate's own.
  * @param {{name: string, brand: string, releaseDate: string, launchPrice: number, officialUrl: string}} c
+ * @param {number} [timeoutMs]
  * @returns {Promise<{releaseDate: string, launchPrice: number, officialUrl: string} | null>}
  */
-async function confirmFacts(c) {
+async function confirmFacts(c, timeoutMs = GEMINI_TIMEOUT_MS) {
   const text = await geminiTextRetry(
     `Using search: on what date did the ${c.brand} ${c.name} first go on sale in the US (retail availability, not the announcement), what was its US launch price in USD for the base model, and what is its own product page on ${c.brand}'s website (not the home page, a category page or a retailer)? Reply JSON only: {"onSale":"YYYY-MM-DD","launchPrice":<number>,"officialUrl":"https://..."}`,
-    { search: true, timeoutMs: GEMINI_TIMEOUT_MS },
+    { search: true, timeoutMs },
   );
   const got = parseJsonReply(text);
   const releaseDate = /^\d{4}-\d{2}-\d{2}$/.test(got?.onSale) ? got.onSale : c.releaseDate;
@@ -1072,6 +1075,10 @@ async function findBackfill(problems) {
   const worked = new Set();
   let attempts = 0;
   let checked = 0;
+  /** Candidates in a row whose connection hung or dropped. */
+  let faults = 0;
+  /** Candidates that hung in this run: not tried twice, their outlet searches are half done. @type {Set<string>} */
+  const hung = new Set();
   while (
     made.length < maxAdd &&
     attempts < backfill.MAX_ATTEMPTS &&
@@ -1123,6 +1130,7 @@ async function findBackfill(problems) {
     let examined = 0;
     let stopped = false;
     let capped = false;
+    let skipped = false;
     for (const raw of found) {
       if (
         made.length >= maxAdd ||
@@ -1142,14 +1150,14 @@ async function findBackfill(problems) {
         console.log(`backfill candidate ${c.name}: rejected before, skipped`);
         continue;
       }
+      if (hung.has(id)) continue;
       console.log(`backfill candidate: ${c.name} (${c.releaseDate})`);
       checked++;
-      examined++;
       /** @type {Made | null} */
       let m = null;
       shortfall = -1;
       try {
-        const facts = await confirmFacts(c);
+        const facts = await confirmFacts(c, FACTS_TIMEOUT_MS);
         if (facts) {
           attempts++;
           m = await buildNewProduct({ ...c, ...facts }, id, [], {
@@ -1158,11 +1166,18 @@ async function findBackfill(problems) {
           });
         }
       } catch (e) {
-        // A model outage: keep what is already built, report it, and stop (the next candidates would fail the same way).
-        reportBackfillFault(problems, `The backfill stopped at ${c.name}: ${errText(e)}`, e);
-        stopped = true;
-        break;
+        // A model outage: keep what is already built, report it, and stop. One hung search only costs its own candidate,
+        // which is not recorded as rejected: a later run may try it again.
+        faults++;
+        stopped = backfill.stopsRun(String(/** @type {Error} */ (e).message), faults);
+        reportBackfillFault(problems, `The backfill ${stopped ? 'stopped at' : 'skipped'} ${c.name}: ${errText(e)}`, e);
+        if (stopped) break;
+        skipped = true;
+        hung.add(id);
+        continue;
       }
+      faults = 0;
+      examined++;
       if (m) {
         made.push(m);
         added++;
@@ -1173,9 +1188,9 @@ async function findBackfill(problems) {
       if (!forced && still?.category !== category) break;
     }
     if (stopped) break;
-    // A category the caps cut off before any candidate was looked at says nothing about it. One whose candidates are
-    // all on the site or rejected before is an empty run: uncounted, it would never rest and would hold up the others.
-    if (examined > 0 || !capped) bstate = backfill.noteCategory(bstate, category, added, TODAY);
+    // A category the caps or a hung search cut off before any candidate was looked at says nothing about it. One whose
+    // candidates are all on the site or rejected before is an empty run: uncounted, it would never rest and would hold up the others.
+    if (examined > 0 || !(capped || skipped)) bstate = backfill.noteCategory(bstate, category, added, TODAY);
   }
   console.log(`backfill: ${made.length} product(s) added, ${attempts} built, ${checked} checked`);
   return { made, state: bstate };
