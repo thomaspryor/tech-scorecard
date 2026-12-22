@@ -8,6 +8,7 @@ import {
   THIN_BELOW,
   addDays,
   isNetworkError,
+  stopsRun,
   backfillStatus,
   candidatePrompt,
   initialState,
@@ -243,7 +244,19 @@ describe('isNetworkError', () => {
     expect(isNetworkError('fetch failed')).toBe(true);
     expect(isNetworkError('The operation was aborted due to timeout')).toBe(true);
     expect(isNetworkError('connect ECONNRESET 1.2.3.4:443')).toBe(true);
+    expect(isNetworkError('terminated')).toBe(true);
+    expect(isNetworkError('other side closed')).toBe(true);
     expect(isNetworkError('HTTP 400: API key not valid')).toBe(false);
     expect(isNetworkError('HTTP 503: model overloaded')).toBe(false);
+  });
+});
+
+describe('stopsRun', () => {
+  it('lets one hung search cost only its own candidate, and stops at the second in a row', () => {
+    expect(stopsRun('fetch failed', 1)).toBe(false);
+    expect(stopsRun('fetch failed', 2)).toBe(true);
+  });
+  it('stops at once on an API error', () => {
+    expect(stopsRun('HTTP 401: API key not valid', 1)).toBe(true);
   });
 });

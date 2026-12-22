@@ -79,7 +79,17 @@ const CATEGORY_HINT = {
  * @param {string} message
  */
 const isNetworkError = (message) =>
-  /fetch failed|timeout|timed out|aborted|socket|ECONN|ENOTFOUND|EAI_AGAIN/i.test(message);
+  /fetch failed|timeout|timed out|aborted|terminated|other side closed|socket|ECONN|ENOTFOUND|EAI_AGAIN/i.test(message);
+
+/** Candidates in a row that may hang or drop their connection before the run stops. */
+const MAX_NETWORK_FAULTS = 2;
+/**
+ * True when a failed candidate should end the run: an API error always (the next ones would fail the same way), a hung
+ * or dropped connection only when it is the second in a row (on 2026-12-21 and 22 one hung search ended the run).
+ * @param {string} message
+ * @param {number} inARow network faults in a row, this one included
+ */
+const stopsRun = (message, inARow) => !isNetworkError(message) || inARow >= MAX_NETWORK_FAULTS;
 
 /** @param {string} iso @param {number} n */
 const addDays = (iso, n) => new Date(Date.parse(iso) + n * 864e5).toISOString().slice(0, 10);
@@ -307,6 +317,7 @@ module.exports = {
   STALL_DAYS,
   REJECT_PREFIX,
   isNetworkError,
+  stopsRun,
   addDays,
   daysBetween,
   monthsBefore,
