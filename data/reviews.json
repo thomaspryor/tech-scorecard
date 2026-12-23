@@ -43966,5 +43966,236 @@
     },
     "scoreReason": "Excellent value with standout brightness and gaming; only minor dark-room and reflection drawbacks.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "even-realities-g2",
+    "outletId": "lifehacker",
+    "critic": "Stephen Johnson",
+    "url": "https://lifehacker.com/tech/even-realities-g2-smart-glasses-review",
+    "date": "2026-09-04",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "If you are a professional who lives in meetings, a student who needs real-time translation, or a public speaker who wants an invisible teleprompter, the G2 offers genuine utility that camera-heavy competitors lack.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Useful, polished core features and strong battery, but fit, controls, apps, and value have notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11-ultra",
+    "outletId": "tech-advisor",
+    "critic": "Chris Hall",
+    "url": "https://www.techadvisor.com/article/2923999/samsung-galaxy-tab-s11-ultra-review.html",
+    "date": "2025-11-13",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "For all the good points of the Galaxy Tab S11 Ultra, it's only really going to appeal to someone who wants a massive screen, come hell or high water.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent screen, performance and battery, but huge size and high price limit its appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "hisense-u7sg",
+    "outletId": "android-headlines",
+    "critic": "Alexander Maxham",
+    "url": "https://www.androidheadlines.com/hisense-u7sg-review",
+    "date": "2026-04-14",
+    "rating": "4/5",
+    "score": 89,
+    "scoreSource": "rating",
+    "excerpt": "For the majority of people, the Hisense U7SG is going to be the TV to buy.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 89
+    },
+    "scoreReason": "Strong praise for picture, glare handling, sound, and value; only notable drawback is limited viewing angles.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nintendo-switch-2",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/nintendo-switch-2-review/",
+    "date": "2025-07-17",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "For the price and the hardware upgrades, the Nintendo Switch 2 is a joy.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with enthusiastic praise; only minor quirks and caveats about modding and HDR setup.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-pro-3",
+    "outletId": "cult-of-mac",
+    "critic": "D. Griffin Jones",
+    "url": "https://www.cultofmac.com/reviews/airpods-pro-3-review",
+    "date": "2025-09-25",
+    "rating": null,
+    "score": 95,
+    "scoreSource": "text",
+    "excerpt": "With AirPods Pro 3, the best earbuds in the world just keep getting better.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Enthusiastic praise for sound, noise cancellation and ecosystem, with only minor drawbacks and upgrade caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "meta-ray-ban-display",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/features/specs-and-the-city-why-metas-divisive-ray-ban-display-was-a-fantastic-travel-partner/",
+    "date": "2026-12-12",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "They're clever and convenient (if still just a little bit creepy).",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Strong travel benefits and clever features, but high price, short battery life and ecosystem limits temper praise.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-7",
+    "outletId": "what-hi-fi",
+    "critic": "Esat Dedezade",
+    "url": "https://www.whathifi.com/smartphones-tablets/samsung-galaxy-z-fold-7",
+    "date": "2025-12-16",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Samsung's seventh-generation foldable finally feels like a proper phone – but the eye-watering price and some AV compromises mean it's not for everyone",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Brilliant design and displays, but very high price plus clear video and audio flaws limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-7",
+    "outletId": "tech-advisor",
+    "critic": "Luke Baker",
+    "url": "https://www.techadvisor.com/article/2840708/samsung-galaxy-z-fold-7-review.html",
+    "date": "2025-07-16",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "With an incredibly slim and lightweight design, better cameras and a faster chip inside, the Samsung Galaxy Z Fold 7 is probably the best foldable phone you can buy right now.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent foldable with major design and camera upgrades, but battery, charging and gaming thermals hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-7",
+    "outletId": "sammyguru",
+    "critic": "Josh Skinner",
+    "url": "https://sammyguru.com/galaxy-z-fold-7-review/",
+    "date": "2025-11-17",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "If you’re a slab phone user like I was and you’ve been thinking about trying a foldable, this is the perfect device to start with.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 80
+    },
+    "scoreReason": "Phenomenal, fun, and recommended, but battery, charging, cameras, and high price temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-fold-7",
+    "outletId": "windows-central",
+    "critic": "Daniel Rubino",
+    "url": "https://www.windowscentral.com/hardware/phones/samsung-galaxy-z-fold-7-review",
+    "date": "2025-07-18",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Despite its now even higher price, the Galaxy Z Fold 7 is the first foldable phone for mainstream users who want an 8-inch OLED experience, but in the size of your standard 6.5-inch smartphone.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for design and usability, with price and battery as notable but limited drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-duo",
+    "outletId": "expert-reviews",
+    "critic": "Jonathan Bray",
+    "url": "https://www.expertreviews.co.uk/technology/phones/apple-iphone-duo-review",
+    "date": "2026-12-23",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The iPhone Duo is siginficant but, ultimately, a bit of a mixed bag.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 73
+    },
+    "scoreReason": "Strong design and performance, but high price, app issues, weaker cameras and battery limit recommendation.",
+    "scoredFromFullText": true
   }
 ]

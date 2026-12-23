@@ -1,13 +1,13 @@
 {
   "airpods-pro-3-vs-sony-wf-1000xm6": {
-    "hash": "ec48d21c1e5ecd3a",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Apple AirPods Pro 3 overall. Critics rate it higher, 94 to 90, and 8 of 12 outlets that reviewed both scored Apple higher. Pick Apple if you want top noise cancellation and Apple-focused features praised by PCMag. Pick Sony if detailed sound, a 10-band EQ, and wide codec support matter more, as reviews like What Hi-Fi? and CNET praise.",
+    "hash": "93149d748b626609",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Apple AirPods Pro 3 overall. Critics rate it higher, 94 to 90, and 8 of 12 outlets that reviewed both scored Apple higher; PCMag praised its noise cancellation. Pick Sony WF-1000XM6 if you want detailed, well-balanced sound and a 10-band EQ, while Apple suits buyers who want heart rate sensing and praised ANC.",
     "differences": [
       "Price: Apple $249; Sony $329.99",
+      "Critic score: Apple 94/100; Sony 90/100",
       "Battery per charge: both up to 8 hours",
-      "Battery with case: both about 24 hours",
-      "Weight: Apple 5.6 g per earbud; Sony weight not listed"
+      "Battery with case: both about 24 hours"
     ]
   },
   "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
@@ -77,14 +77,14 @@
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
-    "hash": "350a732251df37d6",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Apple AirPods Pro 3 if you want the pair critics favor overall. CNET praised its noise cancellation, voice-calling, and sound quality, while TechRadar said the Bose QuietComfort Ultra Earbuds (2nd Gen) are for shoppers who want top-tier noise cancellation. Pick Bose for the strongest ANC focus, or Apple for the higher-rated all-around choice with heart rate sensing and longer per-charge battery life.",
+    "hash": "144b68fb484ae377",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Apple AirPods Pro 3. Critics favor it overall, 94 to 91, and 9 of 14 outlets that reviewed both scored it higher. Pick Bose if top-tier noise canceling is your priority, as PCMag called it unmatched there. Pick Apple if you want lower price, longer battery, and heart rate sensing.",
     "differences": [
-      "Critic score: Bose 91/100 vs Apple 94/100",
-      "Price: Bose $299 vs Apple $249",
-      "Battery per charge: Bose up to 6 hours vs Apple up to 8 hours",
-      "Weight per earbud: Bose about 7 g vs Apple 5.6 g"
+      "Critic score: Apple 94/100, Bose 91/100",
+      "Price: Apple $249; Bose $299",
+      "Battery per charge: Apple up to 8 hours; Bose up to 6 hours",
+      "Weight per earbud: Apple 5.6 g; Bose about 7 g"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-galaxy-buds-4-pro": {
@@ -385,14 +385,14 @@
     ]
   },
   "galaxy-z-fold-8-vs-iphone-duo": {
-    "hash": "bf7a342f8b391655",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the one critics favor overall. Reviewers like The Verge and CNET praised its wider design, easy shut-screen use, and strong media experience. Choose the iPhone Duo if you want the more polished build and crease-hiding display, and can accept its higher weight, $1,999 starting price, and app wait-and-see notes from Wired.",
+    "hash": "5a3eb4593c269dea",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 overall. It has the higher critic score, 87 to 81, and Engadget praised its wider design for video and games. Pick the iPhone Duo if you want the foldable critics called best-built, with PCMag praising its hardware and battery life, and you are fine with more weight and a higher starting price.",
     "differences": [
       "Price: Z Fold 8 starts at $1,899.99; iPhone Duo starts at $1,999",
-      "Weight: Z Fold 8 201 g; iPhone Duo 254 g",
-      "Battery: Z Fold 8 4,800mAh; iPhone Duo up to 24 hours typical use",
-      "Thickness folded: Z Fold 8 9.7 mm; iPhone Duo 11.3 mm"
+      "Weight: 201 g vs 254 g",
+      "Battery: 4,800mAh vs up to 24 hours typical use",
+      "Folded thickness: 9.7 mm vs 11.3 mm"
     ]
   },
   "galaxy-z-fold-8-vs-pixel-11-pro-fold": {
@@ -704,13 +704,13 @@
     ]
   },
   "nintendo-switch-2-vs-rog-xbox-ally": {
-    "hash": "3452a5c7fb96e361",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Nintendo Switch 2. Critics favor it overall, 85 to 70, and 5 of 7 outlets that reviewed both scored it higher, including Tom's Guide and T3. Pick it if you want the higher-rated choice and a clear upgrade path for Switch players; pick the Asus ROG Xbox Ally if you care most about comfortable grips, the Xbox full screen interface, and a Windows handheld feel.",
+    "hash": "d8baafeb6317eaaf",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Nintendo Switch 2. Critics favor it overall, 85 to 70, and 5 of 7 outlets that reviewed both scored it higher, including Tom's Guide and T3. Choose it if you want the better-reviewed pick and a polished upgrade; choose the Asus ROG Xbox Ally if you want comfortable Xbox-style grips and an easy Xbox full screen interface.",
     "differences": [
       "Price: Switch 2 $449.99; ROG Xbox Ally $599.99",
       "Weight: Switch 2 0.88 lb handheld; ROG Xbox Ally 1.48 lb",
-      "Screen: 7.9-inch 1080p on Switch 2; 7-inch 1080p on ROG Xbox Ally",
+      "Screen: Switch 2 7.9-inch; ROG Xbox Ally 7-inch",
       "Battery: Switch 2 approx. 2 to 6.5 hours; ROG Xbox Ally 60Wh"
     ]
   },
@@ -759,14 +759,14 @@
     ]
   },
   "pixel-11-pro-fold-vs-iphone-duo": {
-    "hash": "63f51031a02c1bc0",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Apple iPhone Duo. Critics favor it overall, 81 to 76, and outlets like PCMag and Tom's Guide praised its hardware, battery life, and foldable design. Pick the Pixel 11 Pro Fold if you want a lighter foldable with clean software and Gemini features, or the Duo if you want the higher-rated option and can accept more weight and a higher starting price.",
+    "hash": "d032b2492d3bcb32",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Apple iPhone Duo if you want the one critics favor overall. It scores higher, 81 to 76, and 10 of 12 outlets that reviewed both preferred it; Tom's Guide praised its design, and PCMag praised its hardware, performance, and battery life. Pick the Google Pixel 11 Pro Fold if you want the lower price, a lighter body, and Google's clean software with useful Gemini features.",
     "differences": [
-      "Price: Pixel 11 Pro Fold $1,899; iPhone Duo $1,999",
-      "Weight: Pixel 239 g; iPhone Duo 254 g",
-      "Battery: Pixel 4,806 mAh; iPhone Duo up to 24 hours typical use",
-      "Inner display: Pixel 8-inch OLED; iPhone Duo 7.6-inch OLED"
+      "Price: Pixel 11 Pro Fold from $1,899; iPhone Duo from $1,999",
+      "Weight: 239 g vs 254 g",
+      "Battery: 4,806 mAh, 30W wired vs up to 24 hours typical use",
+      "Inner display: 8-inch OLED vs 7.6-inch OLED"
     ]
   },
   "pixel-11-vs-iphone-18-pro": {
@@ -825,14 +825,14 @@
     ]
   },
   "razr-fold-2026-vs-iphone-duo": {
-    "hash": "ea764b8a893e1204",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Motorola Razr Fold (2026) if you want the higher-rated pick overall. Trusted Reviews praised its displays, battery life, and camera setup. Pick the iPhone Duo if you want the foldable critics call best-built, though The Verge says many apps still need work.",
+    "hash": "be5d69885736a005",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Motorola Razr Fold (2026) if you want the critics' overall pick. It has the higher average score, and Tom's Guide praised its laptop-like utility. Pick the iPhone Duo if polished foldable hardware matters most, since Tom's Guide called it the best designed foldable, but several outlets including The Verge said app support still needs work.",
     "differences": [
-      "Critic score: Razr Fold 88/100, iPhone Duo 81/100",
-      "Price: Razr Fold $1899; iPhone Duo from $1,999",
-      "Weight: Razr Fold 243 g; iPhone Duo 254 g",
-      "Inner display: Razr Fold 8.1-inch; iPhone Duo 7.6-inch"
+      "Price: Motorola Razr Fold (2026) $1899; Apple iPhone Duo $1999",
+      "Weight: 243 g vs 254 g",
+      "Inner display: 8.1-inch vs 7.6-inch",
+      "Battery: 6,000mAh vs up to 24 hours typical use"
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {
@@ -858,14 +858,25 @@
     ]
   },
   "samsung-galaxy-tab-s11-ultra-vs-galaxy-tab-s12-ultra": {
-    "hash": "5b9ef252d0c1630c",
-    "written": "2026-12-08",
-    "whichToGet": "Get the Galaxy Tab S12 Ultra if you want the newer model, but most Tab S11 Ultra owners can skip the upgrade. Critics rate them about the same, and many call the S12 Ultra a small update with a higher $1,399.99 starting price. PCMag strongly favored the S12 Ultra, while PhoneArena said most buyers should grab the cheaper S11 Ultra.",
+    "hash": "5fef1f4f02ebed93",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Galaxy Tab S12 Ultra only if you want the newer model and can justify the higher price. Critics rate them about the same overall, and 6 of 9 outlets that reviewed both scored the Tab S11 Ultra higher; T3 and PhoneArena say the update is small and many buyers should get the cheaper Tab S11 Ultra. For S11 Ultra owners, most reviews do not make the move sound essential.",
     "differences": [
-      "Price: $1,199.99 on Tab S11 Ultra vs $1,399.99 on Tab S12 Ultra",
-      "Chip: Dimensity 9400+ on Tab S11 Ultra vs Dimensity 9500 on Tab S12 Ultra",
-      "Battery: both have 11,600mAh batteries",
-      "Memory: 12GB on Tab S11 Ultra; Tab S12 Ultra has 12GB, 16GB on 1TB"
+      "Price: $1,199.99 vs $1,399.99",
+      "Battery: 11,600mAh on both",
+      "Display: 14.6-inch, 2960 x 1848, 120Hz on both",
+      "Chip: Dimensity 9400+ vs Dimensity 9500"
+    ]
+  },
+  "samsung-galaxy-tab-s11-ultra-vs-ipad-pro-m5": {
+    "hash": "a3d7cba43d9d8722",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Apple iPad Pro (M5) if you want the critics' pick overall. It scores 91/100 to 78/100, and 6 of 7 shared-review outlets favored it, including TechRadar and Tom's Guide. Choose the Samsung Galaxy Tab S11 Ultra if you want a huge 14.6-inch screen, long battery life, and an included S Pen.",
+    "differences": [
+      "Critic score: iPad Pro (M5) 91/100; Galaxy Tab S11 Ultra 78/100",
+      "Price: Galaxy Tab S11 Ultra from $1199.99; iPad Pro (M5) from $999",
+      "Screen size: Galaxy Tab S11 Ultra 14.6-inch; iPad Pro (M5) 13-inch or 11-inch",
+      "Battery: Galaxy Tab S11 Ultra 11,600mAh; iPad Pro (M5) all-day, 8h 11m in PCMag test"
     ]
   },
   "samsung-galaxy-z-flip-7-vs-galaxy-z-fold-8": {
@@ -880,9 +891,9 @@
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-7": {
-    "hash": "192509af3e7e6cba",
-    "written": "2026-12-11",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7 if you want the one critics favor overall. It has the higher score, 89 to 84, and outlets like PCMag and Tom's Guide call it the best foldable you can buy. Pick the Samsung Galaxy Z Flip 7 if you want the lower starting price and a flip-style foldable with a 4.1-inch cover screen and improved battery life.",
+    "hash": "f358aad8c49b2088",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7 if you want the one critics favor overall. It scores higher on average, and outlets like PCMag and Tom's Guide call it the best foldable you can buy. Pick the Samsung Galaxy Z Flip 7 if you want the lower starting price and a refined flip design with a 4.1-inch cover screen.",
     "differences": [
       "Price: $1099 vs $1999.99",
       "Main display: 6.9-inch vs 8-inch",
@@ -902,36 +913,36 @@
     ]
   },
   "samsung-galaxy-z-fold-7-vs-galaxy-z-fold-8": {
-    "hash": "4a8d2270d15cb282",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7 overall. Critics rate the two about the same, but the Z Fold 7 has the higher average score and won 13 of 19 head-to-head reviews, while the Z Fold 8 mainly brings a lower $1,899.99 price and a new wider design that Engadget and CNET liked for comfort and content. Z Fold 7 owners should upgrade only if that new shape matters more than the stronger critical consensus for the older model.",
+    "hash": "eab978a2208d3888",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7 overall. Critics rate these two about the same, but the Z Fold 7 scores higher overall and beat the Z Fold 8 at 14 of 22 shared outlets, even though the Z Fold 8 is newer and cheaper. Pick the Z Fold 8 if you want its wider passport-style design and lower $1,899.99 starting price, but critics like PCMag and The Guardian were more favorable to the Z Fold 7.",
     "differences": [
-      "Price: Z Fold 7 from $1999.99; Z Fold 8 from $1,899.99",
-      "Inner display: 8-inch on Z Fold 7; 7.6-inch on Z Fold 8",
-      "Cover display: 6.5-inch on Z Fold 7; 5.5-inch on Z Fold 8",
-      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 50MP+50MP"
+      "Price: Z Fold 7 $1999.99; Z Fold 8 $1,899.99",
+      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 50MP+50MP",
+      "Inner display: Z Fold 7 8-inch; Z Fold 8 7.6-inch",
+      "Cover display: Z Fold 7 6.5-inch; Z Fold 8 5.5-inch"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-pixel-10-pro-fold": {
-    "hash": "2a08c056a821d15a",
-    "written": "2026-12-11",
-    "whichToGet": "Most critics favor the Samsung Galaxy Z Fold 7 overall. PCMag called it the best folding phone you can buy, and 14 of 15 outlets that reviewed both scored it higher. Get the Samsung for the stronger-reviewed all-around foldable, or the Pixel if you want a lower starting price, IP68 durability, and Pixelsnap magnets with Qi2 charging.",
+    "hash": "22b688b4fae67ac2",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7 if you want the critics' pick overall. It leads 89 to 74, and 15 of 16 outlets that reviewed both scored it higher; PCMag called it the best folding phone you can buy. Pick the Google Pixel 10 Pro Fold if lower price, IP68 durability, and a 5,015mAh battery matter more, as Tom's Guide praised its battery life and value.",
     "differences": [
       "Price: Z Fold 7 from $1999.99; Pixel 10 Pro Fold from $1,799",
-      "Battery: Z Fold 7 tested 13h 10m; Pixel 10 Pro Fold has 5,015mAh",
-      "Weight: Pixel 10 Pro Fold is 258 g; critics call it heavy vs Z Fold 7",
+      "Weight: Pixel 10 Pro Fold is 258 g; Z Fold 7 is praised as thinner and lighter",
+      "Battery: Z Fold 7 tested at 13h 10m; Pixel 10 Pro Fold has a 5,015mAh battery",
       "Rear cameras: Z Fold 7 200MP/12MP/10MP; Pixel 10 Pro Fold 48MP/10.5MP/10.8MP"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "51f90f2d91029eaf",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it overall, 89 to 84, and 9 of 14 shared-review outlets scored it higher; PCMag and Tom's Guide were especially strong. Pick the Z Fold 7 if you want the better-reviewed buy with a thin, light design and improved cameras, or the Z Fold 8 Ultra if brighter 3,000-nit screens, a 5,000mAh battery, and easier opening matter more.",
+    "hash": "7d413eb6346c31c4",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Galaxy Z Fold 7 for most people. Critics favor it overall, 89 to 84, and PCMag called it the best folding phone you can buy. Pick the Galaxy Z Fold 8 Ultra if you want a 5,000mAh battery, 215g weight, and brighter 3,000-nit displays; TechRadar said it is flatter, lighter, with a better battery and better cameras.",
     "differences": [
       "Price: Z Fold 7 from $1999.99; Z Fold 8 Ultra from $2099.99",
-      "Battery: Z Fold 7 tested 13h 10m; Z Fold 8 Ultra has 5,000mAh",
-      "Weight: Z Fold 8 Ultra is 215g; Z Fold 7 is praised as thinner and lighter",
-      "Camera: Z Fold 7 rear 200MP+12MP+10MP; Z Fold 8 Ultra 200MP+50MP+10MP"
+      "Battery: Z Fold 7 13h 10m tested; Z Fold 8 Ultra 5,000mAh",
+      "Weight: Z Fold 8 Ultra is 215g; Z Fold 7 is praised as thin and light",
+      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 Ultra 200MP+50MP+10MP"
     ]
   },
   "sony-linkbuds-clip-vs-sony-wf-1000xm6": {

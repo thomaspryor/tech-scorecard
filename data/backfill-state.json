@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-16",
+  "lastRun": "2026-12-23",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -27,8 +27,8 @@
       "pausedUntil": "2026-12-24"
     },
     "tv": {
-      "misses": 0,
-      "pausedUntil": "2026-12-21"
+      "misses": 1,
+      "pausedUntil": null
     },
     "camera": {
       "misses": 0,
