@@ -27,8 +27,8 @@
       "pausedUntil": "2026-12-24"
     },
     "tv": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2027-01-06"
     },
     "camera": {
       "misses": 0,

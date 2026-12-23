@@ -44533,5 +44533,236 @@
     },
     "scoreReason": "Strong performance, but price hikes, tiny storage, speaker problems, and weak battery make it hard to recommend.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "9to5google",
+    "critic": "Abner Li",
+    "url": "https://9to5google.com/2026/08/19/pixel-11-pro-initial-review/",
+    "date": "2026-08-19",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "Ultimately, the Pixel 11 Pro is a fine phone waylaid by narrative and circumstance (RAMageddon) more so than any specific faults.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Good overall with useful features, but underwhelming HiLight and several minor frustrations hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "what-hi-fi",
+    "critic": "Alastair Stevenson",
+    "url": "https://www.whathifi.com/smartphones-tablets/smartphones/google-pixel-11-pro",
+    "date": "2026-11-11",
+    "rating": "4/5",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "But for AV aficionados looking for a home cinema in a hand or portable music player, this is a good, rather than best-in-class option.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 75
+    },
+    "scoreReason": "Strong camera and screen, but average sound and some video limitations hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro",
+    "outletId": "the-independent",
+    "critic": "Alex Lee",
+    "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/phones-accessories/google-pixel-11-pro-review-b3036894.html",
+    "date": "2026-08-21",
+    "rating": "4/5",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "But if you’re coming from an older Pixel or looking for one of the best Android phones you can buy, the Pixel 11 Pro is a great phone, though not quite remarkable.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 74
+    },
+    "scoreReason": "Excellent software and cameras, but iterative hardware, half-baked extras, and weak upgrade case for current owners.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "tech-advisor",
+    "critic": "Luke Baker",
+    "url": "https://www.techadvisor.com/article/3214796/google-pixel-11-pro-fold-review.html",
+    "date": "2026-08-19",
+    "rating": "4/5",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "When it costs the same, or more, than its rivals, it's hard to see the appeal unless you are a die-hard Pixel fan.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 72
+    },
+    "scoreReason": "Nice software and cameras, but reviewer says it feels outdated and mainly suits die-hard Pixel fans.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "slashgear",
+    "critic": "Adam Doud",
+    "url": "https://www.slashgear.com/2240003/google-pixel-11-pro-fold-review/",
+    "date": "2026-08-19",
+    "rating": null,
+    "score": 70,
+    "scoreSource": "text",
+    "excerpt": "For that price you get good durability, software with some solid potential, and a camera that works as well as the light it's capturing.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 68
+    },
+    "scoreReason": "Strong durability and decent overall experience, but disappointing cameras and unreliable AI features limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2026/google-pixel-11-pro-fold/",
+    "date": "2026-08-19",
+    "rating": "4/5",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "The Pixel 11 Pro Fold is not a bad phone; it's just a boring phone.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 71
+    },
+    "scoreReason": "Good battery and usable cameras, but reviewer finds it boring, overpriced, and badly outclassed on performance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-11-pro-fold",
+    "outletId": "petapixel",
+    "critic": "Ted Kritsonis",
+    "url": "https://petapixel.com/2026/09/10/google-pixel-11-pro-fold-review-some-new-looks-but-the-same-old-phone/",
+    "date": "2026-09-10",
+    "rating": "6/10",
+    "score": 53,
+    "scoreSource": "rating",
+    "excerpt": "The Pixel 11 Pro Fold feels like it’s barely stretching in comparison, and while Google may have the edge on software and AI, it sometimes comes off like it treats its foldable as ancillary to its broader product lineup.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 53,
+      "gemini": 52
+    },
+    "scoreReason": "Minor improvements, but dated cameras, frustrating omissions, and little progress make it hard to recommend.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-z-fold-8",
+    "outletId": "amateur-photographer",
+    "critic": "Amy Davies",
+    "url": "https://amateurphotographer.com/review/samsung-galaxy-z-fold-8-review/",
+    "date": "2026-09-01",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "With an interesting new shape which actually makes a lot of sense – this folding phone is a great choice.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation praising design, usability and cameras, with caveats on zoom, low light and dust resistance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-z-flip-8",
+    "outletId": "smartprix",
+    "critic": "Shikhar Mehrotra",
+    "url": "https://www.smartprix.com/bytes/samsung-galaxy-z-flip-8-review-with-pros-and-cons/",
+    "date": "2026-08-31",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "The Galaxy Z Flip 8 is the most polished Flip yet, earning that reputation through refinement rather than reinvention.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 75
+    },
+    "scoreReason": "Refined and highly usable flip phone with meaningful upgrades, but battery, charging, durability, and gaming limits hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-plus",
+    "outletId": "hardwarezone",
+    "critic": "Cheryl Tan",
+    "url": "https://www.hardwarezone.com.sg/mobile/smartphones/samsung-galaxy-s26-plus-review-specs-price1",
+    "date": "2026-04-10",
+    "rating": null,
+    "score": 72,
+    "scoreSource": "text",
+    "excerpt": "In fact, we don’t really see why anyone should get the Galaxy S26+ when the Ultra is priced very close to it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 65
+    },
+    "scoreReason": "Excellent phone overall, but price hike, minor upgrades, and weak value make the recommendation hesitant.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-watch-4",
+    "outletId": "phonearena",
+    "critic": "Peter Kostadinov",
+    "url": "https://www.phonearena.com/reviews/google-pixel-watch-4-review_id7598",
+    "date": "2025-10-24",
+    "rating": "8.5/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "Overall, the Pixel Watch 4 is a pleasant surprise.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Positive verdict with clear approval, but limited evidence of strong enthusiasm or major reservations.",
+    "scoredFromFullText": false
   }
 ]

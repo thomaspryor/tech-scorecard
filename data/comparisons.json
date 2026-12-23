@@ -55,14 +55,14 @@
     ]
   },
   "apple-watch-series-11-vs-pixel-watch-4": {
-    "hash": "f84f0f604125ceaa",
-    "written": "2026-12-22",
-    "whichToGet": "Critics rate these about the same overall. Pick the Apple Watch Series 11 if you want the model reviewers praised for battery gains and new health tools like hypertension alerts, though Macworld says many buyers should also look at the cheaper SE 3. Pick the Google Pixel Watch 4 if you want the watch critics like TechRadar call the best Wear OS experience and best fit for Android phones.",
+    "hash": "30a12b51e906fa27",
+    "written": "2026-12-23",
+    "whichToGet": "They are about even overall, with a slight edge to Apple in head-to-head reviews, 4 outlets to 3. Get the Apple Watch Series 11 if you want the iPhone pick with praised battery gains, durability, and health additions, as CNET and Engadget note. Get the Pixel Watch 4 if you want the top Android and Wear OS choice, with reviewers praising its display, charging, and GPS.",
     "differences": [
       "Price: Apple Watch Series 11 from $399; Pixel Watch 4 from $349.99",
-      "Battery: Apple up to 24 hours; Pixel up to 30 hours or 40 hours",
-      "Sizes: Apple 42mm, 46mm; Pixel 41mm, 45mm",
-      "Weight: Apple 30.3g or 37.8g; Pixel 31 g or 36.8 g"
+      "Battery: Apple up to 24 hours; Pixel up to 30 hours (41mm) or 40 hours (45mm)",
+      "Sizes: Apple 42mm and 46mm; Pixel 41mm and 45mm",
+      "Weight: Apple 30.3g/37.8g; Pixel 31 g/36.8 g"
     ]
   },
   "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
@@ -74,6 +74,17 @@
       "Price: both start at $799",
       "Weight: Ultra 3 63.0/63.1 g; Ultra 4 about 63 g",
       "Chip: Ultra 3 S10; Ultra 4 S11"
+    ]
+  },
+  "asus-rog-xbox-ally-x20-vs-acer-predator-atlas-8": {
+    "hash": "40a3ac78bf400159",
+    "written": "2026-12-23",
+    "whichToGet": "They are about even overall, with the Acer slightly ahead on aggregate at 83 to 82 and more wins in head-to-head reviews. Pick the Asus if you want an OLED screen and comfort, as CNET praised both. Pick the Acer if you want strong gaming performance and better price-to-performance, a point PC Gamer highlighted.",
+    "differences": [
+      "Critic scores: Asus 82/100, Acer 83/100",
+      "Head-to-head wins: Asus 2, Acer 5",
+      "Launch price: Asus $1299, Acer $1300",
+      "Storage and memory: both have 1TB SSD and 24GB LPDDR5X"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
@@ -220,25 +231,25 @@
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-fe": {
-    "hash": "a2c8d352cf37839c",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Samsung Galaxy S26+ if you want the one critics favor overall. It scored higher overall, and outlets like TechRadar praised its bright display and fast performance. Pick the Galaxy S26 FE if you want a lower entry price and a big-screen Samsung phone with solid basics, though Tech Advisor said its value is a concern.",
+    "hash": "eef3058ef7dfcc0a",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy S26+ if you want the one critics favor overall. It has the higher average score, 77 to 70, and 9 of 12 shared reviewers scored it higher. Pick the S26+ for a polished flagship feel and big screen, or the Galaxy S26 FE for a lower $699 entry price and a big 6.7-inch screen; Android Central and Tech Advisor both praised its solid basics but questioned value.",
     "differences": [
       "Price: S26+ from $1,099; S26 FE starts at $699",
       "Weight: S26+ 190 g; S26 FE 193g",
-      "Battery: both 4,900mAh and 45W wired charging",
-      "RAM/storage: S26+ 12GB, 256GB base; S26 FE 8GB, 128GB base"
+      "RAM/storage: S26+ 12GB, 256GB or 512GB; S26 FE 8GB, 128GB or 256GB",
+      "Telephoto: S26+ 10MP 3x; S26 FE 8MP 3x"
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-ultra": {
-    "hash": "a730b3077d333c3d",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics clearly favor it overall, 89 to 77, and 13 of 14 outlets that reviewed both scored it higher, with Tom's Guide and TechRadar among them. Pick the S26+ if you want a polished big-screen Samsung for less, or the Ultra if you want the model critics see as the better buy for power users and creatives.",
+    "hash": "e6aa104d3286e3b9",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics clearly favor it overall, 89 to 77, and Tom's Guide calls it the best Android phone yet. Pick the S26+ if you want a polished big-screen Samsung for less; pick the Ultra if you want the higher-rated choice, a bigger screen, bigger battery, and the built-in S Pen.",
     "differences": [
       "Price: S26+ from $1,099; S26 Ultra from $1,299.99",
       "Weight: S26+ 190 g; S26 Ultra 214 g",
-      "Battery: S26+ 4,900 mAh; S26 Ultra 5,000mAh",
-      "Display size: S26+ 6.7-inch; S26 Ultra 6.9-inch"
+      "Battery: S26+ 4,900 mAh; S26 Ultra 5,000 mAh",
+      "Screen: S26+ 6.7-inch; S26 Ultra 6.9-inch"
     ]
   },
   "galaxy-s26-ultra-vs-galaxy-s26-fe": {
@@ -275,14 +286,14 @@
     ]
   },
   "galaxy-s26-ultra-vs-pixel-11-pro": {
-    "hash": "b55a25747bc1cee4",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin overall, and CNET and Tom's Guide both rated it much higher. Pick Samsung for top performance, charging, cameras, Privacy Display, and the S Pen. Pick the Pixel 11 Pro if you want a smaller 6.3-inch phone with strong cameras and useful Google software.",
+    "hash": "af62959fce3edd00",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a clear margin overall, and CNET praised its Privacy Display, battery life, and cameras. Pick Samsung if you want the higher-rated all-around phone, or choose the Google Pixel 11 Pro if you want a more compact 6.3-inch phone with strong cameras and voice typing.",
     "differences": [
-      "Price: Samsung $1,299.99 vs Google $1,099",
-      "Weight: Samsung 214 g vs Google 204 g",
-      "Battery: Samsung 5,000mAh vs Google 4,850 mAh",
-      "Display size: Samsung 6.9-inch vs Google 6.3-inch"
+      "Price: Samsung $1,299.99 vs Google Pixel 11 Pro $1,099",
+      "Weight: Samsung 214 g vs Google Pixel 11 Pro 204 g",
+      "Battery: Samsung 5,000mAh vs Google Pixel 11 Pro 4,850 mAh",
+      "Screen size: Samsung 6.9-inch vs Google Pixel 11 Pro 6.3-inch"
     ]
   },
   "galaxy-s26-vs-galaxy-a57": {
@@ -308,14 +319,14 @@
     ]
   },
   "galaxy-s26-vs-galaxy-s26-plus": {
-    "hash": "a41b2400dceaf57d",
-    "written": "2026-12-04",
-    "whichToGet": "Get the one that fits your size and budget, since critics rate them about the same overall. The Galaxy S26 suits shoppers who want a lighter, smaller phone at $899.99, and SamMobile calls it the one to get for a compact Samsung flagship. The Galaxy S26+ suits people who want a bigger screen and battery, though Tom's Guide was cooler on its value.",
+    "hash": "73fe46c60d207c4d",
+    "written": "2026-12-23",
+    "whichToGet": "Get the one that fits your size and budget, since critics rate them about the same overall. The Galaxy S26 suits shoppers who want a lighter, compact phone, while the S26+ suits those who want a bigger screen and battery; SamMobile favored the S26, while TechRadar praised the S26+.",
     "differences": [
       "Price: S26 from $899.99; S26+ from $1,099",
-      "Weight: S26 167 g; S26+ 190 g",
-      "Screen: S26 6.3-inch; S26+ 6.7-inch",
-      "Battery: S26 4,300mAh, 25W wired; S26+ 4,900 mAh, 45W wired"
+      "Size: 6.3-inch display on S26; 6.7-inch on S26+",
+      "Battery: 4,300mAh on S26; 4,900 mAh on S26+",
+      "Weight: 167 g for S26; 190 g for S26+"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-ultra": {
@@ -385,35 +396,35 @@
     ]
   },
   "galaxy-z-fold-8-vs-iphone-duo": {
-    "hash": "5a3eb4593c269dea",
+    "hash": "4c16d5b21d048bed",
     "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8 overall. It has the higher critic score, 87 to 81, and Engadget praised its wider design for video and games. Pick the iPhone Duo if you want the foldable critics called best-built, with PCMag praising its hardware and battery life, and you are fine with more weight and a higher starting price.",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It has the higher average score, and outlets like The Verge and ZDNET praised its wider design and everyday usability. Pick the Apple iPhone Duo if build quality and battery life matter most to you, since Tom's Guide praised its design and PCMag called its battery life class-leading.",
     "differences": [
-      "Price: Z Fold 8 starts at $1,899.99; iPhone Duo starts at $1,999",
-      "Weight: 201 g vs 254 g",
-      "Battery: 4,800mAh vs up to 24 hours typical use",
-      "Folded thickness: 9.7 mm vs 11.3 mm"
+      "Price: Z Fold 8 from $1,899.99; iPhone Duo from $1,999",
+      "Weight: Z Fold 8 201 g; iPhone Duo 254 g",
+      "Battery: Z Fold 8 4,800mAh; iPhone Duo up to 24 hours typical use",
+      "Thickness folded: Z Fold 8 9.7 mm; iPhone Duo 11.3 mm"
     ]
   },
   "galaxy-z-fold-8-vs-pixel-11-pro-fold": {
-    "hash": "c241c1cd00c84af9",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 to 76, and 11 of 14 outlets that reviewed both scored it higher; Engadget and CNET were among them. Pick Samsung for its wider passport-shaped design, bright displays, and strong battery life, or the Pixel 11 Pro Fold for clean software, useful Gemini features, and a telephoto camera.",
+    "hash": "ca188ec1e63ee706",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall by a wide margin, and PCMag praised its battery life and performance while Engadget praised its redesign for games and video. Pick Samsung if you want the better-reviewed foldable for media and daily use. Pick the Pixel 11 Pro Fold if you want Pixel software, Gemini features, or a 5x telephoto camera.",
     "differences": [
-      "Price: $1,899.99 for Z Fold 8 vs $1,899 for Pixel 11 Pro Fold",
-      "Weight: 201 g vs 239 g",
-      "Battery: 4,800mAh vs 4,806 mAh",
-      "Rear cameras: Samsung 50MP + 50MP; Pixel 48MP + 10.5MP + 10.8MP 5x"
+      "Critic score: Z Fold 8 87/100 vs Pixel 11 Pro Fold 75/100",
+      "Price: Z Fold 8 from $1,899.99; Pixel 11 Pro Fold from $1,899",
+      "Weight: Z Fold 8 201 g; Pixel 11 Pro Fold 239 g",
+      "Battery: Z Fold 8 4,800mAh; Pixel 11 Pro Fold 4,806 mAh"
     ]
   },
   "galaxy-z-fold-8-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "b833521da13670c4",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 vs 84, and 12 of 19 outlets scored it higher; The Verge said it would be its pick. Choose it if you want the critics' favorite and a wider passport-style design for folded use, video, and games. Pick the Samsung Galaxy Z Fold 8 Ultra if you want a bigger battery, more camera reach, and a thinner build, but Engadget says most buyers should choose the regular model instead.",
+    "hash": "1ead474ea3d4db44",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8. Critics favor it overall, 87 to 84, and 12 of 19 outlets scored it higher; The Verge said it would be its pick. Choose the Z Fold 8 for the new wider passport-style design and media use, or the Z Fold 8 Ultra if you want the bigger battery and 3x telephoto camera despite the higher price.",
     "differences": [
-      "Price: $1,899.99 vs $2099.99",
-      "Weight: 201 g vs 215g",
-      "Battery: 4,800mAh vs 5,000mAh",
+      "Price: Z Fold 8 $1899.99; Z Fold 8 Ultra $2099.99",
+      "Battery: 4,800mAh on Z Fold 8; 5,000mAh on Z Fold 8 Ultra",
+      "Weight: 201 g on Z Fold 8; 215g on Z Fold 8 Ultra",
       "Rear cameras: 50MP + 50MP vs 200MP + 50MP + 10MP 3x telephoto"
     ]
   },
@@ -737,9 +748,9 @@
     ]
   },
   "pixel-10-pro-fold-vs-pixel-11-pro-fold": {
-    "hash": "bb3720f19a9b5c62",
-    "written": "2026-12-12",
-    "whichToGet": "Keep the Pixel 10 Pro Fold unless you want a lighter, thinner foldable and can accept paying more. Overall scores are very close, 74 vs 76, and among outlets that reviewed both, more scored the Pixel 10 Pro Fold higher. PCMag says owners should skip upgrading, while TechRadar calls the Pixel 11 Pro Fold a better, lighter update.",
+    "hash": "7f30c06dfe439ece",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Pixel 11 Pro Fold if you want the newer one, but critics rate these two about the same overall. It is lighter and thinner, with a brighter screen and Tensor G6, yet it costs $100 more and has a smaller 4,806 mAh battery; PCMag says Pixel 10 owners should skip upgrading, while TechRadar calls the 11 a strong refinement.",
     "differences": [
       "Price: $1,799 vs $1,899",
       "Weight: 258 g vs 239 g",
@@ -759,14 +770,14 @@
     ]
   },
   "pixel-11-pro-fold-vs-iphone-duo": {
-    "hash": "d032b2492d3bcb32",
+    "hash": "6466b092d651d92f",
     "written": "2026-12-23",
-    "whichToGet": "Get the Apple iPhone Duo if you want the one critics favor overall. It scores higher, 81 to 76, and 10 of 12 outlets that reviewed both preferred it; Tom's Guide praised its design, and PCMag praised its hardware, performance, and battery life. Pick the Google Pixel 11 Pro Fold if you want the lower price, a lighter body, and Google's clean software with useful Gemini features.",
+    "whichToGet": "Get the Apple iPhone Duo if you want the critics' favorite overall. Reviewers scored it higher, and PCMag praised its hardware and battery life while Tom's Guide highlighted its foldable design. Choose the Google Pixel 11 Pro Fold if you want a lower starting price, a lighter foldable, and clean software with useful Gemini features.",
     "differences": [
-      "Price: Pixel 11 Pro Fold from $1,899; iPhone Duo from $1,999",
-      "Weight: 239 g vs 254 g",
-      "Battery: 4,806 mAh, 30W wired vs up to 24 hours typical use",
-      "Inner display: 8-inch OLED vs 7.6-inch OLED"
+      "Price: Pixel 11 Pro Fold $1,899; iPhone Duo $1,999",
+      "Weight: Pixel 239 g; iPhone Duo 254 g",
+      "Battery: Pixel 4,806 mAh; iPhone Duo up to 24 hours typical use",
+      "Inner display: Pixel 8-inch OLED; iPhone Duo 7.6-inch OLED"
     ]
   },
   "pixel-11-vs-iphone-18-pro": {
@@ -781,25 +792,25 @@
     ]
   },
   "pixel-11-vs-pixel-11-pro": {
-    "hash": "94b2e25971d55995",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82 to 79, and 14 of 20 outlets that reviewed both scored it higher. Pick the Pixel 11 if you want the lower price and a lighter phone; pick the Pixel 11 Pro if you want the higher-resolution display and more camera resolution, with strong camera praise from The Verge and Engadget.",
+    "hash": "74805b3bcf465f96",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82 to 79, and 14 of 20 outlets that reviewed both scored it higher; CNET and The Guardian were especially strong. Pick the Pixel 11 if you want the lower price and longer-rated battery, or the Pixel 11 Pro if you want the sharper display, higher peak brightness, and more camera resolution.",
     "differences": [
-      "Price: Pixel 11 from $899; Pixel 11 Pro from $1,099",
-      "Weight: Pixel 11 197 g; Pixel 11 Pro 204 g",
-      "Battery: Pixel 11 4,985 mAh; Pixel 11 Pro 4,850 mAh",
-      "Display: 2424 x 1080 on Pixel 11; 1280 x 2856 on Pixel 11 Pro"
+      "Price: $899 vs $1,099",
+      "Battery: 4,985 mAh vs 4,850 mAh",
+      "Weight: 197 g vs 204 g",
+      "Display: 2424 x 1080, 3,000 nits vs 1280 x 2856, 3,600 nits"
     ]
   },
   "pixel-watch-4-vs-pixel-watch-5": {
-    "hash": "dce8a0238b3bb978",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Google Pixel Watch 4. Critics rate it higher overall, and most outlets that reviewed both preferred it. If you own a Pixel Watch 4, skip the move unless you want the Pixel Watch 5's small tracking and health updates, since CNET and Android Central say the upgrade case is weak and it costs $50 more.",
+    "hash": "58c62c51756abacc",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Google Pixel Watch 4 overall. Critics rate it higher, and many say the Pixel Watch 5 is only a small step up that costs $50 more, with CNET and Android Central saying Pixel Watch 4 owners can skip it. Choose the Pixel Watch 5 if you want the newer model's extra RAM and storage, plus more accurate GPS and heart rate tracking.",
     "differences": [
-      "Launch price: Pixel Watch 4 $349.99; Pixel Watch 5 $399",
-      "Battery rating: both up to 30h 41mm or 40h 45mm",
-      "Storage and RAM: Watch 4 32GB/2GB; Watch 5 64GB/3GB",
-      "Weight 45mm: Watch 4 36.8 g; Watch 5 about 37 g"
+      "Key differences: $349.99 vs $399 starting price",
+      "RAM/storage: 2GB + 32GB vs 3GB + 64GB",
+      "Battery rating: up to 30/40 hours on both sizes",
+      "Weight: 31g and 36.8g vs 31g and about 37g"
     ]
   },
   "pixel-watch-5-vs-apple-watch-series-12": {
@@ -814,14 +825,14 @@
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {
-    "hash": "799f3566d799ca64",
-    "written": "2026-12-16",
-    "whichToGet": "Overall, critics rate them about the same, with Motorola at 88 and Samsung at 87. Pick the Motorola Razr Fold (2026) for battery life, charging, bigger displays, and a 3x telephoto, with outlets like 9to5Google praising it highly. Pick the Samsung Galaxy Z Fold 8 for a lighter build and its wider design for video and games, a point CNET praised.",
+    "hash": "8b3385393ccb19a7",
+    "written": "2026-12-23",
+    "whichToGet": "They are about equally liked overall, with Motorola a hair ahead on score and more head-to-head wins. Get the Razr Fold if you want longer battery life, a bigger inner screen, and extras critics praised like pen support and a 3x telephoto; 9to5Google called it the best foldable in the US. Get the Galaxy Z Fold 8 if you want a lighter foldable with a wider design for video and games; PCMag called it the foldable to beat.",
     "differences": [
-      "Price: Motorola $1899; Samsung $1,899.99",
-      "Weight: Motorola 243 g; Samsung 201 g",
-      "Battery: Motorola 6,000mAh; Samsung 4,800mAh",
-      "Inner display: Motorola 8.1-inch; Samsung 7.6-inch"
+      "Price: Razr Fold $1899; Galaxy Z Fold 8 $1,899.99",
+      "Weight: Razr Fold 243 g; Galaxy Z Fold 8 201 g",
+      "Battery: Razr Fold 6,000mAh; Galaxy Z Fold 8 4,800mAh",
+      "Inner screen: Razr Fold 8.1-inch; Galaxy Z Fold 8 7.6-inch"
     ]
   },
   "razr-fold-2026-vs-iphone-duo": {
@@ -847,9 +858,9 @@
     ]
   },
   "rog-xbox-ally-x-vs-lenovo-legion-go-2": {
-    "hash": "2ea6b13d5818e93d",
-    "written": "2026-12-11",
-    "whichToGet": "They are about even overall with the same 79 critic average, though 6 of 9 shared outlets scored the Asus higher. Get the Asus ROG Xbox Ally X for the easier Windows handheld experience and controller-style grips, as IGN and Tom's Hardware praised. Get the Lenovo Legion Go 2 for the bigger 8.8-inch 144Hz OLED and more versatile design with detachable controllers and a kickstand.",
+    "hash": "e8a86ef53c4a85fc",
+    "written": "2026-12-23",
+    "whichToGet": "Go with the Asus ROG Xbox Ally X overall. Their average scores are tied at 79, but 7 of 10 outlets that reviewed both scored Asus higher, and IGN and Trusted Reviews were especially strong on it. Pick Asus for the easier Windows handheld feel and comfort. Pick Lenovo Legion Go 2 for the larger 8.8-inch 144Hz OLED screen and more versatile detachable-controller design.",
     "differences": [
       "Price: Asus $999; Lenovo from $1,099.99 to $1,349.99",
       "Battery: Asus 80Wh; Lenovo 74Wh",
@@ -880,14 +891,14 @@
     ]
   },
   "samsung-galaxy-z-flip-7-vs-galaxy-z-fold-8": {
-    "hash": "2809216097192eef",
+    "hash": "88ec9bd49aaae7b9",
     "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It scores higher overall, 87 to 82, and outlets like PCMag praised its video-friendly design and battery life. Choose the Galaxy Z Flip 7 if you want the lower starting price and a smaller flip style, while reviews from CNET and SamMobile called it a polished, refined update.",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the one critics favor overall. It has the higher average score, 87 vs 82, and won 10 of 17 shared reviews, with PCMag praising its battery life and performance. Pick the Samsung Galaxy Z Flip 7 if you want a thinner clamshell with a 4.1-inch cover screen and a lower $1099 starting price, while CNET praised its design and screen upgrades.",
     "differences": [
-      "Price: Z Flip 7 from $1099; Z Fold 8 from $1,899.99",
-      "Battery: 4,300mAh on Z Flip 7; 4,800mAh on Z Fold 8",
-      "Main screen: 6.9-inch on Z Flip 7; 7.6-inch on Z Fold 8",
-      "Charging: 25W wired on Z Flip 7; 45W wired on Z Fold 8"
+      "Price: $1099 vs $1,899.99",
+      "Battery: 4,300mAh vs 4,800mAh",
+      "Main display: 6.9-inch vs 7.6-inch",
+      "Charging: 25W wired vs 45W wired"
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-7": {
@@ -902,25 +913,25 @@
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-8-ultra": {
-    "hash": "0e81df72fde364ec",
-    "written": "2026-12-12",
-    "whichToGet": "Overall, critics rate them about the same, with a slight edge to the Galaxy Z Flip 7 in head-to-head reviews. Get the Flip 7 if you want the lower price and a smaller foldable with a 4.1-inch cover screen and improved battery life. Get the Fold 8 Ultra if you want the bigger 8-inch display, stronger performance, and a thin 215g design, though TechRadar and The Guardian also note its very high price.",
+    "hash": "78f2754ea071998a",
+    "written": "2026-12-23",
+    "whichToGet": "Critics rate them about the same overall. Get the Galaxy Z Flip 7 if you want the lower price and a refined flip phone with a bigger cover screen; CNET liked how it fixes past Flip issues. Get the Galaxy Z Fold 8 Ultra if you want the larger 8-inch fold-out screen and stronger performance, though Android Central says its $2,099.99 price makes it a harder buy.",
     "differences": [
-      "Price: Flip 7 $1099; Fold 8 Ultra $2099.99",
-      "Battery: 4,300mAh on Flip 7; 5,000mAh on Fold 8 Ultra",
-      "Main screen: 6.9-inch on Flip 7; 8-inch on Fold 8 Ultra",
-      "Peak brightness: 2,600 nits on Flip 7; 3,000 nits on Fold 8 Ultra"
+      "Price: $1099 for Z Flip 7; $2099.99 for Z Fold 8 Ultra",
+      "Battery: 4,300mAh on Z Flip 7; 5,000mAh on Z Fold 8 Ultra",
+      "Main screen: 6.9-inch on Z Flip 7; 8-inch on Z Fold 8 Ultra",
+      "Cover screen: 4.1-inch on Z Flip 7; 6.5-inch on Z Fold 8 Ultra"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-galaxy-z-fold-8": {
-    "hash": "eab978a2208d3888",
+    "hash": "5b623b4ef8ff857b",
     "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7 overall. Critics rate these two about the same, but the Z Fold 7 scores higher overall and beat the Z Fold 8 at 14 of 22 shared outlets, even though the Z Fold 8 is newer and cheaper. Pick the Z Fold 8 if you want its wider passport-style design and lower $1,899.99 starting price, but critics like PCMag and The Guardian were more favorable to the Z Fold 7.",
+    "whichToGet": "Get the Galaxy Z Fold 7 overall. Critics rate the two about the same, but the Z Fold 7 scores higher overall, and 14 of 22 outlets that reviewed both preferred it. Pick the Z Fold 8 if you want the newer, wider design and lower $1,899.99 starting price, though The Verge and PCMag still note camera trade-offs.",
     "differences": [
-      "Price: Z Fold 7 $1999.99; Z Fold 8 $1,899.99",
-      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 50MP+50MP",
-      "Inner display: Z Fold 7 8-inch; Z Fold 8 7.6-inch",
-      "Cover display: Z Fold 7 6.5-inch; Z Fold 8 5.5-inch"
+      "Price: Z Fold 7 from $1999.99; Z Fold 8 from $1,899.99",
+      "Inner display: 8-inch on Z Fold 7; 7.6-inch on Z Fold 8",
+      "Cover display: 6.5-inch on Z Fold 7; 5.5-inch on Z Fold 8",
+      "Rear cameras: Z Fold 7 200MP+12MP+10MP; Z Fold 8 50MP+50MP"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-pixel-10-pro-fold": {
