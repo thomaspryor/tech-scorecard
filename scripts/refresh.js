@@ -753,7 +753,23 @@ async function confirmFacts(c, timeoutMs = GEMINI_TIMEOUT_MS) {
     // Brand sites that refuse a plain request are read through the fetch services too.
     if (brandPageThere(officialUrl, c.name)) return { releaseDate, launchPrice, officialUrl };
   }
-  // Both addresses can be guesses (52 products were rejected over a dead one by 2026-12-23): search for the page alone.
+  // Both addresses can be guesses (52 products were rejected over a dead one by 2026-12-23). Google lists pages that exist;
+  // Gemini, asked for the page alone, is the second choice because it guesses here too.
+  if (pages.length) {
+    const site = siteOf(pages[0]);
+    const onSite = (/** @type {string} */ u) => siteOf(u) === site;
+    const kind = (backfill.CATEGORY_HINT[c.category] || c.category).replace(/ \(.*/, '');
+    const results = await discovery.serpSearch(
+      `${c.brand} ${discovery.searchName(c.name)} ${kind} site:${site}`,
+      serpLimit,
+      onSite,
+    );
+    const listed = discovery.pickBrandPage(results || [], { ...c, releaseDate }, onSite);
+    if (listed && !pages.includes(listed) && brandPageThere(listed, c.name)) {
+      console.log(`  official page found by Google: ${listed}`);
+      return { releaseDate, launchPrice, officialUrl: listed };
+    }
+  }
   const found = await askOfficialPage({ ...c, releaseDate }, timeoutMs);
   if (found && !pages.includes(found) && brandPageThere(found, c.name)) {
     console.log(`  official page found by search: ${found}`);

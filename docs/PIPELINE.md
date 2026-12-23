@@ -98,6 +98,7 @@ never sent to a paid service.
      A product left under 3 reviews after the checks is removed again (`drop-thin-products.js`).
    - A candidate that fails is recorded in `data/refresh-rejected.json` as `backfill:<id>` and skipped for 90 days,
      or 14 days when it was one review short, not on sale yet, or no brand page was found for it.
+     When both listed brand pages are dead, a Google search of the brand's site (then Gemini) looks for the real one.
    - A new category goes live only with 5 products that have at least 3 reviews each. Until then its products sit in
      `data/` and show nowhere (`src/lib/category-gate.ts` filters them out of every list, page and the sitemap), so
      the category appears in one build, complete. Products already on the site stay in the category they have: the
