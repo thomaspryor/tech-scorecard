@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { createRequire } from 'node:module';
-import { rejectedOn, keepRejected, REJECT_DAYS, NEAR_MISS_DAYS, addDays } from '../scripts/lib/backfill';
+import {
+  rejectedOn,
+  keepRejected,
+  REJECT_DAYS,
+  NEAR_MISS_DAYS,
+  MIN_REVIEWS_BACKFILL,
+  addDays,
+} from '../scripts/lib/backfill';
 
 const require = createRequire(import.meta.url);
 const { outletFor } = require('../scripts/lib/outlets') as typeof import('../scripts/lib/outlets');
@@ -28,11 +35,13 @@ describe('outletFor', () => {
 
 describe('near-miss rejections', () => {
   const today = '2026-11-12';
-  it('dates a candidate with 3 or 4 reviews so it comes back after NEAR_MISS_DAYS, others after REJECT_DAYS', () => {
+  it('dates a candidate one review short so it comes back after NEAR_MISS_DAYS, others after REJECT_DAYS', () => {
     expect(rejectedOn(today, 0)).toBe(today);
     expect(rejectedOn(today, -1)).toBe(today);
-    expect(rejectedOn(today, 2)).toBe(today);
-    const near = rejectedOn(today, 4);
+    expect(rejectedOn(today, MIN_REVIEWS_BACKFILL - 2)).toBe(today);
+    const near = rejectedOn(today, MIN_REVIEWS_BACKFILL - 1);
+    // No brand page found, or not on sale yet: looked at again as soon as a near miss.
+    expect(rejectedOn(today, -1, true)).toBe(near);
     expect(near).toBe(addDays(today, -(REJECT_DAYS - NEAR_MISS_DAYS)));
     expect(Object.keys(keepRejected({ 'backfill:a': near }, addDays(today, NEAR_MISS_DAYS - 1), 30))).toEqual([
       'backfill:a',

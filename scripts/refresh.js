@@ -116,6 +116,8 @@ if (!process.env.SCRAPINGDOG_API_KEY)
   );
 /** How many verified reviews the last buildNewProduct found when it ended for lack of them (-1 when it ended for another reason). */
 let shortfall = -1;
+/** The last backfill candidate failed for a reason that can pass soon: no brand page found, or not on sale yet. */
+let retrySoon = false;
 
 const CATEGORIES =
   /** @type {{categories: Category[], artKinds: string[], expansion: import('./lib/backfill').Config['expansion']}} */ (
@@ -460,7 +462,14 @@ Reply with a JSON array only: [{"name":"","brand":"","category":"","releaseDate"
     console.log(`launch asked for by name: ${brand} ${name} (${category})`);
     const facts =
       brand && name
-        ? await confirmFacts({ brand, name, releaseDate: '', launchPrice: NaN, officialUrl: LAUNCH_ASK[3] || '' })
+        ? await confirmFacts({
+            brand,
+            name,
+            category: /** @type {Category} */ (category),
+            releaseDate: '',
+            launchPrice: NaN,
+            officialUrl: LAUNCH_ASK[3] || '',
+          })
         : null;
     if (facts) candidates.unshift({ brand, name, category: /** @type {Category} */ (category), ...facts });
   }
@@ -673,17 +682,29 @@ function onBrandSite(u, brandName) {
  * A new launch's own page on its brand's site, from a search about that one product. The launch list names a page for
  * each of six products at once and guesses some: from 2026-12-12 to 12-17, eufy solocam-e50 (404) and Amazon
  * dp/B0XXXXXX were tried run after run and the products skipped. Null when the search names no page on the brand's site.
- * @param {{name: string, brand: string}} c
+ * An older product can share the name (the LG G6 phone and TV), so the search is told the category and year.
+ * Throws when the search itself fails.
+ * @param {{name: string, brand: string, category: Category, releaseDate: string}} c
+ * @param {number} [timeoutMs]
  * @returns {Promise<string | null>}
  */
+async function askOfficialPage(c, timeoutMs = GEMINI_TIMEOUT_MS) {
+  const text = await geminiTextRetry(
+    `Using search: what is the ${c.brand} ${c.name}'s (${modelHint(c)}) own product page on ${c.brand}'s website (not the home page, a category page, a press release or a retailer)? Give only an address you saw in search results. Reply JSON only: {"officialUrl":"https://..."}`,
+    { search: true, timeoutMs },
+  );
+  const u = resolveRedirect(parseJsonReply(text)?.officialUrl);
+  return typeof u === 'string' && /^https:\/\//.test(u) && !placeholderUrl(u) && onBrandSite(u, c.brand) ? u : null;
+}
+
+/** Which product a name means: its category and year. @param {{category: Category, releaseDate: string}} c */
+const modelHint = (c) =>
+  `category: ${backfill.CATEGORY_HINT[c.category] || c.category}; the ${c.releaseDate ? `${c.releaseDate.slice(0, 4)} model` : 'current model'}, not an older product with the same name`;
+
+/** askOfficialPage for a new launch, where a failed search only means no page. @param {Parameters<typeof askOfficialPage>[0]} c */
 async function searchOfficialPage(c) {
   try {
-    const text = await geminiTextRetry(
-      `Using search: what is the ${c.brand} ${c.name}'s own product page on ${c.brand}'s website (not the home page, a category page, a press release or a retailer)? Give only an address you saw in search results. Reply JSON only: {"officialUrl":"https://..."}`,
-      { search: true, timeoutMs: GEMINI_TIMEOUT_MS },
-    );
-    const u = resolveRedirect(parseJsonReply(text)?.officialUrl);
-    return typeof u === 'string' && /^https:\/\//.test(u) && !placeholderUrl(u) && onBrandSite(u, c.brand) ? u : null;
+    return await askOfficialPage(c);
   } catch (e) {
     console.log(`  official page search failed: ${errText(e)}`);
     return null;
@@ -695,20 +716,31 @@ async function searchOfficialPage(c) {
  * launch price, and its own page on the brand's site. A list of eight products gets sloppy dates and guessed
  * links, and the review date check trusts the date. Null (with the reason printed) when it went on sale outside the
  * backfill's window or no brand page can be read. A fact the search does not give keeps the candidate's own.
- * @param {{name: string, brand: string, releaseDate: string, launchPrice: number, officialUrl: string}} c
+ * @param {{name: string, brand: string, category: Category, releaseDate: string, launchPrice: number, officialUrl: string}} c
  * @param {number} [timeoutMs]
  * @returns {Promise<{releaseDate: string, launchPrice: number, officialUrl: string} | null>}
  */
 async function confirmFacts(c, timeoutMs = GEMINI_TIMEOUT_MS) {
-  const text = await geminiTextRetry(
-    `Using search: on what date did the ${c.brand} ${c.name} first go on sale in the US (retail availability, not the announcement), what was its US launch price in USD for the base model, and what is its own product page on ${c.brand}'s website (not the home page, a category page or a retailer)? Reply JSON only: {"onSale":"YYYY-MM-DD","launchPrice":<number>,"officialUrl":"https://..."}`,
-    { search: true, timeoutMs },
-  );
-  const got = parseJsonReply(text);
-  const releaseDate = /^\d{4}-\d{2}-\d{2}$/.test(got?.onSale) ? got.onSale : c.releaseDate;
+  const isDate = (/** @type {unknown} */ d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
+  const ask = async (/** @type {string} */ not) =>
+    parseJsonReply(
+      await geminiTextRetry(
+        `Using search: on what date did the ${c.brand} ${c.name} (${modelHint(c)}${not}) first go on sale in the US (retail availability, not the announcement), what was its US launch price in USD for the base model, and what is its own product page on ${c.brand}'s website (not the home page, a category page or a retailer)? Reply JSON only: {"onSale":"YYYY-MM-DD","launchPrice":<number>,"officialUrl":"https://..."}`,
+        { search: true, timeoutMs },
+      ),
+    );
+  let got = await ask('');
+  // The whole answer is about the older product, its price and page too, so it is asked once more with that product
+  // ruled out. A second old date is believed: the product is old and the list's date was wrong.
+  if (c.releaseDate && isDate(got?.onSale) && backfill.isNamesakeDate(c.releaseDate, got.onSale)) {
+    console.log(`  on sale ${got.onSale} may be an older product with the same name, asking again`);
+    got = await ask(`; not the one released in ${got.onSale.slice(0, 4)}`);
+  }
+  const releaseDate = isDate(got?.onSale) ? got.onSale : c.releaseDate;
   const launchPrice = Number.isFinite(got?.launchPrice) && got.launchPrice > 0 ? got.launchPrice : c.launchPrice;
   if (releaseDate !== c.releaseDate) console.log(`  on sale ${releaseDate}, not ${c.releaseDate} as first listed`);
   if (releaseDate > TODAY || releaseDate < backfill.monthsBefore(TODAY, backfill.WINDOW_MONTHS)) {
+    retrySoon = releaseDate > TODAY;
     console.log(`  on sale ${releaseDate}, outside the last ${backfill.WINDOW_MONTHS} months, skipped`);
     return null;
   }
@@ -721,7 +753,14 @@ async function confirmFacts(c, timeoutMs = GEMINI_TIMEOUT_MS) {
     // Brand sites that refuse a plain request are read through the fetch services too.
     if (brandPageThere(officialUrl, c.name)) return { releaseDate, launchPrice, officialUrl };
   }
+  // Both addresses can be guesses (52 products were rejected over a dead one by 2026-12-23): search for the page alone.
+  const found = await askOfficialPage({ ...c, releaseDate }, timeoutMs);
+  if (found && !pages.includes(found) && brandPageThere(found, c.name)) {
+    console.log(`  official page found by search: ${found}`);
+    return { releaseDate, launchPrice, officialUrl: found };
+  }
   console.log('  official page not readable, skipped');
+  retrySoon = true;
   return null;
 }
 
@@ -732,10 +771,10 @@ async function confirmFacts(c, timeoutMs = GEMINI_TIMEOUT_MS) {
  * @param {{name: string, brand: string, category: Category, releaseDate: string, launchPrice: number, officialUrl: string}} c
  * @param {string} id
  * @param {{title: string, url: string}[]} leads feed headlines that may point at this product's reviews
- * @param {{minReviews: number, backfilled?: boolean}} opts
+ * @param {{minReviews: number, backfilled?: boolean, alsoMade?: Made[]}} opts products made earlier in this run count as on the site
  * @returns {Promise<Made | null>}
  */
-async function buildNewProduct(c, id, leads, { minReviews, backfilled = false }) {
+async function buildNewProduct(c, id, leads, { minReviews, backfilled = false, alsoMade = [] }) {
   shortfall = -1;
   const guessed = placeholderUrl(c.officialUrl);
   if (guessed) console.log(`  official page ${c.officialUrl} is a placeholder, not fetched`);
@@ -763,7 +802,7 @@ async function buildNewProduct(c, id, leads, { minReviews, backfilled = false })
   // Name matching misses renames ("MacBook Air M5" vs "MacBook Air (M5, 2026)"); the same review pages do not.
   const shared = sharedReviewUrls(
     revs.map((r) => r.url),
-    reviews,
+    [...reviews, ...alsoMade.flatMap((m) => m.reviews)],
   );
   if (isRenamedDuplicate(shared, revs.length)) {
     console.log('  its reviews are already on the site under another product, skipped');
@@ -1107,20 +1146,18 @@ async function findBackfill(problems) {
     /** @type {ReturnType<typeof backfill.usableCandidates>} */
     let found;
     try {
-      const text = await geminiTextRetry(
-        backfill.candidatePrompt({
-          today: TODAY,
-          category,
-          // Earbuds filed under Headphones and handhelds under Consoles are still "already on the site".
-          known: products
-            .filter((p) => p.category === category || p.art.kind === ART_KIND[category])
-            .map((p) => p.name),
-          // All of them: the file is sorted by name, so a cut-off list hid every LG TV and they were offered again each run.
-          rejected: backfill.rejectedIds(rejected),
-        }),
-        { search: true, timeoutMs: GEMINI_TIMEOUT_MS },
-      );
+      const prompt = backfill.candidatePrompt({
+        today: TODAY,
+        category,
+        // Earbuds filed under Headphones and handhelds under Consoles are still "already on the site".
+        known: products.filter((p) => p.category === category || p.art.kind === ART_KIND[category]).map((p) => p.name),
+        // All of them: the file is sorted by name, so a cut-off list hid every LG TV and they were offered again each run.
+        rejected: backfill.rejectedIds(rejected),
+      });
+      const text = await geminiTextRetry(prompt, { search: true, timeoutMs: GEMINI_TIMEOUT_MS });
       found = backfill.usableCandidates(parseJsonReply(text, '['), category, TODAY);
+      if (!found.length)
+        console.log(`  the search named no usable candidate (answer: ${text.slice(0, 80).replace(/\s+/g, ' ')})`);
     } catch (e) {
       // An outage says nothing about the category, and the other categories would fail the same way.
       reportBackfillFault(problems, `The backfill search for ${category} failed: ${errText(e)}`, e);
@@ -1156,6 +1193,7 @@ async function findBackfill(problems) {
       /** @type {Made | null} */
       let m = null;
       shortfall = -1;
+      retrySoon = false;
       try {
         const facts = await confirmFacts(c, FACTS_TIMEOUT_MS);
         if (facts) {
@@ -1163,6 +1201,7 @@ async function findBackfill(problems) {
           m = await buildNewProduct({ ...c, ...facts }, id, [], {
             minReviews: backfill.MIN_REVIEWS_BACKFILL,
             backfilled: true,
+            alsoMade: made,
           });
         }
       } catch (e) {
@@ -1181,7 +1220,7 @@ async function findBackfill(problems) {
       if (m) {
         made.push(m);
         added++;
-      } else rejected[backfill.rejectKey(id)] = backfill.rejectedOn(TODAY, shortfall);
+      } else rejected[backfill.rejectKey(id)] = backfill.rejectedOn(TODAY, shortfall, retrySoon);
       // Once this category has what it needs the next one is up; its candidates come from its own search.
       const others = new Set([...worked].filter((w) => w !== category));
       const still = backfill.pickCategory({ ...now(), config: CATEGORIES, state: bstate, today: TODAY, skip: others });
