@@ -7,6 +7,7 @@ import {
   PAUSE_AFTER_MISSES,
   THIN_BELOW,
   addDays,
+  isNamesakeDate,
   isNetworkError,
   stopsRun,
   backfillStatus,
@@ -258,5 +259,25 @@ describe('stopsRun', () => {
   });
   it('stops at once on an API error', () => {
     expect(stopsRun('HTTP 401: API key not valid', 1)).toBe(true);
+  });
+});
+
+describe('isNamesakeDate', () => {
+  it('spots an on-sale date that belongs to an older product with the same name', () => {
+    expect(isNamesakeDate('2026-03-15', '2017-04-07')).toBe(true); // the LG G6 phone, not the TV
+    expect(isNamesakeDate('2026-05-13', '2007-10-30')).toBe(true);
+  });
+  it('keeps a correction of a sloppy date, so an older product is still ruled out', () => {
+    expect(isNamesakeDate('2026-03-24', '2025-03-26')).toBe(false);
+    expect(isNamesakeDate('2025-11-03', '2024-04-03')).toBe(false);
+    expect(isNamesakeDate('2026-03-04', '2026-03-30')).toBe(false);
+  });
+});
+
+describe('candidatePrompt search line', () => {
+  it('asks for searches in plain category words, without the bracketed note', () => {
+    const p = candidatePrompt({ today, category: 'camera', known: [], rejected: [] });
+    expect(p).toContain('"best digital cameras 2026 review"');
+    expect(p).toContain('rather than an empty array');
   });
 });

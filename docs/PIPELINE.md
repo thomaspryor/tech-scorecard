@@ -96,7 +96,8 @@ never sent to a paid service.
      but does not hold the reviews back: a product with none goes live with a brand tile and `fillMissingPhotos` looks again
      every 3 days (3 products a run, the official page first, then the brand's press pages).
      A product left under 3 reviews after the checks is removed again (`drop-thin-products.js`).
-   - A candidate that fails is recorded in `data/refresh-rejected.json` as `backfill:<id>` and skipped for 90 days.
+   - A candidate that fails is recorded in `data/refresh-rejected.json` as `backfill:<id>` and skipped for 90 days,
+     or 14 days when it was one review short, not on sale yet, or no brand page was found for it.
    - A new category goes live only with 5 products that have at least 3 reviews each. Until then its products sit in
      `data/` and show nowhere (`src/lib/category-gate.ts` filters them out of every list, page and the sitemap), so
      the category appears in one build, complete. Products already on the site stay in the category they have: the

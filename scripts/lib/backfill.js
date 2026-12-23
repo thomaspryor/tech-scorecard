@@ -190,7 +190,8 @@ function noteCategory(state, category, added, today) {
 
 /**
  * The prompt that asks for candidates. The site's own products in the category and earlier rejects are named
- * so the answer is mostly new; the pipeline still checks every candidate against the site by name.
+ * so the answer is mostly new; the pipeline still checks every candidate against the site by name, and its reviews.
+ * Without the line about running searches first, most answers were an empty array given without a search (2026-12-23).
  * @param {object} o
  * @param {string} o.today
  * @param {string} o.category
@@ -203,6 +204,7 @@ function candidatePrompt({ today, category, known, rejected }) {
   return `Today is ${today}. Using search, list up to 8 ${kind} that went on sale in the US between ${since} and ${today} and were reviewed by many professional tech outlets, best reviewed first. Each must have at least 5 published written reviews with a verdict from outlets such as The Verge, CNET, Engadget, Wired, PCMag, TechRadar, Tom's Guide, ZDNET, Digital Trends or Trusted Reviews.${
     known.length ? `\nAlready on our site, leave these out: ${known.join('; ')}.` : ''
   }${rejected.length ? `\nChecked before and not usable, leave these out: ${rejected.join('; ')}.` : ''}
+Run several searches first (for example "best ${kind.replace(/ \(.*/, '')} ${today.slice(0, 4)} review"). If you cannot count 5 reviews for each, still list the best reviewed ones you find rather than an empty array.
 Reply with a JSON array only: [{"name":"","brand":"","releaseDate":"YYYY-MM-DD","launchPrice":<US launch price, USD number>,"officialUrl":"https://..."}]. "releaseDate" is the day it first went on sale in the US (not the announcement day; the first reviews are normally dated in the weeks before it), taken from the maker's own announcement or the reviews. "name" is the model name reviewers use, without the brand. "officialUrl" is this product's own page on the brand's site, never the home page or a category page. Use only facts you saw in search results.`;
 }
 
@@ -234,20 +236,32 @@ function usableCandidates(raw, category, today) {
     .map((c) => ({ ...c, category }));
 }
 
-/** A candidate that ends one or two reviews short of the minimum is looked at again after this many days, not REJECT_DAYS. */
+/** A candidate one review short of the minimum, or with no brand page found, is looked at again after this many days, not REJECT_DAYS. */
 const NEAR_MISS_DAYS = 14;
-/** Reviews a candidate needs before it counts as a near miss (3 or 4 of the 5 needed). */
-const NEAR_MISS_MIN_REVIEWS = 3;
+/** Reviews a candidate needs before it counts as a near miss: one fewer than it takes to be added. */
+const NEAR_MISS_MIN_REVIEWS = MIN_REVIEWS_BACKFILL - 1;
+
+/** An on-sale date this many months before the listed one belongs to an older product with the same name. */
+const NAMESAKE_MONTHS = 36;
+/**
+ * True when the date a search gave for a candidate is so much older than the listed one that it answered about another
+ * product: until 2026-12-23 the 2026 TV "LG G6" was dated 2017 (the phone) and rejected as too old.
+ * @param {string} listed
+ * @param {string} found
+ */
+const isNamesakeDate = (listed, found) => found < monthsBefore(listed, NAMESAKE_MONTHS);
 
 /**
  * The date to store for a rejected candidate. Rejections expire REJECT_DAYS after their date, so a near miss
  * (it found at least NEAR_MISS_MIN_REVIEWS verified reviews but not enough) is dated earlier, which makes it
- * expire after NEAR_MISS_DAYS: another outlet may have reviewed it since.
+ * expire after NEAR_MISS_DAYS: another outlet may have reviewed it since. So is one whose brand page was not found or
+ * that is not on sale yet (`soon`): that says nothing about its reviews.
  * @param {string} today
  * @param {number} found verified reviews it ended with, -1 when it failed for another reason
+ * @param {boolean} [soon]
  */
-const rejectedOn = (today, found) =>
-  found >= NEAR_MISS_MIN_REVIEWS ? addDays(today, -(REJECT_DAYS - NEAR_MISS_DAYS)) : today;
+const rejectedOn = (today, found, soon = false) =>
+  soon || found >= NEAR_MISS_MIN_REVIEWS ? addDays(today, -(REJECT_DAYS - NEAR_MISS_DAYS)) : today;
 
 /** The data/refresh-rejected.json key for a rejected product. @param {string} id */
 const rejectKey = (id) => `${REJECT_PREFIX}${id}`;
@@ -311,6 +325,8 @@ module.exports = {
   FULL_AT,
   REJECT_DAYS,
   NEAR_MISS_DAYS,
+  CATEGORY_HINT,
+  isNamesakeDate,
   rejectedOn,
   PAUSE_AFTER_MISSES,
   PAUSE_DAYS,
