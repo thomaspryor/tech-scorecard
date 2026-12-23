@@ -44197,5 +44197,341 @@
     },
     "scoreReason": "Strong design and performance, but high price, app issues, weaker cameras and battery limit recommendation.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-10-pro-fold",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/2015687/pixel-10-pro-fold-review/",
+    "date": "2025-11-03",
+    "rating": null,
+    "score": 75,
+    "scoreSource": "text",
+    "excerpt": "And I still find it to be my favorite foldable device, thanks to its great software experience, but at a price this high, it's getting harder and harder to stomach hardware sacrifices.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 78
+    },
+    "scoreReason": "Favorite foldable with excellent software, but expensive and compromised hardware limits enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-10-pro-fold",
+    "outletId": "thurrott",
+    "critic": "Paul Thurrott",
+    "url": "https://www.thurrott.com/mobile/android/google-pixel/333789/google-pixel-10-pro-10-fold-review",
+    "date": "2026-03-16",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "The Pixel 10 Pro Fold is highly recommended for those with the means and the need.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Strong praise for the big display and design, but price and multiple compromises temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-10-pro-fold",
+    "outletId": "hothardware",
+    "critic": "Myriam Joire",
+    "url": "https://hothardware.com/reviews/google-pixel-10-pro-fold-review",
+    "date": "2025-10-08",
+    "rating": "4.25/5",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "Google's Pixel 10 Pro Fold delivers small but meaningful updates yet remains largely identical to last year's Pixel 9 Pro Fold, making it significantly less competitive than its predecessor in today's folding phone landscape.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 71
+    },
+    "scoreReason": "Minor improvements, but largely unchanged and less competitive; recommendation is heavily qualified.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "pixel-10-pro-fold",
+    "outletId": "pokde",
+    "critic": "Aiman Maulana",
+    "url": "https://pokde.net/review/google-pixel-10-pro-fold-review",
+    "date": "2026-08-07",
+    "rating": "7.2/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The Google Pixel 10 Pro Fold is a compelling and capable foldable that earns its position as one of the better options in the category.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 76,
+      "gemini": 74
+    },
+    "scoreReason": "Excellent camera and durability, but heavy build, weaker multitasking, slow charging, and better value only discounted.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-qc-ultra-headphones-2",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/bose-quietcomfort-ultra-2-review/",
+    "date": "2025-10-10",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "Simply put, I've reviewed over 50+ wireless noise cancelling headphones, and the QC Ultra 2 has the very rare combination of perfect comfort, elite noise cancelling performance, and very good sound quality.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Nearly perfect all-arounder with top comfort and ANC, excellent sound, only minor value and treble caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "rog-xbox-ally-x",
+    "outletId": "engadget",
+    "critic": null,
+    "url": "https://www.engadget.com/gaming/pc/asus-rog-xbox-ally-x-review-an-extra-life-for-xbox-130050224.html",
+    "date": "2025-10-15",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "While its $1,000 price may be an obstacle, ASUS and Microsoft's collaboration on the ROG Xbox Ally X has created a top-tier handheld with strong performance and better software than all of its Windows-based rivals.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 84
+    },
+    "scoreReason": "Top-tier handheld with strong performance and software, but very expensive and still has minor Windows quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "cnet",
+    "critic": "Patrick Holland",
+    "url": "https://www.cnet.com/tech/mobile/i-tested-the-galaxy-z-flip-7-and-it-impressed-me-in-nearly-every-way-but-one/",
+    "date": "2025-07-29",
+    "rating": "8.3/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "It feels like Samsung took nearly every shortcoming that previous Z Flips had and solved them for the Flip 7.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 83
+    },
+    "scoreReason": "Strong praise for design and screen, but battery, heat and cover software hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "zdnet",
+    "critic": "Sabrina Ortiz",
+    "url": "https://www.zdnet.com/article/i-spent-a-week-with-the-samsung-galaxy-z-flip-7-and-its-an-even-bigger-leap-than-expected/",
+    "date": "2025-07-25",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "Overall, Samsung upgraded the Z Flip 7's specs in almost every way, addressing most of the users' complaints about the predecessor and making it a strong competitor in the flip phone market.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 84
+    },
+    "scoreReason": "Very positive overall, praising major improvements, usability, battery, and design despite price and charging drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "notebookcheck",
+    "critic": "Marcus Herbrich",
+    "url": "https://www.notebookcheck.net/Compact-Flip-phone-loses-ground-Samsung-Galaxy-Z-Flip7-review.1102761.0.html",
+    "date": "2025-09-04",
+    "rating": "86/100",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "With the Galaxy Z Flip7, Samsung has once again delivered an appealing foldable, but the Xiaomi Mix Flip 2 manages to do several things better.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Good foldable with strong build and updates, but notable performance, software, and battery shortcomings.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "bgr",
+    "critic": "Christian de Looper",
+    "url": "https://www.bgr.com/1924750/samsung-galaxy-z-flip-7-review/",
+    "date": "2025-07-29",
+    "rating": "7/10",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "If the Galaxy Z Flip 7 hits that pricing sweet spot for you, then it's probably the best flip phone in its price range.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 78
+    },
+    "scoreReason": "Good refinements, but many compromises and often steered toward other options unless price fits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "mobile-syrup",
+    "critic": "Dean Daley",
+    "url": "https://mobilesyrup.com/2025/08/19/samsung-galaxy-z-flip-7-review/",
+    "date": "2025-08-19",
+    "rating": null,
+    "score": 71,
+    "scoreSource": "text",
+    "excerpt": "Altogether, the Galaxy Z Flip 7 is a solid smartphone, and while some aspects of it aren't up to par with the Razr Ultra, Samsung's flip phone is more afforable.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 70
+    },
+    "scoreReason": "Good cover screen and battery, but heat, weaker chip, mediocre cameras, and high price limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/samsung-galaxy-z-flip-7-review/",
+    "date": "2025-07-21",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "It’s no class leader on performance or battery, but the bigger, smarter cover screen helps keep the svelte Galaxy Z Flip 7 firmly in the clamshell contest",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Stylish, improved and broadly recommended, but performance, battery and app limitations temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "t3",
+    "critic": "Mike Lowe",
+    "url": "https://www.t3.com/tech/phones/samsung-galaxy-z-flip-7-review",
+    "date": "2025-07-25",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Samsung's re-engineering of every aspect of this phone is exactly what was needed to assert its dominance in this market.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Major hardware improvements and strong design, but limited cover-screen software and reflective main display hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-z-flip-7",
+    "outletId": "expert-reviews",
+    "critic": "Ben Johnston",
+    "url": "https://www.expertreviews.co.uk/technology/phones/samsung-galaxy-z-flip-7-review",
+    "date": "2025-07-09",
+    "rating": "4/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "As things stand, however, I'm still recommending the Razr 60 Ultra over the Galaxy Z Flip 7, because Motorola makes far more of the foldable format.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent design, battery and support, but restrictive cover screen makes the reviewer recommend Motorola instead.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "itdaily",
+    "critic": "Michaël Aussems",
+    "url": "https://itdaily.com/reviews/workplace/oppo-find-x10-pro-max-review/",
+    "date": "2026-12-23",
+    "rating": null,
+    "score": 76,
+    "scoreSource": "text",
+    "excerpt": "With all those Pros and Maxes, though, we had expected a bit more.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 74
+    },
+    "scoreReason": "Excellent phone overall, but overpriced and repeatedly judged inferior to Oppo’s previous Ultra flagship.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "the-shortcut",
+    "critic": "Kevin Lee",
+    "url": "https://www.theshortcut.com/p/acer-predator-atlas-8-review",
+    "date": "2026-12-23",
+    "rating": "70/100",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "However, within a month, that starting price has increased by $150, making this a hard-to-recommend product that also compromises on storage space, bad speakers, and shorter battery life.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 71
+    },
+    "scoreReason": "Strong performance, but price hikes, tiny storage, speaker problems, and weak battery make it hard to recommend.",
+    "scoredFromFullText": true
   }
 ]

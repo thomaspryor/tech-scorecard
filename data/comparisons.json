@@ -682,14 +682,14 @@
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-acer-predator-atlas-8": {
-    "hash": "d699e0973249c021",
-    "written": "2026-12-19",
-    "whichToGet": "Get the Acer Predator Atlas 8. Critics favor it overall, 84 vs 79, and outlets like Tom's Guide and PC Gamer scored it higher for strong performance at a lower price. Pick the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can justify a much higher price.",
+    "hash": "b2599117aa7816de",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Acer Predator Atlas 8 for most people. Critics favor it overall, 83 to 79, and outlets like Tom's Guide and PC Gamer praised its price-to-performance more. Pick the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can accept the much higher $1,799 price.",
     "differences": [
-      "Critic score: Acer 84/100, MSI 79/100",
-      "Price: From $1300 vs $1,799",
+      "Critics' average: Acer 83/100, MSI 79/100",
+      "Price: Acer from $1300; MSI $1,799",
       "Battery: both 80Wh",
-      "Weight: MSI 785 g; Acer is described as still heavy"
+      "Weight: MSI 785 g; Acer is described as heavy"
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-asus-rog-xbox-ally-x20": {
@@ -836,14 +836,14 @@
     ]
   },
   "rog-xbox-ally-x-vs-asus-rog-xbox-ally-x20": {
-    "hash": "2eddcbed964bbbca",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model. Critics rate it higher overall, but many say the jump from the Ally X is small and hard to justify at $1299 versus $999. IGN praised the OLED upgrade, while PCMag said there is little reason for Ally X owners to move.",
+    "hash": "9af9d6cb052eb0cb",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the newer model and care most about its OLED screen, but the Asus ROG Xbox Ally X is the better value move for many owners. Critics rate the X20 slightly higher overall, yet many say performance stays close to the Ally X and the price jump is hard to justify. PCMag says there is little reason to upgrade, while IGN calls the X20 the new king.",
     "differences": [
       "Critic score: 79/100 vs 82/100",
       "Launch price: $999 vs From $1299",
-      "Screen: 7-inch 1080p 120Hz IPS vs OLED, 0.4-inch larger",
-      "Battery: 80Wh on Ally X; X20 drew middling to limited battery notes"
+      "Release date: 2025-10-16 vs 2026-10-15",
+      "Screen size: 7-inch vs 0.4-inch larger than the original"
     ]
   },
   "rog-xbox-ally-x-vs-lenovo-legion-go-2": {
@@ -880,25 +880,25 @@
     ]
   },
   "samsung-galaxy-z-flip-7-vs-galaxy-z-fold-8": {
-    "hash": "856152559890f533",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It has the higher critic score, 87 vs 84, and outlets like The Verge and PCMag praised its redesign, displays, and battery. Pick the Galaxy Z Flip 7 if you want the lower starting price and a flip phone critics called polished and refined.",
+    "hash": "2809216097192eef",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 8 if you want the critics' overall pick. It scores higher overall, 87 to 82, and outlets like PCMag praised its video-friendly design and battery life. Choose the Galaxy Z Flip 7 if you want the lower starting price and a smaller flip style, while reviews from CNET and SamMobile called it a polished, refined update.",
     "differences": [
       "Price: Z Flip 7 from $1099; Z Fold 8 from $1,899.99",
       "Battery: 4,300mAh on Z Flip 7; 4,800mAh on Z Fold 8",
-      "Charging: 25W wired on Z Flip 7; 45W wired on Z Fold 8",
-      "Main display: 6.9-inch on Z Flip 7; 7.6-inch on Z Fold 8"
+      "Main screen: 6.9-inch on Z Flip 7; 7.6-inch on Z Fold 8",
+      "Charging: 25W wired on Z Flip 7; 45W wired on Z Fold 8"
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-7": {
-    "hash": "f358aad8c49b2088",
+    "hash": "4f2f053e267ebf2f",
     "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7 if you want the one critics favor overall. It scores higher on average, and outlets like PCMag and Tom's Guide call it the best foldable you can buy. Pick the Samsung Galaxy Z Flip 7 if you want the lower starting price and a refined flip design with a 4.1-inch cover screen.",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it overall, 89 vs 82, and outlets like PCMag and Tom's Guide call it the better foldable. Pick the Z Flip 7 if you want the lower $1099 entry price and a flip-style foldable; pick the Z Fold 7 if you want the larger 8-inch inner display, stronger multitasking praise, and improved cameras.",
     "differences": [
-      "Price: $1099 vs $1999.99",
-      "Main display: 6.9-inch vs 8-inch",
-      "Cover display: 4.1-inch vs 6.5-inch",
-      "Battery: 4,300mAh vs 13 hours, 10 minutes tested"
+      "Price: $1099 for Z Flip 7 vs $1999.99 for Z Fold 7",
+      "Battery: 4,300mAh on Z Flip 7 vs 13 hours, 10 minutes tested on Z Fold 7",
+      "Main display: 6.9-inch on Z Flip 7 vs 8-inch on Z Fold 7",
+      "Rear cameras: 50MP + 12MP on Z Flip 7 vs 200MP + 12MP + 10MP on Z Fold 7"
     ]
   },
   "samsung-galaxy-z-flip-7-vs-samsung-galaxy-z-fold-8-ultra": {
@@ -924,14 +924,14 @@
     ]
   },
   "samsung-galaxy-z-fold-7-vs-pixel-10-pro-fold": {
-    "hash": "22b688b4fae67ac2",
+    "hash": "0427b1b66f93ec53",
     "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy Z Fold 7 if you want the critics' pick overall. It leads 89 to 74, and 15 of 16 outlets that reviewed both scored it higher; PCMag called it the best folding phone you can buy. Pick the Google Pixel 10 Pro Fold if lower price, IP68 durability, and a 5,015mAh battery matter more, as Tom's Guide praised its battery life and value.",
+    "whichToGet": "Get the Samsung Galaxy Z Fold 7. Critics favor it by a wide margin overall, and PCMag and Tom's Guide call it the best foldable you can buy. Pick Samsung for the thinner, lighter feel, multitasking, and improved cameras. Pick the Pixel 10 Pro Fold if you want the lower $1,799 price, IP68 durability, Pixelsnap magnets, and polished Pixel software.",
     "differences": [
       "Price: Z Fold 7 from $1999.99; Pixel 10 Pro Fold from $1,799",
-      "Weight: Pixel 10 Pro Fold is 258 g; Z Fold 7 is praised as thinner and lighter",
-      "Battery: Z Fold 7 tested at 13h 10m; Pixel 10 Pro Fold has a 5,015mAh battery",
-      "Rear cameras: Z Fold 7 200MP/12MP/10MP; Pixel 10 Pro Fold 48MP/10.5MP/10.8MP"
+      "Battery: Z Fold 7 tested at 13h 10m; Pixel 10 Pro Fold has 5,015mAh",
+      "Main cameras: Z Fold 7 200MP; Pixel 10 Pro Fold 48MP",
+      "Cover screen: Z Fold 7 6.5-inch; Pixel 10 Pro Fold 6.4-inch"
     ]
   },
   "samsung-galaxy-z-fold-7-vs-samsung-galaxy-z-fold-8-ultra": {
@@ -968,14 +968,14 @@
     ]
   },
   "sony-wh-1000xm6-vs-bose-qc-ultra-headphones-2": {
-    "hash": "b95c009239caca5a",
-    "written": "2026-12-10",
-    "whichToGet": "Get the Sony WH-1000XM6 if you want the pair critics favor overall. It has the higher score, 93 to 85, and 9 of 11 outlets that reviewed both scored Sony higher, while PCMag praised its class-leading noise canceling and What Hi-Fi? called it Sony's best-sounding flagship yet. Pick the Bose QuietComfort Ultra Headphones (2nd Gen) if comfort, top-tier ANC, and wired USB-C audio matter most.",
+    "hash": "1889c25ec1f95d6d",
+    "written": "2026-12-23",
+    "whichToGet": "Get the Sony WH-1000XM6 if you want the pair critics favor overall. It has the higher average score, 93 to 85, and 9 of 12 outlets scored it higher; PCMag called it the best noise-cancelling headphones you can buy. Choose the Bose QuietComfort Ultra Headphones (2nd Gen) if your focus is top-tier ANC and long-wear comfort, as TechRadar praised.",
     "differences": [
-      "Critic score: Sony 93/100, Bose 85/100",
-      "Price: Sony $449.99, Bose $449",
-      "Weight: Sony 254 g, Bose 250 g",
-      "Battery with ANC: Sony 30 hours, Bose up to 30 hours"
+      "Critic score: Sony 93/100; Bose 85/100",
+      "Launch price: Sony $449.99; Bose $449",
+      "Battery with ANC: Sony 30 hours; Bose up to 30 hours",
+      "Weight: Sony 254 g; Bose 250 g"
     ]
   },
   "valve-steam-machine-vs-asus-rog-xbox-ally-x20": {
