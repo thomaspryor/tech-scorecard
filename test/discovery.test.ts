@@ -7,6 +7,7 @@ import {
   findByOutletSearch,
   isGoogleWrapper,
   isListingUrl,
+  pickBrandPage,
   pickResults,
   searchName,
   serpDate,
@@ -292,5 +293,47 @@ describe('findByOutletSearch', () => {
     const res = await findByOutletSearch(pixel10, outlets, opts);
     expect(res.urls).toEqual([]);
     expect(res.failed).toBe(3);
+  });
+});
+
+describe('pickBrandPage', () => {
+  const samsung = (u: string) => u.includes('samsung.com');
+  const s95h = { name: 'S95H OLED', brand: 'Samsung' };
+  it('takes the US product page and drops the tracking tag', () => {
+    const page = 'https://www.samsung.com/us/tvs/oled-tv/65-inch-oled-4k-tv-s95h-sku-qn65s95hafxza/';
+    const title = '65 Inch S95H 4K TV';
+    const results = [
+      { link: 'https://www.youtube.com/watch?v=1', title: 'Samsung S95H OLED' },
+      { link: 'https://www.samsung.com/uk/tvs/oled-tv/s95h/', title },
+      { link: 'https://www.samsung.com/ca_en/tvs/s95h/', title },
+      { link: 'https://ca-fr.samsung.com/tvs/s95h/', title },
+      { link: 'https://www.samsung.com/us/support/model/s95h/', title },
+      { link: `${page}?srsltid=abc`, title },
+    ];
+    expect(pickBrandPage(results, s95h, samsung)).toBe(page);
+  });
+  it('refuses a page about another model', () => {
+    const sony = (u: string) => u.includes('sony.com');
+    const link = 'https://electronics.sony.com/imaging/cameras/p/x';
+    const r6 = { name: 'a7R VI', brand: 'Sony' };
+    expect(pickBrandPage([{ link, title: 'Sony a7R V Camera' }], r6, sony)).toBeNull();
+    expect(pickBrandPage([{ link, title: 'Sony a7R VI Camera' }], r6, sony)).toBe(link);
+    const phone = { name: 'Pixel 10', brand: 'Google' };
+    expect(
+      pickBrandPage([{ link: 'https://store.google.com/product/p', title: 'Pixel 10 Pro' }], phone, () => true),
+    ).toBeNull();
+    const only = (title: string, l: string, p: { name: string; brand: string; releaseDate?: string }) =>
+      pickBrandPage([{ link: l, title }], p, () => true);
+    const www = 'https://www.brand.com/us/p/x';
+    expect(only('BRAVIA 8 II OLED 4K TV', www, { name: 'Bravia 8', brand: 'Sony' })).toBeNull();
+    expect(only('Galaxy Watch 8 Classic', www, { name: 'Galaxy Watch 8', brand: 'Samsung' })).toBeNull();
+    expect(only('iPhone 17 Silicone Case', www, { name: 'iPhone 17', brand: 'Apple' })).toBeNull();
+    const xps = { name: 'XPS 14', brand: 'Dell', releaseDate: '2026-01-20' };
+    expect(only('XPS 14 Laptop (2025)', www, xps)).toBeNull();
+    expect(only('XPS 14 Laptop (2026)', www, xps)).toBe(www);
+    expect(only('fenix 8', 'https://forums.garmin.com/f/fenix-8', { name: 'Fenix 8', brand: 'Garmin' })).toBeNull();
+    expect(only('S95H', 'https://www.samsung.com/levant/tvs/s95h/', s95h)).toBeNull();
+    const lg = 'https://lg.com/us/tvs/g6';
+    expect(only('65 Inch LG OLED evo G6', lg, { name: 'G6 OLED', brand: 'LG' })).toBe(lg);
   });
 });

@@ -195,6 +195,57 @@ function pickResults(results, product, outlet, outlets, others = [], { requireNa
     .map((r) => r.link);
 }
 
+/** Words that say what a product is, not which one: a store page may leave them out. */
+const GENERIC_WORD = /^(oled|qled|led|tv|4k|8k|uhd|the)$/;
+/** Words that make a title another model, an accessory or a comparison when the product's own name does not have them. */
+const OTHER_MODEL_WORD =
+  /^(i{2,3}|iv|vi{0,3}|ix|x|mark|mk|gen|classic|pro|max|plus|ultra|mini|lite|air|fe|se|edge|fold|flip|case|cover|band|strap|charger|remote|stand|refurbished|renewed|vs|manual|support)$/;
+/** Pages on a brand's site that are not the product's own page. */
+const NOT_PRODUCT_PAGE =
+  /\/(support|help|manuals?|downloads?|newsroom|news|press|blog|community|compare|[^/]*accessor(y|ies)|explore|business)(\/|$)/i;
+const NOT_PRODUCT_HOST = /^(support|help|discussions?|forums?|community|news|newsroom|press|blog|business)\./i;
+/** A country or region section other than the US ("/ca_en/", "/uk/", "/en-gb/", "/levant/"). */
+const OTHER_COUNTRY =
+  /^\/(?!us\b|en\b(?![-_](?!us))|en[-_]us\b)([a-z]{2}|[a-z]{2}[-_][a-z]{2}|(levant|africa|latin|global|gulf|asia|europe|mena)([-_][a-z]{2})?)(\/|$)/i;
+/** The same as a subdomain ("ca-fr.tcl.com"), which "lg.com" is not. */
+const OTHER_COUNTRY_HOST = /^(?!us\.|en\.|en[-_]us\.)([a-z]{2}|[a-z]{2}[-_][a-z]{2})\.[^.]+\./i;
+
+/**
+ * The first Google result that is a product's own page on its brand's site, or null: right site, US section, and a title that
+ * has every word of the model name, no word that makes it another model, and no other year. Strict on purpose: a missed page
+ * only means the next way of looking is tried.
+ * @param {{link: string, title: string}[]} results
+ * @param {{name: string, brand: string, releaseDate?: string}} product
+ * @param {(link: string) => boolean} onSite
+ */
+function pickBrandPage(results, product, onSite) {
+  const split = (/** @type {string} */ s) =>
+    s
+      .toLowerCase()
+      .replace(/\+/g, ' plus')
+      .split(/[^a-z0-9]+/)
+      .filter(Boolean);
+  const wanted = split(searchName(product.name)).filter((w) => !GENERIC_WORD.test(w));
+  if (!wanted.length) return null;
+  const year = (product.releaseDate || '').slice(0, 4);
+  const hit = results.find((r) => {
+    if (!onSite(r.link) || isListingUrl(r.link)) return false;
+    const { hostname, pathname } = new URL(r.link);
+    if (NOT_PRODUCT_HOST.test(hostname) || OTHER_COUNTRY_HOST.test(hostname)) return false;
+    if (NOT_PRODUCT_PAGE.test(pathname) || OTHER_COUNTRY.test(pathname)) return false;
+    const title = split(r.title);
+    const years = title.filter((w) => /^20[12]\d$/.test(w));
+    if (year && years.length && !years.includes(year)) return false;
+    return (
+      wanted.every((w) => title.includes(w)) && !title.some((w) => OTHER_MODEL_WORD.test(w) && !wanted.includes(w))
+    );
+  });
+  if (!hit) return null;
+  const u = new URL(hit.link);
+  u.searchParams.delete('srsltid'); // Google Shopping's tracking tag
+  return u.toString();
+}
+
 /**
  * Review URLs for a product, searching outlets in `rank` order (the caller puts the ones that review this kind of product most
  * often first) until `maxQueries` searches have been made for it. One outlet takes 1 to 3 searches (see below); answers from the
@@ -262,6 +313,7 @@ async function findByOutletSearch(
 }
 
 module.exports = {
+  pickBrandPage,
   findByOutletSearch,
   pickResults,
   searchName,
