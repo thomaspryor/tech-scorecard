@@ -126,6 +126,18 @@ For each listed review:
    step; that is expected.
 5. Land all fixes as one PR. The next Monday run closes the issue when the list is empty.
 
+## 8. Security alerts in build and test tools
+
+CI blocks high or critical problems in packages the site ships, and Dependabot updates direct dependencies. Problems in
+packages those tools pull in (vite, minimatch and similar) get no PR, so they sit until you clear them.
+
+1. Run `npm audit`. `found 0 vulnerabilities`: nothing to do.
+2. Otherwise run `npm audit fix --package-lock-only`. Never use `--force`: it can jump a major version.
+3. If only `package-lock.json` changed, run `npm ci`, `npm run check` and `npm run build`, and land it as one PR. The open
+   alerts on GitHub close by themselves within a few minutes of the merge.
+4. If `npm audit` still lists something, no compatible fix exists yet. Say so in one line naming the package, and try again
+   the next day. This never needs the owner.
+
 ## Rules
 
 - Never publish unverified scores or quotes.
