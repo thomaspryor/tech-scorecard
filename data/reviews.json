@@ -44764,5 +44764,467 @@
     },
     "scoreReason": "Positive verdict with clear approval, but limited evidence of strong enthusiasm or major reservations.",
     "scoredFromFullText": false
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "gamerevolution",
+    "critic": "Mack Ashworth",
+    "url": "https://www.gamerevolution.com/review/985494-redmagic-12-pro-gaming-phone-review",
+    "date": "2026-12-24",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "If you can get past those, then this is another hardware slam dunk for REDMAGIC and is an easy recommendation.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise and easy recommendation, with camera, headphone jack, and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "cnet",
+    "critic": "Vanessa Hand Orellana",
+    "url": "https://www.cnet.com/tech/mobile/i-tested-the-galaxy-watch-8-its-brilliant-but-a-little-brutal/",
+    "date": "2025-11-07",
+    "rating": "8.2/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "With its lightweight, comfortable design and forward-looking features, the Galaxy Watch 8 has earned a CNET Editors' Choice Award for 2025.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 82
+    },
+    "scoreReason": "Strongly recommended for comfort, Gemini and health upgrades, but some features feel unfinished and upgrades aren't essential.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-watch-8",
+    "outletId": "zdnet",
+    "critic": "Nina Raemont",
+    "url": "https://www.zdnet.com/article/samsungs-newest-galaxy-watch-8-got-me-off-my-couch-and-running-again-and-its-on-sale/",
+    "date": "2025-11-30",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "I've run, slept, and socialized with it, and I'm confident it's one of the top Android smartwatches you can buy right now, whether you're training for a marathon or just looking for a capable AI-powered smartwatch.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 88
+    },
+    "scoreReason": "Strong recommendation with excellent health and running features, tempered by battery limits and a questionable antioxidant tool.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "beats-powerbeats-fit",
+    "outletId": "woman-and-home",
+    "critic": "Grace Walsh",
+    "url": "https://www.womanandhome.com/health-wellbeing/fitness/beats-powerbeats-fit-review/",
+    "date": "2025-12-01",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Whether you're a runner, gym goer, or commuter, the Beats Powerbeats Fit blend seamlessly into daily life with excellent sound quality, a secure fit, and three listening modes.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with excellent comfort, fit, and sound; only moderate noise cancellation and case fiddliness hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sonos-ace-ultra",
+    "outletId": "toms-guide",
+    "critic": "Kate Kozuch",
+    "url": "https://www.tomsguide.com/audio/headphones/sonos-ace-review",
+    "date": "2026-09-22",
+    "rating": "4.5/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "The Sonos Ace Ultra are a triumph in active noise cancellation, delivering a 10-microphone array that legitimately gives Bose a run for its money.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent ANC and comfort, but high price and Sonos ecosystem dependence limit wider appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-air-m4",
+    "outletId": "appleinsider",
+    "critic": "Mike Wuerthele",
+    "url": "https://appleinsider.com/articles/26/03/25/m4-ipad-air-review-middle-of-the-road-is-the-best-place-to-be",
+    "date": "2026-03-25",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "If you want a fast regular-sized iPad, get the 11-inch model.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strongly recommended for most buyers, but upgrades are minor and many current Air owners should skip.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-air-m4",
+    "outletId": "hardwarezone",
+    "critic": "Kenny Yeo",
+    "url": "https://www.hardwarezone.com.sg/mobile/tablets/apple-m4-ipad-air-review-still-pricey-still-good",
+    "date": "2026-03-15",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "But if your answer is still yes, then in light of all that it offers, the iPad Air is the model you should aspire to get.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Very capable and recommended for most buyers, despite high price, 60Hz display, average battery, and no Face ID.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "ipad-air-m4",
+    "outletId": "cnn",
+    "critic": "Mike Andronico",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/ipad-air-m4",
+    "date": "2026-03-11",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "If you find yourself reaching the limits of Apple’s basic iPad or iPad mini and don’t want to shell out nearly $999 for a Pro, the iPad Air M4 is easily the best tablet for you.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Excellent tablet with huge power and value, but upgrades are minor and laptop replacement still has limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oakley-meta-vanguard",
+    "outletId": "wareable",
+    "critic": null,
+    "url": "https://www.wareable.com/wearable-tech/oakley-meta-vanguard-review",
+    "date": "2026-07-03",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "For serious athletes who love to share their runs, they are a superb bit of kit; for everyone else, they’re a costly novelty.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 77,
+      "gemini": 80
+    },
+    "scoreReason": "Strong camera, audio and fitness features, but expensive, bulky, no prescription support and battery limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oakley-meta-vanguard",
+    "outletId": "the-guardian",
+    "critic": "Samuel Gibbs",
+    "url": "https://www.theguardian.com/technology/2025/nov/03/oakley-meta-vanguard-review-fantastic-ai-running-glasses-linked-to-garmin",
+    "date": "2025-11-03",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "The Oakley Meta Vanguard are the best smart glasses for sport I’ve ever tested.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent for sports with standout Garmin features, but very expensive and unrepairable.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-edge",
+    "outletId": "androidguys",
+    "critic": null,
+    "url": "https://androidguys.com/reviews/wearable-reviews/google-fitbit-edge/",
+    "date": "2026-12-23",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "It's a well-rounded option for people who want accessible health insights without the complexity of a full smartwatch.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 76
+    },
+    "scoreReason": "Strong praise for comfort, battery, and health tracking, with notable GPS, NFC, and subscription drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "onyx-boox-palma-3",
+    "outletId": "gizmodo",
+    "critic": "Matthew Wille",
+    "url": "https://gizmodo.com/boox-palma-3-review-2000855405",
+    "date": "2026-12-24",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Ultimately, it’s really difficult to beat the Palma 3’s combination of pocketability and versatility.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for screen, portability, and versatility, with only moderate concerns about smartphone-like feel and setup tinkering.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "onyx-boox-palma-3",
+    "outletId": "pcmag",
+    "critic": "Florence Ion",
+    "url": "https://www.pcmag.com/reviews/onyx-boox-palma-3",
+    "date": "2026-12-22",
+    "rating": "3.5/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The Onyx Boox Palma 3 is a worthy and portable companion for reading on the go with a fine screen, responsive performance, quick Wi-Fi, and support for full Android apps, though we wish the battery lasted longer.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 75,
+      "gemini": 75
+    },
+    "scoreReason": "Good portable Android ereader, but pricey with weak battery and limited stylus value for most readers.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "onyx-boox-palma-3",
+    "outletId": "engadget",
+    "critic": "Mat Smith",
+    "url": "https://www.engadget.com/2343173/boox-palma-3-review/",
+    "date": "2026-12-11",
+    "rating": "8/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "But if you want (almost) ultimate e-paper portability with Android apps and quick stylus note-taking, the Palma 3 sits in a league of its own.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 82
+    },
+    "scoreReason": "Strong praise for portability and versatility, but high price and clunky software limit appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "gizmodo",
+    "critic": "Kyle Barr",
+    "url": "https://gizmodo.com/playstation-pulse-wireless-headset-review-2000856289",
+    "date": "2026-12-23",
+    "rating": "3.5/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The Pulse headset offers better audio than its $100 price tag implies, but only on PS5, and only if you're a solo gamer.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 80,
+      "gemini": 75
+    },
+    "scoreReason": "Great PS5 audio and comfort, but limited use, weak mic, and several notable compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "toms-guide",
+    "critic": "Nikita Achanta",
+    "url": "https://www.tomsguide.com/gaming/gaming-peripherals/sony-playstation-pulse-wireless-headset-review",
+    "date": "2026-11-21",
+    "rating": "4/5",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "Suave looks, premium build, comfortable plush ear cushions, and drool-worthy sound — these make the Sony PlayStation Pulse Wireless Headset one of the best PS5 headsets around.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 88
+    },
+    "scoreReason": "Strongly recommended for PS5 gamers, with only minor bass and app limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "techradar",
+    "critic": "Harry Padoan",
+    "url": "https://www.techradar.com/gaming/gaming-accessories/playstation-pulse-wireless-headset-review",
+    "date": "2026-12-05",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The PlayStation Pulse Wireless Headset offers exactly what you’d want from a budget headset: expansive sound, clear mic quality, and flexible connectivity.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong budget recommendation with clear praise, but lighter bass and less detail than premium options.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "cnet",
+    "critic": "David Carnoy",
+    "url": "https://www.cnet.com/tech/gaming/sony-playstation-pulse-2026-headset-review/",
+    "date": "2026-11-13",
+    "rating": "8.2/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "The long and short of it is the PlayStation Pulse delivers strong bang for your buck - you'd be hard-pressed to find a better wireless headset for $100 for the PlayStation.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 82
+    },
+    "scoreReason": "Strong value and sound quality, with some missing features, average mic, and bass not for everyone.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "soundcore-liberty-5-pro-max",
+    "outletId": "toms-guide",
+    "critic": "Erin Bashford",
+    "url": "https://www.tomsguide.com/audio/earbuds/soundcore-liberty-5-pro-max-review",
+    "date": "2026-05-22",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Soundcore Liberty 5 Pro Max are the first Soundcore earbuds seriously capable of challenging Bose, Sony, Samsung, and Apple to a duel.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound, ANC and battery, but cheap design and fit issues limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "soundcore-liberty-5-pro-max",
+    "outletId": "pcmag",
+    "critic": "Christian de Looper",
+    "url": "https://me.pcmag.com/en/headphones/37584/anker-soundcore-liberty-5-pro-max",
+    "date": "2026-07-01",
+    "rating": "1.5/5",
+    "score": 37,
+    "scoreSource": "rating",
+    "excerpt": "The Anker Soundcore Liberty 5 Pro Max noise-cancelling earphones have respectable audio, do a decent job of silencing unwanted sound, and come with AI-based transcription tools—if you don't mind paying extra.",
+    "scoreBand": [
+      31,
+      50
+    ],
+    "modelScores": {
+      "openai": 42,
+      "gemini": 31
+    },
+    "scoreReason": "Good sound and ANC, but overpriced AI extras, subscriptions, weaker battery, and better-value alternatives hurt the verdict.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "soundcore-liberty-5-pro-max",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/soundcore-liberty-5-pro-max-review-wireless-earbuds-with-enough-features-to-make-your-head-spin-2000762069",
+    "date": "2026-05-24",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "There's a lot to like in the Liberty 5 Pro Max, and for an ambitious pair of wireless earbuds, I'm surprised by how many marks they hit.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong ANC and useful features, but sound is merely good and some extras feel niche.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "soundcore-liberty-5-pro-max",
+    "outletId": "engadget",
+    "critic": "Billy Steele",
+    "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+    "date": "2026-12-18",
+    "rating": "8.7/10",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "At $230, the Pro Max seems like a steal for the note-taking feature, and its sound quality stacks up well against the biggest players in mobile audio.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 87
+    },
+    "scoreReason": "Excellent sound, standout calls and strong value, with only middling ANC and battery life concerns.",
+    "scoredFromFullText": true
   }
 ]

@@ -10236,5 +10236,251 @@
       "credit": "Samsung",
       "sourceUrl": "https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on"
     }
+  },
+  {
+    "id": "onyx-boox-palma-3",
+    "slug": "onyx-boox-palma-3",
+    "name": "Onyx Boox Palma 3",
+    "brand": "Onyx Boox",
+    "category": "tablet",
+    "releaseDate": "2026-11-27",
+    "launchPrice": 339.99,
+    "officialUrl": "https://shop.boox.com/products/palma3",
+    "criticsTake": "Reviewers agree the Palma 3 is a strong pocketable e-reader with a crisp 6.13-inch Carta 1300 E Ink screen, fast performance, and Android 16 flexibility. They also note that its phone-like design and app access can make it feel less focused as a dedicated reading device, and the price is on the high side for an e-reader.",
+    "loved": [
+      "Pocketable smartphone-sized design",
+      "Crisp Carta 1300 monochrome screen",
+      "Fast performance and quicker refresh",
+      "Android 16 with broad app support"
+    ],
+    "gripes": [
+      "Feels too much like a smartphone",
+      "Apps can distract from reading",
+      "Fingerprint sensor can take multiple tries",
+      "Expensive for an e-reader",
+      "Writing surface is not the most comfortable"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "6.13-inch monochrome E Ink Carta 1300 screen"
+      },
+      {
+        "label": "Resolution",
+        "value": "300 dpi"
+      },
+      {
+        "label": "Operating system",
+        "value": "Android 16"
+      },
+      {
+        "label": "Processor",
+        "value": "Qualcomm Snapdragon 7s Gen 3"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi 6.0"
+      },
+      {
+        "label": "Battery",
+        "value": "3,950mAh"
+      },
+      {
+        "label": "Storage",
+        "value": "12GB built-in storage"
+      },
+      {
+        "label": "Expandable storage",
+        "value": "microSD slot"
+      },
+      {
+        "label": "Biometrics",
+        "value": "Fingerprint reader in the power button"
+      },
+      {
+        "label": "Price",
+        "value": "From $339.99"
+      }
+    ],
+    "art": {
+      "kind": "tablet",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-24",
+    "image": {
+      "src": "/images/products/onyx-boox-palma-3/main-c178d1c403.webp",
+      "thumb": "/images/products/onyx-boox-palma-3/thumb-c178d1c403.webp",
+      "alt": "Onyx Boox Palma 3, official Onyx Boox photo",
+      "credit": "Onyx Boox",
+      "sourceUrl": "https://shop.boox.com/products/palma3"
+    }
+  },
+  {
+    "id": "playstation-pulse-wireless-headset",
+    "slug": "playstation-pulse-wireless-headset",
+    "name": "PlayStation Pulse Wireless Headset",
+    "brand": "PlayStation",
+    "category": "headphones",
+    "releaseDate": "2026-11-19",
+    "launchPrice": 99.99,
+    "officialUrl": "https://www.playstation.com/en-us/accessories/pulse-wireless-headset/",
+    "criticsTake": "Reviewers agree the PlayStation Pulse Wireless Headset is a strong PS5-focused wireless headset for the money, with spatial audio and overall sound quality standing out most on PS5. It is comfortable and flexible with Bluetooth plus PlayStation Link, but the feature set is limited outside PlayStation and opinions on the mic are mixed.",
+    "loved": [
+      "Strong PS5 3D audio",
+      "Comfortable lightweight fit",
+      "Bluetooth and PlayStation Link",
+      "Up to 30 hours battery life"
+    ],
+    "gripes": [
+      "Mic quality drew mixed feedback",
+      "Mostly plastic build",
+      "No app or broad EQ controls",
+      "Bass can feel light",
+      "No ANC"
+    ],
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Purely wireless over-ear gaming headset"
+      },
+      {
+        "label": "Drivers",
+        "value": "Planar magnetic drivers"
+      },
+      {
+        "label": "PS5 audio feature",
+        "value": "Supports Tempest 3D AudioTech and PS5 3D audio calibration"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth and PlayStation Link with simultaneous connection support"
+      },
+      {
+        "label": "Dongle",
+        "value": "PlayStation Link USB-C wireless dongle included"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 30 hours at moderate volume levels"
+      },
+      {
+        "label": "Weight",
+        "value": "Approximately 272 grams"
+      },
+      {
+        "label": "Charging",
+        "value": "USB-C charging"
+      },
+      {
+        "label": "Compatibility",
+        "value": "PS5, PlayStation Portal, Windows PC, Mac, Nintendo Switch 2, iPhone and Android phones"
+      },
+      {
+        "label": "Price",
+        "value": "From $99.99"
+      }
+    ],
+    "art": {
+      "kind": "headphones",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-24",
+    "image": {
+      "src": "/images/products/playstation-pulse-wireless-headset/main-6ce64dc934.webp",
+      "thumb": "/images/products/playstation-pulse-wireless-headset/thumb-6ce64dc934.webp",
+      "alt": "PlayStation Pulse Wireless Headset, official PlayStation photo",
+      "credit": "PlayStation",
+      "sourceUrl": "https://www.playstation.com/en-us/accessories/pulse-wireless-headset/"
+    }
+  },
+  {
+    "id": "soundcore-liberty-5-pro-max",
+    "slug": "soundcore-liberty-5-pro-max",
+    "name": "Soundcore Liberty 5 Pro Max",
+    "brand": "Soundcore",
+    "category": "earbuds",
+    "releaseDate": "2026-05-21",
+    "launchPrice": 229.99,
+    "officialUrl": "https://us.soundcore.com/products/liberty-5-pro-max",
+    "criticsTake": "Reviews agree the Liberty 5 Pro Max packs in a lot of features, led by a screen-equipped case with transcription and translation tools. Critics generally liked the comfort, call quality, and overall sound, while opinions on noise cancellation were mixed and several reviews pointed to shorter battery life, a large case, and extra subscription costs for some AI features.",
+    "loved": [
+      "Clear, sharp microphones and strong call quality",
+      "Comfortable fit for long listening",
+      "Screen case with on-case controls",
+      "Transcription works well with summaries"
+    ],
+    "gripes": [
+      "Battery life is shorter than some rivals",
+      "Some AI features need a subscription",
+      "ANC is not top-tier to every reviewer",
+      "Case is fairly large",
+      "Transparency mode could sound clearer"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $229.99"
+      },
+      {
+        "label": "Noise control",
+        "value": "Active noise cancellation with transparency, normal, and adaptive modes"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth 6.1"
+      },
+      {
+        "label": "Codecs",
+        "value": "AAC, SBC, and LDAC"
+      },
+      {
+        "label": "Multipoint",
+        "value": "Connects with up to three devices simultaneously"
+      },
+      {
+        "label": "Drivers",
+        "value": "9.2mm wool-paper drivers with bass-enhancing tubes"
+      },
+      {
+        "label": "Durability",
+        "value": "Earbuds are IP55 dust and water resistant, case is IPX4"
+      },
+      {
+        "label": "Battery life",
+        "value": "6.5 hours with ANC on, plus 22 hours from the case"
+      },
+      {
+        "label": "Charging",
+        "value": "USB-C fast charging, wireless charging, and the Pro Max case works with magnetic docks like MagSafe chargers"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-24",
+    "backfilled": "2026-12-24",
+    "image": {
+      "src": "/images/products/soundcore-liberty-5-pro-max/main-754f3ca94d.webp",
+      "thumb": "/images/products/soundcore-liberty-5-pro-max/thumb-754f3ca94d.webp",
+      "alt": "Soundcore Liberty 5 Pro Max, official Soundcore photo",
+      "credit": "Soundcore",
+      "sourceUrl": "https://www.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds"
+    }
   }
 ]

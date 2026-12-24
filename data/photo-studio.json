@@ -687,6 +687,14 @@
     "model": "gemini-3-pro-image",
     "source": "812382479c6e"
   },
+  "onyx-boox-palma-3": {
+    "version": 1,
+    "ok": false,
+    "how": "framed",
+    "reason": "check failed: The text on the screen in image 2 is garbled and unreadable, unlike the clear text in image 1.",
+    "date": "2026-12-24",
+    "source": "19fe4f8e70cd"
+  },
   "oppo-find-x10-pro-max": {
     "version": 1,
     "ok": true,
@@ -774,6 +782,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "9e6115081f0d"
+  },
+  "playstation-pulse-wireless-headset": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-24",
+    "model": "gemini-3-pro-image",
+    "source": "2d5c8eaa42cf"
   },
   "proart-p16-rtx-spark": {
     "version": 1,
@@ -958,6 +974,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "4b5b55f4b1f4"
+  },
+  "soundcore-liberty-5-pro-max": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-24",
+    "model": "gemini-3-pro-image",
+    "source": "f6b743dd1e49"
   },
   "status-pro-x": {
     "version": 1,

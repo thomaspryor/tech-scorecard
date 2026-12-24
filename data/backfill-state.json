@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-23",
+  "lastRun": "2026-12-24",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -24,7 +24,7 @@
     },
     "earbuds": {
       "misses": 0,
-      "pausedUntil": "2026-12-24"
+      "pausedUntil": null
     },
     "tv": {
       "misses": 0,

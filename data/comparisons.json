@@ -176,14 +176,14 @@
     ]
   },
   "fitbit-air-vs-fitbit-edge": {
-    "hash": "c2277cdd1d3c0f57",
-    "written": "2026-12-14",
-    "whichToGet": "Get the Google Fitbit Air if you want the critics' overall pick. It has the higher average score, and Tom's Guide praised its easy, comfortable design. Pick the Google Fitbit Edge if you want a screen and stronger workout features. Engadget praised its refined, easy-to-use feel.",
+    "hash": "9dc3f4a1083e26a8",
+    "written": "2026-12-24",
+    "whichToGet": "Get the Google Fitbit Air. Critics favor it overall, 84 vs 80, and Tom's Guide and PCMag were both very high on it. Pick Air for a light, affordable, screenless tracker focused on sleep and health; pick Edge for a display, built-in GPS, and broader workout tracking.",
     "differences": [
+      "Critic score: Air 84/100; Edge 80/100",
       "Price: Air $99.99; Edge From $179.99",
-      "Battery: both rated up to 7 days",
-      "Display: Air none; Edge 1.34-inch display",
-      "GPS: Air uses phone GPS; Edge has built-in GPS"
+      "Battery: both up to 7 days",
+      "Display: Air none; Edge 1.34-inch display"
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
@@ -440,25 +440,25 @@
     ]
   },
   "ipad-air-m4-vs-ipad-mini-8th-gen": {
-    "hash": "c91c2aede8a31065",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Apple iPad Air M4 (11-inch). Critics favor it overall, 89 to 83, and Engadget and T3 call it the best iPad for most people. Pick the iPad Air if you want the broader mainstream choice at $599; pick the iPad mini if you want a smaller, lighter tablet for reading, media, notes, and portability despite its $699 starting price.",
+    "hash": "4a5c4df95fa0479a",
+    "written": "2026-12-24",
+    "whichToGet": "Get the Apple iPad Air M4 (11-inch) if you want the critics' overall favorite. Engadget calls it the best iPad for most people, while PCMag says it is the best tablet for students and creators. Pick the Apple iPad mini (A20 Pro) if you want a smaller tablet for reading, media, notes, and portability.",
     "differences": [
-      "Price: iPad Air M4 starts at $599; iPad mini starts at $699",
-      "Weight: iPad Air M4 about 460 g; iPad mini 255g",
-      "Display: 11-inch 2360x1640 LCD vs 8.5-inch OLED with HDR",
-      "Battery: iPad Air M4 is rated up to 10 hours; no battery figure is given for mini"
+      "Price: iPad Air M4 (11-inch) from $599; iPad mini (A20 Pro) from $699",
+      "Weight: iPad Air M4 (11-inch) about 460 g; iPad mini (A20 Pro) 255g",
+      "Screen size: 11-inch on iPad Air M4; 8.5-inch on iPad mini",
+      "Battery: iPad Air M4 rated up to 10 hours; iPad mini battery not stated"
     ]
   },
   "ipad-pro-m5-vs-ipad-air-m4": {
-    "hash": "7a26faa7b5dc17cb",
-    "written": "2026-12-22",
-    "whichToGet": "Critics rate them about the same overall, but the iPad Air M4 (11-inch) suits most people better, while the iPad Pro (M5) fits buyers who want Apple’s top tablet and can pay more. Engadget calls the Air the best iPad for most people, while The Verge says the Pro is the best iPad if you want the best one.",
+    "hash": "0f984db4418c20a7",
+    "written": "2026-12-24",
+    "whichToGet": "Get the Apple iPad Pro (M5) if you want the one critics favor overall. The Verge says there’s no other choice if you want the best iPad, while Engadget calls the iPad Air M4 the best iPad for most people. Pick the Pro for top-tier tablet buyers and creative pros, and the Air for most shoppers who want strong value at $599.",
     "differences": [
-      "Price: iPad Pro (M5) from $999; iPad Air M4 (11-inch) from $599",
-      "Critic score: iPad Pro (M5) 91/100; iPad Air M4 (11-inch) 89/100",
-      "Battery: Pro all-day, PCMag 8h 11m; Air rated up to 10 hours",
-      "Weight: Air about 460 g; Pro 13-inch Wi-Fi model 1.28 lb"
+      "Critic score: iPad Pro 91 vs iPad Air 88",
+      "Launch price: Pro from $999; Air from $599",
+      "Battery: Pro all-day, PCMag 8h 11m; Air up to 10 hours",
+      "Weight: Pro 13-inch Wi-Fi 1.28 lb; Air about 460 g"
     ]
   },
   "ipad-pro-m5-vs-ipad-mini-8th-gen": {
