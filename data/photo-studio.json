@@ -503,6 +503,14 @@
     "model": "gemini-3-pro-image",
     "source": "e962e55362fd"
   },
+  "leica-q3-monochrom": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-25",
+    "model": "gemini-3-pro-image",
+    "source": "77e48da9bfde"
+  },
   "lenovo-legion-go-2": {
     "version": 1,
     "ok": true,

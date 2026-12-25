@@ -22,25 +22,36 @@
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-11": {
-    "hash": "3b9ecc56f2ab2493",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Apple Watch SE 3 for most people. Critics rate these two about the same overall, but the SE 3 edges it, and more outlets scored it higher, with CNET and The Verge calling it the pick for most buyers. Choose the Series 11 if you want the more refined option with praised battery gains and health additions, while the SE 3 suits budget-minded, first-time, and starting-out buyers better.",
+    "hash": "829009aeea024f40",
+    "written": "2026-12-25",
+    "whichToGet": "Get the Apple Watch SE 3 if you want the better value for most people. Critics rate both at 89 overall, but in head-to-head reviews the SE 3 was scored higher by 8 of 13 outlets, and CNET and Macworld both said it is the better pick for many buyers. Choose the Series 11 if you want hypertension alerts, Sleep Score, and the tougher screen.",
     "differences": [
       "Price: SE 3 from $249; Series 11 from $399",
       "Battery: SE 3 46 hours tested; Series 11 up to 24 hours",
       "Sizes: SE 3 40mm or 44mm; Series 11 42mm or 46mm",
-      "Weight: Series 11 30.3g (42mm), 37.8g (46mm); SE 3 weight not listed"
+      "Chip: both use the Apple S10"
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-12": {
-    "hash": "707f883cf30a152e",
-    "written": "2026-12-13",
-    "whichToGet": "Get the Apple Watch SE 3 if you want to spend less or you are buying your first Apple Watch. Critics rate these two about the same overall, with the SE 3 at 90 and the Series 12 at 89, and CNET says the SE 3 is the one it would recommend for most people. Pick the Series 12 if you want the newer health sensing, Readiness score, and a bigger jump from a Series 9 or older, as TechRadar says.",
+    "hash": "0c45d887bfdae832",
+    "written": "2026-12-25",
+    "whichToGet": "Get the Apple Watch SE 3 if you want the pick for most people and to spend less. Critics rate these two about the same overall, though CNET favored the SE 3 while Tom's Guide favored the Series 12. Choose the Series 12 if you want the newer health sensing, Readiness score, and the bigger upgrade for a Series 9 or older.",
     "differences": [
-      "Price: From $249 vs from $399",
-      "Battery: 46 hours tested vs about 24 hours",
-      "Sizes: 40mm or 44mm vs 42mm or 46mm",
-      "Chip: S10 vs S11-series"
+      "Price: SE 3 from $249; Series 12 from $399",
+      "Battery: SE 3 46 hours tested; Series 12 about 24 hours",
+      "Sizes: SE 3 40mm or 44mm; Series 12 42mm or 46mm",
+      "Chip: SE 3 S10; Series 12 S11-series"
+    ]
+  },
+  "apple-watch-se-3-vs-pixel-watch-4": {
+    "hash": "c9b44c571b3ca0f4",
+    "written": "2026-12-25",
+    "whichToGet": "They are about equally rated overall, but critics who reviewed both leaned toward the Google Pixel Watch 4, with 5 of 7 outlets scoring it higher. Pick the Apple Watch SE 3 if you want the lower starting price and an Apple Watch many reviewers say is the one most people should buy, as CNET did. Pick the Pixel Watch 4 if you use Android and want the smartwatch critics call the best Wear OS watch, as TechRadar did.",
+    "differences": [
+      "Price: Apple Watch SE 3 from $249; Pixel Watch 4 from $349.99",
+      "Sizes: Apple 40mm or 44mm; Pixel 41mm or 45mm",
+      "Battery: Apple 46 hours tested; Pixel up to 30 hours or 40 hours",
+      "Storage: Apple 64GB; Pixel 32GB"
     ]
   },
   "apple-watch-series-11-vs-apple-watch-series-12": {
@@ -66,14 +77,14 @@
     ]
   },
   "apple-watch-ultra-3-vs-apple-watch-ultra-4": {
-    "hash": "b14a481af18318bf",
-    "written": "2026-12-16",
-    "whichToGet": "Get the Apple Watch Ultra 4 if you are choosing fresh. It keeps the same $799 price, raises battery life to up to 50 hours, and adds the new Health Sensing System and Readiness score. If you own the Ultra 3, most critics say skip it because the design and display are unchanged, though CNET and AppleInsider were more positive on upgrading.",
+    "hash": "a17b46aaae9e6f2a",
+    "written": "2026-12-25",
+    "whichToGet": "Go with the Apple Watch Ultra 4 if you are choosing fresh. Critics rate both at 88/100 overall, but the Ultra 4 adds up to 50 hours of battery life plus the new Health Sensing System and Readiness score, while keeping the $799 price. If you own an Ultra 3, most reviewers say skip it, though CNET called this year a possible exception.",
     "differences": [
-      "Battery: Ultra 3 up to 42 hours; Ultra 4 up to 50 hours",
-      "Price: both start at $799",
-      "Weight: Ultra 3 63.0/63.1 g; Ultra 4 about 63 g",
-      "Chip: Ultra 3 S10; Ultra 4 S11"
+      "Battery: up to 42 hours vs up to 50 hours",
+      "Price: from $799 vs from $799",
+      "Chip: S10 vs S11",
+      "Release date: 2025-09-19 vs 2026-09-18"
     ]
   },
   "asus-rog-xbox-ally-x20-vs-acer-predator-atlas-8": {
@@ -176,14 +187,14 @@
     ]
   },
   "fitbit-air-vs-fitbit-edge": {
-    "hash": "9dc3f4a1083e26a8",
-    "written": "2026-12-24",
-    "whichToGet": "Get the Google Fitbit Air. Critics favor it overall, 84 vs 80, and Tom's Guide and PCMag were both very high on it. Pick Air for a light, affordable, screenless tracker focused on sleep and health; pick Edge for a display, built-in GPS, and broader workout tracking.",
+    "hash": "7d259945cc5356e4",
+    "written": "2026-12-25",
+    "whichToGet": "Get the Google Fitbit Air overall. Critics rate it higher, 85 vs 80, and Tom's Guide and PCMag both scored it above the Edge. Pick the Air for a light, screenless, affordable tracker focused on sleep and health; pick the Edge for a bigger screen, built-in GPS, and broader workout tracking.",
     "differences": [
-      "Critic score: Air 84/100; Edge 80/100",
       "Price: Air $99.99; Edge From $179.99",
       "Battery: both up to 7 days",
-      "Display: Air none; Edge 1.34-inch display"
+      "Display: Air none; Edge 1.34-inch display",
+      "GPS: Air uses phone GPS; Edge built-in GPS"
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
@@ -385,12 +396,12 @@
     ]
   },
   "galaxy-watch-ultra-2-vs-apple-watch-ultra-4": {
-    "hash": "8f974bfdc15475ac",
-    "written": "2026-12-16",
-    "whichToGet": "Overall, critics rate them about the same, though 6 of 8 outlets that reviewed both scored the Apple higher. Get the Samsung if you want the lower $699.99 price and Samsung-focused features, while TechRadar calls it the best native watch for that ecosystem. Get the Apple if its health tools fit you better, with Tom's Guide calling it the best Apple Watch Ultra yet.",
+    "hash": "b538be9a4fb789d5",
+    "written": "2026-12-25",
+    "whichToGet": "Overall, critics rate them about the same, though Apple won more head-to-head reviews, including CNET and ZDNET. Get the Samsung Galaxy Watch Ultra 2 if you want the lower price, a 5,000 nit display, and up to 60 hours with always-on display. Get the Apple Watch Ultra 4 if its new health system, Readiness score, and fast charging fit you better.",
     "differences": [
       "Price: Samsung $699.99; Apple from $799",
-      "Battery: Samsung up to 60 hours AOD; Apple up to 50 hours",
+      "Battery: Samsung up to 60 hours AOD; Apple up to 50 hours normal use",
       "Display brightness: Samsung 5,000 nits; Apple 3,000 nits",
       "Case size: Samsung 47 mm; Apple 49 mm"
     ]

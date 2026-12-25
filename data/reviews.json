@@ -45226,5 +45226,425 @@
     },
     "scoreReason": "Excellent sound, standout calls and strong value, with only middling ANC and battery life concerns.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "gamesradar",
+    "critic": "Tabitha Baker",
+    "url": "https://www.gamesradar.com/hardware/headsets-headphones/sony-pulse-wireless-review/",
+    "date": "2026-12-16",
+    "rating": "4.5/5",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "The Sony Pulse Wireless is a masterclass in picking and choosing the features players want in an effort to keep prices contained.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent value and features for PS5, with notable bass, platform, and minor reliability concerns.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "better-trail",
+    "critic": "Jenny Abegg",
+    "url": "https://bettertrail.com/outdoor-gear/suunto-race-2-running-watch-review",
+    "date": "2026-04-06",
+    "rating": "4.5/5",
+    "score": 92,
+    "scoreSource": "rating",
+    "excerpt": "The Suunto Race 2 is an appealing option if you want a high-end training watch at a lower cost than a comparable Garmin and don’t mind a slightly clunkier UX and minimal smart features.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 91
+    },
+    "scoreReason": "Strong value and core features, but clunky UX, comfort issues, and weak smartwatch features temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "t3",
+    "critic": "Leon Poultney",
+    "url": "https://www.t3.com/active/fitness-trackers/suunto-race-2-tested",
+    "date": "2025-10-11",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "I’m sure those deeply embedded in Garmin’s ecosystems will likely find a swap to Suunto comes with compromise, but for everyone else, it represents a solid rival that’s very keenly priced.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise for display, battery and usability, with some lag and sleep tracking issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "suunto-race-2",
+    "outletId": "run-to-the-finish",
+    "critic": "Tim Harrison",
+    "url": "https://runtothefinish.com/suunto-race-2-review/",
+    "date": "2025-08-30",
+    "rating": "82/100",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "In summary, the Suunto Race 2 is a lightweight and reliable training partner that will get out of your way and let you move.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Strong value and performance, but app quirks and workout/navigation issues keep enthusiasm in check.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-se-3",
+    "outletId": "tech-advisor",
+    "critic": "Chris Martin",
+    "url": "https://www.techadvisor.com/article/3046538/apple-watch-se-3-review-2.html",
+    "date": "2026-01-29",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "If you're okay with specific areas kept simple, the Watch SE 3 is the value all-rounder in Apple's smartwatch range.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong value pick with smooth performance, but dated design, missing premium health features, and weak battery life.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "garmin-cirqa",
+    "outletId": "breaking-eighty",
+    "critic": "Sean Ogle",
+    "url": "https://breakingeighty.com/garmin-cirqa-review",
+    "date": "2026-08-22",
+    "rating": "9.3/10",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "The Garmin Cirqa is a legitimate competitor to Whoop, Oura, and FitBit.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 98
+    },
+    "scoreReason": "Strong endorsement for the target buyer, with only minor limitations and clear use-case caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oura-ring-5",
+    "outletId": "android-authority",
+    "critic": "Kaitlyn Cimino",
+    "url": "https://www.androidauthority.com/oura-ring-5-review-3681682/",
+    "date": "2026-07-16",
+    "rating": "9/10",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Oura Ring 5 is my favorite wellness-focused smart ring.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for comfort, accuracy, and usability, but subscription, extras cost, and limited fitness appeal temper it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oura-ring-5",
+    "outletId": "gizmodo",
+    "critic": "Claire Maldarelli",
+    "url": "https://gizmodo.com/oura-ring-5-review-the-best-smart-ring-right-now-and-its-not-close-2000785576",
+    "date": "2026-07-28",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Oura Ring 5 outdoes itself and other smart rings with a significantly smaller design, greater comfort, and superior health tracking.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent comfort and tracking, but subscription, charger, and fitness limitations temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fitbit-air",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/fitbit-air-review/",
+    "date": "2026-09-25",
+    "rating": "5/5",
+    "score": 99,
+    "scoreSource": "rating",
+    "excerpt": "The Fitbit Air just set the new standard for screenless fitness bands.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 100
+    },
+    "scoreReason": "Strongly enthusiastic, calls it the new standard, with only minor GPS and subscription caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-ultra-4",
+    "outletId": "the-5k-runner",
+    "critic": "tfk the5krunner",
+    "url": "https://the5krunner.com/2026/12/25/apple-watch-ultra-4-review/",
+    "date": "2026-12-25",
+    "rating": "88/100",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "I'd score Watch Ultra 4 as 88%, the same as Ultra 3, which you can buy for a more competitive price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 72
+    },
+    "scoreReason": "Strong all-round praise, but GPS regression and weak upgrade case bring notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7r-vi",
+    "outletId": "engadget",
+    "critic": "Steve Dent",
+    "url": "https://www.engadget.com/2201555/sony-a7r-vi-review/",
+    "date": "2026-06-25",
+    "rating": "9.2/10",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "If that kind of quality is important for you, along with some extra speed and decent video features, I highly recommend the A7R VI.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with standout image quality and speed, tempered by price and weaker video features.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7r-vi",
+    "outletId": "the-verge",
+    "critic": "Antonio G. Di Benedetto",
+    "url": "https://www.theverge.com/gadgets/980064/sony-a7r-vi-6-hands-on-impressions-review",
+    "date": "2026-08-15",
+    "rating": "9/10",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "A Sony doesn’t have the impeccable handling of a Canon or a Nikon, or the romance of a Fujifilm or a Leica, but what makes the A7R VI captivating are the stone-cold results it delivers.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 98
+    },
+    "scoreReason": "Exceptional all-around camera with minor ergonomic and battery drawbacks, strongly recommended.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7r-vi",
+    "outletId": "amateur-photographer",
+    "critic": "Andy Westlake",
+    "url": "https://amateurphotographer.com/review/sony-alpha-a7r-vi-review/",
+    "date": "2026-05-22",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Sony Alpha A7R VI sets a new bar for high-resolution full-frame, with its 66.8MP sensor and 30 frames per second shooting.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding all-rounder with top image quality and speed, but limited upgrade appeal and a few quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "panasonic-lumix-l10",
+    "outletId": "engadget",
+    "critic": "Steve Dent",
+    "url": "https://www.engadget.com/2246463/panasonic-lumix-l10-review/",
+    "date": "2026-08-28",
+    "rating": "8.7/10",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "Personally, of the three cameras, I'd get the L10 — it's more capable than its rivals and pretty stylish in its own way, whether you get it in the black, silver or platinum colors.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 87
+    },
+    "scoreReason": "Strongly recommended for performance and image quality, with price and stabilization as main drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "panasonic-lumix-l10",
+    "outletId": "techradar",
+    "critic": "Timothy Coleman",
+    "url": "https://www.techradar.com/cameras/compact-cameras/panasonic-lumix-l10-review",
+    "date": "2026-06-03",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The result is a powerful everyday and travel camera that deserves what will be its inevitable popularity.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended for handling, features and versatility, with notable but not deal-breaking size and stabilization drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "panasonic-lumix-l10",
+    "outletId": "amateur-photographer",
+    "critic": "Andy Westlake",
+    "url": "https://amateurphotographer.com/review/panasonic-lumix-l10-review/",
+    "date": "2026-06-10",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Lumix L10 is a fine compact camera for enthusiasts, thanks to its a bright zoom lens, clever multi-aspect ratio sensor, and fully articulated screen.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended overall, but flawed controls, aging lens softness, and limited telephoto hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "panasonic-lumix-l10",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/panasonic-lumix-l10-review/",
+    "date": "2026-06-09",
+    "rating": "5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "This wonderfully versatile compact camera is an ideal travel companion.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise as a versatile travel camera, with notable but not severe build and low-light drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "leica-q3-monochrom",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://uk.pcmag.com/cameras-1/161405/leica-q3-monochrom",
+    "date": "2025-11-20",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "It's a dream for photographers who prefer to skip color—so long as they can justify the price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Superb black-and-white image quality and design, but niche appeal, high price, and some practical compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "leica-q3-monochrom",
+    "outletId": "techradar",
+    "critic": "Timothy Coleman",
+    "url": "https://www.techradar.com/cameras/compact-cameras/leica-q3-monochrom-review",
+    "date": "2026-01-10",
+    "rating": "4/5",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "But, if you love black-and-white photography, it's the ultimate everyday carry, and one of the best compact cameras around.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 73
+    },
+    "scoreReason": "Superb monochrome image quality and design, but very niche, expensive, and limited by clipping and versatility.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "leica-q3-monochrom",
+    "outletId": "toms-guide",
+    "critic": "Nikita Achanta",
+    "url": "https://www.tomsguide.com/cameras-photography/mirrorless-cameras/leica-q3-monochrom-review",
+    "date": "2026-02-26",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Leica Q3 Monochrom is an outstanding camera, featuring a 60.3MP sensor and Leica’s Maestro IV processor, and it captures lovely black-and-white images packed full of detail.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Superb monochrome image quality and handling, but very expensive with weak battery life and limited stabilization.",
+    "scoredFromFullText": true
   }
 ]

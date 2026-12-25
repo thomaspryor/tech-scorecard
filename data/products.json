@@ -10482,5 +10482,234 @@
       "credit": "Soundcore",
       "sourceUrl": "https://www.soundcore.com/products/d1204-liberty-5-pro-max-ai-recording-earbuds"
     }
+  },
+  {
+    "id": "sony-a7r-vi",
+    "slug": "sony-a7r-vi",
+    "name": "Sony a7R VI",
+    "brand": "Sony",
+    "category": "camera",
+    "releaseDate": "2026-06-04",
+    "launchPrice": 4499.99,
+    "officialUrl": "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/p/ilce7rm6",
+    "criticsTake": "Reviewers agree the a7R VI brings high-resolution shooting much closer to an all-round flagship, pairing a new stacked sensor with much faster burst shooting, strong autofocus, and very high image quality. They also note tradeoffs including no RAW video, some rolling shutter in certain situations, and a few practical issues around storage, accessories, and handling.",
+    "loved": [
+      "67MP class full-frame stacked sensor",
+      "Up to 30fps blackout-free bursts",
+      "Outstanding image quality and dynamic range",
+      "Reliable continuous autofocus"
+    ],
+    "gripes": [
+      "No RAW video",
+      "4K video looks soft versus rivals",
+      "Rolling shutter can still appear",
+      "Huge files fill cards quickly",
+      "No compatibility with older batteries and some accessories"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "66.8MP or 67MP full-frame stacked CMOS sensor"
+      },
+      {
+        "label": "Burst shooting",
+        "value": "Up to 30fps with the electronic shutter"
+      },
+      {
+        "label": "Mechanical shutter speed",
+        "value": "Up to 10fps"
+      },
+      {
+        "label": "Video",
+        "value": "8K 30p and 4K 120p"
+      },
+      {
+        "label": "In-body stabilization",
+        "value": "Up to 8.5 stops"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "9.44m-dot, 0.9x EVF"
+      },
+      {
+        "label": "Rear screen",
+        "value": "3-inch, 2.1m-dot 4-way LCD"
+      },
+      {
+        "label": "ISO range",
+        "value": "ISO 100-32,000 standard"
+      },
+      {
+        "label": "Price",
+        "value": "From $4499.99"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-25",
+    "backfilled": "2026-12-25"
+  },
+  {
+    "id": "panasonic-lumix-l10",
+    "slug": "panasonic-lumix-l10",
+    "name": "Panasonic Lumix L10",
+    "brand": "Panasonic",
+    "category": "camera",
+    "releaseDate": "2026-06-17",
+    "launchPrice": 1499.99,
+    "officialUrl": "https://shop.panasonic.com/products/lumix-l10-digital-camera",
+    "criticsTake": "Reviewers see the Lumix L10 as a capable enthusiast compact with a versatile 24-75mm zoom, good image quality and fast performance. Its articulated screen, viewfinder and strong battery life are widely appreciated, while the main reservations are the relatively large body for a compact and the high asking price.",
+    "loved": [
+      "24-75mm f/1.7-2.8 zoom lens",
+      "Fast burst shooting and improved autofocus",
+      "Fully articulating rear screen and built-in EVF",
+      "Excellent battery life"
+    ],
+    "gripes": [
+      "Price is high",
+      "Larger and less pocketable than LX100 II",
+      "Lens-only stabilization is mediocre",
+      "Power zoom slows startup",
+      "Body is not weather sealed"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "20.3MP Four Thirds BSI-CMOS sensor"
+      },
+      {
+        "label": "Lens",
+        "value": "24-75mm equivalent Leica DC Vario-Summilux zoom, f/1.7-2.8"
+      },
+      {
+        "label": "Macro focus",
+        "value": "As close as 3cm at the wide end"
+      },
+      {
+        "label": "Burst shooting",
+        "value": "Up to 30fps"
+      },
+      {
+        "label": "Autofocus",
+        "value": "Phase hybrid AF with 779 points and subject recognition for people, animals and vehicles"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "2.34m-dot or 2.36m-dot OLED EVF, 0.74x"
+      },
+      {
+        "label": "Screen",
+        "value": "3in fully articulating rear display, 1.8m-dot or 1.84m-dot"
+      },
+      {
+        "label": "Video",
+        "value": "5.6K 60fps, 4K 120fps, Full HD 240fps"
+      },
+      {
+        "label": "Battery life",
+        "value": "420 shots, up to 1,000 in power-saving mode, plus 100 minutes of 4K 60p shooting"
+      },
+      {
+        "label": "Price",
+        "value": "From $1499.99"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-25",
+    "backfilled": "2026-12-25"
+  },
+  {
+    "id": "leica-q3-monochrom",
+    "slug": "leica-q3-monochrom",
+    "name": "Leica Q3 Monochrom",
+    "brand": "Leica",
+    "category": "camera",
+    "releaseDate": "2025-11-20",
+    "launchPrice": 7790,
+    "officialUrl": "https://leica-camera.com/en-US/photography/cameras/q/q3-monochrom",
+    "criticsTake": "Reviewers see the Leica Q3 Monochrom as a specialized fixed-lens compact for photographers committed to black-and-white. They praise its monochrome sensor for high detail, wide dynamic range, and cleaner high-ISO output, while also pointing to the very high price and the fact that it does not shoot color.",
+    "loved": [
+      "Monochrome sensor with strong detail",
+      "Wide dynamic range and smooth tones",
+      "28mm f/1.7 fixed lens",
+      "Tilting touchscreen and large EVF"
+    ],
+    "gripes": [
+      "Very expensive",
+      "No color photos",
+      "Needs glass filters for color balance",
+      "Autofocus lags in dim light"
+    ],
+    "specs": [
+      {
+        "label": "Camera type",
+        "value": "Compact fixed-lens camera"
+      },
+      {
+        "label": "Sensor",
+        "value": "60MP full-frame BSI CMOS monochrome sensor"
+      },
+      {
+        "label": "Lens",
+        "value": "28mm equivalent f/1.7 lens"
+      },
+      {
+        "label": "Weather sealing",
+        "value": "IP52 weather protection"
+      },
+      {
+        "label": "Display",
+        "value": "3-inch tilting touchscreen with 1.8M-dot resolution"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "5.8M-dot EVF, 0.79x magnification"
+      },
+      {
+        "label": "Video",
+        "value": "8K recording with 4:2:2 10-bit HDMI output and USB microphone support"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth, Wi-Fi, USB-C, micro HDMI"
+      },
+      {
+        "label": "Price",
+        "value": "From $7790"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-25",
+    "backfilled": "2026-12-25",
+    "image": {
+      "src": "/images/products/leica-q3-monochrom/main-86e621c8b2.webp",
+      "thumb": "/images/products/leica-q3-monochrom/thumb-86e621c8b2.webp",
+      "alt": "Leica Q3 Monochrom, official Leica photo",
+      "credit": "Leica",
+      "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/q/q3-monochrom"
+    }
   }
 ]
