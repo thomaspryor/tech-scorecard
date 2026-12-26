@@ -183,6 +183,15 @@
     "model": "gemini-3-pro-image",
     "source": "8352c53ea055"
   },
+  "fujifilm-x-t30-iii": {
+    "version": 1,
+    "ok": false,
+    "how": "kept",
+    "error": true,
+    "reason": "The operation was aborted due to timeout",
+    "date": "2026-12-26",
+    "source": "94649faa3d0c"
+  },
   "galaxy-a37": {
     "version": 1,
     "ok": true,
@@ -934,6 +943,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "6b640fd75e1d"
+  },
+  "shokz-opendots-2": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-26",
+    "model": "gemini-3-pro-image",
+    "source": "7e067b3a8552"
   },
   "shokz-openfit-pro": {
     "version": 1,

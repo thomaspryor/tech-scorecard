@@ -45646,5 +45646,257 @@
     },
     "scoreReason": "Superb monochrome image quality and handling, but very expensive with weak battery life and limited stabilization.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "leica-q3-monochrom",
+    "outletId": "petapixel",
+    "critic": "Chris Niccolls",
+    "url": "https://petapixel.com/2025/11/20/leica-q3-monochrom-review-q3-is-back-in-black-and-white/",
+    "date": "2025-11-20",
+    "rating": "8.5/10",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "If black and white photography is your passion and you want a compact fixed-lens camera, the Q3 Monochrom is waiting for you.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 83
+    },
+    "scoreReason": "Strongly recommended for black-and-white enthusiasts, despite high price, weak video, and some autofocus limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "leica-q3-monochrom",
+    "outletId": "amateur-photographer",
+    "critic": "Damien Demolder",
+    "url": "https://amateurphotographer.com/review/leica-q3-monochrom-review/",
+    "date": "2026-03-04",
+    "rating": "5/5",
+    "score": 99,
+    "scoreSource": "rating",
+    "excerpt": "If black and white street/travel/documentary photography was all I ever did, there wouldn’t be another camera that was half as suitable or half as good.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 100
+    },
+    "scoreReason": "Rapturous praise for image quality and handling, with price and niche appeal as the only real drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-watch-ultra-2",
+    "outletId": "mashable",
+    "critic": "Priya Singh",
+    "url": "https://in.mashable.com/smartwatch/114227/samsung-galaxy-watch-ultra2-review-ultra-capable-but-definitely-not-for-everyone",
+    "date": "2026-09-23",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "The Ultra2 isn't the Galaxy Watch I'd tell everyone to buy; it's the one I'd want if I knew I'd actually use everything I'm paying for.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Strong performance and battery, but expensive, bulky, and only truly worthwhile for specific users.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-opendots-2",
+    "outletId": "toms-guide",
+    "critic": "Nick Harris-Fry",
+    "url": "https://www.tomsguide.com/audio/headphones/shokz-opendots-2-review",
+    "date": "2026-06-03",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Shokz OpenDots 2 are impressive clip-on headphones that offer great sound quality for an open design, along with a secure fit for both general use and exercise.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound, fit and battery, but weaker value and poor performance in noisy places limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-opendots-2",
+    "outletId": "techradar",
+    "critic": "Matt Evans",
+    "url": "https://www.techradar.com/health-fitness/fitness-headphones/shoks-opendots-2-review-comfortable-stable-long-lasting-open-ear-buds-that-arent-just-for-fitness",
+    "date": "2026-06-08",
+    "rating": "4.5/5",
+    "score": 94,
+    "scoreSource": "rating",
+    "excerpt": "Shokz’ premium clip-on earbuds transition away from sports to be more of a well-rounded lifestyle earbud, but they still remain stable enough to wear while exercising, feeling comfortable even when you’re running.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent sound and comfort, but pricey and easy to dislodge, limiting broad appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-opendots-2",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/shokz-opendots-2-review-a-clip-worth-considering-2000779734",
+    "date": "2026-07-03",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "With enough volume, features, and improvements over the last generation, the OpenDots 2 are a solid value and take their place firmly in the mix among clip-style competitors.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong sound and value, with fit and price keeping enthusiasm slightly in check.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7-v",
+    "outletId": "techradar",
+    "critic": "Peter Fenech",
+    "url": "https://www.techradar.com/cameras/sony-a7-v-review",
+    "date": "2025-12-02",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "It’s an impressive upgrade to an already outstanding camera, serving up great responsiveness, useful features and exceptional image quality.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 94
+    },
+    "scoreReason": "Outstanding all-round camera with minor quirks; reviewer calls it favorite Sony body and highly recommends it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7-v",
+    "outletId": "engadget",
+    "critic": null,
+    "url": "https://www.engadget.com/cameras/sony-a7-v-review-awesome-speed-and-photo-quality-130000592.html",
+    "date": "2026-01-30",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "For anyone who wants a fast, reliable and easy-to-use camera for photography, I can't recommend it enough.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 78
+    },
+    "scoreReason": "Outstanding for photography, but notable video shortcomings prevent a top-tier overall score.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7-v",
+    "outletId": "amateur-photographer",
+    "critic": "Andy Westlake",
+    "url": "https://amateurphotographer.com/review/sony-alpha-a7-v-review/",
+    "date": "2026-02-06",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The Sony A7 V is a highly accomplished camera that's at least a match for its peers.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent all-round camera with strong praise, minor feature omissions, and limited upgrade appeal for A7 IV owners.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fujifilm-x-t30-iii",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://uk.pcmag.com/cameras-1/164257/fujifilm-x-t30-iii",
+    "date": "2026-04-06",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Fujifilm X-T30 III is a stylish mirrorless camera that delivers excellent image quality, fast performance, and creative film simulations, making it a strong choice for beginners and enthusiasts alike.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong all-around praise, but buffer, weather sealing, screen, and connectivity limitations temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fujifilm-x-t30-iii",
+    "outletId": "toms-guide",
+    "critic": "Peter Wolinski",
+    "url": "https://www.tomsguide.com/cameras-photography/mirrorless-cameras/fujifilm-x-t30-iii-review",
+    "date": "2025-11-17",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Images look beautiful, and the X-T30 III handles as any retro Fuji should, thanks to the tactile controls.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly recommended with excellent photos, autofocus and design; only price and Q-button really detract.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "fujifilm-x-t30-iii",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/fujifilm-x-t30-iii-review/",
+    "date": "2025-12-03",
+    "rating": "4/5",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "Fujifilm has played it safe on specs, and you don't have to spend silly money to step up a tier, but the compact X-T30 III is still an obvious entry-point for photography newbies.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 87,
+      "gemini": 80
+    },
+    "scoreReason": "Strong beginner camera recommendation, with modest upgrade and feature gap caveats.",
+    "scoredFromFullText": true
   }
 ]

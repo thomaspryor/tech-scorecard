@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-25",
+  "lastRun": "2026-12-26",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -61,6 +61,8 @@
     "acer-predator-atlas-8": "2026-12-06",
     "hasselblad-x2d-ii-100c": "2026-12-12",
     "motorola-razr-2026": "2026-12-12",
-    "google-intelligent-eyewear": "2026-12-15"
+    "google-intelligent-eyewear": "2026-12-15",
+    "sony-a7r-vi": "2026-12-26",
+    "panasonic-lumix-l10": "2026-12-26"
   }
 }

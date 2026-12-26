@@ -10711,5 +10711,246 @@
       "credit": "Leica",
       "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/q/q3-monochrom"
     }
+  },
+  {
+    "id": "shokz-opendots-2",
+    "slug": "shokz-opendots-2",
+    "name": "Shokz OpenDots 2",
+    "brand": "Shokz",
+    "category": "earbuds",
+    "releaseDate": "2026-06-04",
+    "launchPrice": 199.95,
+    "officialUrl": "https://shokz.com/products/opendots-2",
+    "criticsTake": "Reviews agree the OpenDots 2 are comfortable, stable open-ear clip earbuds with good sound for the category, including stronger bass than many open designs. Critics also point to a fit that may not suit every ear, a lighter feature set than some rivals, and a price around the premium end of the category.",
+    "loved": [
+      "Comfortable for long wear",
+      "Stable clip-style fit",
+      "Good bass for open earbuds",
+      "Dolby Audio and app EQ options"
+    ],
+    "gripes": [
+      "Fit may not suit every ear",
+      "Can sit a bit tight",
+      "Limited in loud environments",
+      "Not the most feature-rich",
+      "Price feels a bit high to some reviewers"
+    ],
+    "specs": [
+      {
+        "label": "Design",
+        "value": "Open-ear, clip-style wireless earbuds"
+      },
+      {
+        "label": "Drivers",
+        "value": "Two 11.8mm drivers"
+      },
+      {
+        "label": "Audio system",
+        "value": "Bassphere 2.0 spherical acoustic system"
+      },
+      {
+        "label": "Sound modes",
+        "value": "Dolby Audio toggle, bass and vocal presets, and Smart EQ in the Shokz app"
+      },
+      {
+        "label": "Call quality",
+        "value": "Better call quality than earlier generations, according to Gizmodo"
+      },
+      {
+        "label": "Awareness",
+        "value": "You can hear your surroundings well when music is not playing"
+      },
+      {
+        "label": "Loudness",
+        "value": "Gets decently loud, though open-ear listening is not ideal in very loud places like the subway"
+      },
+      {
+        "label": "Comfort",
+        "value": "Comfortable for long sessions and easy to wear through most of a workday"
+      },
+      {
+        "label": "Price",
+        "value": "From $199.95"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-26",
+    "backfilled": "2026-12-26",
+    "image": {
+      "src": "/images/products/shokz-opendots-2/main-944df91982.webp",
+      "thumb": "/images/products/shokz-opendots-2/thumb-944df91982.webp",
+      "alt": "Shokz OpenDots 2, official Shokz photo",
+      "credit": "Shokz",
+      "sourceUrl": "https://shokz.com/products/opendots-2"
+    }
+  },
+  {
+    "id": "sony-a7-v",
+    "slug": "sony-a7-v",
+    "name": "Sony A7 V",
+    "brand": "Sony",
+    "category": "camera",
+    "releaseDate": "2025-12-18",
+    "launchPrice": 2898,
+    "officialUrl": "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/p/ilce7m5-b",
+    "criticsTake": "Reviewers describe the Sony A7 V as a highly capable all-round full-frame camera with strong photo quality, fast shooting and excellent autofocus. It is seen as competitive with its peers, though video features trail some rivals and the grip can feel cramped or uncomfortable over long use.",
+    "loved": [
+      "33MP partially stacked full-frame sensor",
+      "Fast 30fps blackout-free RAW bursts",
+      "Excellent autofocus accuracy",
+      "Versatile 4-way articulated 3.2-inch screen"
+    ],
+    "gripes": [
+      "Video limited to 4K",
+      "No RAW video capability",
+      "Grip feels cramped for long use",
+      "Mechanical shutter does not benefit much from speed boost",
+      "Some third-party lenses need firmware updates"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "33MP partially stacked full-frame CMOS sensor"
+      },
+      {
+        "label": "Continuous shooting",
+        "value": "Up to 30fps continuous shooting"
+      },
+      {
+        "label": "Video",
+        "value": "4K 60p video, 120p with Super 35 crop"
+      },
+      {
+        "label": "ISO range",
+        "value": "ISO 100-51,200 standard, ISO 50-204,800 extended"
+      },
+      {
+        "label": "EVF",
+        "value": "3.68m-dot or 3.69-million-dot electronic viewfinder, 0.78x magnification"
+      },
+      {
+        "label": "Rear screen",
+        "value": "3.2-inch 2.1m-dot 4-axis multi-angle articulated touchscreen LCD"
+      },
+      {
+        "label": "Card slots",
+        "value": "Dual-slot system with two SD UHS-II slots and a CFexpress Type A slot"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 630 shots or 100 minutes of continuous 4K 30fps capture"
+      },
+      {
+        "label": "Ports",
+        "value": "Full-sized HDMI, 3.5mm mic, 3.5mm headphone, and two USB-C ports"
+      },
+      {
+        "label": "Price",
+        "value": "From $2898"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-26",
+    "backfilled": "2026-12-26"
+  },
+  {
+    "id": "fujifilm-x-t30-iii",
+    "slug": "fujifilm-x-t30-iii",
+    "name": "Fujifilm X-T30 III",
+    "brand": "Fujifilm",
+    "category": "camera",
+    "releaseDate": "2025-11-20",
+    "launchPrice": 999,
+    "officialUrl": "https://fujifilm-x.com/en-us/products/cameras/x-t30-iii/",
+    "criticsTake": "Reviewers see the X-T30 III as a compact, retro-styled mirrorless camera with strong image quality, fast performance and useful film simulations. It is widely recommended as an entry point for beginners and enthusiasts, though the update is seen as modest and there are trade-offs in handling, weather protection and card speed.",
+    "loved": [
+      "Excellent image quality",
+      "Fast subject-recognition autofocus",
+      "Film simulations on a dedicated dial",
+      "Compact retro design with built-in flash"
+    ],
+    "gripes": [
+      "Small buffer and UHS-I card slot",
+      "No dust or splash protection",
+      "No in-body image stabilisation",
+      "Modest grip with bigger telephoto lenses",
+      "Only mild upgrades over the previous generation"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "26MP APS-C X-Trans BSI CMOS"
+      },
+      {
+        "label": "Processor",
+        "value": "X Processor 5"
+      },
+      {
+        "label": "Autofocus",
+        "value": "Subject recognition autofocus with up to 30fps focus tracking"
+      },
+      {
+        "label": "Video",
+        "value": "6.2K30 open-gate and 4K60 recording"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "2.36M-dot EVF with 0.62x magnification"
+      },
+      {
+        "label": "Screen",
+        "value": "3-inch touchscreen with two-way tilt"
+      },
+      {
+        "label": "Memory",
+        "value": "Single SDXC UHS-I card slot"
+      },
+      {
+        "label": "Stabilization",
+        "value": "None"
+      },
+      {
+        "label": "Weight",
+        "value": "13.3 oz / 329g"
+      },
+      {
+        "label": "Price",
+        "value": "From $999"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-26",
+    "backfilled": "2026-12-26",
+    "image": {
+      "src": "/images/products/fujifilm-x-t30-iii/main-c6755744cc.webp",
+      "thumb": "/images/products/fujifilm-x-t30-iii/thumb-c6755744cc.webp",
+      "alt": "Fujifilm X-T30 III, official Fujifilm photo",
+      "credit": "Fujifilm",
+      "sourceUrl": "https://fujifilm-x.com/en-us/products/cameras/x-t30-iii/"
+    }
   }
 ]
