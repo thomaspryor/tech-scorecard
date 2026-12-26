@@ -1,3 +1,7 @@
+---
+description: "Use right after writing a feature or fix, once it compiles, before saying it works. A 3-minute hands-on check that the change really does what was asked and nothing nearby broke."
+---
+
 > Copied from Broadway Scorecard. In this repo, skip any step that calls a script this repo does not have (`scripts/lib/review-gate.mjs`, `scripts/linear-brain.js`, `scripts/codex/`, `scripts/scoring-delta.js`, `npm run db:build`). Use `npm run check`, `npm run validate` and `npm run build` instead.
 
 You built it and it compiles. But does it actually work? And did you break anything nearby? 3-minute hands-on check.

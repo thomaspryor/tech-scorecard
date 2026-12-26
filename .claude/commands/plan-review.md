@@ -1,3 +1,7 @@
+---
+description: "Use before building anything substantial or structural: a new system, workflow or secret, a data migration, or changes across 5 or more files. Six independent reviewers look for gaps in the plan."
+---
+
 > Copied from Broadway Scorecard. In this repo, skip any step that calls a script this repo does not have (`scripts/lib/review-gate.mjs`, `scripts/linear-brain.js`, `scripts/codex/`, `scripts/scoring-delta.js`, `npm run db:build`). Use `npm run check`, `npm run validate` and `npm run build` instead.
 
 Most plans have serious gaps that a single reviewer won't catch. Six independent reviewers — covering correctness, structure, failure modes, consistency, user impact, AND code design — find almost all of them. The design reviewer is the one that catches plans that "work technically" but turn into tech debt within weeks.

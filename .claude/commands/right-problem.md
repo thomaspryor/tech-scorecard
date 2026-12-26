@@ -1,3 +1,7 @@
+---
+description: "Use before writing a plan for a big or costly idea, or when the owner asks if something is worth doing or the right approach. Two models debate whether we are solving the right problem."
+---
+
 > Copied from Broadway Scorecard. In this repo, skip any step that calls a script this repo does not have (`scripts/lib/review-gate.mjs`, `scripts/linear-brain.js`, `scripts/codex/`, `scripts/scoring-delta.js`, `npm run db:build`). Use `npm run check`, `npm run validate` and `npm run build` instead.
 
 Most wasted work starts with the wrong question. Two models debate whether you're solving the right problem.

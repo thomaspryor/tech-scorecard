@@ -1,3 +1,7 @@
+---
+description: "Use once a plan is approved and has more than a few steps, before writing code. Splits it into small tasks that can each be committed and checked."
+---
+
 > Copied from Broadway Scorecard. In this repo, skip any step that calls a script this repo does not have (`scripts/lib/review-gate.mjs`, `scripts/linear-brain.js`, `scripts/codex/`, `scripts/scoring-delta.js`, `npm run db:build`). Use `npm run check`, `npm run validate` and `npm run build` instead.
 
 Turn a validated plan into atomic, committable tasks. Each one has a verify step so you know when it's done.
