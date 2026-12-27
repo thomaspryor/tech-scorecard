@@ -45898,5 +45898,551 @@
     },
     "scoreReason": "Strong beginner camera recommendation, with modest upgrade and feature gap caveats.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "gaming-trend",
+    "critic": "David Burdette",
+    "url": "https://gamingtrend.com/reviews/playstation-pulse-wireless-headset-review/",
+    "date": "2026-11-11",
+    "rating": null,
+    "score": 85,
+    "scoreSource": "text",
+    "excerpt": "Even with a couple of limitations, the PlayStation Pulse wireless headset is a fantastic choice for your PlayStation 5 or PC, and even your phone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 82
+    },
+    "scoreReason": "Fantastic value with excellent audio and features, despite weak mic, light bass, and limited customization.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "redmagic-12-pro",
+    "outletId": "9to5google",
+    "critic": "Nicholas Sutrich",
+    "url": "https://9to5google.com/2026/11/03/redmagic-12-pro-review/",
+    "date": "2026-11-03",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "If gaming is your thing, it doesn't get any better than the Redmagic 12 Pro.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 85
+    },
+    "scoreReason": "Excellent gaming performance and features, with weak cameras and short software support holding it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-opendots-2",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/shokz-opendots-2-review/",
+    "date": "2026-10-24",
+    "rating": null,
+    "score": 91,
+    "scoreSource": "text",
+    "excerpt": "The SHOKZ OpenDots 2 is one of the best overall open-ear clip-on earbud products in the market today.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 90
+    },
+    "scoreReason": "Strongly recommended as one of the best open-ear earbuds, with only minor comfort and control drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-opendots-2",
+    "outletId": "gadgetguy",
+    "critic": "Alice Clarke",
+    "url": "https://www.gadgetguy.com.au/shokz-opendots-2-review/",
+    "date": "2026-07-15",
+    "rating": "7.6/10",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "If you have your heart set on a pair of earring-style open-ear headphones, then Shokz has just realised the new standard for the form factor.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 76
+    },
+    "scoreReason": "Best in its style with strong sound and fit, but notable comfort and microphone drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-opendots-2",
+    "outletId": "digital-reviews-network",
+    "critic": "Kevin Cheng",
+    "url": "https://www.digitalreviews.net/reviews/audio/shokz-opendots-2-review/",
+    "date": "2026-07-15",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "However, if you're buying your first pair of clip-on earbuds, or you spend a lot of time on calls, the OpenDots 2 comfortably takes over from the original as the best clip-on earbuds I've used.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 87,
+      "gemini": 90
+    },
+    "scoreReason": "Refined, best clip-on earbuds he's used, with minor control inconsistency and no must-upgrade verdict.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7-v",
+    "outletId": "petapixel",
+    "critic": "Chris Niccolls",
+    "url": "https://petapixel.com/2025/12/02/sony-a7-v-review-dont-call-it-a-comeback/",
+    "date": "2025-12-02",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "We’ve waited almost four years for the $2,899 a7 V but Sony rewarded our patience with an outstanding mid-range option.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding all-round camera with strong praise, only modest video and stabilization caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-a7-v",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://www.pcmag.com/reviews/sony-a7-v",
+    "date": "2025-12-22",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Sony leads the pack among the trio, so the a7 V earns our Editors' Choice award among full-frame generalist cameras, though performance is close enough between the three that you can't go wrong with any of them.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong Editors' Choice praise; only modest video and upgrade caveats hold it slightly back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-a57",
+    "outletId": "hardwarezone",
+    "critic": "Glenn Chua",
+    "url": "https://www.hardwarezone.com.sg/mobile/smartphones/samsung-galaxy-a57-5g-review-camera-display-battery-singapore-price-specs",
+    "date": "2026-12-27",
+    "rating": null,
+    "score": 66,
+    "scoreSource": "text",
+    "excerpt": "As it stands, it ticks all the boxes nicely with a pleasant design, but it may not be compelling enough to force a brand switch at the midrange tier.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 60
+    },
+    "scoreReason": "Good display, build and software, but price and modest upgrades limit its value and appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-tab-s12-ultra",
+    "outletId": "cnet",
+    "critic": "David Carnoy",
+    "url": "https://www.cnet.com/tech/computing/samsung-galaxy-tab-s12-ultra-tablet-review/",
+    "date": "2026-12-17",
+    "rating": "8.8/10",
+    "score": 80,
+    "scoreSource": "rating",
+    "excerpt": "It might not be a major upgrade over the Tab S11, but Samsung's flagship tablet earns CNET Lab Awards for brightness and Wi-Fi throughput and is also better prepared for AI processing.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent Android tablet with top display and features, but expensive and only modestly upgraded.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-note",
+    "outletId": "t3",
+    "critic": "Max Freeman-Mills",
+    "url": "https://www.t3.com/tech/earbuds/nothing-ear-note-review",
+    "date": "2026-12-27",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "That four-star rating stays, however, but with the important caveat that I'd recommend anyone looking for earbuds purely for music and the odd phone call should probably look elsewhere for a simpler and less AI-focused audio proposition.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 72
+    },
+    "scoreReason": "Strong design and solid sound, but subscription, privacy, and AI limitations bring notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-note",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/nothing-ear-note-review-2000851491",
+    "date": "2026-12-14",
+    "rating": "3.5/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The Ear Note are solid for transcription and summaries, but compared to the competitors like the Plaud One, they feel just a little less useful.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 77,
+      "gemini": 73
+    },
+    "scoreReason": "Good audio and transcription, but missing integrated AI features and several usability annoyances limit recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-note",
+    "outletId": "engadget",
+    "critic": "Igor Bonifacic",
+    "url": "https://www.engadget.com/2344950/nothing-ear-note-review/",
+    "date": "2026-12-14",
+    "rating": "7.5/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "And while the company's first AI wearable, the Ear (note), is a good first attempt, Nothing's excellent hardware is let down by software that is only half baked.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Smart recording hardware, but unfinished app and weak earbud performance limit who should buy it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-ear-note",
+    "outletId": "techradar",
+    "critic": "Lance Ulanoff",
+    "url": "https://www.techradar.com/audio/earbuds-airpods/nothing-ear-note-review",
+    "date": "2026-12-14",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Nothing Ear (Note) is an effective AI transcription system and excellent in-ear audio all in one palm-sized package.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for design, sound, and transcription, with only minor usability and speed complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "wired",
+    "critic": "Julian Chokkattu",
+    "url": "https://www.wired.com/review/pebble-index-01/",
+    "date": "2026-12-24",
+    "rating": "8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "It’s the best $99 shortcut for getting thoughts out of your head and into your digital life.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Useful and likable with strong value, but comfort, durability, privacy, and warranty concerns hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "engadget",
+    "critic": "Daniel Cooper",
+    "url": "https://www.engadget.com/2321607/pebble-index-01-ai-ring-review/",
+    "date": "2026-11-19",
+    "rating": "8/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "But bear in mind that, at this sort of price, it's the type of low-investment gadget that might wind up finding itself an integral part of far more people's days than anyone expects.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Useful and cleverly priced despite niche appeal, rough app, and some AI reliability limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "gizmodo",
+    "critic": "Kyle Barr",
+    "url": "https://gizmodo.com/index-01-ring-review-2000850987",
+    "date": "2026-12-11",
+    "rating": "3.5/5",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "It’s a device I can recommend because of its simplicity of use (although Android users get more out of it than those on the iPhone side of the fence).",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Useful and easy to recommend, but flawed transcription and disposable battery create significant reservations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-2026",
+    "outletId": "zdnet",
+    "critic": "Kyle Kucharski",
+    "url": "https://www.zdnet.com/tech/kindle-paperwhite-2026-review/",
+    "date": "2026-10-28",
+    "rating": "4/5",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "Three-second load times, the crisp, high-contrast display, and several weeks of battery life make the Paperwhite Amazon's most capable e-reader yet, especially for power readers who want that extra screen space.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for design, screen, speed, and battery, with price and ecosystem as main caveats",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-2026",
+    "outletId": "wired",
+    "critic": " Nena Farrell ",
+    "url": "https://www.wired.com/review/kindle-paperwhite-kindle-colorsoft-2026/",
+    "date": "2026-10-28",
+    "rating": "8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "If you don't have a Kindle already and are on a mission to select your first one, this latest version of the Paperwhite remains a good choice unless you're determined to splurge on a color screen.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Recommended for new buyers, but upgrades are minor and expensive extras limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-2026",
+    "outletId": "t3",
+    "critic": "Max Freeman-Mills",
+    "url": "https://www.t3.com/tech/tablets/amazon-kindle-paperwhite-review-2026",
+    "date": "2026-11-20",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "It's the best Kindle ever made, quite frankly, and is certainly the refreshed model I'd pick.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 99
+    },
+    "scoreReason": "Strongly recommends it as the best Kindle ever, with price rise the main drawback.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-2026",
+    "outletId": "pcmag",
+    "critic": "Will Greenwald",
+    "url": "https://www.pcmag.com/reviews/amazon-kindle-paperwhite-2026",
+    "date": "2026-10-28",
+    "rating": "4.5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "The 2026 Amazon Kindle Paperwhite leaves a winning formula largely untouched, pairing identical class-leading hardware and marathon battery life with a slimmer design to remain the best ereader for most people.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 98
+    },
+    "scoreReason": "Best ereader for most people, with minor upgrade and ecosystem caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-signature-edition-2026",
+    "outletId": "toms-guide",
+    "critic": "Tony Polanco",
+    "url": "https://www.tomsguide.com/computing/e-readers/kindle-paperwhite-signature-edition-2026-review",
+    "date": "2026-10-28",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The Amazon Kindle Paperwhite Signature Edition (2026) might come at a higher price, but it’s arguably the best iteration of Amazon’s flagship e-reader thanks to its smart upgrades.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent e-reader with smart upgrades and strong praise, but high price and charging downgrade temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-signature-edition-2026",
+    "outletId": "engadget",
+    "critic": "Billy Steele",
+    "url": "https://www.engadget.com/2299180/kindle-paperwhite-signature-edition-2026-review/",
+    "date": "2026-10-28",
+    "rating": "8.6/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "Unless you're someone who needs the extra storage, or just likes the idea of pogo-pin accessories and double tapping to turn pages, the Paperwhite Signature Edition is more of a splurge than an essential purchase.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 81
+    },
+    "scoreReason": "Excellent ereader with refined upgrades, but the higher price and nonessential extras limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-kindle-paperwhite-signature-edition-2026",
+    "outletId": "t3",
+    "critic": "Max Freeman-Mills",
+    "url": "https://www.t3.com/tech/tablets/amazon-kindle-paperwhite-review-2026",
+    "date": "2026-11-20",
+    "rating": "5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "It's the best Kindle ever made, quite frankly, and is certainly the refreshed model I'd pick.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 99
+    },
+    "scoreReason": "Strongly recommended as the best Kindle ever, with only price and minor comfort concerns.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "cnet",
+    "critic": "Geoffrey Morrison",
+    "url": "https://www.cnet.com/tech/computing/sony-rx1r-iii-review/",
+    "date": "2025-12-10",
+    "rating": "8.6/10",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "So for those people, or I guess anyone who doesn't flinch at the idea of a $5,100 gadget, the RX1R III is impressive and fits into a tiny niche all its own.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent image quality and design, but very expensive with notable omissions and niche appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "engadget",
+    "critic": null,
+    "url": "https://www.engadget.com/cameras/sony-rx1r-iii-review-waiting-10-years-to-be-underwhelmed-160036397.html",
+    "date": "2025-08-28",
+    "rating": null,
+    "score": 70,
+    "scoreSource": "text",
+    "excerpt": "Like I said at the start, I wish the RX1R III was easier to recommend, but it occupies a strange space where it's not necessarily better or different enough from its rivals.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 65
+    },
+    "scoreReason": "Excellent image quality and autofocus, but overpriced and missing key features make it hard to recommend.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "pcmag",
+    "critic": "Jim Fisher",
+    "url": "https://www.pcmag.com/reviews/sony-rx1r-iii",
+    "date": "2025-10-12",
+    "rating": "3.5/5",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "The Sony RX1R III full-frame sensor camera is amazingly small and light, and its pictures are incredible, but it makes too many sacrifices in favor of its size to justify its luxury price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent image quality and autofocus, but high price and missing key features lead to notable reservations.",
+    "scoredFromFullText": true
   }
 ]

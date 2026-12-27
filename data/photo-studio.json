@@ -648,6 +648,14 @@
     "model": "gemini-3-pro-image",
     "source": "5bb2c3c8952f"
   },
+  "nothing-ear-note": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-27",
+    "model": "gemini-3-pro-image",
+    "source": "aceb5f561989"
+  },
   "nothing-headphone-a": {
     "version": 1,
     "ok": true,
@@ -735,6 +743,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "7442b8bd1f1c"
+  },
+  "pebble-index-01": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-27",
+    "model": "gemini-3-pro-image",
+    "source": "4367fba9dab4"
   },
   "pixel-10-pro-fold": {
     "version": 1,

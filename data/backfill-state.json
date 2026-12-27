@@ -1,6 +1,6 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-26",
+  "lastRun": "2026-12-27",
   "categories": {
     "tablet": {
       "misses": 0,
@@ -23,7 +23,7 @@
       "pausedUntil": null
     },
     "earbuds": {
-      "misses": 0,
+      "misses": 1,
       "pausedUntil": null
     },
     "tv": {
@@ -36,7 +36,7 @@
     },
     "e-reader": {
       "misses": 0,
-      "pausedUntil": "2026-12-26"
+      "pausedUntil": null
     },
     "handheld": {
       "misses": 0,
@@ -63,6 +63,7 @@
     "motorola-razr-2026": "2026-12-12",
     "google-intelligent-eyewear": "2026-12-15",
     "sony-a7r-vi": "2026-12-26",
-    "panasonic-lumix-l10": "2026-12-26"
+    "panasonic-lumix-l10": "2026-12-26",
+    "sony-a7-v": "2026-12-27"
   }
 }

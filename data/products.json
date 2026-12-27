@@ -10952,5 +10952,389 @@
       "credit": "Fujifilm",
       "sourceUrl": "https://fujifilm-x.com/en-us/products/cameras/x-t30-iii/"
     }
+  },
+  {
+    "id": "nothing-ear-note",
+    "slug": "nothing-ear-note",
+    "name": "Nothing Ear (note)",
+    "brand": "Nothing",
+    "category": "earbuds",
+    "releaseDate": "2026-12-15",
+    "launchPrice": 199,
+    "officialUrl": "https://nothing.tech/products/ear-note",
+    "criticsTake": "Reviewers agree the Ear (note) combines strong earbud hardware with useful recording, transcription, summaries and action items. The case design and sound quality are widely praised, but the software feels unfinished, some AI features are limited, and the subscription model and default recording deletion raise concerns.",
+    "loved": [
+      "Cassette-style case design",
+      "Solid sound quality",
+      "Accurate transcription and summaries",
+      "Useful action items from recordings"
+    ],
+    "gripes": [
+      "Subscription model may put people off",
+      "Essential app feels basic and unfinished",
+      "Recordings auto-delete by default after processing",
+      "No Windows support yet",
+      "Fit can be mixed, especially for large ears"
+    ],
+    "specs": [
+      {
+        "label": "Price",
+        "value": "From $199"
+      },
+      {
+        "label": "Recording modes",
+        "value": "Case microphones for in-person recording and earbuds for virtual meetings or calls"
+      },
+      {
+        "label": "Case mic range",
+        "value": "Up to 16 feet away"
+      },
+      {
+        "label": "Storage",
+        "value": "512MB temporary storage on the charging case"
+      },
+      {
+        "label": "Charging",
+        "value": "USB-C wired charging only"
+      },
+      {
+        "label": "Wireless charging",
+        "value": "Not included"
+      },
+      {
+        "label": "Multipoint",
+        "value": "Can pair with two devices simultaneously"
+      },
+      {
+        "label": "Apps",
+        "value": "Essential Note app on iPhone, Android, mobile, desktop and web"
+      },
+      {
+        "label": "Privacy features",
+        "value": "Recording LEDs on the case and verbal call recording notifications that cannot be disabled"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-27",
+    "image": {
+      "src": "/images/products/nothing-ear-note/main-6f64c44200.webp",
+      "thumb": "/images/products/nothing-ear-note/thumb-6f64c44200.webp",
+      "alt": "Nothing Ear (note), official Nothing photo",
+      "credit": "Nothing",
+      "sourceUrl": "https://nothing.tech/products/ear-note"
+    }
+  },
+  {
+    "id": "pebble-index-01",
+    "slug": "pebble-index-01",
+    "name": "Pebble Index 01",
+    "brand": "Pebble",
+    "category": "wearable",
+    "releaseDate": "2026-12-05",
+    "launchPrice": 99,
+    "officialUrl": "https://repebble.com/index",
+    "criticsTake": "Reviewers say the Pebble Index 01 is a simple, useful voice note ring that works well for reminders, notes, and quick dictation. They liked the easy setup, reliable transcription most of the time, and the lack of charging or subscription. Main concerns focus on the battery eventually dying, some transcription mistakes, and limits around durability, warranty, and one-feature focus.",
+    "loved": [
+      "Reliable voice-to-text",
+      "No charging needed",
+      "No subscription",
+      "Easy app setup and plugins"
+    ],
+    "gripes": [
+      "Battery is non-replaceable",
+      "Occasional transcription errors",
+      "Poor warranty",
+      "Single-purpose design",
+      "No IP rating"
+    ],
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Voice note and AI transcription ring"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Works with Android and iOS"
+      },
+      {
+        "label": "Controls",
+        "value": "Single physical button and LED"
+      },
+      {
+        "label": "Battery",
+        "value": "Non-rechargeable silver oxide battery"
+      },
+      {
+        "label": "Battery life",
+        "value": "Expected to last between two and three years, or about two to four years depending on use"
+      },
+      {
+        "label": "Water resistance",
+        "value": "Water resistant to one meter for handwashing and showers, but not for swimming"
+      },
+      {
+        "label": "Sizes",
+        "value": "US sizes 6-13, with a waitlist for 14 and 15"
+      },
+      {
+        "label": "Connections and apps",
+        "value": "Bluetooth with support for plugins and apps like Google Keep, Google Tasks, Google Calendar, Todoist, Notion, Obsidian, Apple Notes, Beeper, ChatGPT, Claude, Grok Bot, and Meta Muse"
+      },
+      {
+        "label": "Price",
+        "value": "From $99"
+      }
+    ],
+    "art": {
+      "kind": "glasses",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-27",
+    "image": {
+      "src": "/images/products/pebble-index-01/main-c92311b01a.webp",
+      "thumb": "/images/products/pebble-index-01/thumb-c92311b01a.webp",
+      "alt": "Pebble Index 01, official Pebble photo",
+      "credit": "Pebble",
+      "sourceUrl": "https://repebble.com/index"
+    }
+  },
+  {
+    "id": "amazon-kindle-paperwhite-2026",
+    "slug": "amazon-kindle-paperwhite-2026",
+    "name": "Amazon Kindle Paperwhite (2026)",
+    "brand": "Amazon",
+    "category": "e-reader",
+    "releaseDate": "2026-10-28",
+    "launchPrice": 199.99,
+    "officialUrl": "https://www.amazon.com/dp/B0GHTD6Q5C",
+    "criticsTake": "Reviewers see the Kindle Paperwhite (2026) as a strong black-and-white e-reader that keeps the focus on reading with a slimmer design, quick performance, and long battery life. Most praise the 7-inch screen, warm front light, light weight, and waterproof build, while the main concern is the higher price and the added cost of accessories or step-up models.",
+    "loved": [
+      "Light and slim design",
+      "7-inch 300 ppi display",
+      "Warm front light and dark mode",
+      "Waterproof build"
+    ],
+    "gripes": [
+      "Price starts at $199.99",
+      "Accessories add to the cost",
+      "Amazon ecosystem commitment",
+      "Small UI elements can be easy to misclick",
+      "Page Turn Cover works only with Signature Edition"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "7-inch screen"
+      },
+      {
+        "label": "Resolution",
+        "value": "300 ppi"
+      },
+      {
+        "label": "Front light",
+        "value": "Adjustable brightness and warmth"
+      },
+      {
+        "label": "Storage",
+        "value": "16GB base model"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 12 weeks, according to Amazon"
+      },
+      {
+        "label": "Water resistance",
+        "value": "Waterproof"
+      },
+      {
+        "label": "Weight",
+        "value": "0.4 pound (204 g)"
+      },
+      {
+        "label": "Design",
+        "value": "Flush-front screen with no physical bezels"
+      },
+      {
+        "label": "Price",
+        "value": "From $199.99"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-27",
+    "backfilled": "2026-12-27"
+  },
+  {
+    "id": "amazon-kindle-paperwhite-signature-edition-2026",
+    "slug": "amazon-kindle-paperwhite-signature-edition-2026",
+    "name": "Amazon Kindle Paperwhite Signature Edition (2026)",
+    "brand": "Amazon",
+    "category": "e-reader",
+    "releaseDate": "2026-10-28",
+    "launchPrice": 249.99,
+    "officialUrl": "https://www.amazon.com/dp/B0GHT67RG2",
+    "criticsTake": "Reviewers say the 2026 Paperwhite Signature Edition refines an already strong Kindle with a thinner aluminum design, a crisp high-contrast display and fast, comfortable reading. The main hesitation is value, since it costs more and its Signature-only extras do not feel essential to every buyer.",
+    "loved": [
+      "High-contrast 300 dpi screen",
+      "Aluminum build with color-matched front",
+      "Auto-adjusting front light",
+      "IPX8 waterproof design"
+    ],
+    "gripes": [
+      "Higher price than before",
+      "Wireless charging removed",
+      "Signature extras may not feel essential",
+      "Accessories are expensive"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "High-contrast 300 dpi display"
+      },
+      {
+        "label": "Storage",
+        "value": "32GB"
+      },
+      {
+        "label": "Build",
+        "value": "Aluminum back cover / aluminum design"
+      },
+      {
+        "label": "Thickness",
+        "value": "6.8mm"
+      },
+      {
+        "label": "Weight",
+        "value": "229g"
+      },
+      {
+        "label": "Water resistance",
+        "value": "IPX8 waterproof"
+      },
+      {
+        "label": "Front light",
+        "value": "Auto-adjusting front light with ambient sensor and adjustable warm light"
+      },
+      {
+        "label": "Charging / port",
+        "value": "USB-C; wireless charging replaced by rear pogo pins for accessories"
+      },
+      {
+        "label": "Page controls",
+        "value": "Double tap gesture to turn pages on the left and right sides"
+      },
+      {
+        "label": "Price",
+        "value": "From $249.99"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-27",
+    "backfilled": "2026-12-27"
+  },
+  {
+    "id": "sony-rx1r-iii",
+    "slug": "sony-rx1r-iii",
+    "name": "Sony RX1R III",
+    "brand": "Sony",
+    "category": "camera",
+    "releaseDate": "2025-07-31",
+    "launchPrice": 5099.99,
+    "officialUrl": "https://electronics.sony.com/imaging/compact-cameras/p/dscrx1rm3",
+    "criticsTake": "Reviewers agree the RX1R III delivers excellent image quality from a full-frame high-resolution sensor in a very compact fixed-lens body. They also agree the camera is hard to recommend broadly because of its high price and omissions like image stabilization and a fixed rear screen.",
+    "loved": [
+      "Excellent image quality",
+      "Fast, accurate autofocus",
+      "Compact full-frame body",
+      "Sharp 35mm f/2 Zeiss lens"
+    ],
+    "gripes": [
+      "Very expensive",
+      "No image stabilization",
+      "Fixed rear screen",
+      "Viewfinder leaves room for improvement",
+      "Video features feel limited"
+    ],
+    "specs": [
+      {
+        "label": "Sensor",
+        "value": "Full-frame 60.2MP sensor"
+      },
+      {
+        "label": "Lens",
+        "value": "Fixed Zeiss 35mm f/2"
+      },
+      {
+        "label": "Video",
+        "value": "4K at 60 fps and 1080p at 120 fps"
+      },
+      {
+        "label": "Autofocus",
+        "value": "Bionz XR processor with AI-assisted subject detection and seven recognition modes"
+      },
+      {
+        "label": "Macro focus",
+        "value": "Macro mode focuses as close as 0.2m / 7.9in"
+      },
+      {
+        "label": "Viewfinder",
+        "value": "OLED viewfinder that auto-activates at eye level"
+      },
+      {
+        "label": "Screen",
+        "value": "2.95-inch LCD touchscreen, fixed"
+      },
+      {
+        "label": "Storage",
+        "value": "SD card"
+      },
+      {
+        "label": "Weight",
+        "value": "498g / 1.1lb"
+      },
+      {
+        "label": "Price",
+        "value": "From $5099.99"
+      }
+    ],
+    "art": {
+      "kind": "camera",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-27",
+    "backfilled": "2026-12-27"
   }
 ]

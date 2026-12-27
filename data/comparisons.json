@@ -220,12 +220,12 @@
     ]
   },
   "galaxy-a57-vs-galaxy-s26-fe": {
-    "hash": "7961d64b39d4b68d",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Galaxy A57. Critics favor it overall, 77 vs 70, and outlets like Trusted Reviews and SamMobile scored it higher. Pick the A57 if you want the lower $549 price and a slim, light mid-range phone with a polished everyday experience. Pick the S26 FE if you want seven years of updates, wireless charging, and a telephoto camera.",
+    "hash": "5367512c02a5d8ed",
+    "written": "2026-12-27",
+    "whichToGet": "Get the Samsung Galaxy A57. Critics favor it overall, 77 to 70, and outlets like Trusted Reviews and SamMobile were much warmer on it. Pick the A57 if you want the lower $549 entry price and a lighter 179g build. Pick the S26 FE if you want seven years of updates, wireless charging, and a 3x telephoto camera at $699.",
     "differences": [
       "Price: A57 from $549; S26 FE starts at $699",
-      "Weight: A57 179 g; S26 FE 193g",
+      "Weight: A57 179g; S26 FE 193g",
       "Battery: A57 5,000 mAh; S26 FE 4,900mAh",
       "Updates: A57 6 years; S26 FE 7 years"
     ]
@@ -308,14 +308,14 @@
     ]
   },
   "galaxy-s26-vs-galaxy-a57": {
-    "hash": "918eff54d65ae29c",
-    "written": "2026-12-16",
-    "whichToGet": "Overall, critics rate them about the same, though more outlets scored the Galaxy S26 higher. Get the S26 if you want the lighter, smaller phone with faster performance, which SamMobile calls the one to get for a compact Samsung flagship. Get the A57 if you want to spend less and want a polished mid-range option, which SamMobile calls Samsung’s best mid-range phone yet.",
+    "hash": "7a08f15d48138ab3",
+    "written": "2026-12-27",
+    "whichToGet": "Overall, critics rate them about the same, but slightly favor the Samsung Galaxy S26 in head-to-head reviews. Get the S26 if you want a compact phone with fast performance and a light 167 g body, though Engadget says it feels iterative. Get the A57 if you want a lower price and a polished mid-ranger with a big screen and long support, as SamMobile calls it an easy mid-range pick.",
     "differences": [
       "Price: S26 from $899.99; A57 from $549",
       "Weight: S26 167 g; A57 179 g",
       "Battery: S26 4,300mAh; A57 5,000 mAh",
-      "Display: S26 6.3-inch; A57 6.7-inch"
+      "Screen size: S26 6.3-inch; A57 6.7-inch"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-fe": {
@@ -880,14 +880,14 @@
     ]
   },
   "samsung-galaxy-tab-s11-ultra-vs-galaxy-tab-s12-ultra": {
-    "hash": "5fef1f4f02ebed93",
-    "written": "2026-12-23",
-    "whichToGet": "Get the Galaxy Tab S12 Ultra only if you want the newer model and can justify the higher price. Critics rate them about the same overall, and 6 of 9 outlets that reviewed both scored the Tab S11 Ultra higher; T3 and PhoneArena say the update is small and many buyers should get the cheaper Tab S11 Ultra. For S11 Ultra owners, most reviews do not make the move sound essential.",
+    "hash": "2ec6dde6a6003f8c",
+    "written": "2026-12-27",
+    "whichToGet": "Get the Galaxy Tab S12 Ultra only if you want the newer model and can justify the higher price. Critics rate it about the same overall, and several say it is a small update, while CNET notes better AI readiness and Android Headlines says performance finally fits the display. For most Tab S11 Ultra owners or price-minded shoppers, the Tab S11 Ultra is the safer pick.",
     "differences": [
-      "Price: $1,199.99 vs $1,399.99",
+      "Price: $1199.99 vs $1,399.99",
+      "Chip: Dimensity 9400+ vs Dimensity 9500",
       "Battery: 11,600mAh on both",
-      "Display: 14.6-inch, 2960 x 1848, 120Hz on both",
-      "Chip: Dimensity 9400+ vs Dimensity 9500"
+      "Display: 14.6-inch, 2960 x 1848, 120Hz on both"
     ]
   },
   "samsung-galaxy-tab-s11-ultra-vs-ipad-pro-m5": {
