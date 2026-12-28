@@ -46557,7 +46557,7 @@
     "url": "https://www.techradar.com/cameras/compact-cameras/the-sony-rx1r-iii-could-have-been-my-total-dream-camera-instead-its-a-beautiful-nightmare",
     "date": "2025-08-02",
     "rating": null,
-    "score": 59,
+    "score": 57,
     "scoreSource": "text",
     "excerpt": "The series in its current RX1R III form, however, is a beautiful nightmare.",
     "scoreBand": [
@@ -46570,7 +46570,9 @@
     },
     "scoreReason": "Excellent sensor and autofocus, but major handling flaws, weak lens compromises, and very high price left the reviewer frustrated.",
     "scoredFromFullText": true,
-    "modelsDisagree": true
+    "modelsDisagree": true,
+    "adjudicatedScore": 57,
+    "adjudicationReason": "Praises the sensor, autofocus and tiny body, but calls it half-baked, with major handling issues, visible lens flaws at f/2 and a very high price that leave the reviewer frustrated."
   },
   {
     "productId": "sony-rx1r-iii",
