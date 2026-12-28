@@ -100,9 +100,13 @@ const PHOTOS_ONLY = !!args['photos-only'];
 /** Outlet searches per product and per run (scripts/lib/discovery.js). The normal refresh runs first and leaves most of the run's
  * searches to the backfill, whose older products have no feed hits to start from. */
 const SERP_PER_PRODUCT = BACKFILL_ONLY ? 40 : 15;
-/** SERP_CAP is the run's total (default 300 searches, 9,000 credits); the refresh may use a third of it, the backfill the rest. */
-const SERP_CAP = Number(process.env.SERP_CAP || 300);
-const SERP_RUN_LIMIT = BACKFILL_ONLY ? SERP_CAP : Math.round(SERP_CAP / 3);
+/**
+ * SERP_CAP is the run's total; the refresh may use half of it, the backfill the rest. 600 searches are 3,000 ScrapingDog credits
+ * (5 each, measured 2026-12-28; the old 300 was set believing 30 each). At 300 the queue ran out after about 5 of its 15 products
+ * every day, and the other 10 got no outlet search at all.
+ */
+const SERP_CAP = Number(process.env.SERP_CAP || 600);
+const SERP_RUN_LIMIT = BACKFILL_ONLY ? SERP_CAP : Math.round(SERP_CAP / 2);
 /** Searches of the refresh's share kept back for new launches, which are searched last: on 2026-12-12 the product queue spent
  * the whole share by its eighth product and the launch candidates (the Meta Muse Charm among the missed ones) got none. */
 const LAUNCH_SERP_RESERVE = BACKFILL_ONLY || args['no-launches'] || only ? 0 : Math.round(SERP_RUN_LIMIT * 0.3);
@@ -1035,6 +1039,8 @@ function writeOut(problems, appendProblems = false) {
     console.log(`candidate pages skipped, by reason: ${[...skipCounts].map(([k, n]) => `${k} ${n}`).join(', ')}`);
   if (discovery.datedBeforeLaunchCount())
     console.log(`search results not fetched, Google dated them before launch: ${discovery.datedBeforeLaunchCount()}`);
+  if (discovery.hiddenOpenedCount())
+    console.log(`review pages found behind Google's hidden links: ${discovery.hiddenOpenedCount()}`);
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n');
   fs.writeFileSync(
     REJECTED_FILE,

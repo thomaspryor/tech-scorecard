@@ -71,8 +71,68 @@ function searchName(name) {
 /** @param {string} query */
 const cacheFile = (query) => path.join(dir(), 'serp', `${crypto.createHash('md5').update(query).digest('hex')}.json`);
 
-/** Google's own redirect links (google.com/url?...&url=<opaque token>) cannot be followed without a browser, so they are dropped. @param {string} u */
+/**
+ * Google's own redirect links (google.com/url?...&url=<opaque token>), which most results now carry instead of the page's address.
+ * They are never fetched as they are; openHidden() below asks the search service for the address behind one.
+ * @param {string} u
+ */
 const isGoogleWrapper = (u) => /^https?:\/\/(www\.)?google\.[a-z.]+\/(url|goto)\b/i.test(u);
+
+/** Hidden results opened per search, and how long to wait before asking (the service says "send this link again" when asked at once). */
+const MAX_HIDDEN = 2;
+const HIDDEN_WAIT_S = 5;
+const HIDDEN_WAIT_MAX_S = 8;
+/** Pages kept in this process whose address Google had hidden (printed with the run's skip counts). */
+let hiddenOpened = 0;
+
+/**
+ * The page address behind one of Google's redirect links, through ScrapingDog's google_goto endpoint (it costs no credits,
+ * measured 2026-12-28), or null. Asked at most twice, after the wait the search answer asked for. Ported idea from Broadway
+ * Scorecard (BRO-8721, BRO-8829), which follows the links itself; that fails from GitHub's servers, this does not.
+ * @param {{link: string, waitS?: number}} row
+ * @returns {Promise<string | null>}
+ */
+async function openHidden({ link, waitS = HIDDEN_WAIT_S }) {
+  const started = Date.now();
+  try {
+    for (let tries = 0; tries < 2; tries++) {
+      await new Promise((resolve) => setTimeout(resolve, Math.min(waitS, HIDDEN_WAIT_MAX_S) * 1000));
+      const res = await fetch(
+        `https://api.scrapingdog.com/google_goto?${new URLSearchParams({ api_key: process.env.SCRAPINGDOG_API_KEY || '', url: link })}`,
+        { signal: AbortSignal.timeout(10_000) },
+      );
+      const url = res.ok ? (await res.json())?.url : null;
+      if (typeof url === 'string' && /^https?:\/\//.test(url) && !isGoogleWrapper(url)) return url;
+    }
+  } catch {
+    /* the message is dropped on purpose: the request URL carries the API key */
+  } finally {
+    recordSerpTime(Date.now() - started);
+  }
+  return null;
+}
+
+/**
+ * The hidden results of a search that name the product, with their real addresses. Only asked when the readable results gave
+ * nothing, so an ordinary search costs no extra time. A result Google lists on another site is left alone.
+ * @param {SerpRow[]} results
+ * @param {{id: string, name: string, brand: string}} product
+ * @param {(link: string) => boolean} onSite
+ */
+async function openNamedHidden(results, product, onSite) {
+  const named = results.filter(
+    (r) => isGoogleWrapper(r.link) && matchProduct(r.title, [product]) && onSite(String(r.crumb || '').split(' ')[0]),
+  );
+  const opened = await Promise.all(
+    named.slice(0, MAX_HIDDEN).map(async (r) => ({ link: (await openHidden(r)) || '', title: r.title, date: r.date })),
+  );
+  return opened.filter((r) => r.link);
+}
+
+/**
+ * One Google result. `crumb` ("https://www.cnet.com › tech") and `waitS` are kept only for a hidden one (see isGoogleWrapper).
+ * @typedef {{link: string, title: string, date?: string, crumb?: string, waitS?: number}} SerpRow
+ */
 
 /**
  * Google results for a query: [{link, title, date}] (date as YYYY-MM-DD, '' when Google gave none), or null when the search could not be made (no key, cap spent, or an error).
@@ -81,7 +141,8 @@ const isGoogleWrapper = (u) => /^https?:\/\/(www\.)?google\.[a-z.]+\/(url|goto)\
  * @param {string} query
  * @param {number} limit searches allowed in this run (see takeSerpRequest)
  * @param {(link: string) => boolean} [onSite] true for a result on the site searched; an answer with none is not cached
- * @returns {Promise<{link: string, title: string, date?: string}[] | null>}
+ * @returns {Promise<SerpRow[] | null>} hidden results are included, with Google's redirect as their link: no caller's onSite or
+ *   outletFor accepts google.com, so they are only ever used through openNamedHidden
  */
 async function serpSearch(query, limit, onSite = () => true) {
   try {
@@ -99,14 +160,18 @@ async function serpSearch(query, limit, onSite = () => true) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const body = await res.json();
     if (body?.success === false) throw new Error('search refused');
-    /** @type {{link?: unknown, title?: unknown, date?: unknown}[]} */
+    /** @type {{link?: unknown, title?: unknown, date?: unknown, displayed_link?: unknown, retry_after_seconds?: unknown}[]} */
     const organic = Array.isArray(body?.organic_results) ? body.organic_results : [];
     const found = organic
-      .filter((r) => typeof r.link === 'string' && !isGoogleWrapper(String(r.link)))
+      .filter((r) => typeof r.link === 'string')
       .map((r) => ({
         link: String(r.link),
         title: typeof r.title === 'string' ? r.title : '',
         date: serpDate(r.date),
+        ...(isGoogleWrapper(String(r.link)) && {
+          crumb: String(r.displayed_link || ''),
+          waitS: typeof r.retry_after_seconds === 'number' ? r.retry_after_seconds : HIDDEN_WAIT_S,
+        }),
       }));
     failures = 0;
     if (found.some((r) => onSite(r.link))) {
@@ -229,7 +294,8 @@ function pickBrandPage(results, product, onSite) {
   if (!wanted.length) return null;
   const year = (product.releaseDate || '').slice(0, 4);
   const hit = results.find((r) => {
-    if (!onSite(r.link) || isListingUrl(r.link)) return false;
+    // A hidden link is on google.com, which is also Google's own brand site.
+    if (isGoogleWrapper(r.link) || !onSite(r.link) || isListingUrl(r.link)) return false;
     const { hostname, pathname } = new URL(r.link);
     if (NOT_PRODUCT_HOST.test(hostname) || OTHER_COUNTRY_HOST.test(hostname)) return false;
     if (NOT_PRODUCT_PAGE.test(pathname) || OTHER_COUNTRY.test(pathname)) return false;
@@ -297,13 +363,25 @@ async function findByOutletSearch(
     let results = await ask(strict);
     if (results && !results.some((r) => onSite(r.link))) results = await ask(strict);
     let picks = results ? pickResults(results, product, outlet, outlets, others) : [];
+    // The review may be there behind a hidden link. The address it opens to passes the same picking rules as any other.
+    /** @param {SerpRow[]} rows */
+    const pickHidden = async (rows) => {
+      const found = pickResults(await openNamedHidden(rows, product, onSite), product, outlet, outlets, others, {
+        requireNamed: true,
+      });
+      hiddenOpened += found.length;
+      return found;
+    };
+    if (results && !picks.length) picks = await pickHidden(results);
     // An outlet counts as searched only when every search it needed was made: one cut short by a cap is tried again by a
     // later, wider pass.
     let complete = !!results;
     if (results && !picks.length) {
       const loose = await ask(`site:${outlet.domain} ${phrase} review`);
-      if (loose) picks = pickResults(loose, product, outlet, outlets, others, { requireNamed: true });
-      else complete = false;
+      if (loose) {
+        picks = pickResults(loose, product, outlet, outlets, others, { requireNamed: true });
+        if (!picks.length) picks = await pickHidden(loose);
+      } else complete = false;
     }
     if (!results) failed++;
     if (complete) searchedIds.push(outlet.id);
@@ -324,4 +402,5 @@ module.exports = {
   available,
   LAUNCH_GRACE_DAYS,
   datedBeforeLaunchCount: () => datedBeforeLaunch,
+  hiddenOpenedCount: () => hiddenOpened,
 };
