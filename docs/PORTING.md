@@ -118,7 +118,7 @@ This is a scheduled run with no human watching. Never call send_later, create_tr
 
 ## Port log
 
-Last reviewed through: 2026-12-21 (Broadwayscore main `739cf0f81`).
+Last reviewed through: 2026-12-28 (Broadwayscore main `9c795c6f9`).
 
 | Date       | Broadway change                                     | Tech Scorecard change                                                                                |
 | ---------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -136,6 +136,9 @@ Last reviewed through: 2026-12-21 (Broadwayscore main `739cf0f81`).
 | 2026-12-21 | BRO-9472 Critics' Take: no raw scores               | `cardCopyProblem()`: product cards may not quote a rating; 7 cards fixed (#95)                       |
 | 2026-12-21 | BRO-9426 provider retirement audit (idea)           | weekly key check flags a scoring model the provider no longer offers (#95)                           |
 | 2026-12-21 | BRO-9684 quotes cut off mid-sentence                | `wholeSentence()` completes a quote from the page or skips it; 4 stored quotes completed (#95)       |
+| 2026-12-28 | BRO-8721, BRO-8829 Google's hidden result links     | review search opens a hidden result that names the product, at no credits (#107)                     |
+| 2026-12-28 | BRO-9733 scraper spend against the real bill (idea) | a search is 5 credits, not 30: cap 300 to 600, refresh share a third to half (#107)                  |
+| 2026-12-28 | BRO-9840, BRO-9844 review-loss alarm                | `check-review-loss.js` stops a refresh that would drop more than 5 published reviews (#107)          |
 
 ## Catch-up inventory (2026-09-22 to 2026-10-22)
 
@@ -311,3 +314,35 @@ the likely ones read in full. No commit carried a `PORT-TECH:` line and no Linea
 
 Counts: 19 candidates (the last row groups features). 4 ported, 6 already done, 9 do not apply, 2 watch.
 Watch next run: BRO-8968 (scraper workflow failures, In Review) and BRO-9426 (Gemini deprecations page parser, Todo).
+
+## Review 2026-12-28 (Broadway commits 2026-12-21 to 2026-12-28)
+
+About 12,700 commits on Broadway main; 1,046 script and workflow commits and about 110 site commits by people or sessions,
+screened by subject, with the likely ones read. No commit carried a `PORT-TECH:` line and no Linear card had the `port-tech` label.
+
+| Broadway change                                                  | Verdict        | Why                                                                                                                                        |
+| ---------------------------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| BRO-8721 / BRO-8829 Google's opaque result links                 | ported         | 87 of 118 results in a 40-search sample were hidden; most were siblings, but 2 of 80 known reviews were only there                         |
+| BRO-9733 trim scraper spend                                      | ported (idea)  | cap assumed 30 credits a search, the bill says 5; 10-11 products a day got no search. Dry run on 8 of them: 17 verified reviews, against 4 |
+| BRO-9733 one answer for a repeated search                        | does not apply | answers are cached per run; the deliberate repeat stays, because 19 of 73 empty answers had results when asked again                       |
+| BRO-9840 / BRO-9844 review-loss alarm                            | ported         | nothing here noticed reviews vanishing; the last 50 data commits lost none                                                                 |
+| BRO-9840 report jobs that run out of time                        | already done   | the refresh alert covers `cancelled()`; one cancelled refresh since launch                                                                 |
+| BRO-10025 quotes cut at an abbreviation                          | does not apply | 2,195 stored quotes checked: none end on an abbreviation                                                                                   |
+| BRO-9708 / BRO-10066 / BRO-10032 another story's stars           | does not apply | 136 rated review pages read: of 78 that name what they rated, none named another product                                                   |
+| BRO-9312 / BRO-10079 implausible dates, time zones               | already done   | dates come from JSON-LD, cut to the day, and must fall between launch and today                                                            |
+| BRO-9778 one address in several spellings                        | already done   | `urlKey()` ignores http, www, query and trailing slash                                                                                     |
+| BRO-9418 / BRO-9899 leaked markup and tag footers in review text | does not apply | page text is stripped per block and quotes are matched word for word                                                                       |
+| BRO-9875 newer model versions                                    | already done   | the weekly key check flags a retired model                                                                                                 |
+| BRO-8968 shallow fetch breaks a push                             | does not apply | no script here fetches main into its own checkout                                                                                          |
+| BRO-9919 translated page crashes                                 | does not apply | live test: home, category and product pages survive replaced text, then two link clicks                                                    |
+| BRO-9800 links prefetch before the page has loaded               | already done   | live check at 390px: no page-data request before load on home, best and product pages                                                      |
+| BRO-9800 / BRO-9805 picture weight on 3x phones                  | already done   | live check at 3x: 19-87kB of pictures per page                                                                                             |
+| BRO-9798 pill text off-center                                    | already done   | pills are `inline-flex items-center`; vertical offset 0 in a live check                                                                    |
+| BRO-9807 structured data escaped in one helper                   | already done   | `JsonLd` escapes `<`                                                                                                                       |
+| BRO-9927 ignore every copy of .env                               | already done   | `.gitignore` has `.env*`                                                                                                                   |
+| BRO-9985 has Google read the sitemap                             | watch          | needs `data/search-console.json`, which does not exist yet (docs/SEARCH-CONSOLE.md setup)                                                  |
+| BRO-10082 content-check every live review                        | already done   | the weekly audit re-reads every published review                                                                                           |
+
+Counts: 20 candidates. 3 ported, 9 already done, 7 do not apply, 1 watch.
+Also fixed, found by the live check and not a port: PostHog's settings file answered 404 on every page because of the trailing slash.
+Watch next run: BRO-9985 (above), BRO-6866 (scraper workflow failures, Todo) and BRO-9733 (next savings, reopens 2027-01-05).
