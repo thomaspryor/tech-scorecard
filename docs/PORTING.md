@@ -333,7 +333,7 @@ screened by subject, with the likely ones read. No commit carried a `PORT-TECH:`
 | BRO-9778 one address in several spellings                        | already done   | `urlKey()` ignores http, www, query and trailing slash                                                                                     |
 | BRO-9418 / BRO-9899 leaked markup and tag footers in review text | does not apply | page text is stripped per block and quotes are matched word for word                                                                       |
 | BRO-9875 newer model versions                                    | already done   | the weekly key check flags a retired model                                                                                                 |
-| BRO-8968 shallow fetch breaks a push                             | does not apply | no script here fetches main into its own checkout                                                                                          |
+| BRO-8968 shallow fetch breaks a push                             | does not apply | only the final `git pull --rebase` touches main, and every daily push landed                                                               |
 | BRO-9919 translated page crashes                                 | does not apply | live test: home, category and product pages survive replaced text, then two link clicks                                                    |
 | BRO-9800 links prefetch before the page has loaded               | already done   | live check at 390px: no page-data request before load on home, best and product pages                                                      |
 | BRO-9800 / BRO-9805 picture weight on 3x phones                  | already done   | live check at 3x: 19-87kB of pictures per page                                                                                             |
@@ -343,6 +343,6 @@ screened by subject, with the likely ones read. No commit carried a `PORT-TECH:`
 | BRO-9985 has Google read the sitemap                             | watch          | needs `data/search-console.json`, which does not exist yet (docs/SEARCH-CONSOLE.md setup)                                                  |
 | BRO-10082 content-check every live review                        | already done   | the weekly audit re-reads every published review                                                                                           |
 
-Counts: 20 candidates. 3 ported, 9 already done, 7 do not apply, 1 watch.
+Counts: 20 candidates. 3 ported, 10 already done, 6 do not apply, 1 watch.
 Also fixed, found by the live check and not a port: PostHog's settings file answered 404 on every page because of the trailing slash.
 Watch next run: BRO-9985 (above), BRO-6866 (scraper workflow failures, Todo) and BRO-9733 (next savings, reopens 2027-01-05).
