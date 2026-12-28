@@ -10,7 +10,15 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { dir, takeSerpRequest, recordSerpTime, readUsage, serpBudgetLeft, unreadableHost } = require('./fetch-ladder');
+const {
+  dir,
+  takeSerpRequest,
+  recordSerpTime,
+  readUsage,
+  serpBudgetLeft,
+  serpTimeLeft,
+  unreadableHost,
+} = require('./fetch-ladder');
 const { MODEL_WORD, matchProduct, mentionsSibling } = require('./feeds');
 const { outletFor } = require('./outlets');
 
@@ -45,6 +53,16 @@ function serpDate(s) {
   const day = Number(m[2]);
   if (month < 0 || day < 1 || day > 31) return '';
   return `${m[3]}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
+
+/**
+ * The first day a review of the product can be dated, or '' when its release date does not parse ("2026-13-01"), which turns the
+ * date check off rather than throwing.
+ * @param {{releaseDate?: string}} product
+ */
+function earliestDate({ releaseDate = '' }) {
+  const launch = /^\d{4}-\d{2}-\d{2}$/.test(releaseDate) ? Date.parse(releaseDate) : NaN;
+  return Number.isNaN(launch) ? '' : new Date(launch - LAUNCH_GRACE_DAYS * 864e5).toISOString().slice(0, 10);
 }
 
 /** True when a search can be tried: a key is set and the search has not failed repeatedly. */
@@ -82,18 +100,23 @@ const isGoogleWrapper = (u) => /^https?:\/\/(www\.)?google\.[a-z.]+\/(url|goto)\
 const MAX_HIDDEN = 2;
 const HIDDEN_WAIT_S = 5;
 const HIDDEN_WAIT_MAX_S = 8;
+/** After this many hidden links in a row that would not open, no more are tried in this process: each costs seconds of waiting. */
+const MAX_HIDDEN_FAILURES = 6;
+let hiddenFailures = 0;
 /** Pages kept in this process whose address Google had hidden (printed with the run's skip counts). */
 let hiddenOpened = 0;
+
+/** True for a result on the site searched. A hidden one is judged by the address Google shows for it. @param {SerpRow} r @param {(link: string) => boolean} onSite */
+const rowOnSite = (r, onSite) => onSite(isGoogleWrapper(r.link) ? String(r.crumb || '').split(' ')[0] : r.link);
 
 /**
  * The page address behind one of Google's redirect links, through ScrapingDog's google_goto endpoint (it costs no credits,
  * measured 2026-12-28), or null. Asked at most twice, after the wait the search answer asked for. Ported idea from Broadway
  * Scorecard (BRO-8721, BRO-8829), which follows the links itself; that fails from GitHub's servers, this does not.
- * @param {{link: string, waitS?: number}} row
+ * @param {SerpRow} row
  * @returns {Promise<string | null>}
  */
 async function openHidden({ link, waitS = HIDDEN_WAIT_S }) {
-  const started = Date.now();
   try {
     for (let tries = 0; tries < 2; tries++) {
       await new Promise((resolve) => setTimeout(resolve, Math.min(waitS, HIDDEN_WAIT_MAX_S) * 1000));
@@ -102,30 +125,40 @@ async function openHidden({ link, waitS = HIDDEN_WAIT_S }) {
         { signal: AbortSignal.timeout(10_000) },
       );
       const url = res.ok ? (await res.json())?.url : null;
-      if (typeof url === 'string' && /^https?:\/\//.test(url) && !isGoogleWrapper(url)) return url;
+      if (typeof url === 'string' && /^https?:\/\//.test(url) && !isGoogleWrapper(url)) {
+        hiddenFailures = 0;
+        return url;
+      }
     }
   } catch {
     /* the message is dropped on purpose: the request URL carries the API key */
-  } finally {
-    recordSerpTime(Date.now() - started);
   }
+  hiddenFailures++;
   return null;
 }
 
 /**
  * The hidden results of a search that name the product, with their real addresses. Only asked when the readable results gave
- * nothing, so an ordinary search costs no extra time. A result Google lists on another site is left alone.
+ * nothing, so an ordinary search costs no extra time. A result Google lists on another site, or dates before launch, is left
+ * alone, and titles that say "review" are opened first. The wait counts once against the run's search time.
  * @param {SerpRow[]} results
- * @param {{id: string, name: string, brand: string}} product
+ * @param {{id: string, name: string, brand: string, releaseDate?: string}} product
  * @param {(link: string) => boolean} onSite
  */
 async function openNamedHidden(results, product, onSite) {
-  const named = results.filter(
-    (r) => isGoogleWrapper(r.link) && matchProduct(r.title, [product]) && onSite(String(r.crumb || '').split(' ')[0]),
-  );
+  const earliest = earliestDate(product);
+  const isReview = (/** @type {SerpRow} */ r) => Number(/review/i.test(r.title));
+  const named = results
+    .filter((r) => isGoogleWrapper(r.link) && matchProduct(r.title, [product]) && rowOnSite(r, onSite))
+    .filter((r) => !(earliest && r.date && r.date < earliest))
+    .sort((a, b) => isReview(b) - isReview(a))
+    .slice(0, MAX_HIDDEN);
+  if (!named.length || hiddenFailures >= MAX_HIDDEN_FAILURES || !serpTimeLeft()) return [];
+  const started = Date.now();
   const opened = await Promise.all(
-    named.slice(0, MAX_HIDDEN).map(async (r) => ({ link: (await openHidden(r)) || '', title: r.title, date: r.date })),
+    named.map(async (r) => ({ link: (await openHidden(r)) || '', title: r.title, date: r.date })),
   );
+  recordSerpTime(Date.now() - started);
   return opened.filter((r) => r.link);
 }
 
@@ -174,7 +207,7 @@ async function serpSearch(query, limit, onSite = () => true) {
         }),
       }));
     failures = 0;
-    if (found.some((r) => onSite(r.link))) {
+    if (found.some((r) => rowOnSite(r, onSite))) {
       fs.mkdirSync(path.dirname(cacheFile(query)), { recursive: true });
       fs.writeFileSync(cacheFile(query), JSON.stringify(found));
     }
@@ -227,9 +260,7 @@ function pickResults(results, product, outlet, outlets, others = [], { requireNa
       ? [{ id: `${product.id}~base`, name: words.slice(0, -1).join(' '), brand: product.brand }]
       : [];
   const seen = new Set();
-  // A release date that does not parse ("2026-13-01") turns the date check off rather than throwing.
-  const launch = /^\d{4}-\d{2}-\d{2}$/.test(product.releaseDate || '') ? Date.parse(product.releaseDate || '') : NaN;
-  const earliest = Number.isNaN(launch) ? '' : new Date(launch - LAUNCH_GRACE_DAYS * 864e5).toISOString().slice(0, 10);
+  const earliest = earliestDate(product);
   return results
     .filter((r) => {
       const early = !!(earliest && r.date && r.date < earliest && outletFor(r.link, outlets)?.id === outlet.id);
@@ -361,7 +392,8 @@ async function findByOutletSearch(
     /** One search, unless this product has had its share (a cached answer is free, so it is always looked up). @param {string} q */
     const ask = (q) => serpSearch(q, spent() >= maxQueries ? 0 : runLimit, onSite);
     let results = await ask(strict);
-    if (results && !results.some((r) => onSite(r.link))) results = await ask(strict);
+    // A repeat that could not be made (the limit is reached) leaves the first answer standing.
+    if (results && !results.some((r) => rowOnSite(r, onSite))) results = (await ask(strict)) || results;
     let picks = results ? pickResults(results, product, outlet, outlets, others) : [];
     // The review may be there behind a hidden link. The address it opens to passes the same picking rules as any other.
     /** @param {SerpRow[]} rows */

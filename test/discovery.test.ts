@@ -306,10 +306,33 @@ describe('findByOutletSearch', () => {
       { [wrap('C')]: [null, review] },
     );
     const before = hiddenOpenedCount();
-    const res = await findByOutletSearch(pixel10, [outlets[0]], { ...opts, maxQueries: 2 });
+    const res = await findByOutletSearch(pixel10, [outlets[0]], opts);
+    expect(readUsage().serp).toBe(1);
     expect(res.urls).toEqual([review]);
     expect(asked).toEqual([wrap('C'), wrap('C')]);
     expect(hiddenOpenedCount() - before).toBe(1);
+  });
+
+  it('opens reviews before other pages, skips ones dated before launch, and keeps an answer it may not repeat', async () => {
+    const at = { displayed_link: 'https://www.theverge.com › Phones' };
+    const review = 'https://www.theverge.com/reviews/3/google-pixel-10-review';
+    const asked = hiddenGoogle(
+      [
+        { link: wrap('old'), title: 'Google Pixel 10 review', date: 'Aug 1, 2025', ...at },
+        { link: wrap('deal'), title: 'Google Pixel 10 deals', ...at },
+        { link: wrap('news'), title: 'Google Pixel 10 launch news', ...at },
+        { link: wrap('review'), title: 'Google Pixel 10 review', ...at },
+      ],
+      { [wrap('review')]: [review] },
+    );
+    const res = await findByOutletSearch({ ...pixel10, releaseDate: '2026-08-28' }, [outlets[0]], {
+      ...opts,
+      maxQueries: 1,
+    });
+    expect(res.urls).toEqual([review]);
+    expect(res.failed).toBe(0);
+    expect(asked).not.toContain(wrap('old'));
+    expect(asked).not.toContain(wrap('news'));
   });
 
   it('holds an opened address to the same rules: other sites, listings and early dates are dropped', async () => {

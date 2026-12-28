@@ -15,9 +15,9 @@ describe('lostReviews', () => {
 });
 
 describe('the daily refresh', () => {
-  it('runs the check before both ways it can finish', () => {
+  it('runs the check on both ways it can finish, before the steps that spend on photos and copy', () => {
     const sh = readFileSync(join(__dirname, '..', 'scripts', 'refresh-pipeline.sh'), 'utf8');
-    expect(sh).toMatch(/node scripts\/check-review-loss\.js\nnpm run build/);
-    expect(sh).toMatch(/nothing new.*node scripts\/check-review-loss\.js; npm run validate; exit 0/);
+    expect(sh).toMatch(/drop-thin-products\.js\nfi\n(#.*\n)*node scripts\/check-review-loss\.js\nphoto_studio\n/);
+    expect(sh).toMatch(/nothing new"; node scripts\/check-review-loss\.js; photo_studio;.*exit 0/);
   });
 });

@@ -101,7 +101,7 @@ function takePaidRequest() {
 }
 
 /** Seconds a run may spend searching (scripts/lib/discovery.js), apart from the ladder's own time cap. */
-const DEFAULT_SERP_TIME_CAP_S = 1200;
+const DEFAULT_SERP_TIME_CAP_S = 1800;
 
 /**
  * Counts one search (scripts/lib/discovery.js); false when this run has used `limit` searches or SERP_TIME_CAP_S seconds of searching.
@@ -114,6 +114,9 @@ function takeSerpRequest(limit) {
   record('s');
   return true;
 }
+
+/** True while this run has search time left. */
+const serpTimeLeft = () => readUsage().serpMs < Number(process.env.SERP_TIME_CAP_S || DEFAULT_SERP_TIME_CAP_S) * 1000;
 
 /** True while this run may still search: under `limit` searches and SERP_TIME_CAP_S seconds. @param {number} limit */
 function serpBudgetLeft(limit) {
@@ -308,6 +311,7 @@ module.exports = {
   looksBlocked,
   takeSerpRequest,
   serpBudgetLeft,
+  serpTimeLeft,
   recordSerpTime,
   readUsage,
   usageSummary,

@@ -60,7 +60,7 @@ never sent to a paid service.
    give nothing, a hidden one whose title names the product is opened through the same service, at no credits (`openHidden`, ported idea from Broadway
    BRO-8721), and must pass the same rules (log: `review pages found behind Google's hidden links`). Cost: a search is 5 ScrapingDog credits (measured 2026-12-28); at most 600 searches a run (`SERP_CAP`), of which the
    refresh may use half (30% of that half is kept for the new-launch candidates, which are searched last; a product whose
-   search hits the cap logs "the run's search budget is used up" rather than a failure), and at most `SERP_TIME_CAP_S` (1200) seconds of searching, kept apart from the fetch ladder's time
+   search hits the cap logs "the run's search budget is used up" rather than a failure), and at most `SERP_TIME_CAP_S` (1800) seconds of searching, kept apart from the fetch ladder's time
    for paid page reads; answers are cached for the run. Each product logs a line
    "outlet search: N outlet(s) searched, M page(s) from K outlet(s)". `node scripts/discovery-eval.js` measures it without
    writing anything: on 2026-11-21 it found the stored review on 71-81% of 48 major-outlet checks across 8 categories (three runs; Google's answers vary), with no page of another product kept. A page already on the site is skipped; a page judged not a review of the
