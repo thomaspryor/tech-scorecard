@@ -11336,5 +11336,332 @@
     },
     "autoAdded": "2026-12-27",
     "backfilled": "2026-12-27"
+  },
+  {
+    "id": "apple-tv-4k-2026",
+    "slug": "apple-tv-4k-2026",
+    "name": "Apple TV 4K (2026)",
+    "brand": "Apple",
+    "category": "tv",
+    "releaseDate": "2026-11-13",
+    "launchPrice": 299,
+    "officialUrl": "https://www.apple.com/apple-tv-4k/",
+    "criticsTake": "Reviewers agree the 2026 Apple TV 4K is a fast, polished premium streamer with an ad-free tvOS interface, hands-free Siri, and stronger home theater features. Most also say the $299 price is high, and several found the update feels iterative unless you want the new Siri features, HomePod surround support, or smart home extras.",
+    "loved": [
+      "Very fast A19 performance",
+      "Ad-free, easy-to-use tvOS",
+      "Hands-free Siri with far-field mics",
+      "Find My remote and HomePod surround support"
+    ],
+    "gripes": [
+      "High $299 price",
+      "Siri AI can be inconsistent",
+      "Update feels iterative for 2022 owners",
+      "Remote is still thin and easy to drop",
+      "Some Siri search and contextual answers miss the mark"
+    ],
+    "specs": [
+      {
+        "label": "Processor",
+        "value": "A19 chip"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB"
+      },
+      {
+        "label": "Video formats",
+        "value": "4K with Dolby Vision and HDR10+"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi 7 and Bluetooth 6"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Gigabit Ethernet"
+      },
+      {
+        "label": "Voice control",
+        "value": "Hands-free Siri with three far-field microphones"
+      },
+      {
+        "label": "Audio",
+        "value": "Supports surround sound with up to four HomePod speakers and Dolby Atmos"
+      },
+      {
+        "label": "Remote",
+        "value": "Aluminum Siri Remote with USB-C charging and Find My Precision Finding"
+      },
+      {
+        "label": "Price",
+        "value": "From $299"
+      }
+    ],
+    "art": {
+      "kind": "tv",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-28",
+    "image": {
+      "src": "/images/products/apple-tv-4k-2026/main-54ed0f5c3d.webp",
+      "thumb": "/images/products/apple-tv-4k-2026/thumb-54ed0f5c3d.webp",
+      "alt": "Apple TV 4K (2026), official Apple photo",
+      "credit": "Apple",
+      "sourceUrl": "https://www.apple.com/apple-tv-4k/"
+    }
+  },
+  {
+    "id": "remarkable-paper-pure",
+    "slug": "remarkable-paper-pure",
+    "name": "Remarkable Paper Pure",
+    "brand": "Remarkable",
+    "category": "e-reader",
+    "releaseDate": "2026-06-06",
+    "launchPrice": 399,
+    "officialUrl": "https://remarkable.com/products/remarkable-paper/pure",
+    "criticsTake": "Reviewers agree the reMarkable Paper Pure is a focused digital notebook with one of its strongest qualities being the writing experience. The simpler black-and-white setup, lightweight design, and streamlined software are widely liked, while the limits around lighting, apps, and accessories come up often.",
+    "loved": [
+      "Excellent writing feel",
+      "High-contrast 10.3-inch monochrome display",
+      "Thin, lightweight hardware",
+      "Distraction-free software"
+    ],
+    "gripes": [
+      "No backlight or front light",
+      "No third-party apps or Play Store",
+      "Limited reading ecosystem",
+      "No Type Folio support",
+      "Some flex and wobble"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "10.3-inch monochrome E Ink / Canvas display"
+      },
+      {
+        "label": "Color",
+        "value": "Black and white / grayscale only"
+      },
+      {
+        "label": "Dimensions",
+        "value": "7.4 x 8.9 inches"
+      },
+      {
+        "label": "Thickness",
+        "value": "6mm"
+      },
+      {
+        "label": "Weight",
+        "value": "0.79 pounds / 360g"
+      },
+      {
+        "label": "Processor",
+        "value": "1.7GHz dual-core Cortex-A55"
+      },
+      {
+        "label": "Memory",
+        "value": "2GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "32GB"
+      },
+      {
+        "label": "Battery",
+        "value": "3,820mAh, up to three weeks on a charge"
+      },
+      {
+        "label": "Price",
+        "value": "From $399"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-28",
+    "backfilled": "2026-12-28",
+    "image": {
+      "src": "/images/products/remarkable-paper-pure/main-a66a6d1caf.webp",
+      "thumb": "/images/products/remarkable-paper-pure/thumb-a66a6d1caf.webp",
+      "alt": "Remarkable Paper Pure, official Remarkable photo",
+      "credit": "Remarkable",
+      "sourceUrl": "https://remarkable.com/products/remarkable-paper/pure"
+    }
+  },
+  {
+    "id": "boox-go-10-3-gen-ii",
+    "slug": "boox-go-10-3-gen-ii",
+    "name": "Boox Go 10.3 Gen II",
+    "brand": "Boox",
+    "category": "e-reader",
+    "releaseDate": "2026-03-17",
+    "launchPrice": 419.99,
+    "officialUrl": "https://shop.boox.com/products/go103gen2",
+    "criticsTake": "Reviewers see the Boox Go 10.3 Gen II as a strong Kindle Scribe alternative with a sharp paper-like screen, lightweight build, and the flexibility of Android 15. It is well suited to reading, annotating, and note-taking, but several reviews point to software complexity, touch quirks, and tradeoffs around the front light and stylus.",
+    "loved": [
+      "Sharp 10.3-inch 300ppi monochrome display",
+      "Lightweight and very thin design",
+      "Android 15 with Play Store access",
+      "Broad file format support"
+    ],
+    "gripes": [
+      "Stylus requires charging",
+      "BOOX software can feel overly dense",
+      "Front light costs extra on the standard model",
+      "Touch recognition can be hit and miss",
+      "No expandable storage"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "10.3-inch monochrome ePaper display"
+      },
+      {
+        "label": "Resolution",
+        "value": "300ppi"
+      },
+      {
+        "label": "Operating system",
+        "value": "Android 15"
+      },
+      {
+        "label": "Processor",
+        "value": "2.4GHz octa-core platform"
+      },
+      {
+        "label": "Memory",
+        "value": "4GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "64GB"
+      },
+      {
+        "label": "Battery",
+        "value": "3,700mAh"
+      },
+      {
+        "label": "Thickness",
+        "value": "4.6mm to 4.8mm thick"
+      },
+      {
+        "label": "Price",
+        "value": "From $419.99"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-28",
+    "backfilled": "2026-12-28",
+    "image": {
+      "src": "/images/products/boox-go-10-3-gen-ii/main-c184a9fba0.webp",
+      "thumb": "/images/products/boox-go-10-3-gen-ii/thumb-c184a9fba0.webp",
+      "alt": "Boox Go 10.3 Gen II, official Boox photo",
+      "credit": "Boox",
+      "sourceUrl": "https://shop.boox.com/products/go103gen2"
+    }
+  },
+  {
+    "id": "boox-picco",
+    "slug": "boox-picco",
+    "name": "Boox Picco",
+    "brand": "Boox",
+    "category": "e-reader",
+    "releaseDate": "2026-10-24",
+    "launchPrice": 109.99,
+    "officialUrl": "https://shop.boox.com/products/picco",
+    "criticsTake": "Reviewers describe the Boox Picco as a very portable, stripped-down e-reader that focuses on reading and keeps the software simple. They liked the hardware quality, readability, and easy file transfer, while noting that it depends on DRM-free books and leaves out app stores, built-in bookstores, and library syncing.",
+    "loved": [
+      "Very small and easy to carry",
+      "Premium build with aluminum frame",
+      "Simple reading-focused software",
+      "Easy EPUB transfer from phone"
+    ],
+    "gripes": [
+      "No Android apps or Play Store",
+      "Needs DRM-free files",
+      "No built-in bookstore or Libby",
+      "No sync with other Boox devices",
+      "Phone attachment adds thickness"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "3.97-inch E Ink touchscreen"
+      },
+      {
+        "label": "Resolution",
+        "value": "800 x 480"
+      },
+      {
+        "label": "Pixel density",
+        "value": "235 PPI"
+      },
+      {
+        "label": "Thickness",
+        "value": "5.5 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "Roughly 58 grams"
+      },
+      {
+        "label": "Battery",
+        "value": "920 mAh"
+      },
+      {
+        "label": "Charging / transfer port",
+        "value": "USB-C"
+      },
+      {
+        "label": "Lighting",
+        "value": "Front light with adjustable warmth"
+      },
+      {
+        "label": "Case",
+        "value": "Included magnetic MagSafe-style case in some bundles"
+      },
+      {
+        "label": "Price",
+        "value": "From $109.99"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-28",
+    "backfilled": "2026-12-28",
+    "image": {
+      "src": "/images/products/boox-picco/main-d2f5d22191.webp",
+      "thumb": "/images/products/boox-picco/thumb-d2f5d22191.webp",
+      "alt": "Boox Picco, official Boox photo",
+      "credit": "Boox",
+      "sourceUrl": "https://shop.boox.com/products/picco"
+    }
   }
 ]

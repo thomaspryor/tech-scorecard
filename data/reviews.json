@@ -46444,5 +46444,930 @@
     },
     "scoreReason": "Excellent image quality and autofocus, but high price and missing key features lead to notable reservations.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "bgr",
+    "critic": "Jorge Jimenez",
+    "url": "https://www.bgr.com/2317585/pebble-index-01-review/",
+    "date": "2026-11-16",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "At $75, I'd recommend the Index 01 to habitual note-takers, the person whose desk is covered in Post-it notes.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Useful and convenient for note-takers, but limited appeal and some audio and calendar drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "zdnet",
+    "critic": "Nina Raemont",
+    "url": "https://www.zdnet.com/tech/pebble-index-01-review/",
+    "date": "2026-11-25",
+    "rating": "4/5",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "I’d recommend the Pebble Index 01 to anyone interested in a new approach to note-taking or memory jogging.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 88
+    },
+    "scoreReason": "Strong recommendation for simple note-taking, with minor accuracy and list-creation limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "lifehacker",
+    "critic": "Beth Skwarecki",
+    "url": "https://lifehacker.com/tech/pebbles-index-01-ring-is-simple-but-great",
+    "date": "2026-11-20",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "But I've been wearing it for a few weeks, and folks: I love it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Reviewer loves its simple, highly useful voice-note function despite some feature limitations on iPhone.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "onyx-boox-palma-3",
+    "outletId": "t3",
+    "critic": "Andrew Williams",
+    "url": "https://www.t3.com/tech/tablets/onyx-boox-palma-3-review",
+    "date": "2026-12-28",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Boox has classed-up the design of the Palma 3 to maintain this family’s rep as the go-to option among phone-shaped e-readers.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Highly versatile and improved design, but bugs, fiddly software, weak extras and niche appeal temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/sony-playstation-pulse-headset-review/",
+    "date": "2026-11-16",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The Pulse is arguably the new baseline for PlayStation 5 headsets.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent sound and value, but limited features, average mic, and no ANC narrow its appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "techradar",
+    "critic": "Timothy Coleman",
+    "url": "https://www.techradar.com/cameras/compact-cameras/the-sony-rx1r-iii-could-have-been-my-total-dream-camera-instead-its-a-beautiful-nightmare",
+    "date": "2025-08-02",
+    "rating": null,
+    "score": 59,
+    "scoreSource": "text",
+    "excerpt": "The series in its current RX1R III form, however, is a beautiful nightmare.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 45
+    },
+    "scoreReason": "Excellent sensor and autofocus, but major handling flaws, weak lens compromises, and very high price left the reviewer frustrated.",
+    "scoredFromFullText": true,
+    "modelsDisagree": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "amateur-photographer",
+    "critic": "Andy Westlake",
+    "url": "https://amateurphotographer.com/review/sony-rx1r-iii-review/",
+    "date": "2025-11-14",
+    "rating": "4/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "Sony's RX1R III delivers excellent image quality in a remarkably small size for a full-frame camera.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 72
+    },
+    "scoreReason": "Superb image quality, but many usability omissions and high price make the recommendation clearly qualified.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "petapixel",
+    "critic": "Chris Niccolls",
+    "url": "https://petapixel.com/2025/07/28/sony-rx1r-iii-review-was-this-worth-waiting-for-nearly-10-years/",
+    "date": "2025-07-28",
+    "rating": "6.5/10",
+    "score": 56,
+    "scoreSource": "rating",
+    "excerpt": "It doesn't deliver amazing value for the dollar, and I think the upgrades should have been more substantial, but all the charm of the cameras that came before are carried forward in the RX1R III.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 58,
+      "gemini": 53
+    },
+    "scoreReason": "Fun and capable, but overpriced with too few upgrades and several lingering flaws.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "digital-camera-world",
+    "critic": "James Artaius",
+    "url": "https://www.digitalcameraworld.com/cameras/compact-cameras/sony-rx1r-iii-review",
+    "date": "2025-08-13",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The bottom line is, if you want the smallest and most powerful camera you can buy, this is the pound-for-pound champ.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding compact with strong praise, but pricey and missing IBIS and a tilting screen.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-rx1r-iii",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/sony-rx1r-iii-review/",
+    "date": "2026-03-09",
+    "rating": "4/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "Sony's latest luxury compact absolutely delivers on image quality, but the RX1R III is ruinously expensive and lacks features that make rivals so much more fun to use.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 71
+    },
+    "scoreReason": "Excellent image quality and autofocus, but steep price and usability flaws temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "wired",
+    "critic": "John Brandon",
+    "url": "https://www.wired.com/review/sony-bravia-9-ii/",
+    "date": "2026-11-21",
+    "rating": "8/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "The Bravia 9 II is near the top of the leaderboard of the best televisions to buy right now.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent brightness, angles, sound, and gaming, but pricey and needs tweaking for best dark-scene performance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "the-verge",
+    "critic": "John Higgins",
+    "url": "https://www.theverge.com/tech/966788/sony-bravia-9-ii-tv-review",
+    "date": "2026-07-18",
+    "rating": "9/10",
+    "score": 93,
+    "scoreSource": "rating",
+    "excerpt": "The Bravia 9 II is the best RGB LED TV available with game-changing features, but I’d still buy an OLED.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent TV with standout bright-room performance, but high price and OLED preference temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "zdnet",
+    "critic": "Taylor Clemons",
+    "url": "https://www.zdnet.com/home-and-office/home-entertainment/sony-bravia-9-ii-review/",
+    "date": "2026-07-08",
+    "rating": "4/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "The Sony Bravia 9 II is a worthy successor to the flagship line, offering one of the most impressive pictures you can buy outside of an OLED TV.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent picture and sound, but very expensive with firmware kinks; reviewer suggests most buyers wait.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-bravia-9-ii",
+    "outletId": "t3",
+    "critic": "Chris Hall",
+    "url": "https://www.t3.com/tech/tvs/sony-bravia-9-ii-review",
+    "date": "2026-08-04",
+    "rating": "5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "Overall, the Bravia 9 II is a great TV for brighter rooms – and a great showcase for RGB tech.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Exceptional picture and sound with only price, HDMI limits, and some blooming holding it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-a37",
+    "outletId": "techradar",
+    "critic": "Cas Kulk",
+    "url": "https://global.techradar.com/nl-nl/phones/samsung-galaxy-phones/samsung-galaxy-a37-review-nl",
+    "date": "2026-05-05",
+    "rating": "3.5/5",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "Als de prijs eenmaal wat gedaald is, wordt de Galaxy A37 misschien, net als zijn voorgangers, weer wat aantrekkelijker, maar momenteel is de concurrentie (te) sterk.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 73,
+      "gemini": 72
+    },
+    "scoreReason": "Good screen, battery and software support, but overpriced now with weak cameras and only middling performance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-a37",
+    "outletId": "smartprix",
+    "critic": "Shikhar Mehrotra",
+    "url": "https://www.smartprix.com/bytes/galaxy-a37-5g-review-with-pros-and-cons/",
+    "date": "2026-04-15",
+    "rating": null,
+    "score": 76,
+    "scoreSource": "text",
+    "excerpt": "The Galaxy A37 5G, in my opinion, is a conservative mid-range smartphone done right by Samsung.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 73
+    },
+    "scoreReason": "Good all-rounder with strong software, design, and main camera, but performance and display brightness hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-a37",
+    "outletId": "digit",
+    "critic": "Aman Rashid",
+    "url": "https://www.digit.in/reviews/mobile-phones/samsung-galaxy-a37-review-is-the-reliable-experience-worth-the-premium.html",
+    "date": "2026-04-03",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "In short, the Galaxy A37 is a polished, predictable daily driver that’s easy to live with, if your wallet can stomach the new normal.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Premium design, great display, reliable cameras and battery, but high price and average value hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "zenbook-a14-x2-elite",
+    "outletId": "expert-reviews",
+    "critic": "Alun Taylor",
+    "url": "https://www.expertreviews.co.uk/technology/laptops/asus-zenbook-a14-ux3407na-2026-review",
+    "date": "2026-05-19",
+    "rating": "5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "Everything about it is excellent or borderline, and it's certainly a five-star product.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding performance and battery life, but high price and unchanged basic display temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "zenbook-a16-x2",
+    "outletId": "digital-trends",
+    "critic": "Dave McQuilling",
+    "url": "https://www.digitaltrends.com/computing/asus-zenbook-a16-review/",
+    "date": "2026-05-05",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "It's definitely proven itself to be a solid alternative to Apple's offering, so if you have similar needs but prefer Windows, then this is a solid choice for you.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 98
+    },
+    "scoreReason": "Strong praise for battery, display, portability, and work performance, with notable touchpad and size drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "expert-reviews",
+    "critic": "Ben Johnston",
+    "url": "https://www.expertreviews.co.uk/technology/phones/nothing-phone-4a-pro-review",
+    "date": "2026-03-19",
+    "rating": "3/5",
+    "score": 52,
+    "scoreSource": "rating",
+    "excerpt": "If you want the telephoto camera and Nothing's unique style, there are very few reasons to choose the Nothing Phone (4a) Pro over its much cheaper sibling.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 53,
+      "gemini": 51
+    },
+    "scoreReason": "Good phone, but overpriced and too similar to the cheaper model; reviewer advises most buyers skip it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "smartprix",
+    "critic": "Deepak Rajawat",
+    "url": "https://www.smartprix.com/bytes/nothing-phone-4a-pro-review/",
+    "date": "2026-03-06",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "It is backed by genuine camera capability and exceptional hardware design, let down only by a few missing basics and a price tag that demands more than its mid-range internals can always deliver.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Stylish, refined, and enjoyable with strong cameras and battery, but held back by missing basics and price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "reviews-org",
+    "critic": "Fergus Halliday",
+    "url": "https://www.reviews.org/mobile/nothing-phone-4a-pro-review-faux-flagship/",
+    "date": "2026-04-10",
+    "rating": "4/5",
+    "score": 87,
+    "scoreSource": "rating",
+    "excerpt": "Throw in a competitive price and the Nothing Phone (4a) Pro is a standout option for those seeking a sub-$500 Android-based handset.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 88
+    },
+    "scoreReason": "Strong midrange recommendation with praised design, camera, software, and price, despite gaming, battery benchmark, and support limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "androidguys",
+    "critic": null,
+    "url": "https://androidguys.com/reviews/phone-reviews/nothing-phone-4a-pro/",
+    "date": "2026-06-04",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "At $499, it’s a perfect Pixel a-series proxy for someone who wants a bigger screen and a phone that’s actually fun to use.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for design, display, software, value, with notable complaints about gimmicks, cameras, and missing wireless charging.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-phone-4a-pro",
+    "outletId": "mobile-syrup",
+    "critic": "Dean Daley",
+    "url": "https://mobilesyrup.com/2026/03/19/nothing-4a-pro-canada-review/",
+    "date": "2026-03-19",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "With a gimmicky Glyph experience, and solid performance, the 4a Pro is a good mid-range option",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Good mid-range pick with standout design and solid performance, but gimmicky features, average cameras, and some issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "beats-360",
+    "outletId": "macworld",
+    "critic": "Eugen Wegmann",
+    "url": "https://www.macworld.com/article/3305175/beats-360-review.html",
+    "date": "2026-12-03",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The Beats 360 is a stylish, lightweight and comfortable lifestyle headphone which, with its interchangeable ear cushions, offers plenty of scope for customization-at least visually.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Very positive on comfort, design, ANC, and battery, but sound tuning, missing features, and high price matter.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-pro-with-proled-xdr-display",
+    "outletId": "pokde",
+    "critic": "Aiman Maulana",
+    "url": "https://pokde.net/review/apple-macbook-pro-16-proled-xdr-review",
+    "date": "2026-12-28",
+    "rating": "8.2/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "Touch is a nice extra, but not a reason to buy it, and the RM2,000 premium is steep.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 82
+    },
+    "scoreReason": "Excellent screen, battery, weight and CPU, but high premium and limited touch usefulness temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "geek-culture",
+    "critic": "HSALS",
+    "url": "https://geekculture.co/apple-tv-4k-2026-review/",
+    "date": "2026-12-23",
+    "rating": "8.5/10",
+    "score": 87,
+    "scoreSource": "rating",
+    "excerpt": "While the S$399 price makes it a luxury rather than a necessity, nothing else comes close.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise and easy recommendation, held back mainly by high price and some audio glitches.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "techradar",
+    "critic": "Matt Bolton",
+    "url": "https://www.techradar.com/televisions/streaming-devices/apple-tv-4k-4th-gen-review",
+    "date": "2026-11-12",
+    "rating": "3.5/5",
+    "score": 72,
+    "scoreSource": "rating",
+    "excerpt": "The Apple TV 4K (4th Gen) has very little meaningful improvement over the model from four years ago, yet the minimum price has doubled.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent streaming quality, but steep price and weak upgrades make most people skip or avoid upgrading.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "pcmag",
+    "critic": "Will Greenwald",
+    "url": "https://uk.pcmag.com/media-streaming-devices/168358/apple-tv-4k-2026-review-hands-free-siri-and-an-a19-chip-justify-the-300-price-tag",
+    "date": "2026-11-12",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The fourth-generation Apple TV 4K is pricey at $300, but its hands-free Siri, blazing A19 performance, and ad-free tvOS interface make it the best premium media streamer you can buy.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Strongly praised as best premium streamer, with price and remote quirks as the main caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "zdnet",
+    "critic": "Maria Diaz",
+    "url": "https://www.zdnet.com/home-and-office/apple-tv-4k-review/",
+    "date": "2026-11-12",
+    "rating": "3.8/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "For users with a 2022 Apple TV 4K at home, the upgrades may be interesting, but I agree that they're not necessarily worth $299.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 79,
+      "gemini": 75
+    },
+    "scoreReason": "Excellent for Apple households, but high price and limited upgrades make many owners skip upgrading.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "the-verge",
+    "critic": "John Higgins",
+    "url": "https://www.theverge.com/tech/1031633/apple-tv-4k-4th-gen-review",
+    "date": "2026-11-12",
+    "rating": "8/10",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "Right now, the Apple TV 4K is an excellent, premium-priced streaming device that doesn’t set itself apart enough from its previous model.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent streamer with great surround features, but high price and inconsistent Siri make it hard to recommend widely.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "9to5mac",
+    "critic": "Chance Miller",
+    "url": "https://9to5mac.com/2026/11/12/apple-tv-4k-review-the-best-streamer-comes-at-a-cost/",
+    "date": "2026-11-12",
+    "rating": null,
+    "score": 76,
+    "scoreSource": "text",
+    "excerpt": "All I can say is that the new Apple TV 4K is the best streamer on the market.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 77,
+      "gemini": 75
+    },
+    "scoreReason": "Excellent streamer with useful upgrades, but the huge price increase seriously hurts the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "appleinsider",
+    "critic": "Andrew O'Hara",
+    "url": "https://appleinsider.com/articles/26/11/12/apple-tv-4k-2026-review-speed-siri-and-seriously-expensive",
+    "date": "2026-11-12",
+    "rating": "4/5",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "The new Apple TV 4K has landed, and it comes paired with new audio abilities, a fancy personalized AI assistant, and an eye-watering price tag that's hard to justify.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 73
+    },
+    "scoreReason": "Excellent hardware and features, but the very high price makes it hard to recommend widely.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "what-hi-fi",
+    "critic": "Tom Parsons",
+    "url": "https://www.whathifi.com/streaming-entertainment/streaming-hardware/apple-tv-4k-2026",
+    "date": "2026-11-12",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "But for anyone buying a video streamer from scratch, the new Apple TV 4K is an excellent choice.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Best streamer available, with strong praise despite high price and modest upgrade appeal for existing owners.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pure",
+    "outletId": "zdnet",
+    "critic": "Kyle Kucharski",
+    "url": "https://www.zdnet.com/article/remarkable-paper-pure-review/",
+    "date": "2026-11-07",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The ReMarkable Paper Pure delivers the premium digital paper experience at a more affordable price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent writing feel and value, with notable limits like no backlight, light lag, and closed ecosystem.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pure",
+    "outletId": "techradar",
+    "critic": "Steve Clark",
+    "url": "https://www.techradar.com/tablets/remarkable-paper-pure-review",
+    "date": "2026-05-23",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Most importantly, the Paper Pure delivers where it counts: the writing experience is as close as you'll get to writing with a pad and pen.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent writing feel and value, but frontlight omission, weak OCR, and subscription annoyances hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pure",
+    "outletId": "android-authority",
+    "critic": "Kaitlyn Cimino",
+    "url": "https://www.androidauthority.com/remarkable-paper-pure-review-2-3672921/",
+    "date": "2026-06-14",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "If what you're after is a streamlined, distraction-free digital notebook, the Paper Pure is a great find.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Highly praised for focused, delightful note-taking, with notable limits in reading, lighting, and total cost.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-go-10-3-gen-ii",
+    "outletId": "toms-guide",
+    "critic": "Jason England",
+    "url": "https://www.tomsguide.com/computing/e-readers/boox-go-10.3-gen-ii-review",
+    "date": "2026-07-20",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "However, if you only need to jot things down casually and want a better, more open reading experience for uploading all your content, this is a well-built, long-lasting way to go.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent reader with openness and battery life, but note-taking and performance issues limit broader appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-go-10-3-gen-ii",
+    "outletId": "techradar",
+    "critic": "Sharmishta Sarkar",
+    "url": "https://www.techradar.com/tablets/ereaders/the-onyx-boox-go-10-3-gen-ii-lumi-is-a-good-android-toting-kindle-scribe-alternative-but-it-disappoints-in-a-couple-of-key-areas",
+    "date": "2026-07-16",
+    "rating": "3.5/5",
+    "score": 74,
+    "scoreSource": "rating",
+    "excerpt": "And that’s the case with the Go 10.3 Gen II Lumi — it does a lot right, like its reading experience is lovely, but its main functionality of writing is a little bit of a letdown.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 77,
+      "gemini": 71
+    },
+    "scoreReason": "Great frontlight and battery, but writing feel, screen speed, and recommendation doubts hold it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-go-10-3-gen-ii",
+    "outletId": "android-authority",
+    "critic": "Kaitlyn Cimino",
+    "url": "https://www.androidauthority.com/boox-go-10-3-gen-ii-review-3669990/",
+    "date": "2026-05-31",
+    "rating": "8/10",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "It pairs a fantastic monochrome display with liberating Android flexibility, while still avoiding the bloated feel some E-Ink tablets fall into.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for display and flexibility, with notable software and stylus drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-go-10-3-gen-ii",
+    "outletId": "9to5google",
+    "critic": "Andrew Romero",
+    "url": "https://9to5google.com/2026/07/28/boox-go-10-3-gen-ii-review/",
+    "date": "2026-07-28",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "The Boox Go 10.3 Gen II is a good Android e-paper tablet, and it's one of the best options for disconnecting a little, even if you want to justify checking emails.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 86
+    },
+    "scoreReason": "Excellent writing and reading tablet with strong versatility, minor touch and library limitations, and high price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-picco",
+    "outletId": "the-verge",
+    "critic": "Andrew Liszewski",
+    "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "date": "2026-12-13",
+    "rating": null,
+    "score": 80,
+    "scoreSource": "text",
+    "excerpt": "Xteink’s tiny e-readers might be cheaper, but the Boox Picco is absolutely worth the splurge.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 78
+    },
+    "scoreReason": "Premium hardware and improved software make it worth paying more, despite notable limitations and quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-picco",
+    "outletId": "9to5google",
+    "critic": "Andrew Romero",
+    "url": "https://9to5google.com/2026/11/10/adorably-tiny-boox-picco-e-reader-does-not-disappoint/",
+    "date": "2026-11-10",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "The Picco will hit home for you if you want an ultra-portable option for your e-books.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 90
+    },
+    "scoreReason": "Very charming and portable, with praised simplicity and value, but limited by tiny screen and no third-party apps.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-picco",
+    "outletId": "engadget",
+    "critic": "Cheyenne MacDonald",
+    "url": "https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/",
+    "date": "2026-12-04",
+    "rating": null,
+    "score": 81,
+    "scoreSource": "text",
+    "excerpt": "It has exactly one job and it performs it just as well as it needs to — well enough to make it my favorite ereader at the moment.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 77,
+      "gemini": 85
+    },
+    "scoreReason": "Very portable and enjoyable, reviewer calls it a favorite, but missing key features and some reliability issues.",
+    "scoredFromFullText": true
   }
 ]

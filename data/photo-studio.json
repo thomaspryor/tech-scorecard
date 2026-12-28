@@ -31,6 +31,14 @@
     "model": "gemini-3-pro-image",
     "source": "fab9d6ed41f8"
   },
+  "apple-tv-4k-2026": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-28",
+    "model": "gemini-3-pro-image",
+    "source": "55f718f21bcf"
+  },
   "apple-vision-pro-m5": {
     "version": 1,
     "ok": true,
@@ -102,6 +110,22 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "315bff2307dd"
+  },
+  "boox-go-10-3-gen-ii": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-28",
+    "model": "gemini-3-pro-image",
+    "source": "0bb3ad49fd6f"
+  },
+  "boox-picco": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-28",
+    "model": "gemini-3-pro-image",
+    "source": "e040f0778e0e"
   },
   "bose-qc-ultra-earbuds-2": {
     "version": 1,
@@ -189,7 +213,7 @@
     "how": "kept",
     "error": true,
     "reason": "The operation was aborted due to timeout",
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "source": "94649faa3d0c"
   },
   "galaxy-a37": {
@@ -863,6 +887,14 @@
     "date": "2026-12-15",
     "model": "gemini-3-pro-image",
     "source": "8f2dc8df3d3d"
+  },
+  "remarkable-paper-pure": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-28",
+    "model": "gemini-3-pro-image",
+    "source": "f5490dda701f"
   },
   "ricoh-gr-iv": {
     "version": 1,

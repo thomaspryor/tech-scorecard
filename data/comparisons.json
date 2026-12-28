@@ -11,14 +11,14 @@
     ]
   },
   "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "f189c3c8f64fab17",
-    "written": "2026-12-21",
-    "whichToGet": "Get the MacBook Pro with PROLED XDR Display. Critics favor it overall, 91 vs 85, and PCMag says it is the new mobile Mac workstation to beat for creators. Pick the 14-Inch (M6) if you want a lower starting price and very long battery life in the familiar Pro design, as TechRadar and PCMag highlight.",
+    "hash": "b91e6d0c4ea669e3",
+    "written": "2026-12-28",
+    "whichToGet": "Get the Apple MacBook Pro with PROLED XDR Display if you want the one critics favor overall. PCMag called it the mobile Mac workstation to beat, especially for creators. Pick the MacBook Pro 14-Inch (M6) if you want the Pro design, display, ports, and very long battery life at a lower starting price.",
     "differences": [
-      "Critic score: 85 for MacBook Pro 14-Inch (M6) vs 91 for PROLED XDR",
+      "Critic score: 85/100 vs 91/100",
       "Price: From $1999 vs From $2899",
       "Weight: 3.4 pounds vs 14-inch from 3.0 lb",
-      "Display: 3024x1964 mini-LED 120Hz vs 14-inch 3,024 x 1,986 tandem OLED 10-120Hz"
+      "Display: mini-LED 3024x1964 vs tandem OLED 3,024 x 1,986"
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-11": {
@@ -143,14 +143,14 @@
     ]
   },
   "dell-xps-14-2026-vs-zenbook-a16-x2": {
-    "hash": "1d0b53c80c215d39",
-    "written": "2026-12-06",
-    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate it higher, 87 to 84, and outlets like Expert Reviews and Trusted Reviews were especially positive. Pick the Dell XPS 14 if you want a smaller 14-inch laptop and critics' praised Panther Lake performance; pick the Asus if you want a lighter big-screen 16-inch with a 3K OLED and 48GB RAM.",
+    "hash": "9fcfd92b09645128",
+    "written": "2026-12-28",
+    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate it higher, 87 to 84, and more of the outlets that reviewed both picked it, including CNET and Engadget. Choose the Asus for a very light 16-inch OLED laptop with strong Snapdragon performance, or the Dell for a smaller 14-inch laptop that reviewers praised for Panther Lake speed, a physical function row, and long battery life.",
     "differences": [
-      "Critic score: Dell 84/100, Asus 87/100",
+      "Critic score: Asus 87/100, Dell 84/100",
       "Price: Dell from $1,599.99; Asus $1,699.99",
-      "Weight: Dell 3.0 lb OLED or 3.05 lb LCD; Asus 2.65 lbs",
-      "Display: Dell 14-inch; Asus 16-inch"
+      "Weight: Asus 2.65 lbs; Dell 3.0 lb",
+      "Display size: Dell 14-inch; Asus 16-inch"
     ]
   },
   "dell-xps-16-2026-vs-dell-xps-14-2026": {
@@ -176,14 +176,14 @@
     ]
   },
   "dell-xps-16-2026-vs-zenbook-a16-x2": {
-    "hash": "530fb57715683ff9",
-    "written": "2026-12-03",
-    "whichToGet": "Get the Asus Zenbook A16 overall. It has the higher critic score, 87 vs 84, and won 8 of 13 head-to-head reviews; PCMag and Engadget scored it higher. Pick the Dell XPS 16 if you want critics' praised tandem OLED option, Panther Lake performance, and long battery life in a thin 16-inch design.",
+    "hash": "ae86616d25f26fe2",
+    "written": "2026-12-28",
+    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate it higher, 87 vs 84, and more outlets scored it higher, 8 to 5. Pick the Asus if you want a much lighter 16-inch laptop and included 48GB RAM and 1TB SSD; pick the Dell if reviews like Engadget and ZDNET sway you toward its thin aluminum build, tandem OLED option, and long battery life.",
     "differences": [
-      "Critic score: Asus 87/100, Dell 84/100",
-      "Price: Asus $1,699.99, Dell from $1,749.99",
-      "Weight: Asus 2.65 lbs, Dell 3.65 lb OLED or 3.85 lb LCD",
-      "Battery/tested: Dell 11h 53m, Asus 10h 26m"
+      "Price: Dell from $1,749.99; Asus $1,699.99",
+      "Weight: Dell 3.65 lb OLED or 3.85 lb LCD; Asus 2.65 lbs",
+      "Battery test: Dell 11h 53m; Asus 10h 26m",
+      "RAM/storage: Dell 16GB+ and 512GB+; Asus 48GB and 1TB"
     ]
   },
   "fitbit-air-vs-fitbit-edge": {
@@ -198,25 +198,25 @@
     ]
   },
   "galaxy-a37-vs-galaxy-a57": {
-    "hash": "5c0d715184edac69",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Samsung Galaxy A57 if you want the one critics favor overall. It has the higher average score, 77 to 74, and SamMobile called it an easy recommendation. Pick the Samsung Galaxy A37 5G if lower price matters more, or if you just want a solid, dependable mid-range phone.",
+    "hash": "ee6ae08f3b841020",
+    "written": "2026-12-28",
+    "whichToGet": "Get the Samsung Galaxy A57 overall. It has the higher critic score, and outlets like SamMobile and TechRadar were more favorable. Pick the A57 if you want a slim, light mid-ranger with a polished feel. Pick the A37 5G if lower entry price and a dependable basics-first phone matter more.",
     "differences": [
-      "Critic score: A37 74/100, A57 77/100",
-      "Price: A37 $449, A57 from $549",
-      "Chip: A37 Exynos 1480, A57 Exynos 1680",
-      "Ultra-wide camera: A37 8MP, A57 12MP"
+      "Critic score: A37 5G 74/100, A57 77/100",
+      "Price: A37 5G $449, A57 from $549",
+      "Chip: A37 5G Exynos 1480, A57 Exynos 1680",
+      "Ultra wide camera: A37 5G 8MP, A57 12MP"
     ]
   },
   "galaxy-a37-vs-galaxy-s26-fe": {
-    "hash": "33d9cd3d237a9e50",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Samsung Galaxy A37 5G for most people. Critics favor it overall, 74 to 70, and 5 of 7 shared-review outlets scored it higher; PCMag praised its battery life, while Notebookcheck called it a solid mid-range phone. Pick the Galaxy S26 FE if you want a 6.7-inch Samsung phone with seven years of updates and wireless charging.",
+    "hash": "caed5d67c188c1d2",
+    "written": "2026-12-28",
+    "whichToGet": "Get the Samsung Galaxy A37 5G overall. Critics rate it higher, 74 vs 70, and 6 of 9 shared outlets scored it above the Samsung Galaxy S26 FE. Pick the A37 5G if you want a lower price, strong battery life, and the essentials, as CNET and Notebookcheck suggest. Pick the S26 FE if you want a big-screen Samsung with seven years of updates and a solid main camera.",
     "differences": [
-      "Price: A37 5G starts at $449; S26 FE starts at $699",
-      "Battery: A37 5G 5,000mAh; S26 FE 4,900mAh",
-      "Updates: A37 5G gets 6 years; S26 FE gets 7 years",
-      "Weight: S26 FE is 193g; A37 5G weight not listed"
+      "Price: Galaxy A37 5G starts at $449; Galaxy S26 FE starts at $699",
+      "Battery: 5,000mAh on A37 5G; 4,900mAh on S26 FE",
+      "Display: 6.7-inch FHD+ Super AMOLED vs 6.7-inch FHD+ Dynamic AMOLED 2X",
+      "Updates: six years on A37 5G; 7 years on S26 FE"
     ]
   },
   "galaxy-a57-vs-galaxy-s26-fe": {
@@ -1012,25 +1012,25 @@
     ]
   },
   "zenbook-a14-x2-elite-vs-zenbook-a16-x2": {
-    "hash": "492e91e881711f78",
-    "written": "2026-12-03",
-    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate it higher, 87 vs 84, and 6 of 7 outlets that reviewed both preferred it, including PCMag and Trusted Reviews. Pick the A14 if very low weight and long battery life matter most; pick the A16 if you want the higher-rated big-screen option with stronger review consensus.",
+    "hash": "a44b25a6a76a668d",
+    "written": "2026-12-28",
+    "whichToGet": "Get the Asus Zenbook A16 overall. Critics rate them close at 87 vs 85, but 8 of 9 outlets that reviewed both preferred it, including Digital Trends and Expert Reviews. Pick the A14 if low weight and lower entry price matter most. Pick the A16 if you want the larger 16-inch 3K 120Hz OLED and stronger review momentum.",
     "differences": [
       "Price: A14 $1,149.99; A16 $1,699.99",
       "Weight: A14 about 990 g; A16 2.65 lbs",
-      "Display: A14 14-inch 1920x1200 60Hz OLED; A16 16-inch 2880 x 1800 120Hz OLED",
-      "Battery: both 70Wh; Asus claims 33+ hours video on A14, Tom's Hardware got 10 h 26 min on A16"
+      "Screen: A14 14-inch 1920x1200 60Hz OLED; A16 16-inch 2880 x 1800 120Hz OLED",
+      "Battery: both 70Wh; A14 33+ hours video claim, A16 10 h 26 min in Tom's Hardware"
     ]
   },
   "zenbook-a16-x2-vs-proart-p16-rtx-spark": {
-    "hash": "204e2e94ab4a2802",
-    "written": "2026-12-02",
-    "whichToGet": "Get the Asus Zenbook A16 overall. It has the higher critic score, 87 vs 84, and Expert Reviews called it the best full-sized slim and superlight laptop. Pick the ProArt P16 if you need a premium 16-inch creator machine with strong AI, creative, and gaming performance, but it starts much higher at $2,799.",
+    "hash": "803db39a232b45d1",
+    "written": "2026-12-28",
+    "whichToGet": "The Zenbook A16 is the safer pick overall, with the higher average score, 87 vs 84. Get it if you want a very light 16-inch laptop with a 3K OLED screen and strong everyday productivity, though Tom's Hardware flagged battery and chassis concerns. Pick the ProArt P16 if your work centers on AI, creative apps, or gaming, since Notebookcheck and others praised its performance, display, and ports despite the much higher price.",
     "differences": [
-      "Price: Zenbook A16 $1,699.99; ProArt P16 starts at $2,799",
-      "Weight: Zenbook A16 is 2.65 lbs; ProArt P16 is described as slim, lightweight",
-      "Battery: Zenbook had 10 h 26 min in Tom's Hardware test; ProArt battery is middling",
-      "Webcam: ProArt P16 has a mediocre 1080p webcam; Zenbook webcam not stated"
+      "Critic score: Zenbook A16 87/100; ProArt P16 84/100",
+      "Launch price: $1,699.99 vs from $2799",
+      "Weight: Zenbook A16 2.65 lbs; ProArt P16 is a slim 16-inch laptop",
+      "Battery notes: Zenbook split, Tom's Hardware 10 h 26 min; ProArt often middling"
     ]
   }
 }

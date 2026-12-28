@@ -794,7 +794,9 @@
     "name": "Eurogamer",
     "tier": 2,
     "domain": "eurogamer.net",
-    "feeds": []
+    "feeds": [
+      "https://eurogamer.net/feed/"
+    ]
   },
   {
     "id": "pcgamesn",
