@@ -19,6 +19,8 @@ squash-merge it yourself, confirm the production deploy is READY on Vercel).
 - If the latest run failed, read the failed job's log and find the cause.
   - **A fault in this repo** (a script error, a validation failure, a broken test): fix it, land it, then
     re-run the workflow (`workflow_dispatch`) and confirm it goes green.
+  - **"This run would take N published reviews off the site"** (`scripts/check-review-loss.js`): nothing was published. The log
+    lists which reviews; find the step that dropped them and fix it. Do not raise the limit to get past it.
   - **An outside outage** (an API down, a feed unreachable, a rate limit): change nothing, and say so in
     one line. Re-run the workflow only once, and only if the failure was more than 6 hours ago.
   - **The same failure for 3 days in a row**: root-cause it properly. "Flaky" is not a cause.

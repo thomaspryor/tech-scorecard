@@ -46,7 +46,7 @@ photo_studio() {
   # Every photo file gets a content-hashed name, so a changed photo is never served from a cache.
   node scripts/fingerprint-photos.js
 }
-[ -s "$OUT/touched.txt" ] || { echo "nothing new"; photo_studio; write_comparisons; npm run validate; exit 0; }
+[ -s "$OUT/touched.txt" ] || { echo "nothing new"; photo_studio; write_comparisons; node scripts/check-review-loss.js; npm run validate; exit 0; }
 IDS=$(cat "$OUT/touched.txt")
 
 # Quote check: a new review whose quote is missing (or whose page cannot be read) is dropped.
@@ -71,4 +71,6 @@ if [ -n "$IDS" ]; then
 fi
 photo_studio
 write_comparisons
+# Nothing in a refresh takes published reviews away, so many missing at once is a fault: stop before anything is published.
+node scripts/check-review-loss.js
 npm run build
