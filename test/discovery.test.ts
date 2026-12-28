@@ -335,6 +335,19 @@ describe('findByOutletSearch', () => {
     expect(asked).not.toContain(wrap('news'));
   });
 
+  it('stops asking for hidden addresses when they keep failing, and the searches go on', async () => {
+    vi.resetModules(); // the count of failures lasts for the process
+    const fresh = await import('../scripts/lib/discovery');
+    const row = { title: 'Google Pixel 10 review', displayed_link: 'https://www.theverge.com › Phones' };
+    const asked = hiddenGoogle([{ link: wrap('X'), ...row }], {}); // every request answers "send this link again"
+    for (let i = 0; i < 8; i++) {
+      const res = await fresh.findByOutletSearch(pixel10, [outlets[0]], opts);
+      expect(res).toMatchObject({ urls: [], failed: 0, searchedIds: ['the-verge'] });
+      rmSync(join(dir, 'ladder'), { recursive: true, force: true });
+    }
+    expect(asked).toHaveLength(12); // 6 failures of 2 requests each, then none
+  });
+
   it('holds an opened address to the same rules: other sites, listings and early dates are dropped', async () => {
     const row = { title: 'Google Pixel 10 review', displayed_link: 'https://www.theverge.com › Phones' };
     const dated = { ...pixel10, releaseDate: '2026-08-28' };
