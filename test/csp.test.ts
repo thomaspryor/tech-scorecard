@@ -34,9 +34,10 @@ describe('PostHog goes through this site (ad blockers block posthog.com)', () =>
   // path-to-regexp does for it) and rejects any other source, such as the `:path*` that broke.
   function route(urlPath: string): string | undefined {
     for (const r of rewrites) {
-      const m = /^(.*):(\w+)\(\.\*\)$/.exec(r.source);
+      const m = /^(.*):(\w+)\(\.\*\)(\/?)$/.exec(r.source);
       if (!m) throw new Error(`unsupported rewrite source ${r.source}: use /prefix/:name(.*)`);
-      if (urlPath.startsWith(m[1])) return r.destination.replace(`:${m[2]}`, urlPath.slice(m[1].length));
+      if (urlPath.startsWith(m[1]) && urlPath.endsWith(m[3]))
+        return r.destination.replace(`:${m[2]}`, urlPath.slice(m[1].length, urlPath.length - m[3].length));
     }
     return undefined;
   }
@@ -51,6 +52,8 @@ describe('PostHog goes through this site (ad blockers block posthog.com)', () =>
     expect(route(`${POSTHOG_HOST}/array/phc_x/config.js`)).toBe(
       'https://us-assets.i.posthog.com/array/phc_x/config.js',
     );
+    // The slash trailingSlash adds makes PostHog's own server answer 404 for the settings file, on every page (2026-12-28).
+    expect(route(`${POSTHOG_HOST}/array/phc_x/config/`)).toBe('https://us-assets.i.posthog.com/array/phc_x/config');
   });
 
   it('no longer allows posthog.com directly, so a stray direct call shows up as a CSP error', () => {

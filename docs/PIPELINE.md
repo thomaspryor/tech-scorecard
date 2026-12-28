@@ -56,9 +56,11 @@ never sent to a paid service.
    its page is read. The service sometimes ignores `site:`, so an answer with nothing from the outlet is asked once more,
    and a strict search with nothing usable gets one looser one. Gemini (with Google Search) is asked only when the outlet
    search found fewer than 6 outlets or could not run (no key, or 3 failed searches in a row); it often invents addresses,
-   which the logs show as "page missing". Cost: a search is 30 ScrapingDog credits; at most 300 searches a run (`SERP_CAP`), of which the
-   refresh may use a third (30% of that third is kept for the new-launch candidates, which are searched last; a product whose
-   search hits the cap logs "the run's search budget is used up" rather than a failure), and at most `SERP_TIME_CAP_S` (1200) seconds of searching, kept apart from the fetch ladder's time
+   which the logs show as "page missing". Most of Google's results now carry a redirect link instead of the page's address; when the readable ones
+   give nothing, a hidden one whose title names the product is opened through the same service, at no credits (`openHidden`, ported idea from Broadway
+   BRO-8721), and must pass the same rules (log: `review pages found behind Google's hidden links`). Cost: a search is 5 ScrapingDog credits (measured 2026-12-28); at most 600 searches a run (`SERP_CAP`), of which the
+   refresh may use half (30% of that half is kept for the new-launch candidates, which are searched last; a product whose
+   search hits the cap logs "the run's search budget is used up" rather than a failure), and at most `SERP_TIME_CAP_S` (1800) seconds of searching, kept apart from the fetch ladder's time
    for paid page reads; answers are cached for the run. Each product logs a line
    "outlet search: N outlet(s) searched, M page(s) from K outlet(s)". `node scripts/discovery-eval.js` measures it without
    writing anything: on 2026-11-21 it found the stored review on 71-81% of 48 major-outlet checks across 8 categories (three runs; Google's answers vary), with no page of another product kept. A page already on the site is skipped; a page judged not a review of the
@@ -120,6 +122,8 @@ never sent to a paid service.
    capped at 25 minutes.
    An entry is rewritten when its inputs change (`hash`). Which pairs get a page: `scripts/lib/matchups.js`, one rule
    for the site and the pipeline. A failure here is noted in problems.txt and never blocks the rest of the run.
+   3c. `scripts/check-review-loss.js` compares the reviews with the committed ones and stops the run, publishing nothing, when more than 5
+   published reviews would disappear (log: `review-loss check: N published before, M now, K gone`).
 4. `npm run build` validates the data, copy rules included. The workflow commits `data/` to main only if it passed.
 5. Anything that went wrong (a failed launch search, more than a third of product searches failing, a
    rejected import, or a failed run) opens or updates a GitHub issue labelled `refresh-failed`, which

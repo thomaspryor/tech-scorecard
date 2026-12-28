@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import {
   datedBeforeLaunchCount,
   findByOutletSearch,
+  hiddenOpenedCount,
   isGoogleWrapper,
   isListingUrl,
   pickBrandPage,
@@ -166,7 +167,7 @@ describe('pickResults', () => {
     expect(pickResults(results.slice(0, 1), pixel10, outlets[0], outlets)).toEqual([results[0].link]);
   });
 
-  it('drops Google redirect links it cannot follow', () => {
+  it('recognises Google redirect links', () => {
     expect(isGoogleWrapper('https://www.google.com/url?opi=1&sa=U&url=CAES')).toBe(true);
     expect(isGoogleWrapper('https://www.theverge.com/url-shorteners-review')).toBe(false);
   });
@@ -272,6 +273,84 @@ describe('findByOutletSearch', () => {
     expect(res.urls).toEqual(['https://www.theverge.com/reviews/3/google-pixel-10-full-review']);
   });
 
+  /** A search whose results are all hidden behind Google redirect links; `opens` maps each link to the address it leads to. */
+  function hiddenGoogle(
+    rows: { link: string; title: string; displayed_link: string; date?: string }[],
+    opens: Record<string, (string | null)[]>,
+  ) {
+    const asked: string[] = [];
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string) => {
+        const u = new URL(url);
+        if (u.pathname !== '/google_goto')
+          return Response.json({ organic_results: rows.map((r) => ({ ...r, retry_after_seconds: 0 })) });
+        const link = u.searchParams.get('url') || '';
+        asked.push(link);
+        const target = opens[link]?.shift();
+        return Response.json(target ? { url: target } : { success: false, message: 'send this link again' });
+      }),
+    );
+    return asked;
+  }
+  const wrap = (id: string) => `https://www.google.com/url?opi=1&url=${id}`;
+
+  it('opens a hidden result that names the product, asking again when told to, and spends no further search', async () => {
+    const review = 'https://www.theverge.com/reviews/3/google-pixel-10-review';
+    const asked = hiddenGoogle(
+      [
+        { link: wrap('A'), title: 'Old phone review', displayed_link: 'https://www.theverge.com › Phones' },
+        { link: wrap('B'), title: 'Google Pixel 10 review', displayed_link: 'https://www.youtube.com › watch' },
+        { link: wrap('C'), title: 'Google Pixel 10 review', displayed_link: 'https://www.theverge.com › Phones' },
+      ],
+      { [wrap('C')]: [null, review] },
+    );
+    const before = hiddenOpenedCount();
+    const res = await findByOutletSearch(pixel10, [outlets[0]], opts);
+    expect(readUsage().serp).toBe(1);
+    expect(res.urls).toEqual([review]);
+    expect(asked).toEqual([wrap('C'), wrap('C')]);
+    expect(hiddenOpenedCount() - before).toBe(1);
+  });
+
+  it('opens reviews before other pages, skips ones dated before launch, and keeps an answer it may not repeat', async () => {
+    const at = { displayed_link: 'https://www.theverge.com › Phones' };
+    const review = 'https://www.theverge.com/reviews/3/google-pixel-10-review';
+    const asked = hiddenGoogle(
+      [
+        { link: wrap('old'), title: 'Google Pixel 10 review', date: 'Aug 1, 2025', ...at },
+        { link: wrap('deal'), title: 'Google Pixel 10 deals', ...at },
+        { link: wrap('news'), title: 'Google Pixel 10 launch news', ...at },
+        { link: wrap('review'), title: 'Google Pixel 10 review', ...at },
+      ],
+      { [wrap('review')]: [review] },
+    );
+    const res = await findByOutletSearch({ ...pixel10, releaseDate: '2026-08-28' }, [outlets[0]], {
+      ...opts,
+      maxQueries: 1,
+    });
+    expect(res.urls).toEqual([review]);
+    expect(res.failed).toBe(0);
+    expect(asked).not.toContain(wrap('old'));
+    expect(asked).not.toContain(wrap('news'));
+  });
+
+  it('holds an opened address to the same rules: other sites, listings and early dates are dropped', async () => {
+    const row = { title: 'Google Pixel 10 review', displayed_link: 'https://www.theverge.com › Phones' };
+    const dated = { ...pixel10, releaseDate: '2026-08-28' };
+    for (const [target, date] of [
+      ['https://www.cnet.com/reviews/google-pixel-10-review', ''],
+      ['https://www.theverge.com/tag/google-pixel-10', ''],
+      ['https://www.theverge.com/reviews/1/google-pixel-10-review', 'Aug 1, 2025'],
+      ['https://www.google.com/url?opi=1&url=again', ''],
+    ]) {
+      hiddenGoogle([{ link: wrap(target), date, ...row }], { [wrap(target)]: Array(9).fill(target) });
+      const res = await findByOutletSearch(dated, [outlets[0]], opts);
+      expect(res.urls, target).toEqual([]);
+      rmSync(join(dir, 'ladder'), { recursive: true, force: true });
+    }
+  });
+
   it('does not search an outlet no service can read', async () => {
     const queries = google({});
     await findByOutletSearch(
@@ -311,6 +390,11 @@ describe('pickBrandPage', () => {
       { link: `${page}?srsltid=abc`, title },
     ];
     expect(pickBrandPage(results, s95h, samsung)).toBe(page);
+  });
+  it("never takes Google's own redirect link as a Google product's page", () => {
+    const link = 'https://www.google.com/url?opi=1&url=CAES';
+    const pixel = { name: 'Pixel 10', brand: 'Google' };
+    expect(pickBrandPage([{ link, title: 'Pixel 10' }], pixel, (u) => u.includes('google.com'))).toBeNull();
   });
   it('refuses a page about another model', () => {
     const sony = (u: string) => u.includes('sony.com');
