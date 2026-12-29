@@ -19,8 +19,8 @@ describe('tier weights', () => {
 
 describe('computeCriticScore', () => {
   it(`is null below ${MIN_REVIEWS_FOR_SCORE} reviews`, () => {
-    const four = Array.from({ length: MIN_REVIEWS_FOR_SCORE - 1 }, () => scored(90, 1));
-    expect(computeCriticScore(four)).toBeNull();
+    const tooFew = Array.from({ length: MIN_REVIEWS_FOR_SCORE - 1 }, () => scored(90, 1));
+    expect(computeCriticScore(tooFew)).toBeNull();
     expect(computeCriticScore([])).toBeNull();
   });
 
