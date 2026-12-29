@@ -340,7 +340,7 @@ screened by subject, with the likely ones read. No commit carried a `PORT-TECH:`
 | BRO-9798 pill text off-center                                    | already done   | pills are `inline-flex items-center`; vertical offset 0 in a live check                                                                    |
 | BRO-9807 structured data escaped in one helper                   | already done   | `JsonLd` escapes `<`                                                                                                                       |
 | BRO-9927 ignore every copy of .env                               | already done   | `.gitignore` has `.env*`                                                                                                                   |
-| BRO-9985 has Google read the sitemap                             | watch          | needs `data/search-console.json`, which does not exist yet (docs/SEARCH-CONSOLE.md setup)                                                  |
+| BRO-9985 has Google read the sitemap                             | watch          | needs the private Search Console report (docs/SEARCH-CONSOLE.md); never commit it here                                                     |
 | BRO-10082 content-check every live review                        | already done   | the weekly audit re-reads every published review                                                                                           |
 
 Counts: 20 candidates. 3 ported, 10 already done, 6 do not apply, 1 watch.

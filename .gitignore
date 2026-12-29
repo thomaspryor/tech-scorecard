@@ -26,3 +26,6 @@ __pycache__/
 *.log
 # The last30days skill vendors its own node_modules (synced from Broadwayscore); keep it tracked.
 !.claude/skills/**/node_modules/
+
+# Search Console data is private (docs/SEARCH-CONSOLE.md)
+data/search-console*.json
