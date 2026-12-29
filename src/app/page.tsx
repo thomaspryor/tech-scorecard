@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { bestYear, getAllProducts, getTotals, indexableCategories, isScored } from '@/lib/data';
 import { MiniProductCard, ProductListCard } from '@/components/product-cards';
 import { Logo } from '@/components/Header';
+import { FilterRowScroll } from '@/components/FilterRowScroll';
 import { ListSort } from '@/components/ListSort';
 import { CATEGORY_ORDER, CATEGORY_PLURAL } from '@/lib/format';
 
@@ -63,7 +64,7 @@ export default function HomePage() {
         <div className="-mx-4 flex snap-x scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 sm:-mx-6 sm:scroll-px-6 sm:gap-4 sm:px-6">
           {topRecent.map((p) => (
             <div key={p.id} className="w-32 shrink-0 snap-start sm:w-40">
-              <MiniProductCard product={p} />
+              <MiniProductCard product={p} compact />
             </div>
           ))}
         </div>
@@ -86,7 +87,10 @@ export default function HomePage() {
             defaultChecked={f.id === 'all'}
           />
         ))}
-        <div className="filter-labels mb-4 flex gap-2 max-sm:-mx-4 max-sm:overflow-x-auto max-sm:px-4 max-sm:[scrollbar-width:none] sm:flex-wrap">
+        <div
+          id="category-row"
+          className="filter-labels mb-4 flex gap-2 max-sm:-mx-4 max-sm:-mt-1 max-sm:mb-3 max-sm:py-1 max-sm:overflow-x-auto max-sm:px-4 max-sm:[scrollbar-width:none] sm:flex-wrap"
+        >
           {filters.map((f) => (
             <label key={f.id} htmlFor={`cat-${f.id}`} className={`lbl-${f.id}`}>
               {f.label}
@@ -118,6 +122,7 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+        <FilterRowScroll rowId="category-row" radioName="cat" />
         <ListSort listId="all-products" dateRadioId="home-sort-date" />
       </section>
 
