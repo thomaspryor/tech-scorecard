@@ -34,25 +34,29 @@ export default function HomePage() {
   const topRecent = products.filter((p) => isScored(p) && p.releaseDate >= since).slice(0, 8);
   return (
     <div className="mx-auto max-w-3xl px-4 sm:px-6">
-      <section className="pb-8 pt-12 sm:pt-16">
-        <div>
+      <section className="pb-5 pt-4 sm:pb-8 sm:pt-16">
+        <div className="max-sm:hidden">
           <Logo className="text-[clamp(32px,11vw,44px)] sm:text-7xl" beta="lg" />
         </div>
         {/* The tagline is the page's h1: it says what the site is, where the logo would read "TechScorecardBeta". */}
-        <h1 className="mt-4 text-xl text-ink-muted sm:text-2xl">Professional tech reviews, combined into one score.</h1>
-        <p className="mt-1 text-base text-ink-faint sm:text-lg">
+        <h1 className="text-base text-ink-muted sm:mt-4 sm:text-2xl">
+          Professional tech reviews, combined into one score.
+        </h1>
+        <p className="mt-1 text-base text-ink-faint max-sm:hidden sm:text-lg">
           {totals.products} products and {totals.reviews} critic reviews from {totals.outlets} outlets so far. More
           gadgets and reviews are on the way.
         </p>
-        <p className="mt-3 max-w-[60ch] text-sm text-ink-muted">
-          Each score is a weighted average of professional reviews, with bigger outlets counting more.{' '}
+        <p className="max-w-[60ch] text-sm text-ink-muted sm:mt-3">
+          <span className="max-sm:hidden">
+            Each score is a weighted average of professional reviews, with bigger outlets counting more.{' '}
+          </span>
           <Link href="/methodology/" className="font-semibold text-brand-ink underline underline-offset-2">
             How scores work
           </Link>
         </p>
       </section>
 
-      <section aria-labelledby="top-recent" className="pb-10">
+      <section aria-labelledby="top-recent" className="pb-5 sm:pb-10">
         <h2 id="top-recent" className="mb-3 text-lg font-bold">
           Top gadgets of the last 12 months
         </h2>
@@ -82,15 +86,15 @@ export default function HomePage() {
             defaultChecked={f.id === 'all'}
           />
         ))}
-        <div className="filter-labels mb-4 flex flex-wrap gap-2">
+        <div className="filter-labels mb-4 flex gap-2 max-sm:-mx-4 max-sm:overflow-x-auto max-sm:px-4 max-sm:[scrollbar-width:none] sm:flex-wrap">
           {filters.map((f) => (
             <label key={f.id} htmlFor={`cat-${f.id}`} className={`lbl-${f.id}`}>
               {f.label}
             </label>
           ))}
         </div>
-        <div className="sort-labels mb-3 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider">
-          <span className="text-ink-faint">Sort:</span>
+        <div className="sort-labels flex items-center gap-3 text-xs font-semibold uppercase tracking-wider max-sm:absolute max-sm:-top-2 max-sm:right-0 sm:mb-3">
+          <span className="text-ink-faint max-[374px]:hidden">Sort:</span>
           <label htmlFor="home-sort-date" className="lbl-date">
             Newest
           </label>

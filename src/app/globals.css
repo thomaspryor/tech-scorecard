@@ -223,7 +223,7 @@
     pointer-events: none;
   }
   .filter-labels label {
-    @apply inline-flex min-h-11 cursor-pointer items-center rounded-pill border border-line bg-surface px-4 text-sm font-semibold text-ink-muted hover:border-line-strong;
+    @apply inline-flex shrink-0 min-h-11 cursor-pointer items-center rounded-pill border border-line bg-surface px-4 text-sm font-semibold text-ink-muted hover:border-line-strong;
   }
   .f-all:checked ~ .filter-labels .lbl-all {
     @apply border-ink bg-ink text-white;
