@@ -33,14 +33,14 @@
     ]
   },
   "apple-watch-se-3-vs-apple-watch-series-12": {
-    "hash": "0c45d887bfdae832",
-    "written": "2026-12-25",
-    "whichToGet": "Get the Apple Watch SE 3 if you want the pick for most people and to spend less. Critics rate these two about the same overall, though CNET favored the SE 3 while Tom's Guide favored the Series 12. Choose the Series 12 if you want the newer health sensing, Readiness score, and the bigger upgrade for a Series 9 or older.",
+    "hash": "b7d200721d9a8d80",
+    "written": "2026-12-29",
+    "whichToGet": "Critics favor neither overall. Both have an 89 average, and the split is even across shared reviews. Get the SE 3 if you want to spend less and want the Apple Watch most people should buy, as CNET and TechRadar say; get the Series 12 if you want its newer health sensing, Readiness score, and quicker charging.",
     "differences": [
-      "Price: SE 3 from $249; Series 12 from $399",
-      "Battery: SE 3 46 hours tested; Series 12 about 24 hours",
-      "Sizes: SE 3 40mm or 44mm; Series 12 42mm or 46mm",
-      "Chip: SE 3 S10; Series 12 S11-series"
+      "Price: From $249 vs From $399 (42mm GPS)",
+      "Battery: 46 hours tested vs about 24 hours",
+      "Sizes: 40mm or 44mm vs 42mm or 46mm",
+      "Chip: Apple S10 vs S11-series"
     ]
   },
   "apple-watch-se-3-vs-pixel-watch-4": {
@@ -55,14 +55,14 @@
     ]
   },
   "apple-watch-series-11-vs-apple-watch-series-12": {
-    "hash": "4db02ecab49338ab",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Apple Watch Series 12 if you are buying new, but Series 11 owners can mostly skip it. Critics rate them the same overall, though 9 of 14 outlets scored Series 12 higher; Tom's Guide praised its faster S11-series chip and improved heart rate monitoring, while reviewers say the design and 24-hour battery rating are unchanged. If you have a Series 11, the move is small.",
+    "hash": "6a9e893289303441",
+    "written": "2026-12-29",
+    "whichToGet": "Get the Apple Watch Series 12 if you are choosing new. Critics rate both at 89, but 9 of 14 outlets that reviewed both scored Series 12 higher, mainly for its new heart rate sensor, faster chip, Readiness score, and quicker charging. If you own a Series 11, most reviews say skip the move, though Forbes says the health sensor system and S11 chip make it worth considering.",
     "differences": [
-      "Key differences: both start at $399 and are rated for about 24 hours",
-      "Series 11 chip: Apple S10; Series 12 chip: S11-series",
-      "Series 11 46mm GPS: $429; Series 12 46mm GPS: $449",
-      "Series 11 released 2025-09-19; Series 12 released 2026-09-18"
+      "Critic scores: 89/100 vs 89/100",
+      "Price from $399 on both; 46mm GPS is $429 vs $449",
+      "Battery: up to 24 hours vs about 24 hours",
+      "Chip: S10 vs S11-series"
     ]
   },
   "apple-watch-series-11-vs-pixel-watch-4": {
@@ -363,13 +363,13 @@
     ]
   },
   "galaxy-watch-9-vs-apple-watch-series-12": {
-    "hash": "585def702150f17d",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It leads 89 to 75, and all 7 outlets that reviewed both scored it higher; Tom's Guide praised its faster chip and improved heart rate monitoring. Pick the Galaxy Watch 9 if you want a lower starting price and a solid Android watch, especially with a Samsung phone, though TechRadar said battery life and some inaccurate metrics limit enthusiasm.",
+    "hash": "4803ad4a1d843ba3",
+    "written": "2026-12-29",
+    "whichToGet": "Get the Apple Watch Series 12. Critics favor it overall, 89 vs 75, and all 7 outlets that reviewed both scored it higher, including Tom's Guide and Trusted Reviews. Pick the Galaxy Watch 9 if you want a solid Wear OS watch for Android, especially a Samsung phone; pick the Series 12 if you want the higher-rated option and are upgrading from a Series 9 or older.",
     "differences": [
-      "Critic score: Apple Watch Series 12 89/100; Galaxy Watch 9 75/100",
+      "Critic score: Galaxy Watch 9 75/100 vs Apple Watch Series 12 89/100",
       "Price: Galaxy Watch 9 from $379.99; Apple Watch Series 12 from $399",
-      "Battery: Galaxy Watch 9 up to 30 hours; Apple Watch Series 12 about 24 hours",
+      "Battery: Galaxy Watch 9 up to 30 hours AOD claim; Apple Watch Series 12 about 24 hours",
       "Sizes: Galaxy Watch 9 40mm/44mm; Apple Watch Series 12 42mm/46mm"
     ]
   },
@@ -660,13 +660,13 @@
     ]
   },
   "macbook-pro-14-m5-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "d61b77d1ff924fed",
-    "written": "2026-12-21",
-    "whichToGet": "Get the MacBook Pro 14-inch (M5) for most shoppers. Critics rate these two close overall, but in head-to-head reviews the M5 was scored higher by more outlets, and The Verge called it a strong pick for upgraders on older laptops. Pick the PROLED XDR model if you want the new tandem OLED screen and slimmer, lighter design, as PCMag especially recommends it for creators.",
+    "hash": "032a4c15f7941ed1",
+    "written": "2026-12-29",
+    "whichToGet": "Critics rate these about the same overall. Get the MacBook Pro 14-inch (M5) if you want the lower starting price and a strong pick for upgrading from an older laptop, as The Verge put it. Get the MacBook Pro with PROLED XDR Display if the display matters most and you want the lighter design, with PCMag calling it a standout for creators.",
     "differences": [
       "Price: from $1,599 vs from $2899",
       "Weight: 3.4 lb vs 14-inch from 3.0 lb",
-      "Battery: up to 24 hours video streaming vs battery gains praised",
+      "Display: mini-LED 3024 x 1964 vs tandem OLED 3,024 x 1,986",
       "Wireless: Wi-Fi 6E, Bluetooth 5.3 vs Wi‑Fi 7, Bluetooth 6"
     ]
   },
@@ -825,14 +825,14 @@
     ]
   },
   "pixel-watch-5-vs-apple-watch-series-12": {
-    "hash": "a9e13f57c99d3446",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Apple Watch Series 12 if you want the one critics favor overall. It scores 89 to 83, and 7 of 8 outlets that reviewed both rated it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the watch critics call the best smartwatch for Android, with praised GPS, fast charging, and health coaching.",
+    "hash": "6f265cf3ed2fbcee",
+    "written": "2026-12-29",
+    "whichToGet": "Get the Apple Watch Series 12. Critics favor it overall, 89 to 83, and 7 of 8 outlets that reviewed both scored it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the watch critics call the best smartwatch for Android; pick the Series 12 if you want the best mainline Apple Watch yet with stronger review consensus.",
     "differences": [
-      "Critic score: Apple Watch Series 12 89, Pixel Watch 5 83",
-      "Starting price: both from $399",
-      "Battery: Apple about 24 hours; Pixel rated up to 30 or 40 hours",
-      "Sizes: Apple 42mm/46mm; Pixel 41mm/45mm"
+      "Critic score: 83/100 Pixel Watch 5 vs 89/100 Apple Watch Series 12",
+      "Price: from $399 for both",
+      "Battery: up to 30/40 hours Pixel Watch 5 vs about 24 hours Series 12",
+      "Sizes: 41mm/45mm Pixel Watch 5 vs 42mm/46mm Series 12"
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {

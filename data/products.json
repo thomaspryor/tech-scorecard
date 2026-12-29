@@ -10631,7 +10631,14 @@
       ]
     },
     "autoAdded": "2026-12-25",
-    "backfilled": "2026-12-25"
+    "backfilled": "2026-12-25",
+    "image": {
+      "src": "/images/products/panasonic-lumix-l10/main-27206fc138.webp",
+      "thumb": "/images/products/panasonic-lumix-l10/thumb-27206fc138.webp",
+      "alt": "Panasonic Lumix L10, official Panasonic photo",
+      "credit": "Panasonic",
+      "sourceUrl": "https://shop.panasonic.com/pages/lumix-l10-design-versatile-shooting-styles"
+    }
   },
   {
     "id": "leica-q3-monochrom",
@@ -11662,6 +11669,86 @@
       "alt": "Boox Picco, official Boox photo",
       "credit": "Boox",
       "sourceUrl": "https://shop.boox.com/products/picco"
+    }
+  },
+  {
+    "id": "bose-ultra-open-earbuds-2nd-gen",
+    "slug": "bose-ultra-open-earbuds-2nd-gen",
+    "name": "Bose Ultra Open Earbuds (2nd Gen)",
+    "brand": "Bose",
+    "category": "earbuds",
+    "releaseDate": "2026-10-01",
+    "launchPrice": 299,
+    "officialUrl": "https://www.bose.com/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html",
+    "criticsTake": "Reviewers say the second generation improves the areas that mattered most, especially sound, volume, fit, battery life, and call quality. The main hesitation is the high $299 price, along with mixed feelings about Bose's Immersive Audio and Cinema modes.",
+    "loved": [
+      "Improved sound with more bass, clarity, and nuance",
+      "Louder output that works better in noisy places",
+      "Comfortable, secure fit with a softer silicone joint",
+      "Better battery life and improved voice-calling"
+    ],
+    "gripes": [
+      "High $299 price",
+      "Immersive Audio drains battery faster",
+      "Cinema mode sounded warped to one reviewer",
+      "Some sound leakage at high volumes",
+      "Price is about $100 more than other premium clip-on buds"
+    ],
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Open clip-on wireless earbuds"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 9 hours, up from 7 hours"
+      },
+      {
+        "label": "Charging",
+        "value": "USB-C and wireless charging"
+      },
+      {
+        "label": "Water resistance",
+        "value": "IPX4 splashproof"
+      },
+      {
+        "label": "Controls",
+        "value": "Universal physical control button integrated into the barrel behind your ear"
+      },
+      {
+        "label": "Audio features",
+        "value": "Immersive Audio with head-tracking, plus a Cinema mode"
+      },
+      {
+        "label": "Design updates",
+        "value": "Softer, more flexible silicone connecting joint and a shinier metallic cap"
+      },
+      {
+        "label": "Colors",
+        "value": "Black, white smoke, limited-edition cherry chocolate, and olive green"
+      },
+      {
+        "label": "Price",
+        "value": "From $299"
+      }
+    ],
+    "art": {
+      "kind": "earbuds",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-29",
+    "backfilled": "2026-12-29",
+    "image": {
+      "src": "/images/products/bose-ultra-open-earbuds-2nd-gen/main-678ff47fc2.webp",
+      "thumb": "/images/products/bose-ultra-open-earbuds-2nd-gen/thumb-678ff47fc2.webp",
+      "alt": "Bose Ultra Open Earbuds (2nd Gen), official Bose photo",
+      "credit": "Bose",
+      "sourceUrl": "https://www.bose.com/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html"
     }
   }
 ]

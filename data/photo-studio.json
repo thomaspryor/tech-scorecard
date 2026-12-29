@@ -143,6 +143,14 @@
     "model": "gemini-3-pro-image",
     "source": "2b786e852298"
   },
+  "bose-ultra-open-earbuds-2nd-gen": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-29",
+    "model": "gemini-3-pro-image",
+    "source": "57a0ded16b9f"
+  },
   "dell-xps-14-2026": {
     "version": 1,
     "ok": true,
@@ -759,6 +767,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "0c333b157243"
+  },
+  "panasonic-lumix-l10": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-29",
+    "model": "gemini-3-pro-image",
+    "source": "31e6e813b55a"
   },
   "panasonic-z95b-oled": {
     "version": 1,

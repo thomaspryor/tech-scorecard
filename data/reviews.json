@@ -47371,5 +47371,236 @@
     },
     "scoreReason": "Very portable and enjoyable, reviewer calls it a favorite, but missing key features and some reliability issues.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-tv-4k-2026",
+    "outletId": "macworld",
+    "critic": "David Price",
+    "url": "https://www.macworld.com/article/3310848/apple-tv-4k-2026-review-a-high-price-to-pay-for-excellence.html",
+    "date": "2026-12-10",
+    "rating": "3.5/5",
+    "score": 74,
+    "scoreSource": "rating",
+    "excerpt": "But at this price, and with those software issues to bear in mind, it gets only a qualified recommendation.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 76,
+      "gemini": 72
+    },
+    "scoreReason": "Excellent performance and quality, but huge price hike and rough Siri make it only a qualified recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pure",
+    "outletId": "uswitch",
+    "critic": "Ernest Doku",
+    "url": "https://www.uswitch.com/mobiles/reviews/remarkable-paper-pure/",
+    "date": "2026-05-29",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "The Remarkable Paper Pure firmly establishes itself as a top-tier contender in the digital notebook market.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 85
+    },
+    "scoreReason": "Highly praised writing feel, display and battery, with caveats about no backlight and paid extra features.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/shokz-openfit-pro-review-open-earbuds-with-the-one-thing-youve-always-wanted-2000727232",
+    "date": "2026-02-28",
+    "rating": "4/5",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "If you're looking for a pair of open-ear wireless earbuds that sound great and are comfortable, Shokz's are some of the best that money can buy.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent sound, comfort, and novel noise reduction, but not true ANC and the case is bulky.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "pcmag",
+    "critic": "Mufaddal Fakhruddin",
+    "url": "https://me.pcmag.com/en/audio/37711/shokz-openfit-pro-review-the-open-ear-upgrade",
+    "date": "2026-08-10",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "Its noise reduction is limited and occasionally inconsistent, but it remains a great choice for active users who dislike conventional in-ear earbuds.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for comfort, fit, controls and sound, with notable but not dealbreaking noise reduction limits.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "engadget",
+    "critic": null,
+    "url": "https://www.engadget.com/audio/headphones/shokz-openfit-pro-review-reducing-distractions-while-keeping-your-ears-open-130000443.html",
+    "date": "2026-01-28",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "Finally, a set of open earbuds that actually sound good and provide noticeable ambient noise reduction.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Great sound, useful noise reduction and comfort, with weak call quality and some design limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "shokz-openfit-pro",
+    "outletId": "stuff",
+    "critic": "Tom Morgan-Freelander",
+    "url": "https://www.stuff.tv/review/shokz-openfit-pro-review/",
+    "date": "2026-01-06",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Well-rounded sound and respectable noise reduction make the Shokz OpenFit Pro as versatile as it gets for open-style earbuds.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for sound, comfort and noise reduction, with only predictable limits and price caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "status-pro-x",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/status-pro-x-review/",
+    "date": "2026-02-11",
+    "rating": null,
+    "score": 90,
+    "scoreSource": "text",
+    "excerpt": "The Status Pro X is a fantastic all-arounder due to its audiophile-level sound quality, combined with a surprisingly above average noise cancelling performance and microphone quality.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent sound, strong ANC and mic, great value, with only minor comfort and performance caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "apple-watch-series-12",
+    "outletId": "forbes",
+    "critic": "Alexandra Garrett",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-watch-series-12-review/",
+    "date": "2026-12-21",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "While it isn’t a dramatic change compared to the Apple Watch Series 11, the new health sensor system and S11 chip make it worth considering the upgrade.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 90
+    },
+    "scoreReason": "Strongly positive overall, praising health upgrades and convenience, with minor caveats about limited changes and delays.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-ultra-open-earbuds-2nd-gen",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/bose-ultra-open-earbuds-2nd-gen-review-2000823557",
+    "date": "2026-10-08",
+    "rating": "4.5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "It's clear that with this generation, Bose is back to being on top of the pile in the clip-on space.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent sound, volume, comfort, and fit, with price as the main drawback.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-ultra-open-earbuds-2nd-gen",
+    "outletId": "pcmag",
+    "critic": "Christian de Looper",
+    "url": "https://www.pcmag.com/reviews/bose-ultra-open-earbuds-2nd-gen",
+    "date": "2026-10-27",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "The bass response is much better than before, and frankly, if you're looking for open earbuds while sacrificing as little audio quality as possible, these are the ones to get.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent sound and comfort for open earbuds, but high price and some limitations temper enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-ultra-open-earbuds-2nd-gen",
+    "outletId": "cnet",
+    "critic": "David Carnoy",
+    "url": "https://www.cnet.com/tech/mobile/bose-ultra-open-earbuds-2nd-gen-review/",
+    "date": "2026-10-23",
+    "rating": "8.2/10",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "These are excellent clip-on earbuds that have the best sound in the category and good voice-calling performance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 72
+    },
+    "scoreReason": "Best-sounding clip-ons with solid upgrades, but reviewer strongly objects to the high price and suggests waiting.",
+    "scoredFromFullText": true
   }
 ]
