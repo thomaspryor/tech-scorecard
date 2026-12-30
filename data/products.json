@@ -10147,8 +10147,8 @@
     "autoAdded": "2026-12-15",
     "backfilled": "2026-12-15",
     "image": {
-      "src": "/images/products/rokid-ai-glasses-style/main-712366e2de.webp",
-      "thumb": "/images/products/rokid-ai-glasses-style/thumb-712366e2de.webp",
+      "src": "/images/products/rokid-ai-glasses-style/main-7ebd9a3545.webp",
+      "thumb": "/images/products/rokid-ai-glasses-style/thumb-7ebd9a3545.webp",
       "alt": "Rokid AI Glasses Style, official Rokid photo",
       "credit": "Rokid",
       "sourceUrl": "https://global.rokid.com/products/rokid-ai-glasses-style"
@@ -10953,8 +10953,8 @@
     "autoAdded": "2026-12-26",
     "backfilled": "2026-12-26",
     "image": {
-      "src": "/images/products/fujifilm-x-t30-iii/main-c6755744cc.webp",
-      "thumb": "/images/products/fujifilm-x-t30-iii/thumb-c6755744cc.webp",
+      "src": "/images/products/fujifilm-x-t30-iii/main-d2c16b7201.webp",
+      "thumb": "/images/products/fujifilm-x-t30-iii/thumb-d2c16b7201.webp",
       "alt": "Fujifilm X-T30 III, official Fujifilm photo",
       "credit": "Fujifilm",
       "sourceUrl": "https://fujifilm-x.com/en-us/products/cameras/x-t30-iii/"
@@ -11750,5 +11750,78 @@
       "credit": "Bose",
       "sourceUrl": "https://www.bose.com/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html"
     }
+  },
+  {
+    "id": "amazon-alexa-tablet-12-pro",
+    "slug": "amazon-alexa-tablet-12-pro",
+    "name": "Amazon Alexa Tablet 12 Pro",
+    "brand": "Amazon",
+    "category": "tablet",
+    "releaseDate": "2026-10-14",
+    "launchPrice": 499.99,
+    "officialUrl": "https://www.amazon.com/Amazon-Alexa-Tablet-12-Pro/dp/B0FMS8C99W",
+    "criticsTake": "Reviewers see the Alexa Tablet 12 Pro as Amazon’s biggest tablet upgrade in years, with full Android and Google Play access replacing the old Fire OS limitations. Most praise the screen, build quality, and overall value, while recurring concerns focus on Amazon software clutter, uneven large-screen Android apps, and occasional lag or app glitches.",
+    "loved": [
+      "Nanomatte 12-inch display",
+      "Full Android with Google Play",
+      "Sturdy aluminum build",
+      "Useful keyboard and pen accessories"
+    ],
+    "gripes": [
+      "Amazon bloatware",
+      "Alexa and AI integration may put some users off",
+      "Some Android apps are poor on large screens",
+      "Occasional lag, freezing, or crashes",
+      "No headphone jack"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "12-inch screen with 2,800 x 1,840 resolution"
+      },
+      {
+        "label": "Display finish",
+        "value": "Nanomatte anti-glare coating"
+      },
+      {
+        "label": "Brightness",
+        "value": "500 nits"
+      },
+      {
+        "label": "Aspect ratio",
+        "value": "3:2"
+      },
+      {
+        "label": "RAM",
+        "value": "8GB"
+      },
+      {
+        "label": "Operating system",
+        "value": "Android 16 with Google Play Store access"
+      },
+      {
+        "label": "Rear camera",
+        "value": "13MP"
+      },
+      {
+        "label": "Build",
+        "value": "Aluminum unibody, 6.5mm thick, 1.21 pounds"
+      },
+      {
+        "label": "Price",
+        "value": "From $499.99"
+      }
+    ],
+    "art": {
+      "kind": "tablet",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-30",
+    "backfilled": "2026-12-30"
   }
 ]

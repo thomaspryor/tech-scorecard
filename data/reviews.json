@@ -47602,5 +47602,551 @@
     },
     "scoreReason": "Best-sounding clip-ons with solid upgrades, but reviewer strongly objects to the high price and suggests waiting.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-ultra-open-earbuds-2nd-gen",
+    "outletId": "soundguys",
+    "critic": "Adam Birney",
+    "url": "https://www.soundguys.com/bose-ultra-open-earbuds-2nd-gen-review-164060/",
+    "date": "2026-10-07",
+    "rating": "7/10",
+    "score": 73,
+    "scoreSource": "rating",
+    "excerpt": "The Bose Ultra Open Earbuds (2nd Gen) fix most of the original's flaws, but the $299 price is harder to justify in an increasingly competitive clip-on market.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 74,
+      "gemini": 72
+    },
+    "scoreReason": "Improved and polished, but overpriced with weak calls and clear advice that most buyers should skip.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-ultra-open-earbuds-2nd-gen",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/bose-ultra-open-earbuds-2nd-gen-review/",
+    "date": "2026-10-25",
+    "rating": null,
+    "score": 76,
+    "scoreSource": "text",
+    "excerpt": "The Bose Ultra Open Earbuds 2nd Gen is a great product, just a bit overpriced.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 74
+    },
+    "scoreReason": "Excellent comfort and strong sound, but overpriced with weaker value, mic, durability, and battery.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "bose-ultra-open-earbuds-2nd-gen",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2026/bose-ultra-open-earbuds-2nd-gen/",
+    "date": "2026-11-02",
+    "rating": "4.3/5",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "But what you get may be the biggest reason to consider the Bose Ultra Open 2nd-gen: an open-ear offering that delivers one of the best sounds in the category.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent open-ear sound and strong recommendation, held back mainly by high price and minor control issues.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-5",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/airpods-5-review/",
+    "date": "2026-09-19",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "The Apple AirPods 5 is the most convenient and comfortable earbud for Apple ecosystem users due to its open-ear design, surprisingly decent noise cancelling, and good sound quality.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 84
+    },
+    "scoreReason": "Highly recommended for Apple users, praised comfort and convenience, but notes weaker value, battery, and performance than some rivals.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-5",
+    "outletId": "bgr",
+    "critic": "Connor Jewiss",
+    "url": "https://www.bgr.com/2269100/airpods-5-review/",
+    "date": "2026-09-25",
+    "rating": null,
+    "score": 83,
+    "scoreSource": "text",
+    "excerpt": "AirPods 5 are the best value offering in Apple's current audio lineup — no doubt about it.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 84
+    },
+    "scoreReason": "Strong value and easy recommendation for most people, despite weak battery and some audio limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "airpods-5",
+    "outletId": "mark-ellis-reviews",
+    "critic": "Mark Ellis",
+    "url": "https://markellisreviews.com/reviews/airpods-5-review/",
+    "date": "2026-10-08",
+    "rating": "9/10",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "The AirPods 5 are the perfect little package for a huge number of Apple users.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 94,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for sound and ANC, with fit concerns and some feature compromises.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "thinkpad-x1-carbon-gen14",
+    "outletId": "zdnet",
+    "critic": "Kyle Kucharski",
+    "url": "https://www.zdnet.com/article/thinkpad-x1-carbon-gen-14-aura-edition-review/",
+    "date": "2026-10-05",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "Modular, lightweight, and powerful: the 14th-gen X1 Carbon successfully innovates on the premium ThinkPad.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for repairability, design, and typing, with notable concerns about high price and average battery life.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "hardwarezone",
+    "critic": " Liu Hongzuo",
+    "url": "https://www.hardwarezone.com.sg/mobile/smartphones/samsung-galaxy-s26-ultra-review-price-specs-battery-life-camera-display",
+    "date": "2026-03-22",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "Despite these grievances, the rest of the phone stays and works exceptionally well, and exceeds typical Android phone experiences.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent quality-of-life upgrades and performance, with price and a few omissions holding it back.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "sammobile",
+    "critic": "Daniel Scuteri",
+    "url": "https://www.sammobile.com/samsung/galaxy-s26-ultra/review/",
+    "date": "2026-03-13",
+    "rating": null,
+    "score": 88,
+    "scoreSource": "text",
+    "excerpt": "Instead, it represents an ultra experience, and on that front Samsung is doing enough to justify the Galaxy S26 Ultra, even with its higher price tag in many markets.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Excellent overall experience with minor hardware compromises and a few feature complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "amateur-photographer",
+    "critic": "Amy Davies",
+    "url": "https://amateurphotographer.com/review/samsung-galaxy-s26-ultra-review/",
+    "date": "2026-04-01",
+    "rating": "4.5/5",
+    "score": 94,
+    "scoreSource": "rating",
+    "excerpt": "Overall, while still not quite perfect, the Samsung Galaxy S26 Ultra is a fantastic phone for photographers, and a great benchmark for other brands.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 91
+    },
+    "scoreReason": "Excellent camera phone with strong praise, but minor upgrade, huge size, and a few feature complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2026/samsung-galaxy-s26-ultra-sm-s948b/",
+    "date": "2026-05-18",
+    "rating": "4.5/5",
+    "score": 92,
+    "scoreSource": "rating",
+    "excerpt": "If you can forgive the occasional bug, Samsung's Galaxy S26 Ultra delivers a package that aims to stand out, and even gets quite a bit of the way there.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 92
+    },
+    "scoreReason": "Strong performance and features, but high price, missing Qi2 magnets, and polish issues bring major caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26-ultra",
+    "outletId": "what-hi-fi",
+    "critic": "Lewis Empson",
+    "url": "https://www.whathifi.com/smartphones-tablets/samsung-galaxy-s26-ultra",
+    "date": "2026-07-03",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "While Samsung could learn a thing or two from its competitors when it comes to musicality, this is another top-notch Android smartphone for those who prefer to watch their films and TV shows on the go.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding picture upgrades and strong overall AV performance, with only minor design and audio caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "galaxy-s26",
+    "outletId": "uswitch",
+    "critic": "Joe Svetlik",
+    "url": "https://www.uswitch.com/mobiles/reviews/samsung-galaxy-s26/",
+    "date": "2026-04-09",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "The higher starting storage and larger screen are welcome additions, but the higher price and underwhelming battery life could turn off some potential buyers.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Great phone with strong screen and performance, but modest upgrades, higher price, and middling battery hurt enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "notebookcheck",
+    "critic": "Manuel Masiero",
+    "url": "https://www.notebookcheck.net/A-big-seller-despite-many-cut-corners-Apple-iPhone-17e-smartphone-review.1260530.0.html",
+    "date": "2026-03-29",
+    "rating": "84/100",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "The iPhone 17e's features and performance make it a good smartphone.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 80,
+      "gemini": 76
+    },
+    "scoreReason": "Good overall performance and camera, but many dated omissions and compromises limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "mashable",
+    "critic": "Stan Schroeder",
+    "url": "https://sea.mashable.com/apple-iphone-17e/44091/apple-iphone-17e-review-ticks-every-box-but-one",
+    "date": "2026-04-09",
+    "rating": null,
+    "score": 74,
+    "scoreSource": "text",
+    "excerpt": "All things considered, the iPhone 17e is a decent upgrade over its predecessor, and a good choice if you want the cheapest new iPhone you can get.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 75
+    },
+    "scoreReason": "Good value and solid upgrades, but the mediocre camera significantly limits enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "iphone-in-canada",
+    "critic": null,
+    "url": "https://www.iphoneincanada.ca/2026/04/14/iphone-17e-review/",
+    "date": "2026-04-14",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "It's a device designed to give users a way into the current iPhone ecosystem without requiring a large buy-in.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 75
+    },
+    "scoreReason": "Strong value and good performance, with clear drawbacks in display and camera versatility.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "iphone-17e",
+    "outletId": "evening-standard",
+    "critic": "David Phelan",
+    "url": "https://www.standard.co.uk/shopping/esbest/gadgets-tech/phones/apple-iphone-17e-review-where-to-buy-b1274071.html",
+    "date": "2026-03-09",
+    "rating": null,
+    "score": 85,
+    "scoreSource": "text",
+    "excerpt": "But for many, this will be the perfect phone — and at a keen price.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise for value, design, performance and camera, with some missing features and camera limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "pixel-watch-5",
+    "outletId": "9to5google",
+    "critic": "Damien Wilde",
+    "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
+    "date": "2026-12-29",
+    "rating": null,
+    "score": 75,
+    "scoreSource": "text",
+    "excerpt": "The Pixel Watch 5 is basically the Pixel Watch 4+ or 4S, and that was already the best wearable for most people with an Android phone.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 78
+    },
+    "scoreReason": "Great design and refinement, but minor upgrades and weak differentiation make the older model a better buy.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "headphone-1-pro",
+    "outletId": "lowyat",
+    "critic": "Ian Chee",
+    "url": "https://www.lowyat.net/2026/412340/nothing-headphone-1-pro-review/",
+    "date": "2026-12-30",
+    "rating": "8.8/10",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "While there are some odd decisions made regarding the carrying case, the Nothing Headphone (1) Pro is certainly a good pair of headphones.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong sound and unique Flat EQ praised, but awkward switch placement and poor case design are notable drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "panasonic-lumix-l10",
+    "outletId": "fstoppers",
+    "critic": null,
+    "url": "https://fstoppers.com/gear/panasonic-lumix-l10-review-love-it-or-loathe-it-905741",
+    "date": "2026-12-29",
+    "rating": null,
+    "score": 64,
+    "scoreSource": "text",
+    "excerpt": "With managed expectations for what a modern camera with a Four Thirds sensor can deliver, the LUMIX L10 is a niche tool for those who know exactly what they want and don’t want.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 62,
+      "gemini": 65
+    },
+    "scoreReason": "Good camera with lovely lens and JPEGs, but overpriced and never truly exciting.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "pcmag",
+    "critic": "Kimberly Gedeon",
+    "url": "https://www.pcmag.com/reviews/amazon-alexa-tablet-12-pro",
+    "date": "2026-11-03",
+    "rating": "4/5",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "The Alexa Tablet 12 Pro emerges from the outgoing Amazon Fire lineup, delivering more liberating software and clever Alexa features, all housed in a solid tablet with an excellent screen.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise and Editors' Choice, with notable downsides in weight, speakers, cameras, and charging.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "techradar",
+    "critic": "Josephine Watson",
+    "url": "https://www.techradar.com/alexa-tablet-12-pro-review",
+    "date": "2026-11-21",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "However, between its gorgeous nanomatte screen, stylish design, and clever features (especially for Kindle fans), the Alexa Tablet 12 Pro is a surprisingly exciting device and a solid start for Amazon’s post-FireOS era.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 80
+    },
+    "scoreReason": "Strong screen and good value, but performance, battery, speakers, and Amazon baggage bring notable caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "engadget",
+    "critic": "Nathan Ingraham",
+    "url": "https://www.engadget.com/2287955/amazon-alexa-tablet-12-pro-review/",
+    "date": "2026-10-15",
+    "rating": "8.4/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "The Alexa Tablet, on the other hand, sits in a sweet spot of price and capability, even if I wish the Android app situation was better.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 84
+    },
+    "scoreReason": "Strong value and hardware praise, but notable Android app and performance limitations temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "zdnet",
+    "critic": "Maria Diaz",
+    "url": "https://www.zdnet.com/tech/amazon-alexa-tablet-12-pro-review/",
+    "date": "2026-10-28",
+    "rating": "4/5",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "If you're already invested in Amazon's Alexa ecosystem with compatible smart home devices and want a more capable tablet than traditional Fire tablets, the Alexa Tablet 12 Pro is designed with you in mind.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value and performance with useful Alexa features, but some software glitches and slower app switching remain.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "the-verge",
+    "critic": "David Pierce",
+    "url": "https://www.theverge.com/tech/1010780/alexa-tablet-12-pro-review",
+    "date": "2026-10-14",
+    "rating": "6/10",
+    "score": 56,
+    "scoreSource": "rating",
+    "excerpt": "But between the Kindle-specific display mode, all the streaming and reading apps in the Play Store, and this terrific screen, this is immediately one of the best tablets-for-tablet-things you can buy.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 57,
+      "gemini": 55
+    },
+    "scoreReason": "Beautiful screen and decent hardware, but heavy Amazon ads and weak software make the reviewer hesitant.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "android-central",
+    "critic": "Dashiell Wood",
+    "url": "https://www.androidcentral.com/tablets/amazon-alexa-tablet-12-pro-review",
+    "date": "2026-12-15",
+    "rating": "4.5/5",
+    "score": 98,
+    "scoreSource": "rating",
+    "excerpt": "A high-quality build, an excellent screen, capable AI features, and full Google Play compatibility make for an unreserved recommendation at its impressively low price.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 100
+    },
+    "scoreReason": "Strong, near-unreserved praise with minor gaming caveat and excellent value highlighted throughout.",
+    "scoredFromFullText": true
   }
 ]

@@ -165,14 +165,14 @@
     ]
   },
   "dell-xps-16-2026-vs-thinkpad-x1-carbon-gen14": {
-    "hash": "02fb6ab261d6b88d",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Lenovo ThinkPad X1 Carbon Gen 14 if you want the critics' overall pick. It has the higher average score, 91 to 84, and 6 of 8 outlets that reviewed both favored it; PCMag did. Choose the Dell XPS 16 if you want a larger 16-inch laptop with strong battery life and display praise, while reviewers like Tom's Guide still scored it very highly.",
+    "hash": "57d013465ba0f468",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Lenovo ThinkPad X1 Carbon Gen 14 if you want the critics' favorite overall. It scores higher overall, and reviewers like Tom's Hardware and XDA praise its very light design, keyboard, and business focus. Choose the Dell XPS 16 (2026) if you want a larger 16-inch machine with strong performance, long battery life, and an OLED option.",
     "differences": [
-      "Critic score: Lenovo 91/100, Dell 84/100",
-      "Price: Dell from $1,749.99; Lenovo from $2,139",
-      "Weight: Lenovo 2.15 lb; Dell 3.65 lb OLED or 3.85 lb LCD",
-      "Battery: Dell 70Whr; Lenovo 58 Wh"
+      "Critic score: XPS 16 84/100 vs X1 Carbon Gen 14 90/100",
+      "Price: From $1,749.99 vs from $2,139",
+      "Weight: 3.65 lb OLED or 3.85 lb LCD vs 2.15 lb",
+      "Battery: 70Whr, 11h 53m measured vs 58 Wh, over 13 hours rated"
     ]
   },
   "dell-xps-16-2026-vs-zenbook-a16-x2": {
@@ -253,108 +253,108 @@
     ]
   },
   "galaxy-s26-plus-vs-galaxy-s26-ultra": {
-    "hash": "e6aa104d3286e3b9",
-    "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics clearly favor it overall, 89 to 77, and Tom's Guide calls it the best Android phone yet. Pick the S26+ if you want a polished big-screen Samsung for less; pick the Ultra if you want the higher-rated choice, a bigger screen, bigger battery, and the built-in S Pen.",
+    "hash": "532c9a11a3935f00",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin, 90 vs 77 overall, and outlets like Tom's Guide and TechRadar rate it much higher. Pick the S26+ if you want a polished big-screen flagship at $1099; pick the Ultra if you want the model critics see as the better buy for power users, creatives, and camera-focused shoppers.",
     "differences": [
-      "Price: S26+ from $1,099; S26 Ultra from $1,299.99",
-      "Weight: S26+ 190 g; S26 Ultra 214 g",
-      "Battery: S26+ 4,900 mAh; S26 Ultra 5,000 mAh",
-      "Screen: S26+ 6.7-inch; S26 Ultra 6.9-inch"
+      "Price: S26+ starts at $1099; S26 Ultra starts at $1299.99",
+      "Battery: 4,900mAh on S26+; 5,000mAh on S26 Ultra",
+      "Weight: 190 g on S26+; 214 g on S26 Ultra",
+      "Display size: 6.7-inch on S26+; 6.9-inch on S26 Ultra"
     ]
   },
   "galaxy-s26-ultra-vs-galaxy-s26-fe": {
-    "hash": "6a9e908e46c568ec",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin, 89 vs 70 overall, and all 15 outlets that reviewed both scored the Ultra higher. Pick the Ultra if you want the more highly rated all-around phone with features like Privacy Display and an S Pen; pick the S26 FE if you want a lower starting price and a big-screen Samsung phone, but Tech Advisor says its value is a problem.",
+    "hash": "ec26b0cb2ba9542a",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin, with a 90 score versus 70 for the S26 FE, and all 17 outlets that reviewed both scored the Ultra higher. Pick the Ultra if you want Samsung’s top all-around phone and features praised by CNET and Tom's Guide; pick the S26 FE if you want a lower starting price and a big-screen Samsung phone for less.",
     "differences": [
-      "Price: $1,299.99 vs $699",
-      "Battery: 5,000mAh vs 4,900mAh",
-      "Weight: 214 g vs 193g",
-      "Display size: 6.9-inch vs 6.7-inch"
+      "Price: S26 Ultra from $1,299.99; S26 FE from $699",
+      "Battery: 5,000mAh on S26 Ultra; 4,900mAh on S26 FE",
+      "Weight: 214 g on S26 Ultra; 193g on S26 FE",
+      "Display size: 6.9-inch on S26 Ultra; 6.7-inch on S26 FE"
     ]
   },
   "galaxy-s26-ultra-vs-iphone-18-pro": {
-    "hash": "103cf817d5a39d08",
-    "written": "2026-12-04",
-    "whichToGet": "Get the one that fits your needs best. Critics rate them about the same overall, though more of the outlets that reviewed both scored the Samsung higher, 13 to 9. Pick the Galaxy S26 Ultra for a bigger screen, built-in S Pen, and Privacy Display praised by CNET; pick the iPhone 18 Pro for a smaller, lighter phone and manual camera controls praised by CNET.",
+    "hash": "7fa19b5a608cb0cb",
+    "written": "2026-12-30",
+    "whichToGet": "Overall, critics rate them the same, though the Galaxy S26 Ultra got more head-to-head wins, 14 to 11. Get Samsung if you want a bigger screen, built-in S Pen, or Samsung's Privacy Display, which CNET praised. Get Apple if you want a smaller, lighter phone with strong battery life and manual camera controls, as PCMag and CNET highlighted.",
     "differences": [
-      "Price: Galaxy S26 Ultra $1,299.99; iPhone 18 Pro $1,199",
-      "Weight: Galaxy 214 g; iPhone 211 g",
-      "Screen size: Galaxy 6.9-inch; iPhone 6.3-inch",
-      "Battery/charging: Galaxy 5,000mAh, 60W; iPhone up to 36 hours video, 50% in 15 min"
+      "Price: Galaxy S26 Ultra from $1,299.99; iPhone 18 Pro from $1,199",
+      "Size: 6.9-inch screen on Galaxy S26 Ultra; 6.3-inch on iPhone 18 Pro",
+      "Weight: Galaxy S26 Ultra 214 g; iPhone 18 Pro 211 g",
+      "Battery: Galaxy S26 Ultra 5,000mAh; iPhone 18 Pro up to 36 hours video playback"
     ]
   },
   "galaxy-s26-ultra-vs-pixel-11": {
-    "hash": "49a0a9d4dd22d6b2",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra if you want the critics' favorite overall. It scores higher overall, 89 to 82, and 17 of 22 outlets that reviewed both rated Samsung higher; Tom's Guide called it the best Android phone yet. Pick the Google Pixel 11 if you want a smaller, lighter phone with a lower starting price; CNN said it is the best Android phone for most people.",
+    "hash": "bb3b0e6e7ea223e9",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra if you want the critics' favorite overall. It has the higher average score, 90 to 82, and 17 of 22 outlets that reviewed both scored it higher. Pick the Pixel 11 if you want a smaller, lighter phone at $899, while Samsung suits power users and creatives, with outlets like Stuff and PCMag praising that fit.",
     "differences": [
-      "Price: Galaxy S26 Ultra starts at $1,299.99; Pixel 11 starts at $899",
-      "Weight: Galaxy S26 Ultra 214 g; Pixel 11 197 g",
-      "Battery: Galaxy S26 Ultra 5,000mAh; Pixel 11 4,985 mAh",
-      "Display size: Galaxy S26 Ultra 6.9-inch; Pixel 11 6.3-inch"
+      "Price: Samsung $1,299.99; Pixel $899",
+      "Weight: Samsung 214 g; Pixel 197 g",
+      "Battery: Samsung 5,000mAh; Pixel 4,985 mAh",
+      "Display size: Samsung 6.9-inch; Pixel 6.3-inch"
     ]
   },
   "galaxy-s26-ultra-vs-pixel-11-pro": {
-    "hash": "af62959fce3edd00",
-    "written": "2026-12-23",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a clear margin overall, and CNET praised its Privacy Display, battery life, and cameras. Pick Samsung if you want the higher-rated all-around phone, or choose the Google Pixel 11 Pro if you want a more compact 6.3-inch phone with strong cameras and voice typing.",
+    "hash": "bf9d16bb291eb515",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin overall, and CNET and The Independent both rank it higher. Pick Samsung for top performance, faster charging, Privacy Display, and an S Pen. Pick the Pixel 11 Pro if you want a lighter, more compact phone with strong cameras and useful voice typing.",
     "differences": [
-      "Price: Samsung $1,299.99 vs Google Pixel 11 Pro $1,099",
-      "Weight: Samsung 214 g vs Google Pixel 11 Pro 204 g",
-      "Battery: Samsung 5,000mAh vs Google Pixel 11 Pro 4,850 mAh",
-      "Screen size: Samsung 6.9-inch vs Google Pixel 11 Pro 6.3-inch"
+      "Price: $1,299.99 vs $1,099",
+      "Weight: 214 g vs 204 g",
+      "Battery: 5,000mAh vs 4,850 mAh",
+      "Display size: 6.9-inch vs 6.3-inch"
     ]
   },
   "galaxy-s26-vs-galaxy-a57": {
-    "hash": "7a08f15d48138ab3",
-    "written": "2026-12-27",
-    "whichToGet": "Overall, critics rate them about the same, but slightly favor the Samsung Galaxy S26 in head-to-head reviews. Get the S26 if you want a compact phone with fast performance and a light 167 g body, though Engadget says it feels iterative. Get the A57 if you want a lower price and a polished mid-ranger with a big screen and long support, as SamMobile calls it an easy mid-range pick.",
+    "hash": "557c8dccf8af108b",
+    "written": "2026-12-30",
+    "whichToGet": "They are about equally favored overall. Get the Galaxy S26 if you want a compact, light phone with fast performance, as PCMag praised; get the Galaxy A57 if you want a lower starting price, a bigger screen, and a mid-range pick SamMobile called Samsung’s best yet.",
     "differences": [
-      "Price: S26 from $899.99; A57 from $549",
-      "Weight: S26 167 g; A57 179 g",
-      "Battery: S26 4,300mAh; A57 5,000 mAh",
-      "Screen size: S26 6.3-inch; A57 6.7-inch"
+      "Price: $899.99 for S26 vs $549 for A57",
+      "Size/weight: 6.3-inch, 167 g vs 6.7-inch, 179 g",
+      "Battery: 4,300mAh on S26 vs 5,000 mAh on A57",
+      "Charging: 25W wired on S26 vs 45W wired on A57"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-fe": {
-    "hash": "735d71763ec56a25",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Samsung Galaxy S26. Critics favor it overall, 77 to 70, and 10 of 14 outlets scored it higher; SamMobile liked it for buyers who want a compact Samsung flagship, while TechRadar said the S26 FE suits people who want a big display and long battery life for less. Pick the S26 for the lighter compact phone, or the S26 FE for a larger screen at a lower launch price.",
+    "hash": "f7dade025a9e5499",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Galaxy S26 if you want the one critics favor overall. It has the higher average score, 77 to 70, and 10 of 14 outlets that reviewed both scored it higher, including Engadget and PCMag. Pick the S26 for a lighter compact phone, or the S26 FE for a bigger screen, larger battery, and a lower $699 starting price.",
     "differences": [
-      "Price: S26 from $899.99; S26 FE from $699",
-      "Screen size: 6.3-inch S26 vs 6.7-inch S26 FE",
-      "Battery: 4,300mAh S26 vs 4,900mAh S26 FE",
-      "Weight: 167 g S26 vs 193g S26 FE"
+      "Price: S26 from $899.99; S26 FE starts at $699",
+      "Size and weight: 6.3-inch, 167 g vs 6.7-inch, 193g",
+      "Battery: 4,300mAh on S26 vs 4,900mAh on S26 FE",
+      "Charging: 25W wired on S26 vs 45W wired on S26 FE"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-plus": {
-    "hash": "73fe46c60d207c4d",
-    "written": "2026-12-23",
-    "whichToGet": "Get the one that fits your size and budget, since critics rate them about the same overall. The Galaxy S26 suits shoppers who want a lighter, compact phone, while the S26+ suits those who want a bigger screen and battery; SamMobile favored the S26, while TechRadar praised the S26+.",
+    "hash": "928bcb7deee0aa19",
+    "written": "2026-12-30",
+    "whichToGet": "Get the one that fits your size and budget, because critics are split overall. The scores are tied at 77, but among outlets that reviewed both, the S26+ edged ahead 7 to 6, while Tom's Guide called the S26 perfect for most people and Android Headlines said the S26+ suits Samsung fans who want a bigger screen.",
     "differences": [
       "Price: S26 from $899.99; S26+ from $1,099",
-      "Size: 6.3-inch display on S26; 6.7-inch on S26+",
+      "Screen: 6.3-inch on S26; 6.7-inch on S26+",
       "Battery: 4,300mAh on S26; 4,900 mAh on S26+",
-      "Weight: 167 g for S26; 190 g for S26+"
+      "Weight: 167 g on S26; 190 g on S26+"
     ]
   },
   "galaxy-s26-vs-galaxy-s26-ultra": {
-    "hash": "bd3e0ff377a664c2",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Samsung Galaxy S26 Ultra. Critics favor it by a wide margin overall, and CNET and Engadget both rate it much higher. Pick the S26 if you want a lighter, compact phone at $899.99, or the S26 Ultra if you want the higher-rated choice with Privacy Display, faster charging, and an S Pen.",
+    "hash": "e6097730de7a9635",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Galaxy S26 Ultra. Critics favor it by a wide margin overall, and CNET and Engadget are among the outlets that scored it much higher. Pick the S26 if you want a lighter compact phone at $899.99; pick the Ultra if you want the higher-rated choice with a bigger screen and battery.",
     "differences": [
       "Price: S26 from $899.99; S26 Ultra from $1,299.99",
       "Weight: 167 g vs 214 g",
       "Battery: 4,300mAh vs 5,000mAh",
-      "Charging: 25W wired, 15W wireless vs 60W wired, 25W wireless"
+      "Screen size: 6.3-inch vs 6.9-inch"
     ]
   },
   "galaxy-s26-vs-pixel-11": {
-    "hash": "1d937480d93330d6",
-    "written": "2026-12-04",
-    "whichToGet": "Get the Google Pixel 11 if you want the critics' favorite overall. It has the higher average score, 82 to 77, and outlets like CNET and The Guardian rated it higher. Pick the Samsung Galaxy S26 if you want a lighter compact phone with strong performance and a bright screen, or the Pixel 11 if you want the higher-rated all-rounder with a brighter display, improved main camera, and faster wireless charging.",
+    "hash": "26de81b65955fc2f",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Google Pixel 11. Critics favor it overall, 82/100 to 77/100 for the Galaxy S26, and CNN calls it the best Android phone for most people. Pick the Galaxy S26 if you want a lighter compact phone, since critics call it the best compact Android phone, while the Pixel 11 suits buyers who care more about camera praise and useful Gemini features.",
     "differences": [
       "Price: Galaxy S26 from $899.99; Pixel 11 from $899",
       "Weight: Galaxy S26 167 g; Pixel 11 197 g",
@@ -385,12 +385,12 @@
     ]
   },
   "galaxy-watch-9-vs-pixel-watch-5": {
-    "hash": "6c1dcfdb17f64b16",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Google Pixel Watch 5. Critics favor it overall, 83 to 75, and PCMag calls it the best smartwatch for Android users. Pick the Samsung Galaxy Watch 9 if you want a comfortable, fast Wear OS watch with broad health tracking, especially with a Samsung phone, while the Pixel Watch 5 suits buyers who want polished software, fast charging, accurate GPS, and detailed health coaching.",
+    "hash": "d67660b217482c06",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Google Pixel Watch 5. Critics favor it overall, 83/100 versus 75/100, and PCMag calls it the best smartwatch for Android users. Pick the Galaxy Watch 9 if you want thorough health tracking and you use a Samsung phone, as Trusted Reviews says; pick the Pixel Watch 5 if you want a polished Android watch with accurate GPS, fast charging, and health coaching.",
     "differences": [
       "Price: Galaxy Watch 9 from $379.99; Pixel Watch 5 from $399",
-      "Battery rating: up to 30 hours; Pixel Watch 5 up to 30 or 40 hours",
+      "Battery: Galaxy rated up to 30 hours; Pixel rated up to 30 or 40 hours",
       "Sizes: Galaxy 40mm or 44mm; Pixel 41mm or 45mm",
       "Storage and RAM: Galaxy 32GB/2GB; Pixel 64GB/3GB"
     ]
@@ -484,12 +484,12 @@
     ]
   },
   "iphone-17-pro-vs-iphone-17e": {
-    "hash": "d66307baa103d208",
-    "written": "2026-12-22",
-    "whichToGet": "The iPhone 17 Pro is the critics’ pick overall. Choose it if you want the higher-rated option with stronger camera praise and longer battery life. Choose the iPhone 17e if price matters most and you want a lighter, cheaper iPhone with strong value, as CNET and 9to5Mac note.",
+    "hash": "50f480c1669e8f37",
+    "written": "2026-12-30",
+    "whichToGet": "Get the iPhone 17 Pro if you want the one critics favor overall. It scores 90 to the iPhone 17e’s 80, and CNET praised its battery and cameras. Get the iPhone 17e if value matters more, with the same $599 starting price for 256GB and strong value praise from 9to5Mac.",
     "differences": [
       "Price: iPhone 17 Pro $1,099; iPhone 17e from $599",
-      "Battery: up to 33 hrs video vs up to 26 hrs video",
+      "Battery: up to 33 hours video vs up to 26 hours",
       "Weight: 206 g vs 169 g",
       "Display: 6.3-inch 120Hz vs 6.1-inch 60Hz"
     ]
@@ -539,14 +539,14 @@
     ]
   },
   "iphone-17-vs-iphone-17e": {
-    "hash": "9f13e45c91c3b4f6",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin, and The Verge and PCMag both say it is the better buy for most people. Pick the iPhone 17 if you want the model reviewers most recommend, or the iPhone 17e if keeping the price to $599 matters most and you want a lighter phone with strong performance and battery life.",
+    "hash": "7891bf1323e527ae",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Apple iPhone 17 if you can. Critics clearly favor it overall, and The Verge and PCMag both say it is the better buy for most people. Pick the iPhone 17e if you want the lower $599 entry price, strong speed, long battery life, and a lighter body.",
     "differences": [
-      "Price: iPhone 17 from $799; iPhone 17e from $599",
-      "Weight: iPhone 17 177 g; iPhone 17e 169 g",
-      "Battery: iPhone 17 up to 30 hrs video; iPhone 17e up to 26 hrs",
-      "Display: iPhone 17 6.3-inch 120Hz; iPhone 17e 6.1-inch 60Hz"
+      "Price: iPhone 17 starts at $799; iPhone 17e starts at $599",
+      "Battery: up to 30 hrs video playback vs up to 26 hrs",
+      "Weight: 177 g vs 169 g",
+      "Display: 6.3-inch OLED up to 120Hz vs 6.1-inch OLED 60Hz"
     ]
   },
   "iphone-17-vs-iphone-18-pro": {
@@ -671,14 +671,14 @@
     ]
   },
   "macbook-pro-14-m5-vs-zenbook-a16-x2": {
-    "hash": "3c82da4c550e79a9",
-    "written": "2026-12-08",
-    "whichToGet": "They are about equally favored overall by critics. Get the MacBook Pro if long battery life and strong GPU and SSD gains matter most, with The Verge calling it a strong pick for older-laptop upgraders. Get the Zenbook A16 if you want a very light 16-inch laptop with a 3K OLED screen, though Engadget and others note Windows on Arm compatibility caveats.",
+    "hash": "38524b07bd1f0d3f",
+    "written": "2026-12-30",
+    "whichToGet": "Critics rate them about the same, with a slight edge to the Apple MacBook Pro 14-inch (M5). It suits buyers who want long battery life and strong GPU and SSD gains, while The Verge says it is a strong pick for people upgrading from much older laptops. The Asus Zenbook A16 suits shoppers who want a lighter 16-inch laptop with a 3K OLED screen, though Engadget and others note price and Windows on Arm compatibility caveats.",
     "differences": [
       "Price: MacBook Pro from $1,599; Zenbook A16 $1,699.99",
       "Weight: MacBook Pro 3.4 lb; Zenbook A16 2.65 lbs",
-      "Battery: MacBook Pro up to 24 hours video; Zenbook A16 10 h 26 min in Tom's Hardware",
-      "Display: 14.2-inch 3024 x 1964 mini-LED vs 16-inch 2880 x 1800 OLED"
+      "Display: 14.2-inch 3024 x 1964 vs 16-inch 2880 x 1800",
+      "Battery: up to 24 hours video streaming vs 10 h 26 min test"
     ]
   },
   "macbook-pro-16-m5-vs-macbook-pro-with-proled-xdr-display": {
@@ -814,25 +814,25 @@
     ]
   },
   "pixel-watch-4-vs-pixel-watch-5": {
-    "hash": "58c62c51756abacc",
-    "written": "2026-12-23",
-    "whichToGet": "Get the Google Pixel Watch 4 overall. Critics rate it higher, and many say the Pixel Watch 5 is only a small step up that costs $50 more, with CNET and Android Central saying Pixel Watch 4 owners can skip it. Choose the Pixel Watch 5 if you want the newer model's extra RAM and storage, plus more accurate GPS and heart rate tracking.",
+    "hash": "a735e9a6b61e2822",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Google Pixel Watch 4. Critics rate it higher overall, and most outlets that reviewed both preferred it. If you own a Pixel Watch 4, the Pixel Watch 5 looks like a small step up for $50 more, and CNET and Android Central say you can skip it.",
     "differences": [
-      "Key differences: $349.99 vs $399 starting price",
-      "RAM/storage: 2GB + 32GB vs 3GB + 64GB",
-      "Battery rating: up to 30/40 hours on both sizes",
-      "Weight: 31g and 36.8g vs 31g and about 37g"
+      "Critic score: Pixel Watch 4 89/100; Pixel Watch 5 83/100",
+      "Price: Pixel Watch 4 from $349.99; Pixel Watch 5 from $399",
+      "Storage/RAM: Pixel Watch 4 32GB/2GB; Pixel Watch 5 64GB/3GB",
+      "Battery rating: both up to 30 hours (41mm) or 40 hours (45mm)"
     ]
   },
   "pixel-watch-5-vs-apple-watch-series-12": {
-    "hash": "6f265cf3ed2fbcee",
-    "written": "2026-12-29",
-    "whichToGet": "Get the Apple Watch Series 12. Critics favor it overall, 89 to 83, and 7 of 8 outlets that reviewed both scored it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the watch critics call the best smartwatch for Android; pick the Series 12 if you want the best mainline Apple Watch yet with stronger review consensus.",
+    "hash": "1bd48d399b99994d",
+    "written": "2026-12-30",
+    "whichToGet": "Get the Apple Watch Series 12. Critics favor it overall, 89 to 83, and 7 of 8 outlets that reviewed both scored it higher, including CNET and Tom's Guide. Pick the Pixel Watch 5 if you want the watch critics call the best for Android, or the Series 12 if you want the best mainline Apple Watch yet with stronger health upgrades.",
     "differences": [
-      "Critic score: 83/100 Pixel Watch 5 vs 89/100 Apple Watch Series 12",
-      "Price: from $399 for both",
-      "Battery: up to 30/40 hours Pixel Watch 5 vs about 24 hours Series 12",
-      "Sizes: 41mm/45mm Pixel Watch 5 vs 42mm/46mm Series 12"
+      "Critic score: Pixel Watch 5 83/100, Apple Watch Series 12 89/100",
+      "Price: both start at $399",
+      "Battery: Pixel Watch 5 up to 30 or 40 hours; Series 12 about 24 hours",
+      "Sizes: Pixel Watch 5 41mm or 45mm; Series 12 42mm or 46mm"
     ]
   },
   "razr-fold-2026-vs-galaxy-z-fold-8": {

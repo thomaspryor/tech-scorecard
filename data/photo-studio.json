@@ -218,10 +218,9 @@
   "fujifilm-x-t30-iii": {
     "version": 1,
     "ok": false,
-    "how": "kept",
-    "error": true,
-    "reason": "The operation was aborted due to timeout",
-    "date": "2026-12-28",
+    "how": "framed",
+    "reason": "check failed: The lens in image 2 is different from the lens in image 1. Image 2 also has a blurry, ghost-like camera floating above the main camera, making it not clean and not realistic.",
+    "date": "2026-12-30",
     "source": "94649faa3d0c"
   },
   "galaxy-a37": {
@@ -484,8 +483,8 @@
     "version": 1,
     "ok": false,
     "how": "framed",
-    "reason": "check failed: The text on the screen in the second image is garbled gibberish, indicating it is AI-generated.",
-    "date": "2026-12-16",
+    "reason": "check failed: The text on the screen in the second image is completely garbled and unreadable, and some UI elements look melted.",
+    "date": "2026-12-30",
     "source": "8c3388d2c71b"
   },
   "iphone-17": {
@@ -700,8 +699,8 @@
     "version": 1,
     "ok": false,
     "how": "framed",
-    "reason": "check failed: The text on the back of the phone in image 2 is garbled.",
-    "date": "2026-12-16",
+    "reason": "check failed: The text on the back of the phone in image 2 is garbled and unreadable.",
+    "date": "2026-12-30",
     "source": "f6674e678d5e"
   },
   "oakley-meta-vanguard": {
@@ -946,10 +945,10 @@
   },
   "rokid-ai-glasses-style": {
     "version": 1,
-    "ok": false,
-    "how": "framed",
-    "reason": "check failed: Image 2 has a weird artifact floating above the glasses.",
-    "date": "2026-12-16",
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-30",
+    "model": "gemini-3-pro-image",
     "source": "e31993b108cd"
   },
   "samsung-galaxy-buds-on": {

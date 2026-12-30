@@ -1,14 +1,14 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-29",
+  "lastRun": "2026-12-30",
   "categories": {
     "tablet": {
       "misses": 0,
-      "pausedUntil": "2026-12-30"
+      "pausedUntil": null
     },
     "console": {
-      "misses": 0,
-      "pausedUntil": "2026-12-30"
+      "misses": 1,
+      "pausedUntil": null
     },
     "foldable": {
       "misses": 0,
@@ -64,7 +64,7 @@
     "google-intelligent-eyewear": "2026-12-15",
     "sony-a7r-vi": "2026-12-29",
     "panasonic-lumix-l10": "2026-12-29",
-    "sony-a7-v": "2026-12-27",
+    "sony-a7-v": "2026-12-30",
     "amazon-kindle-paperwhite-2026": "2026-12-28",
     "amazon-kindle-paperwhite-signature-edition-2026": "2026-12-28",
     "sony-rx1r-iii": "2026-12-28"
