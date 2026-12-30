@@ -1,5 +1,5 @@
 import type { Category, Product } from './data-types';
-import { getScoredProducts, type ScoredProduct } from './data';
+import { getRankedProducts, type ScoredProduct } from './data';
 import { CATEGORY_ORDER, CATEGORY_PLURAL, formatPrice } from './format';
 import roundupSlugs from '@/config/roundup-slugs.json';
 
@@ -36,7 +36,7 @@ function slugify(text: string): string {
 
 /**
  * Narrow "best of" pages built only from the data: one per brand with enough products, plus launch-price
- * ladders ("tech under $500", "phones under $800"). `products` must be sorted best first (getScoredProducts is).
+ * ladders ("tech under $500", "phones under $800"). `products` must be sorted best first (getRankedProducts is).
  * A slug in `keep` (the published list in src/config/roundup-slugs.json) skips the size and duplicate rules, so an
  * indexed URL does not vanish when counts shift; it only needs one product.
  * Pure so tests can feed it small lists.
@@ -116,7 +116,7 @@ export function buildRoundups(products: ScoredProduct[], keep: string[] = []): R
 let cache: Roundup[] | null = null;
 
 export function getRoundups(): Roundup[] {
-  return (cache ??= buildRoundups(getScoredProducts(), roundupSlugs.slugs));
+  return (cache ??= buildRoundups(getRankedProducts(), roundupSlugs.slugs));
 }
 
 export function getRoundup(slug: string): Roundup | undefined {

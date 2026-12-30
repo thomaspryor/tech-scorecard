@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { bestYear, getScoredProducts, indexableCategories } from '@/lib/data';
+import { bestYear, getRankedProducts, indexableCategories } from '@/lib/data';
 import { CATEGORY_ORDER, CATEGORY_PLURAL, isCategory } from '@/lib/format';
 import type { Category } from '@/lib/data-types';
 import { RankedList } from '@/components/RankedList';
@@ -12,7 +12,7 @@ import { getRoundups } from '@/lib/roundups';
 type Params = { name: string };
 
 function productsIn(category: Category) {
-  return getScoredProducts().filter((p) => p.category === category);
+  return getRankedProducts().filter((p) => p.category === category);
 }
 
 export function generateStaticParams(): Params[] {

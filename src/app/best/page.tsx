@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { bestYear, getScoredProducts, indexableCategories } from '@/lib/data';
+import { bestYear, getRankedProducts, indexableCategories } from '@/lib/data';
+import { MIN_REVIEWS_FOR_TOP_LISTS } from '@/config/scoring';
 import { CATEGORY_PLURAL } from '@/lib/format';
 import { RankedList } from '@/components/RankedList';
 import { getRoundups, type Roundup } from '@/lib/roundups';
@@ -11,7 +12,7 @@ import { breadcrumbLd, clip, fitTitle, itemListLd, socialMeta, titleCandidates }
 
 const TOP_N = 10;
 
-const rated = getScoredProducts;
+const rated = getRankedProducts;
 
 export function generateMetadata(): Metadata {
   const top = rated()[0];
@@ -60,7 +61,7 @@ export default function BestPage() {
         Best-reviewed tech to buy in {bestYear()}
       </h1>
       <p className="mt-3 max-w-[65ch] leading-relaxed text-ink-muted">
-        The {top.length} highest critic scores across every category we track, from{' '}
+        The {top.length} highest critic scores among products with at least {MIN_REVIEWS_FOR_TOP_LISTS} reviews, from{' '}
         {all.reduce((n, p) => n + p.reviewCount, 0)} professional reviews. A score is a weighted average of published
         reviews.{' '}
         <Link href="/methodology/" className="font-semibold text-brand-ink underline underline-offset-2">
