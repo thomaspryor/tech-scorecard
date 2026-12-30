@@ -9,9 +9,10 @@ removed on 2026-12-29 at the owner's request; do not bring it back.
 - A private repo, `thomaspryor/tech-scorecard-search`, runs its own `search-console.yml`. It signs in to Google with no
   stored key (GitHub's short-lived identity, Workload Identity Federation) as a read-only service account. Google trusts
   only that private repo's workflow on `main`. Reports are kept as private GitHub Actions artifacts there, not committed.
-- That workflow is switched off until Google accepts the service account as a Restricted user on the Search Console
-  property. On 2026-12-29 Google answered "email not found", a known Google issue that usually clears on its own.
-- Meanwhile a weekly export runs on the owner's Mac and saves the report there. Cloud sessions cannot read it.
+- It runs every Monday at 07:27 UTC. Google accepted the service account on 2026-12-30 and the first run succeeded that
+  day. The Mac fallback export is paused.
+- Cloud sessions can read the runs' status through the GitHub API, but downloading an artifact is blocked by the cloud
+  network (artifact files are served from an Azure storage host).
 
 The report uses this schema: `site`, `fetchedAt`, `window` (28 days ending 3 days ago), `totals` and `previousWindow`
 (clicks, impressions, ctr, position), `daily`, `queries` (top 100), `pages` (top 250) and `history` (weekly totals).
