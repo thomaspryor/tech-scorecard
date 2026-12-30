@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { bestYear, getAllProducts, getTotals, indexableCategories, isScored } from '@/lib/data';
+import { bestYear, getAllProducts, getRankedProducts, getTotals, indexableCategories } from '@/lib/data';
 import { MiniProductCard, ProductListCard } from '@/components/product-cards';
 import { Logo } from '@/components/Header';
 import { FilterRowScroll } from '@/components/FilterRowScroll';
@@ -32,7 +32,9 @@ export default function HomePage() {
   const cutoff = new Date();
   cutoff.setFullYear(cutoff.getFullYear() - 1);
   const since = cutoff.toISOString().slice(0, 10);
-  const topRecent = products.filter((p) => isScored(p) && p.releaseDate >= since).slice(0, 8);
+  const topRecent = getRankedProducts()
+    .filter((p) => p.releaseDate >= since)
+    .slice(0, 8);
   return (
     <div className="mx-auto max-w-3xl px-4 sm:px-6">
       <section className="pb-5 pt-4 sm:pb-8 sm:pt-16">

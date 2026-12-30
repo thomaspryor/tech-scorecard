@@ -5,6 +5,7 @@ import { computeProduct, type ComputedProduct } from './engine';
 import type { Category, Outlet, Product, Review } from './data-types';
 import { CATEGORY_ORDER } from './format';
 import { MIN_PRODUCTS_FOR_CATEGORY_PAGE } from '@/config/seo';
+import { MIN_REVIEWS_FOR_TOP_LISTS } from '@/config/scoring';
 import { liveCategories } from './category-gate';
 
 // JSON imports type literal unions as string and tuples as arrays, so the data is cast to the
@@ -51,6 +52,11 @@ export function getScoredProducts(): ScoredProduct[] {
   return getAllProducts().filter(isScored);
 }
 
+/** Scored products with enough reviews for the top lists, best first. */
+export function getRankedProducts(): ScoredProduct[] {
+  return getScoredProducts().filter((p) => p.reviewCount >= MIN_REVIEWS_FOR_TOP_LISTS);
+}
+
 /** Newest review date (YYYY-MM-DD) across `products`. */
 export function latestReviewDate(products: ComputedProduct[] = getAllProducts()): string | undefined {
   return products.reduce<string | undefined>(
@@ -73,8 +79,8 @@ export function bestYear(): number {
   return bestYearFrom(getAllProducts().flatMap((p) => p.reviews.map((r) => r.date)));
 }
 
-/** Categories whose page is indexed and linked: at least MIN_PRODUCTS_FOR_CATEGORY_PAGE scored products. One rule for sitemap, links and noindex. */
+/** Categories whose page is indexed and linked: at least MIN_PRODUCTS_FOR_CATEGORY_PAGE ranked products. One rule for sitemap, links and noindex. */
 export function indexableCategories(): Category[] {
-  const scored = getScoredProducts();
-  return CATEGORY_ORDER.filter((c) => scored.filter((p) => p.category === c).length >= MIN_PRODUCTS_FOR_CATEGORY_PAGE);
+  const ranked = getRankedProducts();
+  return CATEGORY_ORDER.filter((c) => ranked.filter((p) => p.category === c).length >= MIN_PRODUCTS_FOR_CATEGORY_PAGE);
 }
