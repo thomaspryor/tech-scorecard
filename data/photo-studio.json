@@ -959,6 +959,14 @@
     "model": "gemini-3-pro-image",
     "source": "2a124bec61a5"
   },
+  "samsung-galaxy-tab-s11": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2026-12-31",
+    "model": "gemini-3-pro-image",
+    "source": "d3405cee4748"
+  },
   "samsung-galaxy-tab-s11-ultra": {
     "version": 1,
     "ok": true,

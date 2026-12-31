@@ -517,14 +517,14 @@
     ]
   },
   "iphone-17-vs-galaxy-s26": {
-    "hash": "a4d0f59cd4c36ed1",
-    "written": "2026-12-22",
-    "whichToGet": "Get the Apple iPhone 17. Critics favor it by a wide margin overall, and CNET calls it a solid all-around pick for most people. Pick the iPhone 17 if you want the model many reviewers say most people should buy, or the Galaxy S26 if you want a compact Android phone with a light 167 g body, fast performance, and a bright 6.3-inch screen.",
+    "hash": "3121990930324c5d",
+    "written": "2026-12-31",
+    "whichToGet": "Get the Apple iPhone 17. Critics favor it overall by a wide margin, and CNET calls it a solid all-around device for most people. Pick the iPhone 17 if you want the model many reviewers say most people should buy, or the Galaxy S26 if you want a lighter compact phone with a 3x telephoto camera.",
     "differences": [
-      "Critic score: iPhone 17 92/100; Galaxy S26 77/100",
       "Price: iPhone 17 starts at $799; Galaxy S26 starts at $899.99",
-      "Weight: iPhone 17 177 g; Galaxy S26 167 g",
-      "Battery: iPhone 17 up to 30 hours video; Galaxy S26 4,300mAh"
+      "Weight: iPhone 17 is 177 g; Galaxy S26 is 167 g",
+      "Battery: iPhone 17 up to 30 hours video; Galaxy S26 has 4,300mAh",
+      "Rear cameras: iPhone 48MP+48MP; Galaxy S26 50MP+12MP+10MP 3x"
     ]
   },
   "iphone-17-vs-iphone-17-pro": {
@@ -572,14 +572,14 @@
     ]
   },
   "iphone-air-vs-iphone-17e": {
-    "hash": "6b690d82da3ccd1e",
-    "written": "2026-12-18",
-    "whichToGet": "Critics favor the iPhone 17e overall. Get it if you want the lower $599 price and strong value; CNET praised the savings, and Tom's Guide said it suits people upgrading from an older phone on a budget. Pick the iPhone Air if thinness matters most, since reviewers say its slim, light design is its main draw.",
+    "hash": "95693098a3e18b07",
+    "written": "2026-12-31",
+    "whichToGet": "Overall, critics rate them about the same, with the iPhone 17e slightly ahead in average score. Get the iPhone Air if thinness and in-hand feel matter most. Get the iPhone 17e if you want the lower price and strong value, as CNET says.",
     "differences": [
-      "Price: iPhone Air from $999; iPhone 17e from $599",
-      "Weight: iPhone Air 165 g; iPhone 17e 169 g",
-      "Battery: iPhone Air up to 27 hours video; iPhone 17e up to 26 hours",
-      "Display: iPhone Air 6.5-inch; iPhone 17e 6.1-inch"
+      "Price: Air starts at $999; iPhone 17e starts at $599",
+      "Weight: Air 165 g; iPhone 17e 169 g",
+      "Battery: Air up to 27 hours video; iPhone 17e up to 26 hours",
+      "Display: Air 6.5-inch OLED 120Hz; iPhone 17e 6.1-inch OLED 60Hz"
     ]
   },
   "iphone-air-vs-iphone-18-pro": {
@@ -605,14 +605,14 @@
     ]
   },
   "macbook-air-m5-vs-macbook-neo": {
-    "hash": "946304d788fd7ab1",
-    "written": "2026-12-04",
-    "whichToGet": "Critics rate them about the same overall. Get the MacBook Air if you want the pick many reviewers still call best for most people, with more speed and storage. Get the MacBook Neo if you want the budget choice for students and light use. Engadget favored the Air for most people, while The Verge called the Neo the default budget laptop.",
+    "hash": "548181ee0ef2be9e",
+    "written": "2026-12-31",
+    "whichToGet": "They are about equally rated overall, with a slight edge to the MacBook Neo, 91 vs 90. Get the MacBook Neo if you want the lower price and a laptop critics call the best budget pick, with Tom's Guide especially strong on value. Get the MacBook Air if you want the model many reviewers, including Engadget, still call the best Mac for most people.",
     "differences": [
       "Price: Air from $1,099; Neo $599 at launch, $699 since June 2026",
       "Battery: Air up to 18 hours video; Neo up to 16 hours video",
       "Storage: Air starts at 512GB SSD; Neo starts at 256GB SSD",
-      "Size/weight: Air 13.6-inch and 2.7 lb; Neo 13-inch and 2.7 lb"
+      "Display size: Air 13.6-inch; Neo 13-inch"
     ]
   },
   "macbook-pro-14-m5-vs-apple-macbook-pro-14-inch-m6": {
@@ -682,36 +682,36 @@
     ]
   },
   "macbook-pro-16-m5-vs-macbook-pro-with-proled-xdr-display": {
-    "hash": "ba982135a2de0a74",
-    "written": "2026-12-18",
-    "whichToGet": "They are about equally favored overall, with a slight edge to the MacBook Pro with PROLED XDR Display on score, 91 to 90. Get the 16-inch M5 Pro or M5 Max if you want a 16.2-inch model with long battery life and strong performance; Tom's Guide called it \"a beast of a laptop.\" Pick the PROLED model for its lighter design and standout tandem OLED screen, as PCMag says it is the new mobile Mac workstation to beat.",
+    "hash": "038638fbc5442917",
+    "written": "2026-12-31",
+    "whichToGet": "They are about equally favored overall, with a slight edge to the MacBook Pro with PROLED XDR Display on average scores. Get the 16-inch M5 Pro or M5 Max if you want the lower starting price and reviewers' full-day battery life, with strong praise from PetaPixel. Pick the PROLED model if the lighter design and standout display matter more, as PCMag and others call it a top creator choice.",
     "differences": [
-      "Price: from $2,699 vs from $2899",
-      "Weight: 4.7 lb vs 16-inch from 4.0 lb",
-      "Display: 16.2-inch Liquid Retina XDR vs 16.3-inch tandem OLED",
-      "Battery: up to 24 hours video streaming vs battery gains praised by critics"
+      "Price: $2,699 vs $2899",
+      "Weight: 4.7 lb vs 4.0 lb for the 16-inch model",
+      "Battery: up to 24 hours video streaming vs battery gains noted",
+      "Display: 16.2-inch Liquid Retina XDR vs 16.3-inch tandem OLED"
     ]
   },
   "motorola-razr-ultra-2026-vs-razr-2026": {
-    "hash": "3e773fad12dcd624",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 76, and 7 of 9 outlets that reviewed both scored it higher, with Android Authority and CNET among them. Pick the Razr if you want the lower-priced flip phone with good design, cover screen, and battery life; pick the Razr Ultra if you want the more premium option with stronger performance and a larger battery.",
+    "hash": "89b83df5c108263b",
+    "written": "2026-12-31",
+    "whichToGet": "Get the Motorola Razr (2026). Critics favor it overall, 79 to 76, and 7 of 9 outlets that reviewed both scored it higher; Android Authority and CNET both preferred it. Pick the Razr if you want the lower-cost flip phone with good design, cover screen, and battery life, or the Razr Ultra if you want stronger performance, a bigger cover screen, and a 5,000mAh battery despite the much higher price.",
     "differences": [
       "Price: Razr Ultra $1,499.99; Razr $799.99",
       "Battery: 5,000mAh on Razr Ultra; 4,800mAh on Razr",
-      "Weight: Razr Ultra 199 g; Razr 188 g",
-      "Main display: 7-inch on Razr Ultra; 6.9-inch on Razr"
+      "Weight: Razr Ultra 7.02 oz (about 199 g); Razr 188 g",
+      "Cover display: 4-inch on Razr Ultra; 3.6-inch on Razr"
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-acer-predator-atlas-8": {
-    "hash": "b2599117aa7816de",
-    "written": "2026-12-23",
-    "whichToGet": "Get the Acer Predator Atlas 8 for most people. Critics favor it overall, 83 to 79, and outlets like Tom's Guide and PC Gamer praised its price-to-performance more. Pick the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can accept the much higher $1,799 price.",
+    "hash": "61500f3091745090",
+    "written": "2026-12-31",
+    "whichToGet": "Get the Acer Predator Atlas 8 for most people. Critics favor it overall, 83 to 79, and 5 of 7 shared outlets scored it higher; PC Gamer praised its price-to-performance, while Tom's Guide called it the best gaming handheld it tested. Choose the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can justify $1,799.",
     "differences": [
-      "Critics' average: Acer 83/100, MSI 79/100",
-      "Price: Acer from $1300; MSI $1,799",
-      "Battery: both 80Wh",
-      "Weight: MSI 785 g; Acer is described as heavy"
+      "Critic score: Acer 83/100, MSI 79/100",
+      "Price: Acer from $1300, MSI $1,799",
+      "Battery: both use 80Wh batteries",
+      "Weight: MSI 785 g; Acer is described as still heavy"
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-asus-rog-xbox-ally-x20": {

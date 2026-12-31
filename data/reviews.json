@@ -48148,5 +48148,488 @@
     },
     "scoreReason": "Strong, near-unreserved praise with minor gaming caveat and excellent value highlighted throughout.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "pebble-index-01",
+    "outletId": "techcrunch",
+    "critic": null,
+    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "date": "2026-12-05",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "This is a great little device for notetaking that works without any fuss and costs just $75.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 83,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for simple, effective note-taking, with only minor limitations on battery and durability.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "toms-guide",
+    "critic": "Tony Polanco",
+    "url": "https://www.tomsguide.com/computing/android-tablets/amazon-alexa-tablet-12-pro-review",
+    "date": "2026-10-25",
+    "rating": "4/5",
+    "score": 85,
+    "scoreSource": "rating",
+    "excerpt": "Sure, Android can be somewhat sluggish, and I've rarely (if ever) needed to interact with Alexa+, but the excellent hardware ultimately won me over.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 85
+    },
+    "scoreReason": "Strong praise for design, display and battery, with notable software and ecosystem caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "amazon-alexa-tablet-12-pro",
+    "outletId": "t3",
+    "critic": "Max Freeman-Mills",
+    "url": "https://www.t3.com/tech/tablets/amazon-alexa-tablet-12-pro-review",
+    "date": "2026-11-14",
+    "rating": "4/5",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "Amazon's newest tablet is clearly its most impressive ever, from a sheer quality point of view – and it finally brings the Android freedom that's been lacking previously.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 72
+    },
+    "scoreReason": "Impressive design and display, but pricing, storage, and accessory costs make it hard to fully recommend.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "gizmodo",
+    "critic": "Kyle Barr",
+    "url": "https://gizmodo.com/macbook-neo-review-no-other-budget-laptop-can-compete-2000731635",
+    "date": "2026-03-10",
+    "rating": "4/5",
+    "score": 86,
+    "scoreSource": "rating",
+    "excerpt": "The MacBook Neo isn't trying to be anything but what it is—a solid MacBook experience for $600.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 88
+    },
+    "scoreReason": "Strong value and design praise, but notable limits in performance, multitasking, ports, and battery.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/reviews/2026/apple-macbook-neo/",
+    "date": "2026-08-11",
+    "rating": "4.5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The price is slightly higher than at launch, but the MacBook Neo still represents a solid bargain, delivering all the Mac you might want in a low price point.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Highly recommended bargain with minor compromises, but limited RAM and missing features reduce long-term appeal.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "the-independent",
+    "critic": "David Phelan",
+    "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/laptops-tablets/apple-macbook-neo-review-b2936604.html",
+    "date": "2026-04-02",
+    "rating": "4.5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "Not only does it look tremendous, but Apple has engineered it with components and materials that outdo every other laptop in its price category.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 96,
+      "gemini": 98
+    },
+    "scoreReason": "Strong praise and value appeal, with only minor compromises like no backlit keyboard and MagSafe.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "cnn",
+    "critic": "Henry T. Casey",
+    "url": "https://www.cnn.com/cnn-underscored/reviews/apple-macbook-neo",
+    "date": "2026-03-10",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "But for everyone who is looking for a great 13-inch laptop that doesn’t make you think as hard about your budget or financing options, the MacBook Neo is the one for you.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Enthusiastic praise for value, design, battery, display and speakers, with only minor limitations noted.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "hardwarezone",
+    "critic": "Kenny Yeo",
+    "url": "https://www.hardwarezone.com.sg/pc/laptops/apple-macbook-neo-review-singapore-specs-buy",
+    "date": "2026-03-22",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "Ultimately, we should judge the Neo on the here and now, and in that respect, it is a remarkable laptop.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Excellent value and premium feel, with strong praise despite memory, ports, and longevity concerns.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "daily-mail",
+    "critic": "Shivali Best",
+    "url": "https://www.dailymail.com/sciencetech/article-15636595/MacBook-Neo-review-apple-budget-laptop_.html",
+    "date": "2026-03-15",
+    "rating": null,
+    "score": 92,
+    "scoreSource": "text",
+    "excerpt": "The MacBook Neo is hands-down the best 'budget' laptop on the market.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 95
+    },
+    "scoreReason": "Strong praise for value, design, battery and everyday performance, with minor caveats about Touch ID and heavy tasks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/apple-macbook-neo-review/",
+    "date": "2026-04-06",
+    "rating": null,
+    "score": 89,
+    "scoreSource": "text",
+    "excerpt": "Its excellent balance of price and computing power makes it a great option for students and other light users.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 90
+    },
+    "scoreReason": "Strong praise for value, smooth everyday performance, and target users, with clear limits for demanding workloads.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "mashable",
+    "critic": "Timothy Beck Werth",
+    "url": "https://sea.mashable.com/macbook-neo-a18-pro-8gb-ram-256gb-ssd/42545/macbook-neo-review-i-think-apples-going-to-sell-millions-of-these",
+    "date": "2026-08-01",
+    "rating": null,
+    "score": 93,
+    "scoreSource": "text",
+    "excerpt": "My verdict: The MacBook Neo is 100 percent worth it for budget shoppers, even after the recent price increase.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 94
+    },
+    "scoreReason": "Strongly recommends it as best under $1,000 despite clear limits for demanding professional workloads.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "macbook-neo",
+    "outletId": "mobile-syrup",
+    "critic": "Jonathan Lamont",
+    "url": "https://mobilesyrup.com/2026/03/10/apple-macbook-neo-canadian-review/",
+    "date": "2026-03-10",
+    "rating": null,
+    "score": 78,
+    "scoreSource": "text",
+    "excerpt": "Despite the compromises I outlined, the MacBook Neo remains an excellent option for many people out there.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Strong value and Mac experience, but notable compromises in RAM, Touch ID, keyboard, and pro performance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "acer-predator-atlas-8",
+    "outletId": "pcmag",
+    "critic": "Zackery Cuevas",
+    "url": "https://www.pcmag.com/reviews/acer-predator-atlas-8",
+    "date": "2026-12-30",
+    "rating": "3.5/5",
+    "score": 78,
+    "scoreSource": "rating",
+    "excerpt": "Intel's Arc G3 Extreme chip propels the Acer Predator Atlas 8 past its Ryzen rivals, but steep pricing and skimpy storage make this Windows 11-based gaming handheld a luxury buy.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 78
+    },
+    "scoreReason": "Fast gaming performance, but very high price and limited storage make it a niche luxury buy.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oppo-find-x10-pro-max",
+    "outletId": "petapixel",
+    "critic": "Ted Kritsonis",
+    "url": "https://petapixel.com/2026/10/26/oppo-find-x10-pro-max-review-the-incredible-triple-200mp-cameras-are-only-half-the-story/",
+    "date": "2026-10-26",
+    "rating": "9/10",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "Not only is the camera fantastic, but the device is also a great smartphone.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 97,
+      "gemini": 95
+    },
+    "scoreReason": "Strong recommendation with standout camera, battery, and performance, despite some software and accessory limitations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "motorola-razr-ultra-2026",
+    "outletId": "digital-trends",
+    "critic": "Nadeem Sarwar",
+    "url": "https://www.digitaltrends.com/phones/motorola-razr-ultra-2026-review/",
+    "date": "2026-12-31",
+    "rating": "8/10",
+    "score": 75,
+    "scoreSource": "rating",
+    "excerpt": "For the rest, snag this beauty at a discount.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 71
+    },
+    "scoreReason": "Strong cover screen and battery, but high price, short support, and several notable compromises temper recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "momentum-true-wireless-5",
+    "outletId": "wired",
+    "critic": "Chris Haslam",
+    "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+    "date": "2026-12-31",
+    "rating": "7/10",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "The sound quality is excellent, the ANC is good enough, and being able to replace the batteries is a superb step towards a more sustainable industry.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 75,
+      "gemini": 78
+    },
+    "scoreReason": "Excellent sound and useful features, but major fit problems and only decent ANC limit recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11",
+    "outletId": "pcmag",
+    "critic": "Iyaz Akhtar",
+    "url": "https://uk.pcmag.com/tablets/160705/samsung-galaxy-tab-s11",
+    "date": "2025-10-13",
+    "rating": "4/5",
+    "score": 82,
+    "scoreSource": "rating",
+    "excerpt": "The Samsung Galaxy Tab S11 combines high-quality hardware and a bright screen with swift performance, useful AI tools, and advanced multitasking capabilities, making it an excellent Android tablet for both productivity and entertainment.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 84,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for display, speed, software, and value, with some drawbacks and a clear preference for the Ultra.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11",
+    "outletId": "techradar",
+    "critic": "Lewis Maddison",
+    "url": "https://www.techradar.com/tablets/samsung-galaxy-tab-s11-review",
+    "date": "2026-07-21",
+    "rating": "3.5/5",
+    "score": 76,
+    "scoreSource": "rating",
+    "excerpt": "On balance it’s a little hard to recommend over the iPad Air given it it's slightly dearer, but if you want an Apple-inspired design while remaining in the Android realm, the S11 is far from a terrible choice.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 74
+    },
+    "scoreReason": "Premium build and strong performance, but overpriced with a disappointing display and touchscreen.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11",
+    "outletId": "cnet",
+    "critic": "David Carnoy",
+    "url": "https://www.cnet.com/tech/computing/samsung-galaxy-tab-s11-review-expensive-but-the-ideal-android-tablet-for-me/",
+    "date": "2025-10-25",
+    "rating": "8.4/10",
+    "score": 88,
+    "scoreSource": "rating",
+    "excerpt": "You can certainly quibble with Samsung's choice of processor and argue that tablets like the OnePlus Pad 3 are a better overall value when you compare list prices, but the Tab S11 is still the Android tablet to beat.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 88
+    },
+    "scoreReason": "Strongly recommended as the best Android tablet, with only moderate value and accessory complaints.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-pad-3",
+    "outletId": "techradar",
+    "critic": "Peter Hoffmann",
+    "url": "https://global.techradar.com/da-dk/tablets/uanset-om-du-er-android-eller-ipad-bruger-bor-du-kigge-naermere-pa-den-geniale-oneplus-pad-3",
+    "date": "2025-12-19",
+    "rating": "4.5/5",
+    "score": 97,
+    "scoreSource": "rating",
+    "excerpt": "På trods af enkelte udfordringer, så er OnePlus Pad 3 lige nu stadig en af de bedste Android-tablets på markedet.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 98,
+      "gemini": 95
+    },
+    "scoreReason": "Excellent tablet with standout performance and battery, only held back by Android app optimization and accessory costs.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-pad-3",
+    "outletId": "mashable",
+    "critic": "Omair Pall",
+    "url": "https://in.mashable.com/tech/99876/oneplus-pad-3-review-the-best-android-productivity-tablet-you-can-buy-in-india-right-now",
+    "date": "2025-09-16",
+    "rating": null,
+    "score": 86,
+    "scoreSource": "text",
+    "excerpt": "For Indian buyers who want a device that works for both productivity and entertainment, its hardware, battery life, display size, and pricing make it one of the most compelling options available right now.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 90
+    },
+    "scoreReason": "Strongly recommended for productivity and entertainment, with excellent hardware, battery life, and value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-pad-3",
+    "outletId": "cnet",
+    "critic": "David Carnoy",
+    "url": "https://www.cnet.com/tech/computing/oneplus-pad-3-tablet-is-powerful-and-elegant-but-its-higher-price-has-me-thinking-twice/",
+    "date": "2025-06-26",
+    "rating": "8.2/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "While I wish its price were closer to that of the earlier Pad 2, the $700 OnePlus Pad 3 is a markedly premium Android tablet that costs significantly less than Samsung's high-end Galaxy Tab S10 Plus.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 85,
+      "gemini": 82
+    },
+    "scoreReason": "Excellent performance and battery with good value, but premium price and weak accessories limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "oneplus-pad-3",
+    "outletId": "digital-trends",
+    "critic": "Nadeem Sarwar",
+    "url": "https://www.digitaltrends.com/tablets/oneplus-pad-3-review/",
+    "date": "2025-09-03",
+    "rating": "8/10",
+    "score": 84,
+    "scoreSource": "rating",
+    "excerpt": "OnePlus Pad 3 can't quite redeem Android for tablets, but if you're okay with the OS pitfalls, it's the best large-screen slate out there for the price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent hardware and value, with software limitations as the main drawback.",
+    "scoredFromFullText": true
   }
 ]

@@ -11823,5 +11823,161 @@
     },
     "autoAdded": "2026-12-30",
     "backfilled": "2026-12-30"
+  },
+  {
+    "id": "samsung-galaxy-tab-s11",
+    "slug": "samsung-galaxy-tab-s11",
+    "name": "Samsung Galaxy Tab S11",
+    "brand": "Samsung",
+    "category": "tablet",
+    "releaseDate": "2025-09-04",
+    "launchPrice": 799.99,
+    "officialUrl": "https://www.samsung.com/us/tablets/galaxy-tab-s11/",
+    "criticsTake": "Reviewers describe the Galaxy Tab S11 as a high-end Android tablet with a bright OLED display, fast performance, strong multitasking tools and an included S Pen. They also note that it is expensive, and one review says the larger Tab S11 Ultra works better if you want a laptop replacement.",
+    "loved": [
+      "Bright 11-inch AMOLED 120Hz display",
+      "Fast performance",
+      "S Pen included",
+      "Strong multitasking and AI features"
+    ],
+    "gripes": [
+      "Expensive",
+      "Bass is thin",
+      "Cameras are only passable",
+      "Wireless DeX monitor connection issues in one review"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "11-inch Dynamic AMOLED 2X"
+      },
+      {
+        "label": "Resolution",
+        "value": "2,560 x 1,600"
+      },
+      {
+        "label": "Refresh rate",
+        "value": "Up to 120Hz"
+      },
+      {
+        "label": "Processor",
+        "value": "MediaTek Dimensity 9400+"
+      },
+      {
+        "label": "RAM",
+        "value": "12GB"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB, with microSD support up to 2TB"
+      },
+      {
+        "label": "Battery",
+        "value": "8,400mAh, 45W charging"
+      },
+      {
+        "label": "Durability",
+        "value": "IP68 dust and water resistance"
+      },
+      {
+        "label": "Operating system",
+        "value": "Android 16 with One UI 8"
+      },
+      {
+        "label": "Price",
+        "value": "From $799.99"
+      }
+    ],
+    "art": {
+      "kind": "tablet",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-31",
+    "backfilled": "2026-12-31",
+    "image": {
+      "src": "/images/products/samsung-galaxy-tab-s11/main-a3b2fa8b28.webp",
+      "thumb": "/images/products/samsung-galaxy-tab-s11/thumb-a3b2fa8b28.webp",
+      "alt": "Samsung Galaxy Tab S11, official Samsung photo",
+      "credit": "Samsung",
+      "sourceUrl": "https://www.samsung.com/us/tablets/galaxy-tab-s11/"
+    }
+  },
+  {
+    "id": "oneplus-pad-3",
+    "slug": "oneplus-pad-3",
+    "name": "OnePlus Pad 3",
+    "brand": "OnePlus",
+    "category": "tablet",
+    "releaseDate": "2025-07-08",
+    "launchPrice": 699.99,
+    "officialUrl": "https://www.oneplus.com/us/pad-3",
+    "criticsTake": "Reviewers see the OnePlus Pad 3 as a strong premium Android tablet with fast performance, a large sharp display, good battery life, and useful multitasking features. The main reservations are Android's tablet app optimization, the higher starting price than before, and some weaker extras like the keyboard and cameras.",
+    "loved": [
+      "Fast Snapdragon 8 Elite performance",
+      "Large 13.2-inch 3.4K 144Hz display",
+      "Good battery life with 80W charging",
+      "Useful multitasking in OxygenOS 15"
+    ],
+    "gripes": [
+      "Android tablet app optimization still lags",
+      "Higher price than Pad 2",
+      "Keyboard accessory could be better",
+      "No cellular version",
+      "No IP rating"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "13.2-inch LCD, 3.4K 2400 x 3392, 144Hz, 7:5 aspect ratio"
+      },
+      {
+        "label": "Processor",
+        "value": "Snapdragon 8 Elite"
+      },
+      {
+        "label": "Memory",
+        "value": "12GB or 16GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB or 512GB UFS 4.0"
+      },
+      {
+        "label": "Battery",
+        "value": "12,140mAh"
+      },
+      {
+        "label": "Charging",
+        "value": "80W wired charging"
+      },
+      {
+        "label": "Operating system",
+        "value": "Android 15 with OxygenOS 15"
+      },
+      {
+        "label": "Cameras",
+        "value": "13MP rear, 8MP front"
+      },
+      {
+        "label": "Price",
+        "value": "From $699.99"
+      }
+    ],
+    "art": {
+      "kind": "tablet",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2026-12-31",
+    "backfilled": "2026-12-31"
   }
 ]
