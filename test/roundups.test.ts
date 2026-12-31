@@ -5,7 +5,7 @@ import { fitTitle, titleCandidates } from '@/lib/seo';
 import { MAX_TITLE_LENGTH, TITLE_SUFFIX } from '@/config/seo';
 import type { Category } from '@/lib/data-types';
 import { product } from './fixtures';
-import roundupSlugs from '@/config/roundup-slugs.json';
+import roundupSlugs from '../data/roundup-slugs.json';
 
 let n = 0;
 function p(over: { brand?: string; category?: Category; launchPrice?: number | null }): ScoredProduct {

@@ -1,0 +1,33 @@
+{
+  "note": "Roundup pages under /best/ that have been published. A listed slug keeps its page even when the product counts shift, so a URL Google has indexed never turns into a 404. scripts/keep-roundups.js adds every page the build publishes, so the daily refresh keeps this up to date; never remove a slug.",
+  "slugs": [
+    "apple",
+    "samsung",
+    "google",
+    "motorola",
+    "asus",
+    "garmin",
+    "under-200",
+    "under-300",
+    "under-500",
+    "under-1000",
+    "phones-under-500",
+    "phones-under-800",
+    "phones-under-1000",
+    "headphones-under-200",
+    "headphones-under-300",
+    "watches-under-500",
+    "wearables-under-500",
+    "wearables-under-800",
+    "tablets-under-1000",
+    "cameras-under-800",
+    "earbuds-under-200",
+    "foldables-under-1500",
+    "nothing",
+    "oneplus",
+    "phones-under-1500",
+    "sony",
+    "tablets-under-800",
+    "wearables-under-200"
+  ]
+}

@@ -75,3 +75,5 @@ node scripts/check-review-loss.js
 photo_studio
 write_comparisons
 npm run build
+# Protect every list page this build published, so it never turns into a 404 later.
+node scripts/keep-roundups.js
