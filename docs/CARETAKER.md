@@ -35,7 +35,7 @@ phone` step: a new product's name or text is too wide for a 320px phone. The ref
   issue, PR or commit. On Mondays after 07:27 UTC, check the latest run of `search-console.yml`
   in the private repo `thomaspryor/tech-scorecard-search` (`gh api repos/thomaspryor/tech-scorecard-search/actions/runs`).
   A failed or missing Monday run is worth one plain line to the owner with the cause from its log (usually lost Google
-  access, which docs/SEARCH-CONSOLE.md explains); say it once, not every day. If you can read the private report, compare its totals with the week before: a drop of more than
+  access, which docs/SEARCH-CONSOLE.md explains); say it once, not every day. Read the latest report (docs/SEARCH-CONSOLE.md says how) and compare its totals with the week before: a drop of more than
   half in impressions, or pages vanishing, is worth one line in your report (check for a noindex, canonical or sitemap
   regression first). Report trends in words, without pasting the numbers anywhere public.
 
