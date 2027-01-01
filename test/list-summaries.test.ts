@@ -14,6 +14,9 @@ describe('write-list-summaries.js', () => {
     expect(problems({ summary: 'word '.repeat(90) })).toHaveLength(1);
     expect(problems({ summary: 'A truly good phone.' })).toHaveLength(1);
     expect(problems({ summary: 'A good phone, rated 9/10.' })).toHaveLength(1);
+    for (const bad of ['the launched at $499 price', 'the Ear at ($99 at launch)', 'the 10a from $499'])
+      expect(problems({ summary: `Get ${bad}.` })).toHaveLength(1);
+    expect(problems({ summary: 'Get the 9 Pro ($1,099.99 at launch).' })).toEqual([]);
     expect(problems({ summary: 'Get the Ear (3a) for its noise canceling.' })).toEqual([]);
   });
 
