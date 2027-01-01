@@ -1,8 +1,8 @@
 {
   "apple": {
-    "hash": "94d7dcb5b9c61089",
+    "hash": "4b4cadf6c7699bb4",
     "written": "2027-01-01",
-    "summary": "For phones, get the iPhone 17 ($799 at launch). Critics like its 120Hz always-on display, long battery life, and 256GB base storage, though zoom is limited by no telephoto lens. For headphones, AirPods Pro 3 ($249 at launch) stand out for noise cancellation and a more secure foam-tipped fit. For tablets, the iPad Pro (M5) ($999 at launch) has a Tandem OLED display and better windowing, but accessories cost extra.",
+    "summary": "For phones, get the iPhone 17 ($799 at launch) for its 120Hz always-on display and long battery life. For laptops, the MacBook Air (M5, 2026) ($1,099 at launch) stands out for strong speed, long battery life, and 512GB base storage, though the display stays 60Hz. For headphones, iPhone owners should get AirPods Pro 3 ($249 at launch) for standout noise cancellation and a secure foam-tipped fit.",
     "products": [
       "airpods-pro-3",
       "iphone-17",
@@ -94,9 +94,9 @@
     ]
   },
   "headphones-under-200": {
-    "hash": "126338c8099b3916",
+    "hash": "3dcad5f1c770e934",
     "written": "2027-01-01",
-    "summary": "Most people should get Apple AirPods 5 ($129 at launch), which critics like for better sound and stronger active noise cancellation. If you want longer battery life, Nothing Headphone (a) ($199 at launch) stands out, though its noise cancelling is only average. PlayStation Pulse Wireless Headset ($99.99 at launch) suits PS5 players with strong 3D audio and Bluetooth, but its mic gets mixed feedback.",
+    "summary": "Most people should get Nothing Headphone (a) ($199 at launch) for very long battery life and easy physical controls, though ANC is average. iPhone owners should get Apple AirPods 5 ($129 at launch) for improved sound and stronger ANC, but the fit is hit-or-miss. PlayStation players should pick PlayStation Pulse Wireless Headset ($99.99 at launch) for strong PS5 3D audio and comfort, though the mic gets mixed feedback.",
     "products": [
       "airpods-5",
       "nothing-headphone-a",
@@ -106,9 +106,9 @@
     ]
   },
   "headphones-under-300": {
-    "hash": "11352a17f5053a1e",
+    "hash": "f24f201fd811cfc8",
     "written": "2027-01-01",
-    "summary": "Most people should get Apple AirPods Pro 3 ($249 at launch), which critics praise for class-leading noise cancellation and a secure foam-tipped fit. Pick Bose QuietComfort Ultra Earbuds (2nd Gen) ($299 at launch) if you want even stronger noise cancellation and clearer calls, but battery life is six hours. Spend less on Apple AirPods 5 ($129 at launch) for better sound and stronger ANC than before, if the open fit suits your ears.",
+    "summary": "iPhone owners should get Apple AirPods Pro 3 ($249 at launch), which critics praise for class-leading noise cancellation and a secure foam-tipped fit. Bose QuietComfort Ultra Earbuds (2nd Gen) ($299 at launch) suit anyone who wants the strongest noise cancellation and clearer calls, but battery life is only six hours. If you want to spend less, Nothing Headphone (a) ($199 at launch) brings very long battery life and handy physical controls, though noise canceling is average.",
     "products": [
       "airpods-pro-3",
       "bose-qc-ultra-earbuds-2",
@@ -213,9 +213,9 @@
     ]
   },
   "samsung": {
-    "hash": "abe061dcde685f5e",
+    "hash": "50b6232c30f7f1d9",
     "written": "2027-01-01",
-    "summary": "For phones, Samsung Galaxy S26 Ultra ($1,299.99 at launch) stands out for its Privacy Display, though critics say the camera changes are small. For laptops, Samsung Galaxy Book6 Pro ($1,599.99 at launch) gets praise for its bright 120Hz AMOLED screen and long battery life. For headphones, Samsung Galaxy Buds4 Pro ($249 at launch) have detailed sound and strong noise cancellation, but battery life is about 6 hours with ANC.",
+    "summary": "For phones on Android, get the Samsung Galaxy S26 Ultra ($1,299.99 at launch) for the Privacy Display and very fast charging. For laptops, the Samsung Galaxy Book6 Pro ($1,599.99 at launch) stands out for its bright 120Hz AMOLED screen and long battery life. For foldables, the Samsung Galaxy Z Fold 8 ($1,899.99 at launch) is easy to use closed, but critics miss a telephoto camera.",
     "products": [
       "galaxy-s26-ultra",
       "galaxy-book6-pro",
@@ -268,9 +268,9 @@
     ]
   },
   "under-1000": {
-    "hash": "36c2cee7a812f515",
+    "hash": "fd7c98a10c78a0ef",
     "written": "2027-01-01",
-    "summary": "For phones, iPhone 17 ($799 at launch) stands out for its 120Hz always-on display and long battery life. For laptops, MacBook Neo ($599 at launch) gets praise for its bright display and excellent keyboard, but 8GB of memory is a limit. For cameras, DJI Osmo Action 6 ($436 at launch) impressed critics with clean low-light video and flexible framing from its square sensor.",
+    "summary": "For phones, get the iPhone 17 ($799 at launch) for the smooth always-on screen and long battery life; critics note heat under heavy load. For headphones, iPhone owners should get Apple AirPods Pro 3 ($249 at launch) for class-leading noise cancellation and a secure foam-tipped fit. For laptops, the MacBook Neo ($599 at launch) stands out for its bright display and solid keyboard, though 8GB of memory is limiting.",
     "products": [
       "airpods-pro-3",
       "sony-wh-1000xm6",
@@ -283,9 +283,9 @@
     ]
   },
   "under-200": {
-    "hash": "e165f8747515e615",
+    "hash": "6b15bc9aef080cc5",
     "written": "2027-01-01",
-    "summary": "For earbuds, EarFun Air Pro 4+ ($99.99 at launch) stands out for detailed sound and long battery life. For headphones, Apple AirPods 5 ($129 at launch) bring improved sound and stronger ANC, though the fit is hit-or-miss. For wearables, Google Fitbit Air ($99.99 at launch) gets praise for comfortable all-day wear and solid sleep tracking, but the app is messy.",
+    "summary": "For earbuds, EarFun Air Pro 4+ ($99.99 at launch) is a safe pick critics like for detailed sound and long battery life. For headphones, iPhone owners should get Apple AirPods 5 ($129 at launch) for better sound and stronger ANC, if the fit suits them. For wearables, on Android, Google Pixel Tag ($29.99 at launch) stands out for easy Fast Pair setup and tight Find Hub integration.",
     "products": [
       "earfun-air-pro-4",
       "airpods-5",
@@ -298,9 +298,9 @@
     ]
   },
   "under-300": {
-    "hash": "26a83a916673b924",
+    "hash": "3fb889ff1b258e18",
     "written": "2027-01-01",
-    "summary": "For headphones, Apple AirPods Pro 3 ($249 at launch) stand out for class-leading noise cancellation and a more secure foam-tipped fit. For watches, Apple Watch SE 3 ($249 at launch) is the easy pick because critics like its always-on display and fast charging. For earbuds, EarFun Air Pro 4+ ($99.99 at launch) offers detailed sound and long battery life, though its noise canceling is average.",
+    "summary": "For iPhone owners, Apple AirPods Pro 3 ($249 at launch) stand out for noise cancellation and a more secure foam-tipped fit. For watches, iPhone owners should get Apple Watch SE 3 ($249 at launch) for its always-on display and fast charging. For budget earbuds, EarFun Air Pro 4+ ($99.99 at launch) offer detailed sound and long battery life, though noise canceling is average.",
     "products": [
       "airpods-pro-3",
       "bose-qc-ultra-earbuds-2",
@@ -313,9 +313,9 @@
     ]
   },
   "under-500": {
-    "hash": "9d8649e8d54ac7f8",
+    "hash": "8809d3204208e864",
     "written": "2027-01-01",
-    "summary": "For cameras, DJI Osmo Action 6 ($436 at launch) stands out for clean low-light video and flexible crops from its square sensor. For watches, Google Pixel Watch 4 ($349.99 at launch) gets the nod for its bright display and dual-frequency GPS, though Fitbit extras need Premium. For headphones, Apple AirPods Pro 3 ($249 at launch) win praise for noise cancellation and a secure foam-tipped fit, but several features need an iPhone.",
+    "summary": "For headphones, iPhone owners should get Apple AirPods Pro 3 ($249 at launch) for standout noise cancellation and a secure foam-tipped fit, though several features need an iPhone. For watches, on Android, get Google Pixel Watch 4 ($349.99 at launch) for its bright display and fast charging, though serious athletes may want more. For cameras, DJI Osmo Action 6 ($436 at launch) stands out to critics for clean low-light video and flexible framing, though its app trails GoPro.",
     "products": [
       "airpods-pro-3",
       "sony-wh-1000xm6",
@@ -328,9 +328,9 @@
     ]
   },
   "watches-under-500": {
-    "hash": "3175d0cab94c1e2d",
+    "hash": "206abf8668ec277a",
     "written": "2027-01-01",
-    "summary": "Most people should get the Google Pixel Watch 4 ($349.99 at launch) for its bright domed display and fast charging, though athletes may want more. If you want to spend less, the Apple Watch SE 3 ($249 at launch) adds an always-on display and fast charging, but battery life could be better. Pick the Suunto Race 2 ($499 at launch) for offline topo maps and long GPS battery life if training and navigation matter more than smartwatch features.",
+    "summary": "Most people should get the Apple Watch SE 3 ($249 at launch) if they use an iPhone, since critics like its always-on display and fast charging. On Android, the Google Pixel Watch 4 ($349.99 at launch) suits most people with its bright domed display and dual-frequency GPS, though some Fitbit features need Premium. Pick the Garmin Forerunner 70 ($249.99 at launch) for lower cost and training tools, plus praised GPS accuracy and long battery life.",
     "products": [
       "pixel-watch-4",
       "apple-watch-se-3",
@@ -355,9 +355,9 @@
     ]
   },
   "wearables-under-500": {
-    "hash": "3ac56b806e867fff",
+    "hash": "15d57df4439f6e9b",
     "written": "2027-01-01",
-    "summary": "Most people should get Oura Ring 5 ($399 at launch), which critics like for excellent sleep tracking and six to nine days of battery life. Pick Samsung Galaxy Watch 8 ($349.99 at launch) if you want a bright AMOLED screen and Wear OS 6, but expect daily charging. Spend less on Google Fitbit Air ($99.99 at launch) for comfortable all-day wear and solid sleep tracking, though the app is buggy.",
+    "summary": "Most people should get Oura Ring 5 ($399 at launch) for its comfortable fit, strong sleep tracking, and long battery life. On Android, Samsung Galaxy Watch 8 ($349.99 at launch) gives you a bright screen and solid health features, but needs daily charging. If you want to spend less, Google Fitbit Air ($99.99 at launch) offers good sleep tracking and weeklong battery life, though training features are weak.",
     "products": [
       "oura-ring-5",
       "samsung-galaxy-watch-8",
@@ -370,9 +370,9 @@
     ]
   },
   "wearables-under-800": {
-    "hash": "7c5afd1065a365ab",
+    "hash": "e5d85e2c0ed04c11",
     "written": "2027-01-01",
-    "summary": "Most people should get the Oura Ring 5 ($399 at launch), which critics like for comfort, strong sleep tracking, and long battery life. Pick the Samsung Galaxy Watch 8 ($349.99 at launch) if you want a bright AMOLED screen and Gemini, but expect daily charging. Spend less on the Google Fitbit Air ($99.99 at launch) for comfortable wear and a week of battery, though run tracking is weak.",
+    "summary": "Most people should get Oura Ring 5 ($399 at launch), which critics like for comfort, strong sleep tracking, and six to nine days of battery. On Android, Samsung Galaxy Watch 8 ($349.99 at launch) brings a bright AMOLED screen and solid health features, but needs daily charging. If you want to spend less, Google Fitbit Air ($99.99 at launch) is light with weeklong battery, though serious run tracking is weak.",
     "products": [
       "oura-ring-5",
       "viture-beast",
