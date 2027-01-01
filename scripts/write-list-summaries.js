@@ -19,7 +19,13 @@ const MIN_REVIEWS = 5;
 const TOP = 8;
 /** The prompt asks for 40 to 60; the model often runs over, and a little over is fine. */
 const MAX_WORDS = 85;
-const PROMPT_VERSION = 2;
+const PROMPT_VERSION = 3;
+/**
+ * Every price reads "($499 at launch)"; the model garbles looser wording ("the launched at $499 price", "at ($99 at launch)").
+ * @param {string} s
+ */
+const badPrice = (s) =>
+  s.match(/\bat \(\$/) ?? s.replace(/\(\$\d[\d,]*(\.\d\d)? at launch\)/g, '').match(/.{0,15}\$.{0,15}/);
 
 /** @typedef {import('./lib/checked-copy').Joined} Joined */
 /** @typedef {import('./lib/roundups').Roundup<Joined>} List */
@@ -45,7 +51,7 @@ Gripes: ${p.gripes.join('; ')}`,
   return `The list: best ${list.subject}. Its highest-rated products by critic score, best first:\n\n${products.join('\n\n')}`;
 }
 
-const RULES = `Use ONLY facts stated below, never outside knowledge. Say what critics said, as their view. Do not give scores, ratings, review counts, ranks or dates, and do not say which product is top rated, highest or best of all: the page shows that next to your text. Do not call a product the cheapest, lightest, newest or only one of anything, and never say a product lacks something unless the facts say so about that product. Write a product's name exactly as given (a "+" or a version number is part of it), though you may leave out the brand when it is clear. Copy prices exactly as given, always in the form "launched at $499" or "($499 at launch)", never "from $499". US spelling. Plain words, short sentences. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".`;
+const RULES = `Use ONLY facts stated below, never outside knowledge. Present the strengths and drawbacks as what critics found, but write the word "critics" once or twice at most. Do not give scores, ratings, review counts, ranks or dates, and do not say which product is top rated, highest or best of all: the page shows that next to your text. Do not call a product the cheapest, lightest, newest or only one of anything, and never say a product lacks something unless the facts say so about that product. Write a product's name exactly as given (a "+" or a version number is part of it), though you may leave out the brand when it is clear. Copy prices exactly as given, always right after the product's name in the form "($499 at launch)", and never mention a price anywhere else. US spelling. Plain words, short sentences. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".`;
 
 /** @param {any} c @returns {string[]} */
 function problems(c) {
@@ -53,8 +59,10 @@ function problems(c) {
   if (typeof s !== 'string' || !s.trim()) return ['summary is missing'];
   const words = s.trim().split(/\s+/).length;
   const voice = cardCopyProblem(s);
+  const price = badPrice(s);
   return [
     ...(words > MAX_WORDS ? [`summary is ${words} words; the limit is ${MAX_WORDS}`] : []),
+    ...(price ? [`price wording "${price[0]}"; write each price only as "($499 at launch)" right after the name`] : []),
     ...(voice ? [`${voice}: ${s.slice(0, 80)}`] : []),
   ];
 }
@@ -78,7 +86,8 @@ function job(list) {
       fix,
     ) => `You write the short summary at the top of a page that ranks the best ${list.subject} by critic score, for a shopper deciding which one to buy. ${ask} Be specific: name a real strength, and a real drawback where it matters to the choice.
 ${RULES}${fix}
-Return JSON: {"summary": "2-3 short sentences, 40 to 60 words in all. Start with the recommendation, not with the list. Write like a knowledgeable friend talking, in complete, natural sentences; do not stack up clauses."}
+Return JSON: {"summary": "Three sentences of at most 20 words each, one product per sentence, 60 words at most in all. Start with the recommendation, not with the list. Write like a knowledgeable friend talking, in complete, natural sentences; do not stack up clauses."}
+The tone to match (made-up products): "Most people should get the Aero 5 ($499 at launch), which critics like for its bright screen and two-day battery. If you want to spend less, the Aero 5 Lite ($299 at launch) keeps the battery life but has a weaker camera. Pick the Zoom X ($799 at launch) for its long zoom."
 
 ${facts}`,
     checkPrompt: (
@@ -87,7 +96,7 @@ ${facts}`,
 Return JSON: {"ok": true or false, "problems": ["each unsupported or wrong claim, quoted, with why"]}
 
 COPY:
-${JSON.stringify(c, null, 2)}
+${c.summary}
 
 FACTS:
 ${facts}`,
