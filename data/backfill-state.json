@@ -1,14 +1,14 @@
 {
   "since": "2026-11-10",
-  "lastRun": "2026-12-31",
+  "lastRun": "2027-01-01",
   "categories": {
     "tablet": {
-      "misses": 0,
+      "misses": 1,
       "pausedUntil": null
     },
     "console": {
-      "misses": 2,
-      "pausedUntil": null
+      "misses": 0,
+      "pausedUntil": "2027-01-15"
     },
     "foldable": {
       "misses": 0,
@@ -35,7 +35,7 @@
       "pausedUntil": null
     },
     "e-reader": {
-      "misses": 2,
+      "misses": 0,
       "pausedUntil": null
     },
     "handheld": {
@@ -62,11 +62,13 @@
     "hasselblad-x2d-ii-100c": "2026-12-12",
     "motorola-razr-2026": "2026-12-12",
     "google-intelligent-eyewear": "2026-12-15",
-    "sony-a7r-vi": "2026-12-29",
+    "sony-a7r-vi": "2027-01-01",
     "panasonic-lumix-l10": "2026-12-29",
     "sony-a7-v": "2026-12-30",
     "amazon-kindle-paperwhite-2026": "2026-12-31",
     "amazon-kindle-paperwhite-signature-edition-2026": "2026-12-31",
-    "sony-rx1r-iii": "2026-12-31"
+    "sony-rx1r-iii": "2026-12-31",
+    "amazon-alexa-tablet-12-pro": "2027-01-01",
+    "oneplus-pad-3": "2027-01-01"
   }
 }

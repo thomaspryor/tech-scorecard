@@ -10554,7 +10554,14 @@
       ]
     },
     "autoAdded": "2026-12-25",
-    "backfilled": "2026-12-25"
+    "backfilled": "2026-12-25",
+    "image": {
+      "src": "/images/products/sony-a7r-vi/main-bb2cd0840c.webp",
+      "thumb": "/images/products/sony-a7r-vi/thumb-bb2cd0840c.webp",
+      "alt": "Sony a7R VI, official Sony photo",
+      "credit": "Sony",
+      "sourceUrl": "https://www.sony.eu/presscentre/sony-accelerates-high-resolution-photography-with-the-alpha-7r-vi"
+    }
   },
   {
     "id": "panasonic-lumix-l10",
@@ -11978,6 +11985,85 @@
       ]
     },
     "autoAdded": "2026-12-31",
-    "backfilled": "2026-12-31"
+    "backfilled": "2026-12-31",
+    "image": {
+      "src": "/images/products/oneplus-pad-3/main-f01d9b26bd.webp",
+      "thumb": "/images/products/oneplus-pad-3/thumb-f01d9b26bd.webp",
+      "alt": "OnePlus Pad 3, official OnePlus photo",
+      "credit": "OnePlus",
+      "sourceUrl": "https://www.oneplus.com/uk/oneplus-pad-3"
+    }
+  },
+  {
+    "id": "remarkable-paper-pro-move",
+    "slug": "remarkable-paper-pro-move",
+    "name": "Remarkable Paper Pro Move",
+    "brand": "Remarkable",
+    "category": "e-reader",
+    "releaseDate": "2025-09-03",
+    "launchPrice": 449,
+    "officialUrl": "https://remarkable.com/products/remarkable-paper/pro-move",
+    "criticsTake": "Reviewers agree the Paper Pro Move makes reMarkable's color E Ink note-taking experience much more portable. It is seen as a strong fit for quick notes, lists, and writing on the go, while the smaller screen is less suited to lengthy notes, PDFs, and typed documents.",
+    "loved": [
+      "Color E Ink screen",
+      "Slim, super portable design",
+      "Good for to-do lists and quick notes",
+      "Soft front light for dim settings"
+    ],
+    "gripes": [
+      "Not ideal for lengthy notes",
+      "Less convenient for PDFs",
+      "Less convenient for typed materials",
+      "No typing attachment"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "7.3-inch e-paper display"
+      },
+      {
+        "label": "Screen type",
+        "value": "Color E Ink screen"
+      },
+      {
+        "label": "Front light",
+        "value": "Gentle or soft front light"
+      },
+      {
+        "label": "Battery life",
+        "value": "Two-week battery life claim"
+      },
+      {
+        "label": "Weight",
+        "value": "8 ounces"
+      },
+      {
+        "label": "Dimensions",
+        "value": "4 inches by a little over 7 inches"
+      },
+      {
+        "label": "Pixel density",
+        "value": "264 ppi"
+      },
+      {
+        "label": "Stylus",
+        "value": "Marker included, with optional Marker Plus that adds an eraser on the other end"
+      },
+      {
+        "label": "Price",
+        "value": "From $449"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2027-01-01",
+    "backfilled": "2027-01-01"
   }
 ]

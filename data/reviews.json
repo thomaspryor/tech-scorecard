@@ -48631,5 +48631,446 @@
     },
     "scoreReason": "Excellent hardware and value, with software limitations as the main drawback.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "playstation-pulse-wireless-headset",
+    "outletId": "soundguys",
+    "critic": "Tomarion Edmonson",
+    "url": "https://www.soundguys.com/product/playstation-pulse-3d-wireless-headset/",
+    "date": "2026-12-16",
+    "rating": "6.9/10",
+    "score": 52,
+    "scoreSource": "rating",
+    "excerpt": "The Sony Pulse 3D Wireless Headset is a straightforward gaming headset for the company's next generation console.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 52,
+      "gemini": 52
+    },
+    "scoreReason": "Works acceptably on PS5, but comfort, isolation, microphone, and limited platform performance draw major reservations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11",
+    "outletId": "tech-advisor",
+    "critic": "Jon Mundy",
+    "url": "https://www.techadvisor.com/article/2928473/samsung-galaxy-tab-s11-review.html",
+    "date": "2025-10-03",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "It's the most complete 11-inch Android tablet out there, and the closest equivalent to the 11-inch iPad Pro you're likely to find.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent tablet with premium strengths, but limited upgrades and high price temper the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11",
+    "outletId": "phonearena",
+    "critic": "Peter Kostadinov",
+    "url": "https://www.phonearena.com/reviews/samsung-galaxy-tab-s11-review_id7723",
+    "date": "2025-10-16",
+    "rating": "7.1/10",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "Viewed in a vacuum, the Galaxy Tab S11 is an excellent tablet.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Reviewer calls it an excellent tablet, suggesting strong praise with limited visible reservations.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "samsung-galaxy-tab-s11",
+    "outletId": "itpro",
+    "critic": "Stuart Andrews",
+    "url": "https://www.itpro.com/hardware/tablets/the-excellent-samsung-galaxy-tab-s11-is-slightly-overpriced",
+    "date": "2025-12-15",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "This is a great, relatively compact Android tablet, blessed with a fantastic screen and solid performance.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Excellent screen, portability, and features, but high price and stronger-value rivals limit enthusiasm.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "gizmodo",
+    "critic": "James Pero",
+    "url": "https://gizmodo.com/nothing-headphone-a-review-a-little-more-colorful-and-a-little-less-good-2000729128",
+    "date": "2026-03-05",
+    "rating": "3.5/5",
+    "score": 79,
+    "scoreSource": "rating",
+    "excerpt": "The Headphone A are a solid pair of over-ear wireless headphones with great battery life, but they don't sound as good as Nothing's Headphone 1.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 80
+    },
+    "scoreReason": "Good comfort, battery, and ANC, but weaker sound and only okay calls make it a qualified recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "expert-reviews",
+    "critic": "Andy White",
+    "url": "https://www.expertreviews.co.uk/technology/headphones-audio/nothing-headphone-a-review",
+    "date": "2026-03-27",
+    "rating": "5/5",
+    "score": 95,
+    "scoreSource": "rating",
+    "excerpt": "As an all-round mid-range package, they're capable and compelling, but still not quite as comfortable as I'd like.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 94
+    },
+    "scoreReason": "Strong praise on sound, ANC, controls and value, with comfort as the main notable drawback.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "phonearena",
+    "critic": "Preslav Kateliev",
+    "url": "https://www.phonearena.com/reviews/nothing-headphone-a-review_id7917",
+    "date": "2026-04-16",
+    "rating": null,
+    "score": 76,
+    "scoreSource": "text",
+    "excerpt": "The Nothing Headphone (a) launch at $199 / £149 / €159 and they deliver a lot of quality for their price point.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 72,
+      "gemini": 80
+    },
+    "scoreReason": "Praised as strong quality for the price, suggesting a positive but not glowing verdict.",
+    "scoredFromFullText": false
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "t3",
+    "critic": "Max Freeman-Mills",
+    "url": "https://www.t3.com/tech/headphones/nothing-headphone-a-review",
+    "date": "2026-03-05",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "Overall, the Nothing Headphone (a) are comfortable, incredibly long-lasting, have really solid sound and active noise-cancelling (ANC), and keep the visual spirit of their older sibling.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong sound, ANC and battery life, but cheap materials and price overlap hurt the recommendation.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "notebookcheck",
+    "critic": "Daniel Schmidt",
+    "url": "https://www.notebookcheck.net/Rich-sound-for-a-small-price-Nothing-Headphone-a-review.1291606.0.html",
+    "date": "2026-05-08",
+    "rating": null,
+    "score": 84,
+    "scoreSource": "text",
+    "excerpt": "With the Nothing Headphones (a), Nothing has made a compelling entry into the more affordable over-ear category.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 85
+    },
+    "scoreReason": "Strong value headphones with great design, comfort, controls, sound, and battery life, but ANC and calls aren’t class-leading.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "nothing-headphone-a",
+    "outletId": "slashgear",
+    "critic": "Adam Doud",
+    "url": "https://www.slashgear.com/2145157/nothing-headphone-a-review-price-best-anc-midrange/",
+    "date": "2026-04-10",
+    "rating": null,
+    "score": 97,
+    "scoreSource": "text",
+    "excerpt": "They are as close to perfect a set of headphones as I've ever placed over my ears.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 98
+    },
+    "scoreReason": "Exceptional sound, ANC, controls, and value; only minor annoyances and switching quirks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wf-1000xm6",
+    "outletId": "recording-now",
+    "critic": "Odi Productions",
+    "url": "https://recordingnow.com/blog/sony-wf-1000xm6-review/",
+    "date": "2026-02-16",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "The Sony WF-1000XM6 is the strongest all-arounder available in the market today due to its elite noise cancelling performance, mic quality, and audiophile sound quality.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Calls it the top all-around earbuds, worth every penny despite premium price and minor comfort/value caveats.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wf-1000xm6",
+    "outletId": "mashable",
+    "critic": "Bethany Allard",
+    "url": "https://me.mashable.com/sony-wf-1000xm6/67080/review-sonys-wf-1000xm6-earbuds-are-so-good-that-i-can-excuse-their-price-point",
+    "date": "2026-02-12",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "However, if the priority is to experience the best possible noise cancellation and stellar audio quality, well, I don't hesitate to recommend these earbuds.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 92,
+      "gemini": 95
+    },
+    "scoreReason": "Outstanding sound, ANC, and comfort; only major drawback is the very high price.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wf-1000xm6",
+    "outletId": "pickr",
+    "critic": "Leigh :) Stark",
+    "url": "https://www.pickr.com.au/sound/2026/sony-wf-1000xm6-anc-earphones/",
+    "date": "2026-08-25",
+    "rating": "4/5",
+    "score": 77,
+    "scoreSource": "rating",
+    "excerpt": "Rather, it's a little behind the times, and just not worth the high price.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 71
+    },
+    "scoreReason": "Great sound, but comfort, controls, value, and weaker ANC versus rivals bring notable reservations.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "sony-wf-1000xm6",
+    "outletId": "ecoustics",
+    "critic": "Aaron Sigal",
+    "url": "https://www.ecoustics.com/reviews/sony-wf-1000xm6/",
+    "date": "2026-02-12",
+    "rating": null,
+    "score": 94,
+    "scoreSource": "text",
+    "excerpt": "The WF-1000XM6 earns an eCoustics Editors’ Choice award for 2026 because Sony nailed the delicate balance between sonic performance and real-world usability.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 93,
+      "gemini": 95
+    },
+    "scoreReason": "Highly recommended with Editors’ Choice; excellent sound, ANC, calls, and usability outweigh minor drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "insta360-luna-ultra",
+    "outletId": "hardwarezone",
+    "critic": "Aaron Yip",
+    "url": "https://www.hardwarezone.com.sg/lifestyle/video/insta360-luna-ultra-compact-gimbal-camera-review",
+    "date": "2026-12-24",
+    "rating": null,
+    "score": 82,
+    "scoreSource": "text",
+    "excerpt": "It’s pretty pricey but the Luna Ultra is one powerful and feature-packed compact gimbal camera.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 82
+    },
+    "scoreReason": "Strong praise for features and usefulness, with price and battery life as main drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "asus-rog-xbox-ally-x20",
+    "outletId": "hardwarezone",
+    "critic": "Aaron Yip",
+    "url": "https://www.hardwarezone.com.sg/entertainment/gaming/asus-rog-xbox-ally-x20-pc-gaming-handheld-review",
+    "date": "2027-01-01",
+    "rating": null,
+    "score": 87,
+    "scoreSource": "text",
+    "excerpt": "But if you’re willing to stretch your budget a little further and want your games to really pop, I’d go with the X20.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 88,
+      "gemini": 85
+    },
+    "scoreReason": "Strongly recommended overall, praised display and controls, but pricey and not worth upgrading from Ally X.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "google-pixel-tag",
+    "outletId": "can-buy-or-not",
+    "critic": "Vincent Chang",
+    "url": "https://www.canbuyornot.com/reviews/others/google-pixel-tag-review-price/",
+    "date": "2026-12-30",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "They are both similar enough in function, with the Pixel Tag having a slight edge.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong Android tracker with useful features, but some attachment and audibility drawbacks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pro-move",
+    "outletId": "toms-guide",
+    "critic": "Alex Wawro",
+    "url": "https://www.tomsguide.com/computing/tablets/remarkable-paper-pro-move-review-e-paper-in-your-pocket",
+    "date": "2025-09-03",
+    "rating": "4/5",
+    "score": 83,
+    "scoreSource": "rating",
+    "excerpt": "While I still think it's a bit too expensive and slow to be the perfect pocket-sized digital notebook, it's awfully close.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for writing feel and portability, with notable concerns about price and sluggish performance.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pro-move",
+    "outletId": "techradar",
+    "critic": "Philip Berne",
+    "url": "https://www.techradar.com/tablets/remarkable-paper-pro-move-review",
+    "date": "2025-09-03",
+    "rating": "5/5",
+    "score": 96,
+    "scoreSource": "rating",
+    "excerpt": "The reMarkable Paper Pro Move is the writing tablet of my dreams.",
+    "scoreBand": [
+      91,
+      100
+    ],
+    "modelScores": {
+      "openai": 95,
+      "gemini": 96
+    },
+    "scoreReason": "Strongly enthusiastic for its focused writing experience, with notable complaints about AI, subscriptions, and display brightness.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pro-move",
+    "outletId": "wired",
+    "critic": " Nena Farrell ",
+    "url": "https://www.wired.com/review/remarkable-paper-pro-move/",
+    "date": "2025-09-03",
+    "rating": "8/10",
+    "score": 87,
+    "scoreSource": "rating",
+    "excerpt": "The ReMarkable Paper Pro Move is my new favorite digital notebook.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 86,
+      "gemini": 88
+    },
+    "scoreReason": "Strong praise for portability and note-taking, with price and PDF limitations keeping it below top marks.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "remarkable-paper-pro-move",
+    "outletId": "forbes",
+    "critic": "Rebecca Isaacs",
+    "url": "https://www.forbes.com/sites/forbes-personal-shopper/article/remarkable-paper-pro-move/",
+    "date": "2026-08-04",
+    "rating": null,
+    "score": 77,
+    "scoreSource": "text",
+    "excerpt": "Despite some flaws, I genuinely cannot stress how much of a fan I am of this tablet because for the most part, it sticks the landing and is geared for busy professionals like myself.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 78,
+      "gemini": 75
+    },
+    "scoreReason": "Highly recommended for portability and writing feel, but notable template scaling and accessory issues temper enthusiasm.",
+    "scoredFromFullText": true
   }
 ]

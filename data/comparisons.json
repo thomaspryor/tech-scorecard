@@ -1,13 +1,13 @@
 {
   "airpods-pro-3-vs-sony-wf-1000xm6": {
-    "hash": "93149d748b626609",
-    "written": "2026-12-23",
-    "whichToGet": "Get the Apple AirPods Pro 3 overall. Critics rate it higher, 94 to 90, and 8 of 12 outlets that reviewed both scored Apple higher; PCMag praised its noise cancellation. Pick Sony WF-1000XM6 if you want detailed, well-balanced sound and a 10-band EQ, while Apple suits buyers who want heart rate sensing and praised ANC.",
+    "hash": "72452cde968725b6",
+    "written": "2027-01-01",
+    "whichToGet": "Get the Apple AirPods Pro 3 for most people. Critics favor them overall, 94 to 90, and 9 of 13 outlets that reviewed both scored Apple higher; PCMag praised their noise cancellation, while What Hi-Fi? loved Sony’s sound. Pick Apple for top ANC and heart rate sensing at $249, or Sony for detailed sound, a 10-band EQ, and wide codec support.",
     "differences": [
-      "Price: Apple $249; Sony $329.99",
       "Critic score: Apple 94/100; Sony 90/100",
-      "Battery per charge: both up to 8 hours",
-      "Battery with case: both about 24 hours"
+      "Price: Apple $249; Sony $329.99",
+      "Battery: both up to 8 hours per charge",
+      "Case battery: Apple up to 24 hours; Sony about 24 hours"
     ]
   },
   "apple-macbook-pro-14-inch-m6-vs-macbook-pro-with-proled-xdr-display": {
@@ -88,14 +88,14 @@
     ]
   },
   "asus-rog-xbox-ally-x20-vs-acer-predator-atlas-8": {
-    "hash": "40a3ac78bf400159",
-    "written": "2026-12-23",
-    "whichToGet": "They are about even overall, with the Acer slightly ahead on aggregate at 83 to 82 and more wins in head-to-head reviews. Pick the Asus if you want an OLED screen and comfort, as CNET praised both. Pick the Acer if you want strong gaming performance and better price-to-performance, a point PC Gamer highlighted.",
+    "hash": "c4e04523bbe842c5",
+    "written": "2027-01-01",
+    "whichToGet": "They are about even overall, with the Acer slightly ahead on aggregate and in more head-to-head reviews. Pick the Asus if you care most about an OLED screen, comfort, and strong handheld PC gaming. Pick the Acer if you want strong performance and value for this class, as PC Gamer and Tom's Guide both favored it.",
     "differences": [
-      "Critic scores: Asus 82/100, Acer 83/100",
-      "Head-to-head wins: Asus 2, Acer 5",
-      "Launch price: Asus $1299, Acer $1300",
-      "Storage and memory: both have 1TB SSD and 24GB LPDDR5X"
+      "Scores: Asus 82/100 vs Acer 83/100",
+      "Price: Asus $1299 vs Acer $1300",
+      "Release: Asus 2026-10-15 vs Acer 2026-11-04",
+      "Memory/storage: both have 24GB LPDDR5X and 1TB SSD"
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-airpods-pro-3": {
@@ -121,14 +121,14 @@
     ]
   },
   "bose-qc-ultra-earbuds-2-vs-sony-wf-1000xm6": {
-    "hash": "49df278f39fd36b5",
-    "written": "2026-12-08",
-    "whichToGet": "Critics rate these about the same overall, with Bose at 91 and Sony at 90. Get the Bose if top noise canceling matters most, a point praised by Wired and PCMag. Get the Sony if you want detailed, well-balanced sound, about 8 hours of battery life, and a 10-band EQ.",
+    "hash": "3a7ea982937929d7",
+    "written": "2027-01-01",
+    "whichToGet": "Critics rate them about the same overall, with Bose at 91 and Sony at 90. Get the Bose if top noise cancellation matters most, as Wired called it one of the best noise-canceling picks and many reviews say its ANC leads the field. Get the Sony if you want detailed, well-balanced sound and longer battery life, though fit can be fiddly for some reviewers.",
     "differences": [
       "Price: Bose $299; Sony $329.99",
       "Battery: Bose up to 6 hours; Sony up to 8 hours",
-      "Water resistance: both IPX4",
-      "Critic score: Bose 91/100; Sony 90/100"
+      "Weight: Bose 0.016 lb per bud; Sony weight not listed",
+      "Release date: Bose 2025-09-10; Sony 2026-02-12"
     ]
   },
   "dell-xps-14-2026-vs-macbook-air-m5": {
@@ -440,14 +440,14 @@
     ]
   },
   "insta360-luna-ultra-vs-insta360-x6": {
-    "hash": "ab518a51bd2d44fa",
-    "written": "2026-12-21",
-    "whichToGet": "Critics rate them about the same overall, with a slight edge to the Insta360 X6 on score, while more of the outlets that reviewed both scored the Luna Ultra higher. Get the Luna Ultra if you want a versatile gimbal camera with strong video quality, 8K capture, and a detachable display for remote framing and control, as PCMag and Tom's Guide praised. Get the X6 if you want top-tier consumer 360 image quality, improved low-light performance, and a smaller body, as TechRadar noted.",
+    "hash": "7c00aeab949f2aa4",
+    "written": "2027-01-01",
+    "whichToGet": "Critics rate these two about the same overall, though 6 of 10 outlets that reviewed both scored the Luna Ultra higher. Pick Luna Ultra if you want a versatile gimbal camera with strong video quality and a detachable display, as PCMag and Tom's Guide praised. Pick X6 if you want top consumer 360 image quality and improved low-light performance.",
     "differences": [
-      "Critic score: Luna Ultra 90/100; X6 91/100",
       "Price: Luna Ultra from $769.99; X6 from $699.99",
-      "8K video: Luna Ultra up to 8K/30fps; X6 up to 8K at 50 fps",
-      "Storage: both have 47GB internal storage, expandable via microSD"
+      "Release: Luna Ultra 2026-06-10; X6 2026-08-12",
+      "Max 8K video: Luna Ultra 30fps; X6 50fps",
+      "Storage: both 47GB internal, expandable via microSD"
     ]
   },
   "ipad-air-m4-vs-ipad-mini-8th-gen": {
@@ -715,14 +715,14 @@
     ]
   },
   "msi-claw-8-ex-ai-plus-vs-asus-rog-xbox-ally-x20": {
-    "hash": "ef91d3fb3c52d74d",
-    "written": "2026-12-14",
-    "whichToGet": "Get the Asus ROG Xbox Ally X20 for most people. Critics favor it overall, 82 vs 79, and all 7 outlets that reviewed both scored it higher; IGN liked its OLED screen and value. Pick the MSI Claw 8 EX AI+ if you want the fastest handheld performance and can justify the much higher price, as Tom's Guide said.",
+    "hash": "417a16be5ea11c2f",
+    "written": "2027-01-01",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20. Critics favor it overall, 82 vs 79, and all 7 outlets that reviewed both scored the Asus higher, including IGN and CNET. Pick the Asus for the OLED screen, comfort, and strong performance; pick the MSI if you want the fastest handheld performance and strong efficiency and can justify $1,799.",
     "differences": [
-      "Critic score: Asus 82/100, MSI 79/100",
-      "Price: Asus from $1299, MSI $1,799",
-      "Battery: MSI 80Wh; Asus battery praised by some reviews",
-      "Weight: MSI 785 g; Asus weight not listed here"
+      "Critic score: Asus 82/100; MSI 79/100",
+      "Price: Asus from $1299; MSI $1,799",
+      "Battery: MSI 80Wh; Asus battery size not listed",
+      "Weight: MSI 785 g; Asus weight not listed"
     ]
   },
   "nintendo-switch-2-vs-rog-xbox-ally": {
@@ -968,25 +968,25 @@
     ]
   },
   "sony-linkbuds-clip-vs-sony-wf-1000xm6": {
-    "hash": "bb6c1d130e66c101",
-    "written": "2026-12-05",
-    "whichToGet": "Get the Sony WF-1000XM6. Critics favor it by a wide margin overall, and CNET praised its performance across sound, noise canceling, and voice calling. Pick the LinkBuds Clip if you want an open-ear clip-on fit with light comfort and app customization, or the WF-1000XM6 if you want stronger all-round sound and noise canceling, though fit can be fiddly.",
+    "hash": "00861b83094dd98f",
+    "written": "2027-01-01",
+    "whichToGet": "Get the Sony WF-1000XM6. Critics favor it overall, 90 vs 71, and 7 of 9 outlets that reviewed both scored it higher; CNET praised its sound, noise canceling, and calling. Pick the LinkBuds Clip if you want a comfortable, light clip-on open-ear fit and app customization, though Engadget said sound and value are weaker.",
     "differences": [
       "Price: LinkBuds Clip $229.99; WF-1000XM6 $329.99",
-      "Battery: 9h/37h case vs 8h/24h case",
-      "Weight: 6.4 g per earbud vs no earbud weight stated",
-      "Critic score: 71/100 vs 90/100"
+      "Battery: LinkBuds Clip 9h, 37h case; WF-1000XM6 8h, about 24h case",
+      "Water resistance: both IPX4",
+      "Bluetooth: both 5.3 with multipoint"
     ]
   },
   "sony-wf-1000xm6-vs-galaxy-buds-4-pro": {
-    "hash": "e6df3a5cc283c9ce",
-    "written": "2026-12-21",
-    "whichToGet": "Get the Sony WF-1000XM6 overall. Critics rate it higher, 90 vs 86, and 9 of 13 outlets that reviewed both scored Sony higher; CNET and What Hi-Fi? were especially strong on its all-round performance. Pick the Samsung Galaxy Buds4 Pro if you want the lower $249 price and a comfortable fit with rich Galaxy-phone features.",
+    "hash": "946ec3321b863081",
+    "written": "2027-01-01",
+    "whichToGet": "Get the Sony WF-1000XM6 if you want the critics' overall pick. It has the higher average score, 90 vs 86, and won 11 of 15 head-to-head reviews. Pick the Samsung Galaxy Buds4 Pro if you want to spend less and you use a recent Galaxy phone, since Tom's Guide and Engadget both frame it as a strong Samsung-focused choice.",
     "differences": [
-      "Critic score: Sony 90/100, Samsung 86/100",
       "Price: Sony $329.99; Samsung $249",
       "Battery with ANC: Sony up to 8 hours; Samsung up to 6 hours",
-      "Total with case: Sony about 24 hours; Samsung 26 hours"
+      "Case battery: Sony about 24 hours; Samsung 26 hours",
+      "Critic score: Sony 90/100; Samsung 86/100"
     ]
   },
   "sony-wh-1000xm6-vs-bose-qc-ultra-headphones-2": {
@@ -1001,14 +1001,14 @@
     ]
   },
   "valve-steam-machine-vs-asus-rog-xbox-ally-x20": {
-    "hash": "7752dbd99f49f4f8",
-    "written": "2026-12-12",
-    "whichToGet": "Get the Asus ROG Xbox Ally X20 if you want the critics' pick overall. It scores higher, 82 to 63, and 6 of 7 shared-review outlets rated it above the Valve Steam Machine, with IGN and Wired among them. Choose the Steam Machine if you want a tiny, near-silent living-room PC with SteamOS on a TV; choose the X20 for its OLED screen, comfort, and strong handheld Windows gaming.",
+    "hash": "22cc86f15a7cfb54",
+    "written": "2027-01-01",
+    "whichToGet": "Get the Asus ROG Xbox Ally X20. Critics favor it overall, 82 vs 63, and 6 of 7 shared outlets scored it higher. Pick it for a handheld with strong performance, OLED, and comfort. Pick the Valve Steam Machine for a tiny, quiet living-room PC with SteamOS on a TV, though The Verge and Tom's Guide say its $1,049 price is hard to justify.",
     "differences": [
-      "Critic score: Asus 82/100 vs Valve 63/100",
-      "Price: Asus from $1299; Valve $1,049 (512GB), $1,349 (2TB)",
-      "Memory: Asus 24GB LPDDR5X vs Valve 16GB DDR5",
-      "Storage: Asus 1TB SSD vs Valve 512GB or 2TB"
+      "Critic score: 82/100 for Asus vs 63/100 for Valve",
+      "Price: From $1299 for Asus vs $1,049 for Valve",
+      "Memory: 24GB on Asus vs 16GB on Valve",
+      "Storage: 1TB on Asus vs 512GB or 2TB on Valve"
     ]
   },
   "zenbook-a14-x2-elite-vs-zenbook-a16-x2": {

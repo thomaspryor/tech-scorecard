@@ -735,6 +735,14 @@
     "model": "gemini-3-pro-image",
     "source": "c25793e2b6f1"
   },
+  "oneplus-pad-3": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2027-01-01",
+    "model": "gemini-3-pro-image",
+    "source": "52410487439d"
+  },
   "oneplus-pad-go-2": {
     "version": 1,
     "ok": true,
@@ -1038,6 +1046,14 @@
     "date": "2026-12-12",
     "model": "gemini-3-pro-image",
     "source": "e1e483951a40"
+  },
+  "sony-a7r-vi": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2027-01-01",
+    "model": "gemini-3-pro-image",
+    "source": "cdc87033cbd3"
   },
   "sony-bravia-9-ii": {
     "version": 1,
