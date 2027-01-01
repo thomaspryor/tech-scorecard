@@ -18,6 +18,10 @@ on:
       launch:
         description: 'Optional: a launch to look at by name, as Brand|Name|category (it still needs 6 verified reviews)'
         default: ''
+      copy_only:
+        description: 'Only rewrite the comparison and list copy that is out of date; no search for reviews or launches'
+        type: boolean
+        default: false
 
 concurrency:
   group: weekly-refresh
@@ -63,8 +67,13 @@ jobs:
           BRIGHTDATA_ZONE: ${{ secrets.BRIGHTDATA_ZONE }}
           # Passed through the environment, never pasted into the script.
           LAUNCH: ${{ inputs.launch }}
-        run: bash scripts/refresh-pipeline.sh --max-products=${{ inputs.max_products || '15' }} ${LAUNCH:+"--launch=$LAUNCH"}
+          COPY_ONLY: ${{ inputs.copy_only }}
+        run: |
+          if [ "$COPY_ONLY" = true ]; then bash scripts/refresh-pipeline.sh --copy-only; exit; fi
+          bash scripts/refresh-pipeline.sh --max-products=${{ inputs.max_products || '15' }} ${LAUNCH:+"--launch=$LAUNCH"}
       - name: Commit if anything changed
+        env:
+          WHAT: ${{ inputs.copy_only && 'page copy' || 'new reviews and launches' }}
         run: |
           git config user.name "tech-scorecard-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -74,7 +83,7 @@ jobs:
             echo "No changes."
             exit 0
           fi
-          git commit -m "Daily refresh: new reviews and launches ($(date -u +%Y-%m-%d))"
+          git commit -m "Daily refresh: ${WHAT} ($(date -u +%Y-%m-%d))"
           git pull --rebase origin main
           git push origin HEAD:main
       - name: Fail if part of the run went wrong
@@ -124,7 +133,7 @@ jobs:
             gh issue create --title "Daily update needs a look" --label refresh-failed --body-file alert.md
           fi
       - name: Close the alert issue after a clean run
-        if: success()
+        if: success() && !inputs.copy_only
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}

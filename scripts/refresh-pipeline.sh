@@ -11,6 +11,26 @@ rm -rf .cache/fetch-ladder
 # Whatever happens, the run log ends with one line on the fetch services and searches this run used.
 trap 'node scripts/fetch-page.js --summary || true' EXIT
 
+# Comparison pages (/compare/): write the "Which should you get" copy for new pages and for pages whose reviews changed
+# (one model writes, a second checks every claim). A new page waits for its copy; a published one keeps its last checked
+# copy. It runs on quiet days too, so a page waiting for copy is retried daily. Capped at 25 minutes; a failure is noted.
+write_comparisons() {
+  timeout 25m node scripts/write-comparisons.js || echo "Writing the comparison page copy failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
+}
+# The short summary on each /best/ list, written and checked the same way; rewritten when the list's leading products change.
+write_list_summaries() {
+  timeout 13m node scripts/write-list-summaries.js || echo "Writing the list page summaries failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
+}
+# --copy-only just brings the comparison and list copy up to date (after a prompt change, say) and checks the data.
+if [ "${1:-}" = "--copy-only" ]; then
+  rm -rf "$OUT"
+  mkdir -p "$OUT"
+  write_comparisons
+  write_list_summaries
+  npm run validate
+  exit 0
+fi
+
 # --backfill-only runs just the backfill and the checks after it (to try it by hand): bash scripts/refresh-pipeline.sh
 # --backfill-only --category=tablet --max-backfill=1. Otherwise the normal refresh runs first, then the backfill.
 BACKFILL_ARGS=()
@@ -32,16 +52,6 @@ fi
 # the refresh above: note it and carry on.
 node scripts/refresh.js --backfill-only ${BACKFILL_ARGS[@]+"${BACKFILL_ARGS[@]}"} || echo "The backfill step crashed (see the run log)." >> "$OUT/problems.txt"
 # Nothing new to check, but a photo found for an older product (or the state files) may have changed data/: validate it.
-# Comparison pages (/compare/): write the "Which should you get" copy for new pages and for pages whose reviews changed
-# (one model writes, a second checks every claim). A new page waits for its copy; a published one keeps its last checked
-# copy. It runs on quiet days too, so a page waiting for copy is retried daily. Capped at 25 minutes; a failure is noted.
-write_comparisons() {
-  timeout 25m node scripts/write-comparisons.js || echo "Writing the comparison page copy failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
-}
-# The short summary on each /best/ list, written and checked the same way; rewritten when the list's leading products change.
-write_list_summaries() {
-  timeout 13m node scripts/write-list-summaries.js || echo "Writing the list page summaries failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
-}
 # Product photos: new ones, and any still on an older look, get the site's uniform studio look (docs/IMAGES.md). A few
 # a day, on quiet days too, after the steps that may drop a new product again. Capped at 30 minutes; a failure is noted
 # and never costs the rest of the run.
