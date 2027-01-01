@@ -49072,5 +49072,68 @@
     },
     "scoreReason": "Highly recommended for portability and writing feel, but notable template scaling and accessory issues temper enthusiasm.",
     "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-palma-2-pro",
+    "outletId": "zdnet",
+    "critic": "Kyle Kucharski",
+    "url": "https://www.zdnet.com/article/boox-palma-2-pro-review/",
+    "date": "2026-02-10",
+    "rating": null,
+    "score": 79,
+    "scoreSource": "text",
+    "excerpt": "The Boox Palma 2 Pro is a premium, expressly portable e-reader that offers users free rein to all the major e-book ecosystems.",
+    "scoreBand": [
+      0,
+      100
+    ],
+    "modelScores": {
+      "openai": 77,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for portability, display, and flexibility, but notable caveats on size, screen quirks, and value.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-palma-2-pro",
+    "outletId": "the-verge",
+    "critic": "David Pierce",
+    "url": "https://www.theverge.com/tech/823873/boox-palma-2-pro-review",
+    "date": "2025-11-20",
+    "rating": "5/10",
+    "score": 54,
+    "scoreSource": "rating",
+    "excerpt": "It’s such a glaring problem that I can’t recommend buying this device at all; buy the Palma 2 instead.",
+    "scoreBand": [
+      51,
+      70
+    ],
+    "modelScores": {
+      "openai": 56,
+      "gemini": 51
+    },
+    "scoreReason": "Useful new features, but the bad screen is a deal-breaker and the reviewer says to skip it.",
+    "scoredFromFullText": true
+  },
+  {
+    "productId": "boox-palma-2-pro",
+    "outletId": "gizmodo",
+    "critic": "Kyle Barr",
+    "url": "https://gizmodo.com/boox-palma-2-pro-review-phone-size-color-e-reader-2000688398",
+    "date": "2025-11-21",
+    "rating": "4/5",
+    "score": 81,
+    "scoreSource": "rating",
+    "excerpt": "I prefer the Boox Palma 2 Pro to any other e-reader because of its compact nature.",
+    "scoreBand": [
+      71,
+      90
+    ],
+    "modelScores": {
+      "openai": 82,
+      "gemini": 80
+    },
+    "scoreReason": "Strong praise for compact reading and note-taking, but screen, phone features, and stylus compromises matter.",
+    "scoredFromFullText": true
   }
 ]

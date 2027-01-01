@@ -1,1 +1,128 @@
-{}
+{
+  "apple": {
+    "hash": "a7cb49167e2da17b",
+    "written": "2027-01-01",
+    "summary": "For headphones, AirPods Pro 3 stand out for critics because the noise cancellation is a real strength, and the foam-tipped fit is more secure. They launched at $249, but critics say the sound change is modest and key features work best with an iPhone. For phones, iPhone 17 launched at $799 and gets praise for its 120Hz always-on display, 256GB base storage, and long battery life, though critics still flag the missing telephoto lens.",
+    "products": [
+      "airpods-pro-3",
+      "iphone-17",
+      "macbook-neo",
+      "macbook-pro-with-proled-xdr-display",
+      "ipad-pro-m5",
+      "macbook-pro-16-m5",
+      "macbook-air-m5",
+      "iphone-18-pro"
+    ]
+  },
+  "earbuds-under-200": {
+    "hash": "49ba34ad9c66d4c3",
+    "written": "2027-01-01",
+    "summary": "EarFun Air Pro 4+ will suit most people because critics liked its detailed sound, comfort, long battery life, and broad codec support, and it launched at $99.99. Pick Huawei FreeBuds Pro 5 if you want stronger ANC and a comfortable fit from $199, or Powerbeats Fit for workouts with secure wings and good ANC, though critics said its battery life is only average.",
+    "products": [
+      "earfun-air-pro-4",
+      "huawei-freebuds-pro-5",
+      "shokz-opendots-2",
+      "nothing-ear-3a",
+      "beats-powerbeats-fit",
+      "oneplus-buds-4",
+      "nothing-ear-3"
+    ]
+  },
+  "headphones-under-300": {
+    "hash": "f7aa6c83ecbe4fbc",
+    "written": "2027-01-01",
+    "summary": "AirPods Pro 3 suit most people if you use an iPhone, since critics praise their class-leading noise cancellation, secure foam-tipped fit, and about eight hours per charge, though they say several features need an iPhone. Pick Bose QuietComfort Ultra Earbuds if your main goal is the strongest noise cancellation critics heard, or AirPods 5 launched at $129 for a lower price, if their open fit suits your ears.",
+    "products": [
+      "airpods-pro-3",
+      "bose-qc-ultra-earbuds-2",
+      "airpods-5",
+      "momentum-true-wireless-5",
+      "galaxy-buds-4-pro",
+      "nothing-headphone-a",
+      "playstation-pulse-wireless-headset",
+      "pixel-buds-2a"
+    ]
+  },
+  "phones-under-1000": {
+    "hash": "6eadb87d994d1239",
+    "written": "2027-01-01",
+    "summary": "Pick the iPhone 17 for most people. Critics say it pairs a 120Hz always-on display, 256GB base storage and long battery life with a launched at $799 price, though they also flag no telephoto lens and USB 2.0 speeds. If you want a lower price, the iPhone 17e from $599 keeps strong speed and battery life, but critics point to its 60Hz display and single rear camera.",
+    "products": [
+      "iphone-17",
+      "oneplus-15",
+      "nothing-phone-4a-pro",
+      "pixel-11",
+      "pixel-10a",
+      "iphone-17e",
+      "oneplus-15r",
+      "redmagic-12-pro"
+    ]
+  },
+  "phones-under-500": {
+    "hash": "9bd0e19b30c71acd",
+    "written": "2027-01-01",
+    "summary": "Pick the Pixel 10a for most people. Critics say it is a solid, dependable Android phone with a bright display, strong battery life, a reliable main camera and seven years of updates. Choose the Nothing Phone (4a) Pro if you want periscope zoom and a 144Hz screen from $499, but critics say its cameras are inconsistent and video is weak, or the Moto G (2026) if a lower launched-at $199 price matters most.",
+    "products": [
+      "nothing-phone-4a-pro",
+      "pixel-10a",
+      "galaxy-a37",
+      "moto-g-2026"
+    ]
+  },
+  "phones-under-800": {
+    "hash": "56b30167e33ca93b",
+    "written": "2027-01-01",
+    "summary": "Pick the iPhone 17 for most people if you want an iPhone. Critics praise its 120Hz always-on display, 256GB storage, Center Stage selfie camera and long battery life, though they note no telephoto lens and USB 2.0 speeds. For less, the Pixel 10a suits Android buyers with strong battery life, a reliable main camera and seven years of updates, while the OnePlus 15R is for anyone who wants two-day battery life and accepts weaker cameras.",
+    "products": [
+      "iphone-17",
+      "nothing-phone-4a-pro",
+      "pixel-10a",
+      "iphone-17e",
+      "oneplus-15r",
+      "galaxy-a57",
+      "galaxy-a37",
+      "galaxy-s26-fe"
+    ]
+  },
+  "tablets-under-1000": {
+    "hash": "9dba963f8e34f8da",
+    "written": "2027-01-01",
+    "summary": "Pick the iPad Air M4 for most people. Critics say it keeps the same $599 launch price while adding an M4 chip and 12GB of memory, though they note the 60Hz LCD and pricey accessories. Choose the iPad Pro M5 from $999 for its Tandem OLED display and stronger graphics, or the OnePlus Pad Go 2 from $399.99 if lower price matters more than heavier-work limits.",
+    "products": [
+      "ipad-pro-m5",
+      "ipad-air-m4",
+      "ipad-mini-8th-gen",
+      "samsung-galaxy-tab-s11",
+      "amazon-alexa-tablet-12-pro",
+      "oneplus-pad-go-2",
+      "kindle-scribe-colorsoft"
+    ]
+  },
+  "under-500": {
+    "hash": "35d74eff27bd44b6",
+    "written": "2027-01-01",
+    "summary": "For earbuds, AirPods Pro 3 launched at $249 stand out for critics because of class-leading noise cancellation, a more secure foam-tipped fit, and heart rate sensing, though several features need an iPhone and the sound upgrade is modest. For action cameras, DJI Osmo Action 6 launched at $436 gets praise for clean low-light video and flexible square-sensor framing, but critics say its app and cloud tools trail GoPro.",
+    "products": [
+      "airpods-pro-3",
+      "sony-wh-1000xm6",
+      "dji-osmo-action-6",
+      "bose-qc-ultra-earbuds-2",
+      "sony-wf-1000xm6",
+      "pixel-watch-4",
+      "apple-watch-se-3",
+      "apple-watch-series-11"
+    ]
+  },
+  "wearables-under-200": {
+    "hash": "68745ea34f93beb1",
+    "written": "2027-01-01",
+    "summary": "Pick Fitbit Air for most people. Critics say it is comfortable, tracks sleep and health well, lasts about a week, and launched at $99.99 with core features free of subscription. Choose Fitbit Edge if you want a bright display and more workout features from $179.99, or Pixel Tag if you just need a simple Android tracker from $29.99, though critics say its tracking tools can be inconsistent.",
+    "products": [
+      "google-pixel-tag",
+      "fitbit-air",
+      "pebble-index-01",
+      "garmin-cirqa",
+      "fitbit-edge"
+    ]
+  }
+}

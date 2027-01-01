@@ -119,6 +119,14 @@
     "model": "gemini-3-pro-image",
     "source": "0bb3ad49fd6f"
   },
+  "boox-palma-2-pro": {
+    "version": 1,
+    "ok": true,
+    "how": "studio",
+    "date": "2027-01-01",
+    "model": "gemini-3-pro-image",
+    "source": "cbd2eda65b58"
+  },
   "boox-picco": {
     "version": 1,
     "ok": true,

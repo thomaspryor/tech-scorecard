@@ -3,7 +3,7 @@
   "lastRun": "2027-01-01",
   "categories": {
     "tablet": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "console": {
@@ -39,7 +39,7 @@
       "pausedUntil": null
     },
     "handheld": {
-      "misses": 1,
+      "misses": 2,
       "pausedUntil": null
     },
     "headphones": {

@@ -12065,5 +12065,89 @@
     },
     "autoAdded": "2027-01-01",
     "backfilled": "2027-01-01"
+  },
+  {
+    "id": "boox-palma-2-pro",
+    "slug": "boox-palma-2-pro",
+    "name": "Boox Palma 2 Pro",
+    "brand": "Boox",
+    "category": "e-reader",
+    "releaseDate": "2025-11-14",
+    "launchPrice": 399.99,
+    "officialUrl": "https://shop.boox.com/products/palma2pro",
+    "criticsTake": "Reviewers liked the Boox Palma 2 Pro's phone-sized design, Android app access, battery life, and added features like 5G and stylus support. They were much less positive about the color E Ink screen, which several reviews describe as dim, washed out, or a downgrade, and the small display also limits note-taking and comics.",
+    "loved": [
+      "Phone-sized and easy to use one-handed",
+      "Android with Google Play app access",
+      "Great battery life",
+      "5G and microSD support"
+    ],
+    "gripes": [
+      "Color screen looks dim or washed out",
+      "Small screen limits notes and comics",
+      "Feels cheap to some reviewers",
+      "No place to store the stylus",
+      "Pointless camera"
+    ],
+    "specs": [
+      {
+        "label": "Display",
+        "value": "6.13-inch backlit Kaleido 3 color E Ink display"
+      },
+      {
+        "label": "Color support",
+        "value": "4,096 colors"
+      },
+      {
+        "label": "Color resolution",
+        "value": "150 PPI color resolution"
+      },
+      {
+        "label": "Processor",
+        "value": "Qualcomm Snapdragon 750G"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB RAM"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB internal storage"
+      },
+      {
+        "label": "Connectivity",
+        "value": "5G with a nano SIM or hybrid SIM slot"
+      },
+      {
+        "label": "Expandable storage",
+        "value": "microSD support up to 2TB"
+      },
+      {
+        "label": "OS",
+        "value": "Android 15 with access to the Google Play Store"
+      },
+      {
+        "label": "Price",
+        "value": "From $399.99"
+      }
+    ],
+    "art": {
+      "kind": "ereader",
+      "body": "#3a3d46",
+      "accent": "#8aa4d8",
+      "backdrop": [
+        "#f4f6fb",
+        "#e3e8f3"
+      ]
+    },
+    "autoAdded": "2027-01-01",
+    "backfilled": "2027-01-01",
+    "image": {
+      "src": "/images/products/boox-palma-2-pro/main-8d98b37b70.webp",
+      "thumb": "/images/products/boox-palma-2-pro/thumb-8d98b37b70.webp",
+      "alt": "Boox Palma 2 Pro, official Boox photo",
+      "credit": "Boox",
+      "sourceUrl": "https://shop.boox.com/products/palma2pro"
+    }
   }
 ]
