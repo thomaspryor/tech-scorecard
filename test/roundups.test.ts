@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { buildRoundups, getRoundups, roundupsFor, MIN_PRODUCTS_FOR_ROUNDUP } from '@/lib/roundups';
+import { getRoundups, roundupsFor } from '@/lib/roundups';
+import { buildRoundups, MIN_PRODUCTS_FOR_ROUNDUP } from '../scripts/lib/roundups';
 import { bestYear, type ScoredProduct } from '@/lib/data';
 import { fitTitle, titleCandidates } from '@/lib/seo';
 import { MAX_TITLE_LENGTH, TITLE_SUFFIX } from '@/config/seo';
@@ -88,6 +89,13 @@ describe('published slugs', () => {
   it('keep a thin brand page, but never create an empty one', () => {
     const list = [...many(2, { brand: 'Acme' })];
     expect(buildRoundups(list, ['acme', 'ghost']).map((r) => r.slug)).toEqual(['acme']);
+  });
+});
+
+describe('while new pages are paused', () => {
+  it('makes only the published pages', () => {
+    const list = [...many(5, { brand: 'Acme' }), ...many(5, { brand: 'Zed' })];
+    expect(buildRoundups(list, ['acme'], { onlyKept: true }).map((r) => r.slug)).toEqual(['acme']);
   });
 });
 

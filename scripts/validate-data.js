@@ -30,6 +30,14 @@ for (const [slug, c] of Object.entries(comparisons)) {
       errors.push(`comparisons.json ${slug}: ${copyProblem(t)}: ${t.slice(0, 80)}`);
 }
 
+// List summaries (scripts/write-list-summaries.js), same rules.
+const { problems: summaryProblems } = require('./write-list-summaries');
+const summaries = JSON.parse(
+  require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'list-summaries.json'), 'utf8'),
+);
+for (const [slug, c] of Object.entries(summaries))
+  errors.push(...summaryProblems(c).map((/** @type {string} */ x) => `list-summaries.json ${slug}: ${x}`));
+
 for (const p of data.products) {
   const n = data.reviews.filter((r) => r.productId === p.id).length;
   console.log(`${p.id}: ${n} reviews`);

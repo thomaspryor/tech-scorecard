@@ -87,7 +87,7 @@ Status 2026-10-26 (from the SEO audit that day):
   - Step 5 was done, then removed on 2026-11-01: the owner did not approve a "Latest reviews" block on the home page. Do not add it back without asking.
   - Step 7 done: fonts are self-hosted; text colors already meet 4.5:1 (see `globals.css`); the shared share image gets a one-week cache header in `vercel.json`.
   - Step 8 dropped (2026-12-12): the "Where critics agree and disagree" block only restated score ranges, and the owner had it removed. Do not bring it back.
-  - Step 9 done: `/best/<topic>/` roundups from `src/lib/roundups.ts`. One page per brand with at least 4 scored products, plus launch-price ladders (tech under $200 to $1,000; phones, wearables, watches and headphones by price). Pages are generated from the data, so a new product can create or fill one. A price page is skipped when it would list nearly the whole parent list or add fewer than 3 products over the previous cap, to avoid near-duplicates. They are linked from `/best/`, category pages and product pages, and are in the sitemap. Once published, a page stays for good: `scripts/keep-roundups.js` (run by the daily refresh after the build) adds it to `data/roundup-slugs.json`, which exempts it from those rules. Added 2026-12-31 after `/best/tablets-under-1000/` dropped out and 404ed because the list had not been updated since Dec 2.
+  - Step 9 done: `/best/<topic>/` roundups from `scripts/lib/roundups.js`. One page per brand with at least 4 scored products, plus launch-price ladders (tech under $200 to $1,000; phones, wearables, watches and headphones by price). Pages are generated from the data, so a new product can create or fill one. A price page is skipped when it would list nearly the whole parent list or add fewer than 3 products over the previous cap, to avoid near-duplicates. They are linked from `/best/`, category pages and product pages, and are in the sitemap. Once published, a page stays for good: `scripts/keep-roundups.js` (run by the daily refresh after the build) adds it to `data/roundup-slugs.json`, which exempts it from those rules. Added 2026-12-31 after `/best/tablets-under-1000/` dropped out and 404ed because the list had not been updated since Dec 2.
   - Google Search Console and Bing Webmaster Tools are verified (Oct 24); Google began showing the site in results the same day.
   - Step 10 (earning first links) is not something code can do; it stays an ongoing job.
 
@@ -96,6 +96,8 @@ Status 2026-10-26 (from the SEO audit that day):
   "Which should you get" paragraph, the outlets that reviewed both, and shared specs. Reviewed by GPT and Gemini before
   launch (answer first, short outlet table, no duplicate headings, no page without its paragraph). No `Product` markup
   (same policy as above). A page with checked copy is kept for good (the keys of `data/comparisons.json` are the keep list), and URLs list the older product first so a new review cannot flip them.
+- Status 2027-01-02 (owner approved both): every `/best/<slug>/` list gets a short fact-checked summary of what to pick and why,
+  and new list and comparison pages are paused (`scripts/lib/new-pages.js`) while the existing ones are improved.
 
 ### Now (this week)
 
