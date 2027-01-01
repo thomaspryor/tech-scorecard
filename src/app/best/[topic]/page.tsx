@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { bestYear } from '@/lib/data';
 import { CATEGORY_PLURAL, formatPrice } from '@/lib/format';
-import { getRoundup, getRoundups, type Roundup } from '@/lib/roundups';
+import { getRoundup, getRoundups, roundupSummary, type Roundup } from '@/lib/roundups';
 import { getScoreTier, RECOMMENDED_MIN } from '@/config/score-buckets';
 import { RankedList } from '@/components/RankedList';
 import { JsonLd } from '@/components/JsonLd';
@@ -47,6 +47,7 @@ export default async function RoundupPage({ params }: { params: Promise<Params> 
   const { reviews, top, last, strong } = stats(r);
   const year = bestYear();
   const path = `/best/${r.slug}/`;
+  const summary = roundupSummary(r);
   const siblings = getRoundups().filter((x) => x.slug !== r.slug && x.kind === r.kind);
   const crumb = r.subject.charAt(0).toUpperCase() + r.subject.slice(1);
   const categoryLink = r.category ? `/category/${r.category}/` : null;
@@ -81,6 +82,7 @@ export default async function RoundupPage({ params }: { params: Promise<Params> 
       <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl sm:leading-10">
         Best {r.subject} in {year}, ranked by critic score
       </h1>
+      {summary && <p className="mt-3 max-w-[65ch] leading-relaxed text-ink">{summary}</p>}
       <p className="mt-3 max-w-[65ch] leading-relaxed text-ink-muted">
         {r.products.length} {r.kind === 'brand' ? `${r.brand} products` : 'products'} ranked by the weighted average of{' '}
         {reviews} professional reviews. The top rated is the {top.name} at {Math.round(top.criticScore)}/100 (

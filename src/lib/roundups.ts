@@ -1,122 +1,29 @@
-import type { Category, Product } from './data-types';
+import type { Product } from './data-types';
 import { getRankedProducts, type ScoredProduct } from './data';
-import { CATEGORY_ORDER, CATEGORY_PLURAL, formatPrice } from './format';
 import roundupSlugs from '../../data/roundup-slugs.json';
+import summariesJson from '../../data/list-summaries.json';
+// One rule for the site and the daily refresh (which writes each list's summary): see these files.
+import { buildRoundups, type Roundup as RoundupOf } from '../../scripts/lib/roundups';
+import { NEW_PAGES_PAUSED } from '../../scripts/lib/new-pages';
 
-/** A roundup needs this many scored products, or it is a thin page. */
-export const MIN_PRODUCTS_FOR_ROUNDUP = 4;
-/** A price page is skipped when it would list (nearly) the whole parent list, so the two pages would be near-duplicates. */
-const MIN_LEFT_OUT = 2;
-/** Within one list, the next price cap must add at least this many products over the previous page. */
-const MIN_ADDED_PER_STEP = 3;
-const OVERALL_CAPS = [200, 300, 500, 1000];
-const CATEGORY_CAPS = [200, 300, 500, 800, 1000, 1500];
+export type Roundup = RoundupOf<ScoredProduct>;
 
-export interface Roundup {
-  /** URL segment under /best/. */
-  slug: string;
-  kind: 'brand' | 'price';
-  /** What the list is of, lower case after "Best": "Apple products", "tech under $500", "phones under $800". */
-  subject: string;
-  /** Set on price roundups limited to one category. */
-  category?: Category;
-  brand?: string;
-  /** Launch-price ceiling in USD, exclusive. Set on price roundups. */
-  cap?: number;
-  /** Scored products, best first. */
-  products: ScoredProduct[];
-}
-
-function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
+const summaries = summariesJson as Record<string, { summary: string; products: string[] } | undefined>;
 
 /**
- * Narrow "best of" pages built only from the data: one per brand with enough products, plus launch-price
- * ladders ("tech under $500", "phones under $800"). `products` must be sorted best first (getRankedProducts is).
- * A slug in `keep` (the published list in data/roundup-slugs.json) skips the size and duplicate rules, so an
- * indexed URL does not vanish when counts shift; it only needs one product.
- * Pure so tests can feed it small lists.
+ * What to pick from the list and why, once written and fact-checked (scripts/write-list-summaries.js). Hidden when a
+ * product it was written from has left the list, until the refresh writes a new one.
  */
-export function buildRoundups(products: ScoredProduct[], keep: string[] = []): Roundup[] {
-  const kept = new Set(keep);
-  const out: Roundup[] = [];
-  const seenSets = new Set<string>();
-  const slugs = new Set<string>();
-  const add = (r: Roundup) => {
-    const key = r.products
-      .map((p) => p.id)
-      .sort()
-      .join('|');
-    const sticky = kept.has(r.slug);
-    if (r.products.length === 0 || slugs.has(r.slug)) return false;
-    if (!sticky && (r.products.length < MIN_PRODUCTS_FOR_ROUNDUP || seenSets.has(key))) return false;
-    seenSets.add(key);
-    slugs.add(r.slug);
-    out.push(r);
-    return true;
-  };
-  const under = (list: ScoredProduct[], cap: number) =>
-    list.filter((p) => p.launchPrice != null && p.launchPrice < cap);
-
-  const brands = [...new Set(products.map((p) => p.brand))];
-  for (const brand of brands) {
-    add({
-      slug: slugify(brand),
-      kind: 'brand',
-      subject: `${brand} products`,
-      brand,
-      products: products.filter((p) => p.brand === brand),
-    });
-  }
-
-  let previous = 0;
-  for (const cap of OVERALL_CAPS) {
-    const list = under(products, cap);
-    if (
-      !kept.has(`under-${cap}`) &&
-      (list.length > products.length - MIN_LEFT_OUT || list.length - previous < MIN_ADDED_PER_STEP)
-    )
-      continue;
-    if (add({ slug: `under-${cap}`, kind: 'price', subject: `tech under ${formatPrice(cap)}`, cap, products: list }))
-      previous = list.length;
-  }
-
-  for (const category of CATEGORY_ORDER) {
-    const inCategory = products.filter((p) => p.category === category);
-    const plural = CATEGORY_PLURAL[category].toLowerCase();
-    previous = 0;
-    for (const cap of CATEGORY_CAPS) {
-      const list = under(inCategory, cap);
-      const slug = `${plural}-under-${cap}`;
-      if (
-        !kept.has(slug) &&
-        (list.length > inCategory.length - MIN_LEFT_OUT || list.length - previous < MIN_ADDED_PER_STEP)
-      )
-        continue;
-      if (
-        add({
-          slug,
-          kind: 'price',
-          subject: `${plural} under ${formatPrice(cap)}`,
-          category,
-          cap,
-          products: list,
-        })
-      )
-        previous = list.length;
-    }
-  }
-  return out;
+export function roundupSummary(r: Pick<Roundup, 'slug' | 'products'>, all = summaries): string | undefined {
+  const s = all[r.slug];
+  const ids = new Set(r.products.map((p) => p.id));
+  return s?.products.every((id) => ids.has(id)) ? s.summary : undefined;
 }
 
 let cache: Roundup[] | null = null;
 
 export function getRoundups(): Roundup[] {
-  return (cache ??= buildRoundups(getRankedProducts(), roundupSlugs.slugs));
+  return (cache ??= buildRoundups(getRankedProducts(), roundupSlugs.slugs, { onlyKept: NEW_PAGES_PAUSED }));
 }
 
 export function getRoundup(slug: string): Roundup | undefined {

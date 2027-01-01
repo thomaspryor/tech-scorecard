@@ -40,21 +40,8 @@ export const CATEGORY_LABEL: Record<Category, string> = {
   'e-reader': 'E-reader',
   handheld: 'Handheld',
 };
-export const CATEGORY_PLURAL: Record<Category, string> = {
-  phone: 'Phones',
-  foldable: 'Foldables',
-  tablet: 'Tablets',
-  laptop: 'Laptops',
-  headphones: 'Headphones',
-  watch: 'Watches',
-  console: 'Consoles',
-  wearable: 'Wearables',
-  earbuds: 'Earbuds',
-  tv: 'TVs',
-  camera: 'Cameras',
-  'e-reader': 'E-readers',
-  handheld: 'Handhelds',
-};
+/** In categories.json so the pipeline (scripts/lib/roundups.js) names lists the same way. */
+export const CATEGORY_PLURAL: Record<Category, string> = categories.plurals;
 /** Display order for filters; the same list validate-data.js checks against. */
 export const CATEGORY_ORDER = categories.categories as Category[];
 

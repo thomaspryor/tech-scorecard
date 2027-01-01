@@ -38,6 +38,10 @@ node scripts/refresh.js --backfill-only ${BACKFILL_ARGS[@]+"${BACKFILL_ARGS[@]}"
 write_comparisons() {
   timeout 25m node scripts/write-comparisons.js || echo "Writing the comparison page copy failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
 }
+# The short summary on each /best/ list, written and checked the same way; rewritten when the list's leading products change.
+write_list_summaries() {
+  timeout 13m node scripts/write-list-summaries.js || echo "Writing the list page summaries failed or ran out of time (see the run log)." >> "$OUT/problems.txt"
+}
 # Product photos: new ones, and any still on an older look, get the site's uniform studio look (docs/IMAGES.md). A few
 # a day, on quiet days too, after the steps that may drop a new product again. Capped at 30 minutes; a failure is noted
 # and never costs the rest of the run.
@@ -46,7 +50,7 @@ photo_studio() {
   # Every photo file gets a content-hashed name, so a changed photo is never served from a cache.
   node scripts/fingerprint-photos.js
 }
-[ -s "$OUT/touched.txt" ] || { echo "nothing new"; node scripts/check-review-loss.js; photo_studio; write_comparisons; npm run validate; exit 0; }
+[ -s "$OUT/touched.txt" ] || { echo "nothing new"; node scripts/check-review-loss.js; photo_studio; write_comparisons; write_list_summaries; npm run validate; exit 0; }
 IDS=$(cat "$OUT/touched.txt")
 
 # Quote check: a new review whose quote is missing (or whose page cannot be read) is dropped.
@@ -74,6 +78,7 @@ fi
 node scripts/check-review-loss.js
 photo_studio
 write_comparisons
+write_list_summaries
 npm run build
 # Protect every list page this build published, so it never turns into a 404 later.
 node scripts/keep-roundups.js
