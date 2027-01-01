@@ -39,11 +39,23 @@ function lists() {
   return buildRoundups(ranked, keep, { onlyKept: NEW_PAGES_PAUSED });
 }
 
+/**
+ * Which phone a product needs. Reviews often take it for granted, so the card data may not say it, and "most people should
+ * get the Pixel Watch" is wrong for anyone with an iPhone.
+ * @param {string} name
+ */
+function phoneNote(name) {
+  if (/Apple Watch/.test(name)) return 'Works only with an iPhone.';
+  if (/Pixel Watch|Galaxy Watch/.test(name)) return 'Works only with Android phones, not with an iPhone.';
+  if (/AirPods/.test(name)) return 'Several features need an iPhone.';
+  return '';
+}
+
 /** @param {List} list */
 function factsFor(list) {
   const products = list.products.slice(0, TOP).map(
     (p) => `## ${p.name}
-Kind: ${p.category}. Launch price: ${p.launchPrice == null ? 'not known' : `$${p.launchPrice.toLocaleString('en-US')}`}. Released ${p.releaseDate}.
+Kind: ${p.category}. Launch price: ${p.launchPrice == null ? 'not known' : `$${p.launchPrice.toLocaleString('en-US')}`}. Released ${p.releaseDate}.${phoneNote(p.name) && ` Phone: ${phoneNote(p.name)}`}
 Critics' take: ${p.criticsTake}
 Loved: ${p.loved.join('; ')}
 Gripes: ${p.gripes.join('; ')}`,
@@ -51,7 +63,7 @@ Gripes: ${p.gripes.join('; ')}`,
   return `The list: best ${list.subject}. Its highest-rated products by critic score, best first:\n\n${products.join('\n\n')}`;
 }
 
-const RULES = `Use ONLY facts stated below, never outside knowledge. Present the strengths and drawbacks as what critics found, but write the word "critics" once or twice at most. Do not give scores, ratings, review counts, ranks or dates, and do not say which product is top rated, highest or best of all: the page shows that next to your text. Do not call a product the cheapest, lightest, newest or only one of anything, and never say a product lacks something unless the facts say so about that product. Write a product's name exactly as given (a "+" or a version number is part of it), though you may leave out the brand when it is clear. Copy prices exactly as given, always right after the product's name in the form "($499 at launch)", and never mention a price anywhere else. US spelling. Plain words, short sentences. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".`;
+const RULES = `Use ONLY facts stated below, never outside knowledge. Present the strengths and drawbacks as what critics found, but write the word "critics" once or twice at most. Do not give scores, ratings, review counts, ranks or dates, and do not say which product is top rated, highest or best of all: the page shows that next to your text. When the facts give a product a "Phone:" note, say which phone it is for ("iPhone owners should get...", "on Android, ...") instead of recommending it to most people. Do not call a product the cheapest, lightest, newest or only one of anything, and never say a product lacks something unless the facts say so about that product. Write a product's name exactly as given (a "+" or a version number is part of it), though you may leave out the brand when it is clear. Copy prices exactly as given, always right after the product's name in the form "($499 at launch)", and never mention a price anywhere else. US spelling. Plain words, short sentences. No em dashes. No "not X but Y" phrasing, no hype words. Never use: truly, genuinely, delve, robust, leverage, unlock, tapestry, realm, deep dive, moreover, furthermore, additionally, serves as, worth noting, "it's not just".`;
 
 /** @param {any} c @returns {string[]} */
 function problems(c) {
@@ -92,7 +104,7 @@ The tone to match (made-up products): "Most people should get the Aero 5 ($499 a
 ${facts}`,
     checkPrompt: (
       c,
-    ) => `Check this copy against the facts below. A claim is supported only if the facts state it. Flag anything unsupported or overstated, a wrong price, name or product kind, a strength or drawback given to the wrong product, any score, rating, rank or review count, any claim that a product is the cheapest, lightest, newest, highest rated or only one of something, and any statement that a product lacks something the facts do not say it lacks, and any suggestion to buy one kind of device instead of a different kind. Recommendations are the writer's own advice, drawn from a list ranked by critic score: "most people", "the pick for phones" and advice to a kind of buyer need no statement in the facts, as long as the reasons given are in the facts. Flag a recommendation only when the facts give a serious reason most buyers should avoid it. Leaving out the brand is fine when it is clear which product is meant; "at launch" and "launched at" are both right for a launch price. Do not flag wording that fairly paraphrases the facts.
+    ) => `Check this copy against the facts below. A claim is supported only if the facts state it. Flag anything unsupported or overstated, a wrong price, name or product kind, a strength or drawback given to the wrong product, any score, rating, rank or review count, any claim that a product is the cheapest, lightest, newest, highest rated or only one of something, and any statement that a product lacks something the facts do not say it lacks, any product with a "Phone:" note that is recommended without saying which phone it is for, and any suggestion to buy one kind of device instead of a different kind. Recommendations are the writer's own advice, drawn from a list ranked by critic score: "most people", "the pick for phones" and advice to a kind of buyer need no statement in the facts, as long as the reasons given are in the facts. Flag a recommendation only when the facts give a serious reason most buyers should avoid it. Leaving out the brand is fine when it is clear which product is meant; "at launch" and "launched at" are both right for a launch price. Do not flag wording that fairly paraphrases the facts.
 Return JSON: {"ok": true or false, "problems": ["each unsupported or wrong claim, quoted, with why"]}
 
 COPY:

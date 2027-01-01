@@ -125,6 +125,7 @@ never sent to a paid service.
    `scripts/write-list-summaries.js` does the same for the 2-3 sentence summary at the top of each `/best/<slug>/` list
    (`data/list-summaries.json`), from the list's 8 highest-rated products; both share `scripts/lib/checked-copy.js`. Scores, ranks
    and review counts are kept out of it because the page prints those live. A list without checked copy shows no summary.
+   Watches and AirPods carry a note on which phone they need (`phoneNote`), so the advice says who they are for.
    After a prompt change, run `weekly-refresh.yml` by hand with `copy_only`: it does just these two writers.
    **New list and comparison pages are paused** (owner, 2027-01-02): `NEW_PAGES_PAUSED` in `scripts/lib/new-pages.js`.
    Published pages and all products keep updating. Only the owner lifts it.
