@@ -80,6 +80,9 @@ async function writeOne(job) {
     const reply = parseJsonReply(await openaiText(job.writePrompt(fix)));
     const shape = job.problems(reply);
     if (shape.length) {
+      console.log(
+        `  ${job.slug}: ${attempt === ATTEMPTS - 1 ? 'not saved' : 'writing again'}: ${shape.join('; ').slice(0, 200)}`,
+      );
       fix = ` Your last answer broke these rules, fix them: ${shape.join('; ')}.`;
       continue;
     }
